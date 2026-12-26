@@ -1,8 +1,8 @@
 ---
 name: "outcome-roadmap"
-name_zh: "结果路线图"
+name_zh: "成果导向路线图"
 description: "Transform an output-focused roadmap into an outcome-focused one that communicates strategic intent. Rewrites initiatives as outcome statements reflecting user and business impacts. Use when shifting to outcome roadmaps, making a roadmap more strategic, or rewriting feature lists as outcomes."
-description_zh: "将以产出为中心的路线图转变为以成果为中心、传达战略意图的路线图。将计划重写为反映用户和业务影响的结果声明。在转向结果路线图、使路线图更具战略性或将功能列表重写为结果时使用。"
+description_zh: "把以产出为中心的路线图改写成以成果为中心的路线图，以传达战略意图：将各项举措改写为体现用户与业务影响的成果陈述。适用于转向成果导向路线图、让路线图更具战略性，或把功能清单改写成成果。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "build-android-binary"
 name_zh: "构建 Android 二进制"
 description: "Compile a PAM control's Android Kotlin module into the runtime-loadable DEX for a `.ppmplugin`. Creates a staged Gradle build with the pinned wrapper and `react-android` compile dependency, verifies manifest/module/package alignment and runtime-loading constraints, builds the release AAR, then runs `d8 --min-api 24`. Writes `ppmplugin/staging/android/<PascalName>Plugin.dex` and surfaces actionable Gradle or d8 failures. Requires JDK 17+ and Android SDK Build-Tools 35.0.0; `d8` is located from the SDK and system Gradle is optional. Run after /generate-ppmplugin-manifest and before /assemble-ppmplugin."
-description_zh: "将 PAM 控件的 Android Kotlin 模块编译为“.ppmplugin”的运行时可加载 DEX。使用固定包装器和“react-android”编译依赖项创建分阶段 Gradle 构建，验证清单/模块/包对齐和运行时加载约束，构建发布 AAR，然后运行“d8 --min-api 24”。写入 `ppmplugin/staging/android/<PascalName>Plugin.dex` 并显示可操作的 Gradle 或 d8 故障。需要 JDK 17+ 和 Android SDK Build-Tools 35.0.0； `d8` 位于 SDK 中，系统 Gradle 是可选的。在 /generate-ppmplugin-manifest 之后和 /assemble-ppmplugin 之前运行。"
+description_zh: "把 PAM 控件的 Android Kotlin 模块编译成 `.ppmplugin` 可在运行时加载的 DEX。创建使用固定版本 wrapper 和 `react-android` 编译依赖的暂存 Gradle 构建，校验清单/模块/包的对齐以及运行时加载约束，构建 release AAR，然后运行 `d8 --min-api 24`。写入 `ppmplugin/staging/android/<PascalName>Plugin.dex`，并给出可操作的 Gradle 或 d8 失败信息。需要 JDK 17+ 和 Android SDK Build-Tools 35.0.0；`d8` 从 SDK 中定位，系统 Gradle 可选。在 /generate-ppmplugin-manifest 之后、/assemble-ppmplugin 之前运行。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

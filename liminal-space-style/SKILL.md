@@ -1,8 +1,8 @@
 ---
 name: "liminal-space-style"
-name_zh: "阈限空间风格"
+name_zh: "阈限空间与后室"
 description: "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition."
-description_zh: "Blender 的界限空间和 Backrooms 艺术指导具有空洞的过渡架构、错误的熟悉度和无尽的重复。"
+description_zh: "为 Blender 提供阈限空间与后室（Backrooms）美术指导，包含空旷的过渡建筑、违和的熟悉感与无尽的重复。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

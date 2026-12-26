@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-auth"
-name_zh: "Google 云认证"
+name_zh: "《Google Cloud》认证与授权"
 description: "Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and best practices for secure access."
-description_zh: "提供有关对 Google Cloud 服务和 API 进行身份验证和授权的专家指导，涵盖人类用户、服务身份、应用程序默认凭据 (ADC) 以及安全访问的最佳实践。"
+description_zh: "提供对 Google Cloud 服务和 API 进行认证与授权的专家级指导，涵盖真实用户、服务身份、Application Default Credentials（ADC）以及安全访问的最佳实践。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

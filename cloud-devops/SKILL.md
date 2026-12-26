@@ -1,8 +1,8 @@
 ---
 name: "cloud-devops"
-name_zh: "云 Devops"
+name_zh: "云与 DevOps 工作流"
 description: "Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development."
-description_zh: "云基础设施和 DevOps 工作流程涵盖 AWS、Azure、GCP、Kubernetes、Terraform、CI/CD、监控和云原生开发。"
+description_zh: "云基础设施与 DevOps 工作流，涵盖 AWS、Azure、GCP、Kubernetes、Terraform、CI/CD、监控和云原生开发。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

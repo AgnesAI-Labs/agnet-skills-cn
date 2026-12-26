@@ -1,8 +1,8 @@
 ---
 name: "ambient-section-particles"
-name_zh: "环境部分 Particles"
+name_zh: "分区氛围粒子"
 description: "Add a restrained particle atmosphere inside one section with configurable shapes, density, gravity, wind, sway, rotation, recycling or settling, pointer disturbance, visibility pausing, responsive limits, and reduced-motion fallbacks. Use for petals, leaves, snow, sparks, confetti, dots, paper, icons, or brand fragments that support a section's mood without obscuring content."
-description_zh: "在一个部分内添加一种受约束的粒子氛围，具有可配置的形状、密度、重力、风、摇摆、旋转、回收或沉降、指针干扰、可见性暂停、响应限制和减少运动后备。用于花瓣、树叶、雪、火花、五彩纸屑、圆点、纸张、图标或品牌片段，支持部分情绪而不模糊内容。"
+description_zh: "在单个分区内添加克制的粒子氛围，可配置形状、密度、重力、风、摇摆、旋转、循环或沉降、指针扰动、不可见时暂停、响应式限制和减少动效回退。适用于花瓣、落叶、雪花、火花、彩纸、圆点、纸片、图标或品牌碎片，用来烘托分区氛围又不遮挡内容。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

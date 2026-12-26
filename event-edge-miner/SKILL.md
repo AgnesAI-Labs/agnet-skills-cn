@@ -1,8 +1,8 @@
 ---
 name: "event-edge-miner"
-name_zh: "活动边缘矿工"
+name_zh: "事件优势挖掘器"
 description: "Measure post-earnings drift against same-industry peers from historical release timestamps, first prints, prior consensus vintages and a checked equity panel. Use for E01–E03 earnings surprise research, muted or contrary reactions, busy reporting days, delayed execution and matched event studies. Offline research only."
-description_zh: "根据历史发布时间戳、首次印刷、之前的共识年份和经过检查的股票面板来衡量与同行业同行相比的盈利后偏差。用于 E01-E03 收益意外研究、沉默或相反的反应、繁忙的报告日、延迟执行和匹配事件研究。仅离线研究。"
+description_zh: "基于历史财报发布时间戳、首次数据、历史一致预期版本和经过校验的股票面板，衡量业绩发布后相对同行业同行的漂移。适用于 E01–E03 业绩超预期研究、反应平淡或反向、财报密集发布日、延迟执行以及配对事件研究。仅限离线研究。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

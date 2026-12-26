@@ -1,8 +1,8 @@
 ---
 name: "quick-recap"
-name_zh: "快速回顾"
+name_zh: "回复状态块规范"
 description: "Use when adding or following the red/yellow/green final status block convention for agent responses, especially by installing managed AGENTS.md or CLAUDE.md instructions."
-description_zh: "在添加或遵循代理响应的红色/黄色/绿色最终状态块约定时使用，特别是通过安装托管 AGENTS.md 或 CLAUDE.md 指令。"
+description_zh: "适用于添加或沿用智能体回复结尾的红/黄/绿状态块约定，尤其是通过安装受管的 AGENTS.md 或 CLAUDE.md 指令。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

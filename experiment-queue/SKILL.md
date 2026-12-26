@@ -1,8 +1,8 @@
 ---
 name: "experiment-queue"
-name_zh: "实验队列"
+name_zh: "实验队列调度"
 description: "SSH job queue for multi-seed/multi-config ML experiments with OOM-aware retry, stale-screen cleanup, and wave-transition race prevention. Use when user says \"batch experiments\", \"队列实验\", \"run grid\", \"multi-seed sweep\", \"auto-chain experiments\", or when /run-experiment is insufficient for 10+ jobs that need orchestration."
-description_zh: "用于多种子/多配置 ML 实验的 SSH 作业队列，具有 OOM 感知重试、陈旧屏幕清理和波转换竞争预防功能。当用户说“批量实验”、“队列实验”、“运行网格”、“多种子扫描”、“自动链实验”时，或者当 /run-experiment 不足以完成 10 多个需要编排的作业时使用。"
+description_zh: "面向多 seed / 多配置 ML 实验的 SSH 任务队列，具备 OOM 感知重试、过期 screen 清理与波次切换竞态防护。当用户说 \"batch experiments\"、\"队列实验\"、\"run grid\"、\"multi-seed sweep\"、\"auto-chain experiments\"，或 /run-experiment 不足以调度 10 个以上需要编排的任务时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

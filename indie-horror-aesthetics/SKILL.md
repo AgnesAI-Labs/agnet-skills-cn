@@ -1,8 +1,8 @@
 ---
 name: "indie-horror-aesthetics"
-name_zh: "Indie 恐怖美学"
+name_zh: "独立恐怖美学"
 description: "Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks."
-description_zh: "Blender 的独立恐怖美学包涵盖《寂静岭》、《恐惧深渊》、《木偶组合》、《企业恐怖》、《小屋/森林/医院恐怖》和相关外观。"
+description_zh: "面向 Blender 的独立恐怖美学素材包，涵盖《Silent Hill》、《Fear to Fathom》、《Puppet Combo》、企业恐怖、木屋/森林/医院恐怖及相关风格。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

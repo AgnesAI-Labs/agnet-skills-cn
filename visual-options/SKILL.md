@@ -1,8 +1,8 @@
 ---
 name: "visual-options"
-name_zh: "视觉期权"
+name_zh: "方案可视化对比"
 description: "Show several different ways to solve a problem as rendered before/after images, each compared with how it works today. Use when the user asks for options, ways, approaches, or designs to handle something and wants to see them. Not for app UI looks; use `designs`."
-description_zh: "显示解决问题的几种不同方法（如渲染前/后图像），每种方法都与当前的工作方式进行了比较。当用户询问处理某事的选项、方法、方法或设计并希望看到它们时使用。不适合应用程序 UI 外观；使用“设计”。"
+description_zh: "用渲染出的前后对比图片展示解决某个问题的几种不同方式，每种都与当前做法作对比。适用于用户要求给出处理某事的选项、方式、思路或方案，并希望看到它们时。不用于应用 UI 外观；那请使用 designs。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

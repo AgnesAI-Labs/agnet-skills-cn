@@ -1,8 +1,8 @@
 ---
 name: "monitor-experiment"
-name_zh: "监控实验"
+name_zh: "实验进度监控"
 description: "Monitor running experiments, check progress, collect results. Use when user says \"check results\", \"is it done\", \"monitor\", or wants experiment output."
-description_zh: "监控正在运行的实验、检查进度、收集结果。当用户说“检查结果”、“完成了吗”、“监控”或想要实验输出时使用。"
+description_zh: "监控正在运行的实验、检查进度、收集结果。当用户说 \"check results\"、\"is it done\"、\"monitor\"，或想要实验输出时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "retopology"
-name_zh: "Retopology"
+name_zh: "重拓扑"
 description: "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP."
-description_zh: "用于动画就绪、低多边形、四元主导网格的生产重新拓扑，具有适当的边缘循环和高效的多边形流。在雕刻或高多边形建模之后使用，然后再通过 MCP 在 Blender 中进行装配和 UV 工作。"
+description_zh: "生产级重拓扑，生成可动画、低面数、以四边形为主的网格，具备规范的边循环与高效的多边形走向。适用于通过 MCP 在 Blender 中完成雕刻或高模之后、绑定与 UV 之前。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "choreograph"
-name_zh: "编舞"
+name_zh: "多元素动效编排"
 description: "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\"."
-description_zh: "协调一起动画的多个元素 - 决定什么移动、以什么顺序、重叠多少以及什么保持静止 - 这样一组元素就会被视为一个有意的动作，而不是一堆单独的动画。在构建或修复交错列表、英雄入口、容器内的视图交换、多步骤流程、元素在其兄弟元素缩小间隙时离开、丰富状态之间的变形或与多个移动部件（图标+背景+线条、面板+内容、飞入目标的项目）的任何交互时使用。触发 — 交错、顺序、编排、“一个接一个”、交叉淡入淡出、AnimatePresence 模式、英雄进入、多步骤、useAnimate、“感觉机械”、“发生太多事情”、“感觉打开很慢”。"
+description_zh: "协调多个同时动画的元素——决定什么动、按什么顺序、重叠多少、什么保持不动——让一组动画读起来像一次有意的整体动效，而不是一堆各自独立的动画。适用于构建或修复交错列表、hero 入场、容器内的视图切换、多步骤流程、某元素离场时兄弟元素补位、富状态之间的形变，或任何涉及多个运动部件的交互（图标 + 背景 + 线条、面板 + 内容、元素飞入目标）。触发词——stagger、sequence、choreography、「one after another」、crossfade、AnimatePresence mode、hero entrance、multi-step、useAnimate、「feels mechanical」、「too much going on」、「feels slow to open」。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "maui-collectionview"
-name_zh: "MAUI Collectionview"
+name_zh: "《.NET MAUI》CollectionView 列表视图"
 description: "Guidance for implementing CollectionView in .NET MAUI apps — data display, layouts (list & grid), selection, grouping, scrolling, empty views, templates, incremental loading, swipe actions, and pull-to-refresh. USE FOR: \"CollectionView\", \"list view\", \"grid layout\", \"data template\", \"item template\", \"grouping\", \"pull to refresh\", \"incremental loading\", \"swipe actions\", \"empty view\", \"selection mode\", \"scroll to item\", displaying scrollable data, replacing ListView. DO NOT USE FOR: simple static layouts without scrollable data (use Grid or StackLayout), map pin lists (use Microsoft.Maui.Controls.Maps), table-based data entry forms, non-MAUI list controls, CarouselView or BindableLayout questions, platform-specific handler or renderer customization, diagnosing CollectionView bugs in the MAUI framework itself, or general MVVM/binding questions that merely happen to mention a list (use maui-data-binding)."
-description_zh: "在 .NET MAUI 应用程序中实现 CollectionView 的指南 — 数据显示、布局（列表和网格）、选择、分组、滚动、空视图、模板、增量加载、滑动操作和拉动刷新。用于：“CollectionView”、“列表视图”、“网格布局”、“数据模板”、“项目模板”、“分组”、“拉动刷新”、“增量加载”、“滑动操作”、“空视图”、“选择模式”、“滚动到项目”、显示可滚动数据、替换 ListView。请勿用于：没有可滚动数据的简单静态布局（使用 Grid 或 StackLayout）、地图引脚列表（使用 Microsoft.Maui.Controls.…"
+description_zh: "在 .NET MAUI 应用中实现 CollectionView 的指导——数据显示、布局（列表与网格）、选择、分组、滚动、空视图、模板、增量加载、滑动操作与下拉刷新。适用：“CollectionView”、“list view”、“grid layout”、“data template”、“item template”、“grouping”、“pull to refresh”、“incremental loading”、“swipe actions”、“empty view”、“selection mode”、“scroll to item”、展示可滚动数据、替换 ListView。不适用于：不含可滚动数据的简单静态布局（改用 Grid 或 StackLayout）、地图标注列表（改用 Microsoft.Maui.Controls.Maps）、表格式数据录入表单、非 MAUI 的列表控件、CarouselView 或 BindableLayout 相关问题、平台特定的 handler/renderer 定制、诊断 MAUI 框架自身的 CollectionView bug，或只是顺带提到列表的通用 MVVM/绑定问题（改用 maui-data-binding）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

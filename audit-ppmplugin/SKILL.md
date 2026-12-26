@@ -1,8 +1,8 @@
 ---
 name: "audit-ppmplugin"
-name_zh: "审计 Ppmplugin"
+name_zh: "审计 .ppmplugin 包"
 description: "Statically audit a built `.ppmplugin` before wrap testing. Checks archive layout, manifest compatibility, bundle consistency, Android DEX integrity and SDK leakage, iOS framework structure, native source-to-receiver alignment, and the PCF composite-key/sendAsync transport contract. Reports CRITICAL, WARNING, and INFO findings with fixes routed to the owning stage; never modifies the archive. Requires `jar`; `dexdump` or `strings` improves DEX inspection. Run after /assemble-ppmplugin or standalone on an existing bundle."
-description_zh: "在包装测试之前静态审核构建的“.ppmplugin”。检查存档布局、清单兼容性、捆绑包一致性、Android DEX 完整性和 SDK 泄漏、iOS 框架结构、本机源到接收器对齐以及 PCF 复合密钥/sendAsync 传输协定。报告“严重”、“警告”和“信息”发现，并将修复路由到所属阶段；从不修改存档。需要“jar”； `dexdump` 或 `strings` 改进了 DEX 检查。在 /assemble-ppmplugin 之后运行或在现有捆绑包上独立运行。"
+description_zh: "在 wrap 测试之前对构建出的 `.ppmplugin` 做静态审计。检查归档结构、清单兼容性、包一致性、Android DEX 完整性及 SDK 泄漏、iOS framework 结构、原生源码与接收端的对齐，以及 PCF 复合键/sendAsync 传输契约。按 CRITICAL、WARNING、INFO 输出发现，并把修复路由到负责的阶段；绝不修改归档。需要 `jar`；`dexdump` 或 `strings` 可增强 DEX 检查。在 /assemble-ppmplugin 之后运行，或对现有包单独运行。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

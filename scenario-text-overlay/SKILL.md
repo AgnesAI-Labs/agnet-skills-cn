@@ -1,8 +1,8 @@
 ---
 name: "scenario-text-overlay"
-name_zh: "Scenario 文本覆盖"
+name_zh: "《Scenario》文字叠加"
 description: "Use when text must appear letter-perfect on generated media: taglines, CTAs, prices, legal supers, lower thirds, end cards, nameplates, or styled rich cards composited over Scenario images and video. Keywords: text overlay, text card, caption card, CTA, legal super, tagline, end card, lower third, price card, HUD text, transparent PNG."
-description_zh: "当文本必须在生成的媒体上完美显示时使用：标语、CTA、价格、合法超级、下三分之一、结束卡、铭牌或在场景图像和视频上合成的样式丰富的卡片。关键词：文本叠加、文本卡、标题卡、CTA、合法超级、标语、结束卡、下三分之一、价格卡、HUD 文本、透明 PNG。"
+description_zh: "当文字必须分毫不差地出现在生成媒体上时使用：标语、CTA、价格、法务小字、下三分之一字幕条、结束卡、铭牌，或合成到 Scenario 图片和视频之上的精美信息卡片。关键词：文字叠加、文字卡片、字幕卡、CTA、法务小字、标语、结束卡、下三分之一字幕条、价格卡、HUD 文字、透明 PNG。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

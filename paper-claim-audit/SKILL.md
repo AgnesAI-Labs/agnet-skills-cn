@@ -1,8 +1,8 @@
 ---
 name: "paper-claim-audit"
-name_zh: "论文索赔审计"
+name_zh: "论文声明数据核查"
 description: "Zero-context verification that every number, comparison, and scope claim in the paper matches raw result files. Uses a fresh cross-model reviewer with NO prior context to prevent confirmation bias. Use when user says \"审查论文数据\", \"check paper claims\", \"verify numbers\", \"论文数字核对\", or before submission to ensure paper-to-evidence fidelity."
-description_zh: "零上下文验证论文中的每个数字、比较和范围声明都与原始结果文件匹配。使用没有任何先验背景的新跨模型审阅者来防止确认偏差。当用户说“审查论文数据”、“检查论文声明”、“验证数字”、“论文数字核对”时或在提交之前使用，以确保论文到证据的保真度。"
+description_zh: "零上下文核验论文中每个数字、对比和范围声明是否与原始结果文件一致。使用不带任何先验上下文的全新跨模型评审者，以防止确认偏差。当用户说 \"审查论文数据\"、\"check paper claims\"、\"verify numbers\"、\"论文数字核对\"，或投稿前需要确保论文与证据一致时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

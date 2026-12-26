@@ -1,8 +1,8 @@
 ---
 name: "datacommons-client"
-name_zh: "Datacommons 客户端"
+name_zh: "《Data Commons》数据查询"
 description: "Work with Data Commons, a platform providing programmatic access to public statistical data from global sources. Use this skill when working with demographic data, economic indicators, health statistics, environmental data, or any public datasets available through Data Commons. Applicable for querying population statistics, GDP figures, unemployment rates, disease prevalence, geographic entity resolution, and exploring relationships between statistical entities."
-description_zh: "使用 Data Commons，这是一个提供对全球来源的公共统计数据进行编程访问的平台。在处理人口数据、经济指标、健康统计、环境数据或通过 Data Commons 提供的任何公共数据集时，请使用此技能。适用于查询人口统计、GDP数据、失业率、疾病流行情况、地理实体解析以及探索统计实体之间的关系。"
+description_zh: "使用 Data Commons，一个以程序化方式提供全球公共统计数据访问的平台。适用于人口数据、经济指标、健康统计、环境数据以及 Data Commons 提供的任何公开数据集；可用于查询人口统计、GDP、失业率、疾病患病率，解析地理实体，以及探索统计实体之间的关系。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

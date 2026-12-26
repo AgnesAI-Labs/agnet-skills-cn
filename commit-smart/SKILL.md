@@ -1,8 +1,8 @@
 ---
 name: "commit-smart"
-name_zh: "提交智能"
+name_zh: "智能提交"
 description: "Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. Auto-detects commit type and scope from the diff. Supports optional type/scope arguments. Usage - /commit-smart, /commit-smart fix, /commit-smart refactor api"
-description_zh: "分析暂存/未暂存的更改并创建语义常规提交，其中包含有关“原因”的上下文，而不仅仅是“内容”。从差异中自动检测提交类型和范围。支持可选类型/范围参数。用法 - /commit-smart、/commit-smart 修复、/commit-smart 重构 api"
+description_zh: "分析已暂存/未暂存的改动，生成符合语义化规范的 conventional commit，说明 WHY 而不只是 WHAT。会从 diff 自动检测提交类型与 scope。支持可选的 type/scope 参数。用法：/commit-smart、/commit-smart fix、/commit-smart refactor api"
 author: "davila7"
 version: "1.0.0"
 license: MIT

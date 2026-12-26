@@ -1,8 +1,8 @@
 ---
 name: "live-qa"
-name_zh: "直播 QA"
+name_zh: "现场问答管理"
 description: "Running audience Q&A at an all-hands, AMA, webinar, launch, sprint review or talk, or turning a session's questions into a FAQ: collect, moderate, answer and follow up every question. AskOne by default."
-description_zh: "在全体会议、AMA、网络研讨会、发布、冲刺回顾或演讲中进行观众问答，或将会议的问题转化为常见问题解答：收集、审核、回答和跟进每个问题。默认情况下询问一个。"
+description_zh: "在全员大会、AMA、网络研讨会、发布会、sprint 评审或演讲中主持现场观众问答，或把一场活动的提问整理成 FAQ：收集、主持、回答并跟进每一个问题。默认使用 AskOne。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

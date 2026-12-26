@@ -1,8 +1,8 @@
 ---
 name: "illustration-line-interior"
-name_zh: "插画线室内"
+name_zh: "线条室内场景插画"
 description: "Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realistic people do design and coding work. A thin uniform indigo outline (1.4 px at 480 wide) runs around mostly white fills. Sparse flat accents (teal, sage, coral, mustard, lavender, peach wood) cover under 7% of the card. Pale lavender 1 px background decor (brick clusters, pendant lamps, framed posters) sits behind, and a long floor line with end dashes runs under it all. Covers the palette, line weights, heads and hands from a parts toolkit, composition and a render-critique loop. Use when asked for line-art, thin-line or outline illustrations, indigo line art, office, desk, home-workspace, remote-work or team scenes, or interior spot illustrations for empty states, onboarding screens, 404 pages, blog headers, feature spots, landing sections or marketing cards."
-description_zh: "以 Line 室内风格、宽敞通风的房间或露台绘制原始手写 SVG 现场场景，苗条、现实的人们在那里进行设计和编码工作。一个薄而均匀的靛蓝轮廓（1.4 像素，480 宽）围绕大部分白色填充。稀疏的扁平色调（青色、鼠尾草、珊瑚、芥末、薰衣草、桃木）覆盖卡片的 7% 以下。淡紫色 1 像素背景装饰（砖簇、吊灯、带框海报）位于后面，一条带有末端破折号的长地板线在其下方延伸。涵盖零件工具包中的调色板、线宽、头部和手部、构图和渲染评论循环。当需要线条艺术、细线或轮廓插图、靛蓝线条艺术、办公室、办公桌、家庭工作区、远程工作或团队场景，或空状态的内部点插图、入职屏幕、404 页面、博客标题、特色点、登陆部分或营销卡时使用。"
+description_zh: "以 Line interior 风格绘制原创手写 SVG 点缀场景：宽敞通透的房间或露台，纤瘦写实的人物在其中做设计与编程工作。均匀纤细的靛蓝描边（480 宽下 1.4 px）环绕大面积白色填充。稀疏的扁平点缀色（青绿、鼠尾草绿、珊瑚、芥末黄、薰衣草紫、桃木色）覆盖不到卡面的 7%。后方是浅薰衣草色的 1 px 背景装饰（砖块组、吊灯、装框海报），最下方是一条带末端短线的长地面线。涵盖配色、线宽、来自部件工具包的头部与手部、构图以及渲染—批评循环。适用于用户需要线稿、细线或描边插画、靛蓝线稿、办公室、书桌、家庭工作区、远程办公或团队场景，或用于空状态、引导页、404 页、博客头图、功能点睛图、落地页区块或营销卡片的室内点缀插画。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

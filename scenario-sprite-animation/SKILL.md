@@ -1,8 +1,8 @@
 ---
 name: "scenario-sprite-animation"
-name_zh: "Scenario 精灵动画"
+name_zh: "《Scenario》精灵动画"
 description: "Use when animating 2D game art with Scenario: walk, idle or attack cycles in 4 or 8 directions, isometric sprite sheets, animated GIFs, frame-by-frame pixel art animation, VFX loops such as fire or smoke, looping a sprite seamlessly, animating an existing character image, a full animation sheet from one prompt, extracting animation frames from a generated video, or slicing a sprite sheet into engine-ready frames for Unity, Godot, or Unreal. Keywords: spritesheet, keyframes, frame grid, GIF."
-description_zh: "使用场景制作 2D 游戏艺术动画时使用：在 4 或 8 个方向上行走、闲置或攻击循环、等距精灵表、动画 GIF、逐帧像素艺术动画、VFX 循环（例如火焰或烟雾）、无缝循环精灵、对现有角色图像进行动画处理、从一个提示中生成完整的动画表、从生成的视频中提取动画帧，或将精灵表切片为 Unity、Godot 或 Unreal 的引擎就绪帧。关键词：spritesheet、关键帧、帧网格、GIF。"
+description_zh: "当要用 Scenario 制作 2D 游戏美术动画时使用：4 或 8 个方向的行走、待机或攻击循环，等距精灵图，动图 GIF，逐帧像素动画，火焰、烟雾等 VFX 循环，精灵无缝循环，为已有角色图做动画，用一个提示词生成整张动画图表，从生成的视频中抽取动画帧，或把精灵图切成 Unity、Godot、Unreal 可直接用的帧。关键词：精灵图、关键帧、帧网格、GIF。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

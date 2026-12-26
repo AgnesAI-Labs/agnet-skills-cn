@@ -1,8 +1,8 @@
 ---
 name: "recommerce-collect"
-name_zh: "Recommerce 收集"
+name_zh: "二手交易自提评估"
 description: "Assess whether a new or pre-owned item can realistically be collected and moved from the seller's pickup location to the buyer's destination. Use for dimensions, access, transport, disassembly, handling needs, costs, and collection constraints. Produces a conditional collection plan and prioritized missing measurements; does not book transport or arrange collection."
-description_zh: "评估是否可以实际收集新的或二手的物品并将其从卖方的取货地点移动到买方的目的地。用于尺寸、访问、运输、拆卸、处理需求、成本和收集限制。制定有条件的收集计划并确定缺失测量的优先顺序；不预订运输或安排收集。"
+description_zh: "评估一件新品或二手物品能否现实地从卖家的提货地点取走并运到买家目的地。适用于评估尺寸、出入条件、运输方式、拆装、搬运需求、费用和自提约束。产出有条件的自提方案，以及按优先级排列的缺失测量项；不预订运输，也不安排自提。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

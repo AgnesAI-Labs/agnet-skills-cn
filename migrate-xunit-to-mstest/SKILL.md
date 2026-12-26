@@ -1,8 +1,8 @@
 ---
 name: "migrate-xunit-to-mstest"
-name_zh: "迁移 Xunit Mstest"
+name_zh: "《xUnit》迁移到 MSTest"
 description: "Convert .NET tests from xUnit.net v2/v3 to MSTest v4 while preserving VSTest or MTP. Use for replacing xunit packages, Fact/Theory/InlineData/MemberData, assertions, IClassFixture/ICollectionFixture, ITestOutputHelper, TestContext cancellation, traits/Owner, skips, timeouts, and xUnit parallelization. Also use when a \"convert xUnit to MSTest\" request may already be migrated: inspect and report the no-op. Do not use for xUnit v2-to-v3, MSTest upgrades, NUnit/TUnit conversion, or runner-only VSTest-to-MTP migration."
-description_zh: "将 .NET 测试从 xUnit.net v2/v3 转换为 MSTest v4，同时保留 VSTest 或 MTP。用于替换 xunit 包、Fact/Theory/InlineData/MemberData、断言、IClassFixture/ICollectionFixture、ITestOutputHelper、TestContext 取消、traits/Owner、跳过、超时和 xUnit 并行化。当“将 xUnit 转换为 MSTest”请求可能已被迁移时也可使用：检查并报告无操作。请勿用于 xUnit v2 到 v3、MSTest 升级、NUnit/TUnit 转换或仅运行程序的 VSTest 到 MTP 迁移。"
+description_zh: "将 .NET 测试从 xUnit.net v2/v3 转换为 MSTest v4，同时保留 VSTest 或 MTP。用于替换 xunit 包、Fact/Theory/InlineData/MemberData、断言、IClassFixture/ICollectionFixture、ITestOutputHelper、TestContext 取消、traits/Owner、跳过、超时以及 xUnit 并行化。若“convert xUnit to MSTest”的请求可能早已完成迁移，也使用本技能：检查后报告无需改动。不适用于 xUnit v2 升 v3、MSTest 升级、NUnit/TUnit 转换或仅做 VSTest 到 MTP 的运行器迁移。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

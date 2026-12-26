@@ -1,8 +1,8 @@
 ---
 name: "scenario-seedance-storyboard"
-name_zh: "Scenario Seedance 分镜"
+name_zh: "《Scenario》Seedance 分镜"
 description: "Use when a Seedance video must hold continuous movement across shots: dance choreography, fights, sports, or any performance where limbs teleport, feet slide, or motion resets at every cut, or when turning a storyboard and character sheet into a multi-shot sequence that plays as one take. Keywords: storyboard to video, choreography, movement control, pose chain, timecoded shot script, first and last frame chaining, character sheet, multi-shot continuity, Seedance 2.5 and 2.0."
-description_zh: "当 Seedance 视频必须在镜头之间保持连续运动时使用：舞蹈编排、打斗、体育运动或任何在每次剪辑时肢体瞬移、脚部滑动或运动重置的表演，或者将故事板和角色表转换为一次播放的多镜头序列时。关键词：故事板到视频、编舞、运动控制、姿势链、时间编码镜头脚本、第一帧和最后一帧链接、角色表、多镜头连续性、Seedance 2.5 和 2.0。"
+description_zh: "当 Seedance 视频需要在多个镜头间保持连续运动时使用：舞蹈编排、打斗、运动等肢体瞬移、脚底打滑或每次切换都重置动作的表演，或把分镜和角色设定图变成看起来像一镜到底的多镜头序列。关键词：分镜转视频、编舞、动作控制、姿势链、带时间码的镜头脚本、首尾帧衔接、角色设定图、多镜头连贯、Seedance 2.5 与 2.0。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

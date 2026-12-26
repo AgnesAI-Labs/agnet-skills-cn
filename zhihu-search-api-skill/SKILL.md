@@ -1,8 +1,8 @@
 ---
 name: "zhihu-search-api-skill"
-name_zh: "知乎搜索 API 技能"
+name_zh: "《Zhihu》搜索数据提取"
 description: "This skill helps users automatically extract structured article details and full content from Zhihu via the BrowserAct API. Agent should proactively apply this skill when users express needs like: searching for Zhihu articles on a specific topic, tracking industry trends on Zhihu, monitoring public relations or sentiment on Zhihu, collecting competitor updates, getting the latest reports on specific keywords, monitoring brand exposure in Zhihu media, researching market hot topics, summarizing daily Zhihu industry news, retrieving hot events from the past week, extracting structured data for market research, finding full Zhihu articles for AI agents, extracting full article body from Zhihu links."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动从知乎中提取结构化文章详细信息和完整内容。当用户表达以下需求时，代理应主动应用此技能：搜索特定主题的知乎文章、跟踪知乎的行业趋势、监控知乎的公共关系或情绪、收集竞争对手的动态、获取特定关键字的最新报告、监控知乎媒体的品牌曝光度、研究市场热点话题、总结每日知乎行业新闻、检索过去一周的热点事件、提取结构化数据进行市场研究、为人工智能代理查找完整的知乎文章、从知乎链接中提取完整的文章正文。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户自动提取 Zhihu 的结构化文章详情和全文内容。当用户有以下需求时，Agent 应主动应用本 skill：搜索某个主题的 Zhihu 文章、在 Zhihu 追踪行业趋势、监控 Zhihu 上的公关舆情、收集竞争对手动态、获取特定关键词的最新报道、监测品牌在 Zhihu 媒体上的曝光、调研市场热门话题、汇总每日 Zhihu 行业新闻、检索过去一周的热点事件、为市场调研提取结构化数据、为 AI 智能体查找完整的 Zhihu 文章，或从 Zhihu 链接提取完整文章正文。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "building-blog"
-name_zh: "建筑物博客"
+name_zh: "《Next.js》+ Sanity 博客搭建"
 description: "Use when adding a blog to a Next.js + Sanity site, building a blog section from scratch, integrating Sanity CMS for editorial content, or setting up an SEO-optimized article surface. Triggers on phrases like 'add a blog', 'build the blog', 'create blog section', 'set up blog with Sanity', 'integrate Sanity CMS', 'blog architecture', or any new-blog scoping conversation on a Next.js project."
-description_zh: "在将博客添加到 Next.js + Sanity 网站、从头开始构建博客部分、集成 Sanity CMS 进行编辑内容或设置 SEO 优化的文章界面时使用。触发诸如“添加博客”、“构建博客”、“创建博客部分”、“使用 Sanity 设置博客”、“集成 Sanity CMS”、“博客架构”或 Next.js 项目上的任何新博客范围对话等短语。"
+description_zh: "当需要为 Next.js + Sanity 站点添加博客、从零搭建博客板块、集成 Sanity CMS 管理编辑内容，或搭建面向 SEO 优化的文章页面时使用。触发短语如 'add a blog'、'build the blog'、'create blog section'、'set up blog with Sanity'、'integrate Sanity CMS'、'blog architecture'，以及 Next.js 项目上任何新建博客的规划讨论。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

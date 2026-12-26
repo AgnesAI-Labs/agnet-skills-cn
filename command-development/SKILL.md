@@ -1,8 +1,8 @@
 ---
 name: "command-development"
-name_zh: "命令开发"
+name_zh: "斜杠命令开发"
 description: "This skill should be used when the user asks to \"create a slash command\", \"add a command\", \"write a custom command\", \"define command arguments\", \"use command frontmatter\", \"organize commands\", \"create command with file references\", \"interactive command\", \"use AskUserQuestion in command\", or needs guidance on slash command structure, YAML frontmatter fields, dynamic arguments, bash execution in commands, user interaction patterns, or command development best practices for Claude Code."
-description_zh: "当用户要求“创建斜杠命令”、“添加命令”、“编写自定义命令”、“定义命令参数”、“使用命令 frontmatter”、“组织命令”、“使用文件引用创建命令”、“交互式命令”、“在命令中使用 AskUserQuestion”，或者需要有关斜杠命令结构、YAML frontmatter 字段、动态参数、命令中的 bash 执行、用户交互模式或 Claude Code 的命令开发最佳实践的指导时，应使用此技能。"
+description_zh: "当用户要求“create a slash command”“add a command”“write a custom command”“define command arguments”“use command frontmatter”“organize commands”“create command with file references”“interactive command”“use AskUserQuestion in command”，或需要关于 Claude Code 斜杠命令结构、YAML frontmatter 字段、动态参数、命令中的 bash 执行、用户交互模式或命令开发最佳实践的指导时使用本技能。"
 author: "davila7"
 version: "0.2.0"
 license: MIT

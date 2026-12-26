@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-waf-security"
-name_zh: "Google 云瓦夫安全"
+name_zh: "《Google Cloud》架构框架安全支柱"
 description: "Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify security requirements, and provide actionable recommendations for IAM, network security, data protection, and operational security."
-description_zh: "基于 Google Cloud 架构完善的框架 (WAF)，为 Google Cloud 工作负载生成以安全为中心的指南。用于评估工作负载、确定安全要求并为 IAM、网络安全、数据保护和操作安全提供可行的建议。"
+description_zh: "基于 Google Cloud Well-Architected Framework（WAF）为 Google Cloud 工作负载生成以安全为重点的指导。用于评估工作负载、识别安全需求，并针对 IAM、网络安全、数据保护和运营安全提供可落地的建议。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

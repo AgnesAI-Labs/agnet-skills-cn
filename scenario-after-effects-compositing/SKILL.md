@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-compositing"
-name_zh: "Scenario After Effects Compositing"
+name_zh: "《Scenario》After Effects 合成与抠像"
 description: "Use when keying a green or blue screen, cleaning a matte, roto or Object Matte, a cutout with no screen, removing a logo, wire or object, a clean plate, track mattes, or matching a foreground to its background with light wrap, grain and levels. Also when the key has a green edge, hair disappears, the matte chatters or has holes, a halo or dark ring, or the composite looks pasted on."
-description_zh: "在对绿色或蓝色屏幕进行抠像、清洁遮罩、旋转或对象遮罩、无屏幕的剪裁、移除徽标、电线或物体、干净的板、轨道遮罩或使用光包裹、纹理和色阶将前景与其背景进行匹配时使用。此外，当钥匙具有绿色边缘时，头发会消失，哑光会颤动或有孔，光环或深色环，或者复合材料看起来像是粘贴的。"
+description_zh: "当要对绿幕或蓝幕抠像、修整遮罩、做 roto 或 Object Matte、处理无幕布前景抠图、移除 logo/钢丝/物体、制作干净底板、使用 track matte，或通过 light wrap、颗粒和色阶让前景与背景融合时使用。也适用于抠像带绿边、头发消失、遮罩抖动或有洞、出现光晕或暗圈，或合成看起来像贴上去的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

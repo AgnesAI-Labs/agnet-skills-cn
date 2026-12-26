@@ -1,8 +1,8 @@
 ---
 name: "personal-tool-builder"
-name_zh: "个人工具构建器"
+name_zh: "个人工具构建"
 description: "Expert in building custom tools that solve your own problems first. The best products often start as personal tools - scratch your own itch, build for yourself, then discover others have the same itch. Covers rapid prototyping, local-first apps, CLI tools, scripts that grow into products, and the art of dogfooding. Use when: build a tool, personal tool, scratch my itch, solve my problem, CLI tool."
-description_zh: "擅长构建可首先解决您自己的问题的自定义工具。最好的产品通常都是从个人工具开始的——抓紧自己的痒处，为自己构建，然后发现其他人也有同样的痒处。涵盖快速原型设计、本地优先应用程序、CLI 工具、成长为产品的脚本以及测试的艺术。使用时机：构建工具、个人工具、解决我的问题、CLI 工具。"
+description_zh: "构建首先解决自己问题的定制工具的专家。最好的产品常常起于个人工具——先满足自己的痒点、为自己而建，然后发现别人也有同样的需求。涵盖快速原型、本地优先应用、CLI 工具、会成长为产品的脚本，以及 dogfooding 的艺术。触发关键词：build a tool、personal tool、scratch my itch、solve my problem、CLI tool。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

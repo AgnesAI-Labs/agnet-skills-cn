@@ -1,8 +1,8 @@
 ---
 name: "3d-virtual-tour"
-name_zh: "3D 虚拟的游览"
+name_zh: "3D 虚拟导览"
 description: "Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, orbit inspection, smooth mode handoffs, and progressive loading. Use for architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built with Three.js or a similar renderer."
-description_zh: "通过 3D 环境构建引导式交互式虚拟游览，其中包括编写的摄像机路径、房间和平面图导航、轨道检查、平滑模式切换和渐进式加载。用于建筑演练、房地产游览、博物馆、陈列室以及使用 Three.js 或类似渲染器构建的可探索空间。"
+description_zh: "在 3D 环境中构建导览式与交互式虚拟漫游，包含手工编排的相机路径、房间与平面图导航、环绕检视、平滑的模式切换和渐进加载。适用于建筑漫游、房产看房、博物馆、展厅，以及用 Three.js 或类似渲染器构建的可探索空间。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

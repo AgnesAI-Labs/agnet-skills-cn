@@ -2,7 +2,7 @@
 name: "create-custom-agent"
 name_zh: "创建自定义智能体"
 description: "Creates VS Code custom agent files (.agent.md) for specialized AI personas with tools, instructions, and handoffs. Use when scaffolding new custom agents, configuring agent workflows, or setting up agent-to-agent handoffs."
-description_zh: "使用工具、指令和切换为专门的 AI 角色创建 VS Code 自定义代理文件 (.agent.md)。在搭建新的自定义代理、配置代理工作流程或设置代理之间的切换时使用。"
+description_zh: "为专用 AI 角色创建 VS Code 自定义智能体文件（.agent.md），包含工具、指令与交接（handoffs）。适用于搭建新的自定义智能体、配置智能体工作流，或设置智能体之间的交接。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

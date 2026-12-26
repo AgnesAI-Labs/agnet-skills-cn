@@ -1,8 +1,8 @@
 ---
 name: "design-code-architecture"
-name_zh: "设计代码建筑学"
+name_zh: "代码架构设计"
 description: "Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for \"how should I structure this app\" or \"monolith or microservices\". Working but messy code: improve-code-quality."
-description_zh: "在构建新应用程序、将其拆分为模块、规划其数据模型或在编码之前检查其设计之前加载，即使用户提供了所有事实。用于“我应该如何构建这个应用程序”或“整体或微服务”。可以工作但混乱的代码：提高代码质量。"
+description_zh: "在为新应用规划结构、拆分为模块、规划数据模型，或编码前评审设计方案之前加载，即使用户已给出全部事实也应加载。适用于「这个应用该怎么组织」「单体还是微服务」。能跑但凌乱的代码请参考 improve-code-quality。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

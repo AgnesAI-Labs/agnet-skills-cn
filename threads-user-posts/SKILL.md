@@ -1,8 +1,8 @@
 ---
 name: "threads-user-posts"
-name_zh: "Threads 用户帖子"
+name_zh: "《Threads》用户帖子获取"
 description: "Fetches public posts from a Threads user's profile page, extracting post text, engagement metrics, and media info from SSR-embedded JSON. Use when user asks to scrape Threads posts, get someone's Threads feed, pull posts from a Threads account, collect Threads content by username, download Threads user posts, extract Threads profile posts, monitor a Threads user's activity, retrieve recent posts from a Threads handle, gather Threads post data for a creator, or fetch all posts from a specific Threads profile."
-description_zh: "从 Threads 用户的个人资料页面获取公共帖子，从 SSR 嵌入的 JSON 中提取帖子文本、参与度指标和媒体信息。当用户要求抓取 Threads 帖子、获取某人的 Threads 提要、从 Threads 帐户提取帖子、按用户名收集 Threads 内容、下载 Threads 用户帖子、提取 Threads 个人资料帖子、监视 Threads 用户的活动、从 Threads 句柄检索最近的帖子、为创建者收集 Threads 帖子数据或从特定 Threads 个人资料获取所有帖子时使用。"
+description_zh: "获取 Threads 用户主页的公开帖子，从 SSR 内嵌 JSON 中提取帖子正文、互动指标和媒体信息。适用于用户要求抓取 Threads 帖子、获取某人的 Threads 信息流、抓取 Threads 账号的帖子、按用户名收集 Threads 内容、下载 Threads 用户帖子、提取 Threads 主页帖子、监控 Threads 用户的动态、获取某 Threads handle 的最近帖子、为创作者收集 Threads 帖子数据，或获取某个 Threads 主页的全部帖子。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

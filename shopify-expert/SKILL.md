@@ -1,8 +1,8 @@
 ---
 name: "shopify-expert"
-name_zh: "Shopify 专家"
+name_zh: "《Shopify》电商开发"
 description: "Builds and debugs Shopify themes (.liquid files, theme.json, sections), develops custom Shopify apps (shopify.app.toml, OAuth, webhooks), and implements Storefront API integrations for headless storefronts. Use when building or customizing Shopify themes, creating Hydrogen or custom React storefronts, developing Shopify apps, implementing checkout UI extensions or Shopify Functions, optimizing performance, or integrating third-party services. Invoke for Liquid templating, Storefront API, app development, checkout customization, Shopify Plus features, App Bridge, Polaris, or Shopify CLI workflows."
-description_zh: "构建和调试 Shopify 主题（.liquid 文件、theme.json、部分）、开发自定义 Shopify 应用程序（shopify.app.toml、OAuth、webhooks），并为无头店面实施 Storefront API 集成。在构建或自定义 Shopify 主题、创建 Hydrogen 或自定义 React 店面、开发 Shopify 应用程序、实施结帐 UI 扩展或 Shopify 功能、优化性能或集成第三方服务时使用。调用 Liquid 模板、Storefront API、应用程序开发、结帐自定义、Shopify Plus 功能、App Bridge、Polaris 或 Shopify CLI 工作流程。"
+description_zh: "构建并调试 Shopify 主题（.liquid 文件、theme.json、sections）、开发自定义 Shopify 应用（shopify.app.toml、OAuth、webhooks），并为无头店面实现 Storefront API 集成。适用于构建或定制 Shopify 主题、创建 Hydrogen 或自定义 React 店面、开发 Shopify 应用、实现 checkout UI 扩展或 Shopify Functions、优化性能，或集成第三方服务。调用场景：Liquid 模板、Storefront API、应用开发、结账定制、Shopify Plus 特性、App Bridge、Polaris 与 Shopify CLI 工作流。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "drawdown-circuit-breaker"
-name_zh: "回撤电路断路器"
+name_zh: "回撤熔断控制"
 description: "Evaluate account-level drawdown circuit breaker rules from trader-memory-core state and decide whether new trade risk is allowed today. Uses realized P&L, losing-streak cooldowns, and weekly/monthly drawdown limits without any external API."
-description_zh: "从交易者内存核心状态评估账户级回撤熔断规则，并决定今天是否允许新的交易风险。使用已实现的损益、连败冷却时间以及每周/每月的回撤限制，无需任何外部 API。"
+description_zh: "根据 trader-memory-core 的状态评估账户层面的回撤熔断规则，并决定今天是否允许承担新的交易风险。使用已实现盈亏、连亏冷静期以及周/月回撤限制，不依赖任何外部 API。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

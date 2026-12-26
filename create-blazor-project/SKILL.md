@@ -1,8 +1,8 @@
 ---
 name: "create-blazor-project"
-name_zh: "创建 Blazor 项目"
+name_zh: "创建 Blazor Web 应用"
 description: "Create a new ASP.NET Core web application or web site using Blazor. USE FOR: creating a new Blazor web app, scaffolding a new web project, starting a new web site, choosing render modes (Static SSR, Interactive Server, Interactive WebAssembly, Auto), running dotnet new blazor with the right options, setting up initial project structure. DO NOT USE FOR: adding Aspire to an existing app (use add-aspire-to-blazor), adding features to existing projects, changing how an existing app renders, or component authoring (use author-component)."
-description_zh: "使用 Blazor 创建新的 ASP.NET Core Web 应用程序或网站。用途：创建新的 Blazor Web 应用程序、搭建新的 Web 项目、启动新网站、选择渲染模式（静态 SSR、交互式服务器、交互式 WebAssembly、自动）、使用正确的选项运行 dotnet new blazor、设置初始项目结构。请勿用于：将 Aspire 添加到现有应用程序（使用 add-aspire-to-blazor）、向现有项目添加功能、更改现有应用程序的呈现方式或组件创作（使用author-component）。"
+description_zh: "使用 Blazor 创建新的 ASP.NET Core Web 应用或网站。适用：创建新的 Blazor Web 应用、搭建新的 Web 项目脚手架、启动新网站、选择渲染模式（Static SSR、Interactive Server、Interactive WebAssembly、Auto）、以正确选项运行 dotnet new blazor、设置初始项目结构。不适用于：为已有应用添加 Aspire（改用 add-aspire-to-blazor）、为现有项目添加功能、改变现有应用的渲染方式，或组件编写（改用 author-component）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

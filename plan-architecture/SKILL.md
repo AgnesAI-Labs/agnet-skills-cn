@@ -1,8 +1,8 @@
 ---
 name: "plan-architecture"
-name_zh: "计划建筑学"
+name_zh: "架构方案设计"
 description: "Interactively explore HOW to approach an intent (a PRD, epic, brief, or free-form idea) and decide the high-level architecture — the approach, stack, libraries, data shape, and risks the intent left open. A working session with a CTO/staff-engineer advisor that asks questions, proposes 2–3 options with trade-offs, recommends a direction with reasoning, and flags what to de-risk with a spike. Produces a high-level architecture decision doc — a separate page linked to the epic in your tracker (Confluence/Jira), or folded into the PRD/epic, or a standalone doc — NOT a task-by-task implementation plan (that comes later, per ticket, with piv-plan-implementation)."
-description_zh: "交互式探索如何实现意图（PRD、史诗、简短或自由形式的想法）并决定高级架构 - 方法、堆栈、库、数据形状以及保留意图的风险。与首席技术官/专职工程师顾问举行工作会议，提出问题，提出 2-3 个权衡选项，通过推理推荐方向，并标记要通过峰值降低风险的内容。生成一个高级架构决策文档 - 一个链接到跟踪器中的史诗的单独页面（Confluence/Jira），或折叠到 PRD/史诗中，或一个独立的文档 - 不是一个逐个任务的实施计划（稍后会按票证提供，带有 piv-plan-implementation）。"
+description_zh: "以交互方式探索如何实现某个意图（PRD、epic、简报或自由想法），并确定高层架构——该意图未明确的实现路线、技术栈、库、数据结构与风险。这是一场与 CTO/资深工程师顾问式的工作会话：提出疑问、给出 2-3 个选项及其取舍、给出带理由的方向建议，并标出需要用 spike 去降风险的部分。产出一份高层架构决策文档——可以是追踪工具（Confluence/Jira）中链接到 epic 的独立页面、合并进 PRD/epic，或一份独立文档——而不是逐任务的实施计划（后者稍后按工单用 piv-plan-implementation 产生）。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

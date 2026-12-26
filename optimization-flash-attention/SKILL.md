@@ -1,8 +1,8 @@
 ---
 name: "optimization-flash-attention"
-name_zh: "优化闪光关注"
+name_zh: "《Flash Attention》注意力优化"
 description: "Optimizes transformer attention with Flash Attention for 2-4x speedup and 10-20x memory reduction. Use when training/running transformers with long sequences (>512 tokens), encountering GPU memory issues with attention, or need faster inference. Supports PyTorch native SDPA, flash-attn library, H100 FP8, and sliding window attention."
-description_zh: "通过 Flash Attention 优化变压器注意力，可实现 2-4 倍加速和 10-20 倍内存减少。当使用长序列（> 512 个标记）训练/运行 Transformer、遇到需要注意的 GPU 内存问题或需要更快的推理时使用。支持 PyTorch 原生 SDPA、flash-attn 库、H100 FP8 和滑动窗口注意力。"
+description_zh: "使用 Flash Attention 优化 transformer 注意力，实现 2-4× 加速和 10-20× 显存降低。适用于训练/运行长序列（>512 token）的 transformer、注意力导致显存不足，或需要更快推理时。支持 PyTorch 原生 SDPA、flash-attn 库、H100 FP8 和滑动窗口注意力。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

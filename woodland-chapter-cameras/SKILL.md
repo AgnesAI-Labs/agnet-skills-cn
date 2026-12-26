@@ -1,8 +1,8 @@
 ---
 name: "woodland-chapter-cameras"
-name_zh: "林地章节 Cameras"
+name_zh: "林地章节镜头"
 description: "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses."
-description_zh: "使用独特的滚动驱动相机姿势，呈现一个真实的 Three.js 山谷，其中有一条小溪、实例化的树木和覆盖英雄、故事章节和页脚的分层雾气。"
+description_zh: "为实时 Three.js 山谷布置一组不同滚动驱动相机机位，跨主视觉、故事章节和页脚，山谷包含小溪、实例化树木和分层雾气。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

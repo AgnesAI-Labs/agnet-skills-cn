@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-lighting-rendering"
-name_zh: "Scenario Unreal 照明渲染"
+name_zh: "《Scenario》Unreal 光照渲染"
 description: "Use when lighting or rendering in Unreal Engine 5.8: physical light units and exposure (EV100, lux, lumens), Lumen GI and reflections, MegaLights, virtual shadow maps, sky, fog and clouds, post process and color grading, the path tracer, or Movie Render Graph stills. Triggers: \"Lumen is noisy\", \"MegaLights noise\", \"the interior is too dark\", \"light leaks\", neon signs, a night or dusk scene, \"fireflies\", \"path tracer vs Lumen\", \"render a still\", EXR settings."
-description_zh: "在虚幻引擎 5.8 中进行照明或渲染时使用：物理光单位和曝光（EV100、勒克斯、流明）、流明 GI 和反射、MegaLights、虚拟阴影贴图、天空、雾和云、后期处理和颜色分级、路径追踪器或电影渲染图剧照。触发器：“流明有噪音”、“MegaLights 噪音”、“内部太暗”、“漏光”、霓虹灯标志、夜间或黄昏场景、“萤火虫”、“路径追踪器与流明”、“渲染静止图像”、EXR 设置。"
+description_zh: "在 Unreal Engine 5.8 中布光或渲染时使用：物理光照单位与曝光（EV100、lux、lumens）、Lumen GI 与反射、MegaLights、虚拟阴影贴图、天空、雾与云、后期处理与调色、路径追踪器，或 Movie Render Graph 静帧。触发场景：「Lumen is noisy」「MegaLights noise」「the interior is too dark」「light leaks」、霓虹招牌、夜景或黄昏场景、「fireflies」「path tracer vs Lumen」「render a still」、EXR 设置。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

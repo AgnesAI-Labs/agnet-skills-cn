@@ -1,8 +1,8 @@
 ---
 name: "nuxt-expert"
-name_zh: "Nuxt 专家"
+name_zh: "《Nuxt》全栈开发"
 description: "Builds, upgrades and reviews Nuxt 4 full-stack applications: the app/ directory layout, SSR-safe data fetching with useFetch, useAsyncData and $fetch, Nitro server routes with nuxt/server handlers, runtime config and server-only secrets, hybrid rendering with route rules (SSR, SSG, SWR, ISR), server components and islands, lazy hydration, nuxt-security and nuxt-auth-utils, deployment presets for Node, Vercel, Netlify and Cloudflare, and tests with @nuxt/test-utils and Vitest. Use when working in a project with nuxt.config.ts or a nuxt dependency, when adding pages, server API routes, auth, caching or deployment to a Nuxt app, when migrating Nuxt 3 to 4 or preparing for Nuxt 5, or when diagnosing hydration mismatches, double fetching or NUXT_E error codes. Not for plain Vue SPAs without Nuxt or for Next.js projects."
-description_zh: "构建、升级和审查 Nuxt 4 全栈应用程序：应用程序/目录布局、使用 useFetch、useAsyncData 和 $fetch 进行 SSR 安全数据获取、使用 nuxt/服务器处理程序进行 Nitro 服务器路由、运行时配置和仅服务器机密、使用路由规则（SSR、SSG、SWR、ISR）进行混合渲染、服务器组件和岛屿、惰性水合、nuxt-security 和 nuxt-auth-utils、部署预设Node、Vercel、Netlify 和 Cloudflare，并使用 @nuxt/test-utils 和 Vitest 进行测试。在使用 nuxt.config.…"
+description_zh: "构建、升级并审查 Nuxt 4 全栈应用：app/ 目录布局；用 useFetch、useAsyncData 和 $fetch 做 SSR 安全的数据获取；基于 nuxt/server handler 的 Nitro 服务端路由；runtime config 与仅限服务端的密钥；用 route rules 实现混合渲染（SSR、SSG、SWR、ISR）；Server Components 与 islands；延迟 hydration；nuxt-security 和 nuxt-auth-utils；Node、Vercel、Netlify、Cloudflare 的部署预设；以及用 @nuxt/test-utils 与 Vitest 编写测试。适用于项目中有 nuxt.config.ts 或 nuxt 依赖时，为 Nuxt 应用添加页面、服务端 API 路由、认证、缓存或部署，从 Nuxt 3 迁移到 4 或为 Nuxt 5 做准备，或排查 hydration 不匹配、重复请求和 NUXT_E 错误码。不适用于不带 Nuxt 的纯 Vue SPA 或 Next.js 项目。"
 author: "https://github.com/Jeffallan"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "hubspot-integration"
-name_zh: "Hubspot 集成"
+name_zh: "《HubSpot》CRM 集成"
 description: "Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers Node.js and Python SDKs. Use when: hubspot, hubspot api, hubspot crm, hubspot integration, contacts api."
-description_zh: "HubSpot CRM 集成的专家模式，包括 OAuth 身份验证、CRM 对象、关联、批量操作、Webhook 和自定义对象。涵盖 Node.js 和 Python SDK。使用场合：hubspot、hubspot api、hubspot crm、hubspot 集成、联系人 api。"
+description_zh: "HubSpot CRM 集成的专家模式，包括 OAuth 认证、CRM 对象、关联关系、批量操作、webhook 和自定义对象。涵盖 Node.js 和 Python SDK。适用场景：hubspot、hubspot api、hubspot crm、hubspot integration、contacts api。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

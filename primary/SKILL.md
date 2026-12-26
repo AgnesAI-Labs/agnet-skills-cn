@@ -1,8 +1,8 @@
 ---
 name: "primary"
-name_zh: "小学"
+name_zh: "《Primary》期货交易接口"
 description: "Trading API de Primary (Matba ROFEX): futuros, opciones, acciones, bonos. Órdenes, posiciones, cuenta, market data."
-description_zh: "交易 API de Primary (Matba ROFEX)：futuros、opciones、acciones、bonos。 Órdenes、posiciones、cuenta、市场数据。"
+description_zh: "Primary（Matba ROFEX）的交易 API：期货、期权、股票、债券。订单、持仓、账户、market data。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

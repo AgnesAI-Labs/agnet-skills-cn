@@ -1,8 +1,8 @@
 ---
 name: "instagram-profile-meta"
-name_zh: "Instagram 配置 Meta"
+name_zh: "《Instagram》主页资料获取"
 description: "Fetches Instagram user profile metadata including bio, follower count, following count, post count, verification status and other profile details. Use when user mentions Instagram profile info, user stats, account details, follower count, bio scraping, Instagram user data, IG profile, check Instagram account, Instagram user info, how many followers does someone have on Instagram, get Instagram profile, Instagram account metadata."
-description_zh: "获取 Instagram 用户个人资料元数据，包括简介、关注者计数、关注计数、帖子计数、验证状态和其他个人资料详细信息。当用户提及 Instagram 个人资料信息、用户统计信息、帐户详细信息、关注者计数、生物抓取、Instagram 用户数据、IG 个人资料、检查 Instagram 帐户、Instagram 用户信息、某人在 Instagram 上有多少关注者、获取 Instagram 个人资料、Instagram 帐户元数据时使用。"
+description_zh: "获取 Instagram 用户主页元数据，包括简介、粉丝数、关注数、帖子数、认证状态及其他主页详情。适用于用户提到 Instagram profile info、user stats、account details、follower count、bio scraping、Instagram user data、IG profile、check Instagram account、Instagram user info、how many followers does someone have on Instagram、get Instagram profile、Instagram account metadata 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

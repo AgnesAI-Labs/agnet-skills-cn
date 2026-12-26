@@ -1,8 +1,8 @@
 ---
 name: "ask-sonner"
-name_zh: "问 Sonner"
+name_zh: "《Sonner》使用指南"
 description: "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode."
-description_zh: "Sonner（React toast 库）指南 — 安装并连接 Toast，选择正确的 toast() 调用，承诺并加载 toast，更新、取消和保留 toast、样式、主题和图标、定位和多个 toast。在使用 Sonner 或对其进行故障排除时使用 - Toast 不出现、出现两次、失去样式、忽略 Tailwind 类、位于模态后面或不遵循暗模式。"
+description_zh: "Sonner（React toast 库）指南——安装并接入 Toaster、选择正确的 toast() 调用、promise 与 loading toast、更新/关闭/持久化 toast、样式、主题与图标、定位与多个 Toaster。适用于使用 Sonner 或排查其问题时——toast 不显示、显示两次、丢失样式、忽略 Tailwind 类、被模态框遮挡，或未跟随深色模式。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

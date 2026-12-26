@@ -1,8 +1,8 @@
 ---
 name: "procedural-modeling"
-name_zh: "程序性的建模"
+name_zh: "程序化建模"
 description: "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP."
-description_zh: "通过 MCP 在 Blender 中使用几何节点和基于修改器的工作流程，为岩石、建筑物、植被、道路、地形、管道、电缆和科幻面板创建程序资产。"
+description_zh: "通过 MCP 在 Blender 中使用 Geometry Nodes 与基于修改器的工作流，程序化创建岩石、建筑、植被、道路、地形、管道、线缆与科幻面板资产。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

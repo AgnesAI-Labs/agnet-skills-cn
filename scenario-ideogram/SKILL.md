@@ -1,8 +1,8 @@
 ---
 name: "scenario-ideogram"
-name_zh: "Scenario 表意文字"
+name_zh: "《Scenario》Ideogram 图像生成"
 description: "Use when generating or editing images with Ideogram models on Scenario via MCP: posters, logos, menus, packaging, or signage with exact in-image text, editing an image in place while keeping its exact size, transparent PNG generation, background removal that keeps hair and glass edges, editable text layers for localization, or one consistent character from a reference. Keywords: Ideogram 4.5, Precise Edit, V4, V3, typography, aspect ratio, layerize, character reference, inpainting."
-description_zh: "通过 MCP 在场景上使用表意文字模型生成或编辑图像时使用：具有精确图像内文本的海报、徽标、菜单、包装或标牌、在保持其精确大小的同时编辑图像、透明 PNG 生成、保留头发和玻璃边缘的背景去除、用于本地化的可编辑文本层或来自参考的一个一致字符。关键词：Ideogram 4.5、精确编辑、V4、V3、版式、长宽比、分层、字符参考、修复。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Ideogram 模型生成或编辑图像：带精确图内文字的海报、logo、菜单、包装或标识，在保持原有尺寸的前提下就地编辑图像，生成透明 PNG，保留头发与玻璃边缘的抠图去背景，可编辑文字图层以支持本地化，或依据参考生成一致的角色。关键词：Ideogram 4.5、Precise Edit、V4、V3、typography、aspect ratio、layerize、character reference、inpainting。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

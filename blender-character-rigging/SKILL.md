@@ -1,8 +1,8 @@
 ---
 name: "blender-character-rigging"
-name_zh: "Blender 性格索具"
+name_zh: "《Blender》角色绑定"
 description: "Build and fit Blender armatures, Rigify metarigs and game skeletons. Use for IK/FK, skinning, weight painting, deform bones and stress poses when a mesh collapses at the joints."
-description_zh: "构建并安装 Blender 电枢、Rigify 元装备和游戏骨架。用于 IK/FK、蒙皮、权重绘制、骨骼变形以及网格在关节处塌陷时的应力姿势。"
+description_zh: "构建并适配 Blender 骨架、Rigify metarig 和游戏骨骼。适用于 IK/FK、蒙皮、权重绘制、变形骨骼，以及压力姿势下网格在关节处塌陷的问题。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

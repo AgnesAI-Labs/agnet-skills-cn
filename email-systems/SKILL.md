@@ -1,8 +1,8 @@
 ---
 name: "email-systems"
-name_zh: "邮件 Systems"
+name_zh: "邮件系统"
 description: "Email has the highest ROI of any marketing channel. $36 for every $1 spent. Yet most startups treat it as an afterthought - bulk blasts, no personalization, landing in spam folders. This skill covers transactional email that works, marketing automation that converts, deliverability that reaches inboxes, and the infrastructure decisions that scale. Use when: keywords, file_patterns, code_patterns."
-description_zh: "在所有营销渠道中，电子邮件的投资回报率最高。每消费 1​​ 美元 36 美元。然而，大多数初创公司都将其视为事后的想法——批量爆炸，没有个性化，落在垃圾邮件文件夹中。这项技能涵盖有效的交易电子邮件、可转换的营销自动化、到达收件箱的交付能力以及可扩展的基础设施决策。使用时机：关键字、file_patterns、code_patterns。"
+description_zh: "在所有营销渠道中，邮件的 ROI 最高——每花 1 美元回报 36 美元。但多数初创公司把它当作事后补充：群发轰炸、没有个性化、落进垃圾邮件箱。本技能涵盖真正有效的交易邮件、能转化客户的营销自动化、能送达收件箱的投递能力，以及可扩展的基础设施决策。适用于：keywords、file_patterns、code_patterns。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

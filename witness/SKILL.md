@@ -1,8 +1,8 @@
 ---
 name: "witness"
-name_zh: "证人"
+name_zh: "Witness 证据核验"
 description: "Proves that a coding task is actually complete instead of only claimed. Use at the start of a coding task to fix acceptance criteria with a human and capture a baseline, and before claiming the task is done to run deterministic checks. Also use when the user asks to verify an agent's work."
-description_zh: "证明编码任务实际上已完成，而不是仅声明。在编码任务开始时使用，与人员一起确定验收标准并捕获基线，并在声明任务完成之前运行确定性检查。当用户要求验证代理的工作时也可使用。"
+description_zh: "证明编码任务确实完成，而不仅仅是声称完成。在编码任务开始时用它与人工确定验收标准并记录基线，在宣称任务完成前运行确定性检查。也适用于用户要求核实某个智能体的工作时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

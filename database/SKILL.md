@@ -1,8 +1,8 @@
 ---
 name: "database"
-name_zh: "数据库"
+name_zh: "《Railway》数据库服务"
 description: "Add official Railway database services (Postgres, Redis, MySQL, MongoDB). Use when user wants to add a database, says \"add postgres\", \"add redis\", \"add database\", \"connect to database\", or \"wire up the database\". For other templates (Ghost, Strapi, n8n), use the railway-templates skill."
-description_zh: "添加官方铁路数据库服务（Postgres、Redis、MySQL、MongoDB）。当用户想要添加数据库时使用，例如“添加 postgres”、“添加 redis”、“添加数据库”、“连接到数据库”或“连接数据库”。对于其他模板（Ghost、Strapi、n8n），请使用铁路模板技能。"
+description_zh: "添加 Railway 官方数据库服务（Postgres、Redis、MySQL、MongoDB）。当用户想添加数据库，说 \"add postgres\"、\"add redis\"、\"add database\"、\"connect to database\" 或 \"wire up the database\" 时使用。其他模板（Ghost、Strapi、n8n）请使用 railway-templates skill。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

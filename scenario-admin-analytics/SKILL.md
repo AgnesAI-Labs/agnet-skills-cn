@@ -1,8 +1,8 @@
 ---
 name: "scenario-admin-analytics"
-name_zh: "Scenario 管理员分析"
+name_zh: "《Scenario》管理分析"
 description: "Use when answering Scenario admin analytics questions about Creative Unit consumption, most-used models, usage by user or project, AI adoption observability, cached usage data, CSV exports, enterprise PDF reports with charts, or a local analytics dashboard. Keywords: usage API, CU, analytics, adoption, reporting, consumption, cache."
-description_zh: "在回答有关创意单位消耗、最常用模型、用户或项目使用情况、AI 采用可观察性、缓存使用数据、CSV 导出、带有图表的企业 PDF 报告或本地分析仪表板的场景管理分析问题时使用。关键词：使用 API、CU、分析、采用、报告、消耗、缓存。"
+description_zh: "适用于回答 Scenario 管理分析问题，涉及 Creative Unit 消耗、最常用模型、按用户或项目的用量、AI 采用可观测性、缓存的用量数据、CSV 导出、带图表的企业的 PDF 报告或本地分析仪表板。关键词：usage API、CU、analytics、adoption、reporting、consumption、cache。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

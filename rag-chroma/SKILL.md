@@ -1,8 +1,8 @@
 ---
 name: "rag-chroma"
-name_zh: "RAG 色度"
+name_zh: "《Chroma》向量数据库"
 description: "Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, filter by metadata. Simple 4-function API. Scales from notebooks to production clusters. Use for semantic search, RAG applications, or document retrieval. Best for local development and open-source projects."
-description_zh: "用于人工智能应用的开源嵌入数据库。存储嵌入和元数据，执行矢量和全文搜索，按元数据过滤。简单的 4 功能 API。从笔记本扩展到生产集群。用于语义搜索、RAG 应用程序或文档检索。最适合本地开发和开源项目。"
+description_zh: "面向 AI 应用的开源嵌入数据库。可存储嵌入与元数据，执行向量检索和全文检索，并支持按元数据过滤。API 简洁，仅 4 个函数。可从 notebook 扩展到生产集群。适用于语义搜索、RAG 应用或文档检索，最适合本地开发和开源项目。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

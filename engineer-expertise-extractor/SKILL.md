@@ -1,8 +1,8 @@
 ---
 name: "engineer-expertise-extractor"
-name_zh: "工程师 Expertise 提取器"
+name_zh: "工程师专长提取"
 description: "Research and extract an engineer's coding style, patterns, and best practices from their GitHub contributions. Creates structured knowledge base for replicating their expertise."
-description_zh: "研究并从工程师的 GitHub 贡献中提取其编码风格、模式和最佳实践。创建结构化知识库来复制他们的专业知识。"
+description_zh: "从工程师的 GitHub 贡献中研究并提取其编码风格、模式与最佳实践，构建结构化知识库，以便复用其专长。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

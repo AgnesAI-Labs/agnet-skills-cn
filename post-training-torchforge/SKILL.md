@@ -1,8 +1,8 @@
 ---
 name: "post-training-torchforge"
-name_zh: "帖子训练 Torchforge"
+name_zh: "torchforge 智能体强化学习"
 description: "Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Use when you want clean RL abstractions, easy algorithm experimentation, or scalable training with Monarch and TorchTitan."
-description_zh: "使用 torchforge（将基础设施与算法分离的 Meta 库）为 PyTorch 原生代理强化学习提供指导。当您需要干净的 RL 抽象、简单的算法实验或使用 Monarch 和 TorchTitan 进行可扩展训练时使用。"
+description_zh: "指导使用 torchforge（Meta 推出的、将基础设施与算法分离的库）进行 PyTorch 原生智能体 RL。适用于想要清晰的 RL 抽象、轻松试验算法，或用 Monarch 和 TorchTitan 扩展训练时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "academic-cv-builder"
-name_zh: "学术 CV 构建器"
+name_zh: "学术简历构建"
 description: "Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the user mentions academic CV, faculty job, tenure-track, postdoc, PhD, research position, or needs to list publications, grants, conferences, or teaching."
-description_zh: "根据学术职位格式化简历，包括出版物、资助、教学和研究经验。当用户提及学术简历、教师工作、终身教职、博士后、博士、研究职位或需要列出出版物、资助、会议或教学时使用。"
+description_zh: "为学术岗位排版简历，涵盖论文发表、科研经费、教学和研究经历。适用于用户提到学术 CV、教职、tenure-track、博士后、博士、研究岗位，或需要列出论文、经费、会议、教学等信息时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

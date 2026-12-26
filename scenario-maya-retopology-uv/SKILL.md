@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-retopology-uv"
-name_zh: "Scenario Maya Retopology Uv"
+name_zh: "《Scenario》Maya 拓扑与 UV"
 description: "Use when turning a dense sculpt, scan, ZBrush export or AI-generated mesh into animation-ready or game-ready topology in Maya without a mouse (\"clean up this AI mesh\", \"retopo this character\", Quad Draw, Retopologize), testing it deforms before rigging (bad elbow or wrist bend, lids popping through the eyes), or unwrapping UVs, cutting seams, setting texel density, mip-safe padding, UDIMs, lightmap UVs, stacking mirrored shells, or preparing a low poly and cage for baking. Keywords: edge flow, eye and mouth loops, Unfold3D, bake prep."
-description_zh: "在无需鼠标的情况下将密集雕刻、扫描、ZBrush 导出或 AI 生成的网格转变为 Maya 中的动画就绪或游戏就绪拓扑（“清理此 AI 网格”、“重新拓扑此角色”、四边形绘制、重新拓扑）、在装配前测试其变形（肘部或手腕弯曲不良、眼睑从眼睛中弹出）或展开 UV、切割接缝、设置纹素密度、mip 安全填充、UDIM、光照贴图 UV、堆叠镜面壳或准备低多边形和笼子进行烘焙。关键词：边缘流、眼睛和嘴巴循环、Unfold3D、烘烤准备。"
+description_zh: "在 Maya 中把高密度雕刻、扫描、ZBrush 导出或 AI 生成网格做成可用于动画或游戏的拓扑时使用（「clean up this AI mesh」「retopo this character」、Quad Draw、Retopologize），也用于绑定前验证变形（肘部或手腕弯曲异常、眼皮穿出眼球），以及展开 UV、切 UV 缝、设置纹素密度、mip-safe 留白、UDIM、lightmap UV、堆叠镜像 UV 壳，或为烘焙准备低模与笼体。关键词：edge flow、眼口环线、Unfold3D、烘焙准备。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "deployment"
-name_zh: "部署"
+name_zh: "《Railway》部署管理"
 description: "Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remove, stop, redeploy, restart), deployment visibility (list, status, history), and troubleshooting (logs, errors, failures, crashes). NOT for deleting services - use railway-environment skill with isDeleted for that."
-description_zh: "管理铁路部署 - 查看日志、重新部署、重新启动或删除部署。用于部署生命周期（删除、停止、重新部署、重新启动）、部署可见性（列表、状态、历史记录）和故障排除（日志、错误、故障、崩溃）。不适用于删除服务 - 为此使用铁路环境技能和 isDeleted 。"
+description_zh: "管理 Railway 部署——查看日志、重新部署、重启或移除部署。适用于部署生命周期（移除、停止、重新部署、重启）、部署可见性（列表、状态、历史）与故障排查（日志、错误、失败、崩溃）。不用于删除服务——那要用 railway-environment skill 并指定 isDeleted。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "generate-reference-inspired-brand-worlds"
-name_zh: "生成参考受到启发品牌世界"
+name_zh: "参考启发品牌世界生成"
 description: "Generate multiple original brand campaign worlds from a supplied visual reference while controlling how close the new work feels without copying protected signature elements. Use when a user provides a brand identity image, poster, editorial campaign, moodboard, or generated concept and asks for inspired alternatives, several distinct brands in one visual family, a closer-to-reference V2, exact wordmarks inside images, or originality-safe image-generation prompts and outputs."
-description_zh: "从提供的视觉参考生成多个原创品牌活动世界，同时控制新作品的接近程度，而无需复制受保护的签名元素。当用户提供品牌标识图像、海报、编辑活动、情绪板或生成的概念并要求提供灵感替代方案、一个视觉系列中的多个不同品牌、更接近参考的 V2、图像内的精确文字标记或原创安全的图像生成提示和输出时使用。"
+description_zh: "依据提供的视觉参考生成多个原创品牌活动视觉世界，同时可控地调节新作与参考的接近程度，而不照搬受保护的标志性元素。适用于用户提供品牌识别图、海报、编辑式活动、情绪板或生成概念，并要求得到受启发的替代方案、同一视觉家族下的多个不同品牌、更贴近参考的 V2、图像内精确的字标，或兼顾原创性的图像生成提示词与产出。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

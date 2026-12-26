@@ -1,8 +1,8 @@
 ---
 name: "expo-deployment"
-name_zh: "Expo 部署"
+name_zh: "《Expo》应用部署"
 description: "Deploy Expo apps to production"
-description_zh: "将 Expo 应用程序部署到生产环境"
+description_zh: "将 Expo 应用部署到生产环境。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

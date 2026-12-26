@@ -1,8 +1,8 @@
 ---
 name: "hair-groom"
-name_zh: "头发新郎"
+name_zh: "毛发梳理"
 description: "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP."
-description_zh: "使用曲线、粒子毛发、几何节点和游戏毛发卡工作流程在 Blender 中修饰毛发。通过 MCP 用于角色、生物和实时头发卡。"
+description_zh: "在 Blender 中使用曲线、粒子毛发、几何节点与游戏毛发面片（hair-card）工作流进行头发与毛发梳理。适用于通过 MCP 为角色、生物制作毛发及实时毛发面片。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

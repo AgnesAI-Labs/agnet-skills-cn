@@ -1,8 +1,8 @@
 ---
 name: "xiaohongshu-auto-posting"
-name_zh: "小红书自动发帖"
+name_zh: "小红书自动发布"
 description: "Automates the complete Xiaohongshu (XHS / Little Red Book) content operation workflow: pain-point topic collection → style case collection → topic selection → content writing → publishing → performance tracking. Use when user mentions xiaohongshu auto posting, xhs auto post, little red book posting, xiaohongshu post, xiaohongshu auto posting, xiaohongshu content operations, xhs content marketing, post to xiaohongshu, publish on xhs, post on xiaohongshu, xiaohongshu promotion, xiaohongshu operations, xiaohongshu automation, xhs automation, track xhs performance, track xiaohongshu performance, xiaohongshu data tracking, xiaohongshu analytics, switch xhs account, update xhs keywords."
-description_zh: "自动化完成小红书（XHS/小红书）内容运营流程：痛点话题采集→风格案例采集→选题→内容撰写→发布→效果跟踪。当用户提到小红书自动发帖、xhs自动发帖、小红书发帖、小红书发帖、小红书自动发帖、小红书内容运营、xhs内容营销、发帖到小红书、在xhs上发布、在小红书上发帖、小红书推广、小红书运营、小红书自动化、xhs自动化、跟踪xhs表现、跟踪小红书表现、小红书数据跟踪、小红书时使用分析、切换 xhs 帐户、更新 xhs 关键字。"
+description_zh: "自动化小红书（XHS / Little Red Book）的完整内容运营流程：痛点选题收集 → 风格案例收集 → 选题 → 内容撰写 → 发布 → 数据表现追踪。适用于用户提到 xiaohongshu auto posting、xhs auto post、little red book posting、xiaohongshu post、xiaohongshu content operations、xhs content marketing、post to xiaohongshu、publish on xhs、post on xiaohongshu、xiaohongshu promotion、xiaohongshu operations、xiaohongshu automation、xhs automation、track xhs performance、track xiaohongshu performance、xiaohongshu data tracking、xiaohongshu analytics、switch xhs account、update xhs keywords 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

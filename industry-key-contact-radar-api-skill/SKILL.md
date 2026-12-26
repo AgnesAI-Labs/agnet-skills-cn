@@ -1,8 +1,8 @@
 ---
 name: "industry-key-contact-radar-api-skill"
-name_zh: "工业密钥联系方式雷达 API 技能"
+name_zh: "行业关键联系人雷达"
 description: "This skill helps users discover key contacts across industries, roles, and social platforms via the BrowserAct API. Agent should proactively apply this skill when users express needs like finding public profiles for founders or CEOs, discovering key decision-makers in a specific industry, extracting contact details for lead generation, searching for growth leaders on LinkedIn or Facebook, gathering professional networking profiles, retrieving URLs and names of industry leaders, finding marketing managers in a specific field, conducting competitive analysis by identifying key personnel, sourcing talent acquisition targets across platforms, or compiling a list of target roles on specific social sites."
-description_zh: "此技能可帮助用户通过 BrowserAct API 发现跨行业、角色和社交平台的关键联系人。当用户表达诸如查找创始人或首席执行官的公开资料、发现特定行业的关键决策者、提取潜在客户的联系方式、在 LinkedIn 或 Facebook 上搜索增长领导者、收集专业网络资料、检索行业领导者的 URL 和姓名、寻找特定领域的营销经理、通过识别关键人员进行竞争分析、跨平台寻找人才获取目标或在特定社交网站上编制目标角色列表等需求时，代理应主动应用此技能。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户跨行业、职位和社交平台发现关键联系人。当用户有以下需求时，Agent 应主动应用本 skill：查找创始人或 CEO 的公开资料、发现某行业的关键决策者、为销售线索开发提取联系方式、在 LinkedIn 或 Facebook 上搜索增长负责人、收集职业社交资料、获取行业领袖的 URL 和姓名、查找某领域的市场经理、通过识别关键人物开展竞争分析、跨平台寻找人才招聘目标，或整理特定社交网站上的目标职位清单。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "swift-expert"
-name_zh: "Swift 专家"
+name_zh: "《Swift》应用开发"
 description: "Builds iOS/macOS/watchOS/tvOS applications, implements SwiftUI views and state management, designs protocol-oriented architectures, handles async/await concurrency, implements actors for thread safety, and debugs Swift-specific issues. Use when building iOS/macOS applications with Swift 5.9+, SwiftUI, or async/await concurrency. Invoke for protocol-oriented programming, SwiftUI state management, actors, server-side Swift, UIKit integration, Combine, or Vapor."
-description_zh: "构建 iOS/macOS/watchOS/tvOS 应用程序，实现 SwiftUI 视图和状态管理，设计面向协议的架构，处理异步/等待并发，实现线程安全的参与者，并调试 Swift 特定的问题。使用 Swift 5.9+、SwiftUI 或异步/等待并发构建 iOS/macOS 应用程序时使用。调用面向协议的编程、SwiftUI 状态管理、参与者、服务器端 Swift、UIKit 集成、Combine 或 Vapor。"
+description_zh: "构建 iOS/macOS/watchOS/tvOS 应用，实现 SwiftUI 视图与状态管理，设计面向协议的架构，处理 async/await 并发，用 actor 保障线程安全，并排查 Swift 特有问题。适用于使用 Swift 5.9+、SwiftUI 或 async/await 并发构建 iOS/macOS 应用。调用场景：面向协议编程、SwiftUI 状态管理、actor、服务端 Swift、UIKit 集成、Combine 或 Vapor。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

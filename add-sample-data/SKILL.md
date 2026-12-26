@@ -1,8 +1,8 @@
 ---
 name: "add-sample-data"
-name_zh: "添加样品数据"
+name_zh: "添加示例数据"
 description: "Use when the user wants to seed Dataverse tables with realistic sample records so a freshly-scaffolded code app shows real-looking data on first launch. Generates contextually appropriate rows from each table's schema and inserts them in dependency order. Mirrors microsoft/power-platform-skills/power-pages/add-sample-data, adapted for mobile apps."
-description_zh: "当用户想要使用真实的示例记录播种 Dataverse 表时使用，以便新搭建的代码应用程序在首次启动时显示真实的数据。从每个表的架构生成上下文适当的行，并按依赖顺序插入它们。镜像 microsoft/power-platform-skills/power-pages/add-sample-data，适用于移动应用程序。"
+description_zh: "当用户想用逼真的示例记录填充 Dataverse 表，使刚搭好脚手架的 code app 首次启动时就有真实感数据时使用。按每张表的架构生成符合上下文的行，并依依赖顺序插入。对应 microsoft/power-platform-skills/power-pages/add-sample-data，并针对移动应用做了适配。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

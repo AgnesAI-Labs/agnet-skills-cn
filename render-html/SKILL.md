@@ -1,8 +1,8 @@
 ---
 name: "render-html"
-name_zh: "渲染 HTML"
+name_zh: "Markdown 渲染为单文件 HTML"
 description: "Render an ARIS Markdown / JSON artifact (IDEA_REPORT, AUTO_REVIEW, KILL_ARGUMENT, PAPER_PLAN, research-wiki state, etc.) into a single-file HTML view designed for human reading. Use when the user says \"渲染 HTML\", \"出一份 HTML 报告\", \"render html\", \"make this readable\", \"export to html\", or wants a polished web-rendered view of a Markdown artifact."
-description_zh: "将 ARIS Markdown / JSON 工件（IDEA_REPORT、AUTO_REVIEW、KILL_ARGUMENT、PAPER_PLAN、研究维基状态等）渲染为专为人类阅读而设计的单文件 HTML 视图。当用户说“渲染 HTML”、“出一份 HTML 报告”、“渲染 html”、“使其可读”、“导出为 html”或想要 Markdown 工件的精美 Web 渲染视图时使用。"
+description_zh: "把 ARIS 的 Markdown / JSON 产物（IDEA_REPORT、AUTO_REVIEW、KILL_ARGUMENT、PAPER_PLAN、research-wiki state 等）渲染成面向人类阅读的单文件 HTML 视图。当用户说 \"渲染 HTML\"、\"出一份 HTML 报告\"、\"render html\"、\"make this readable\"、\"export to html\"，或想要一份打磨过的网页版 Markdown 产物视图时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

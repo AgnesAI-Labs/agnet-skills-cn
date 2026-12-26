@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-expert"
-name_zh: "Scenario Blender 专家"
+name_zh: "《Scenario》Blender 建模"
 description: "Use when doing any 3D work in Blender through Python or an MCP bridge, headless or in a live session: modeling, sculpting a character or head, retopology, UV unwrapping, baking, texturing, rigging, animating, previs, geometry nodes, lighting and rendering, grease pencil, or finishing an AI-generated mesh into a production asset. Also before exporting or handing off an asset, to check it is ready for a game engine, a render or a 3D print (floating parts, z-fighting, inside-out normals, unapplied scale, missing UVs). Also when a bpy script fails on Blender 5.x API changes, a brush or sculpt operator fails or crashes headless, or a result has to be judged like a professional 3D artist would."
-description_zh: "通过 Python 或 MCP 桥在 Blender 中进行任何 3D 工作时使用，无头或在实时会话中：建模、雕刻角色或头部、重新拓扑、UV 展开、烘焙、纹理、索具、动画、预览、几何节点、照明和渲染、油笔或将 AI 生成的网格整理为生产资源。此外，在导出或移交资产之前，请检查其是否已准备好用于游戏引擎、渲染或 3D 打印（浮动部件、深度冲突、内向外法线、未应用的比例、缺少 UV）。此外，当 bpy 脚本在 Blender 5.x API 更改上失败时，画笔或雕刻操作符会失败或无头崩溃，或者必须像专业 3D 艺术家那样判断结果。"
+description_zh: "当要通过 Python 或 MCP 桥在 Blender 中做任何 3D 工作（无头或在实时会话中）时使用：建模、雕刻角色或头部、重拓扑、UV 展开、烘焙、贴图、绑定、动画、预演、几何节点、灯光与渲染、grease pencil，或把 AI 生成的网格完善成生产资产。也适用于导出或交接资产前检查它是否能用于游戏引擎、渲染或 3D 打印（悬浮部件、z-fighting、法线反向、未应用缩放、缺少 UV）。也适用于 bpy 脚本因 Blender 5.x API 变化而失败、笔刷或雕刻算子失败或崩于无头模式，或需要像专业 3D 艺术家一样判断结果的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

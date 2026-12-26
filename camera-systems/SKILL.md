@@ -1,8 +1,8 @@
 ---
 name: "camera-systems"
-name_zh: "相机 Systems"
+name_zh: "相机系统"
 description: "Builds game camera rigs with engine-neutral math, Godot and Cinemachine 3 examples. Use for 2D follow, deadzones, look-ahead, orbit, first-person look, split-screen, jitter, bounds, clipping, or applying a shake offset on top of Camera2D follow. Not for shake timing, intensity and hit-stop (`game-feel`) or physics timestep jitter (`physics-tuning`)."
-description_zh: "使用与引擎无关的数学、Godot 和 Cinemachine 3 示例构建游戏摄像机装备。用于 2D 跟随、死区、前视、轨道、第一人称外观、分屏、抖动、边界、剪辑或在 Camera2D 跟随之上应用抖动偏移。不适用于震动时间、强度和点击停止（“游戏感觉”）或物理时间步抖动（“物理调整”）。"
+description_zh: "用与引擎无关的数学方法搭建游戏相机装置，并提供 Godot 与 Cinemachine 3 示例。适用于 2D 跟随、死区、前瞻、环绕、第一人称视角、分屏、抖动、边界限制、裁切，或在 Camera2D 跟随基础上叠加震动偏移。不适用于震动时机、强度与 hit-stop（`game-feel`）或物理时间步导致的抖动（`physics-tuning`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

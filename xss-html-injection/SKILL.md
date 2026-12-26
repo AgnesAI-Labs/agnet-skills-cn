@@ -1,8 +1,8 @@
 ---
 name: "xss-html-injection"
-name_zh: "XSS HTML 注入"
+name_zh: "XSS 与 HTML 注入测试"
 description: "This skill should be used when the user asks to \"test for XSS vulnerabilities\", \"perform cross-site scripting attacks\", \"identify HTML injection flaws\", \"exploit client-side injection vulnerabilities\", \"steal cookies via XSS\", or \"bypass content security policies\". It provides comprehensive techniques for detecting, exploiting, and understanding XSS and HTML injection attack vectors in web applications."
-description_zh: "当用户要求“测试 XSS 漏洞”、“执行跨站脚本攻击”、“识别 HTML 注入缺陷”、“利用客户端注入漏洞”、“通过 XSS 窃取 cookie”或“绕过内容安全策略”时，应使用此技能。它提供了用于检测、利用和理解 Web 应用程序中的 XSS 和 HTML 注入攻击向量的全面技术。"
+description_zh: "当用户提出 “test for XSS vulnerabilities”、“perform cross-site scripting attacks”、“identify HTML injection flaws”、“exploit client-side injection vulnerabilities”、“steal cookies via XSS” 或 “bypass content security policies” 时使用。本技能提供检测、利用和理解 Web 应用中 XSS 与 HTML 注入攻击向量的全面技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

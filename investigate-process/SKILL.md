@@ -1,8 +1,8 @@
 ---
 name: "investigate-process"
-name_zh: "调查处理"
+name_zh: "流程发现调查"
 description: "Use when a broad Process Mining business question, observed pattern or competing explanation needs investigation across analytical perspectives."
-description_zh: "当广泛的流程挖掘业务问题、观察到的模式或竞争解释需要跨分析视角进行调查时使用。"
+description_zh: "适用于需要从多个分析视角调查宽泛的 Process Mining 业务问题、观察到的模式或相互竞争的解释时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "infrastructure-modal"
-name_zh: "基础设施弹窗"
+name_zh: "《Modal》无服务器 GPU"
 description: "Serverless GPU cloud platform for running ML workloads. Use when you need on-demand GPU access without infrastructure management, deploying ML models as APIs, or running batch jobs with automatic scaling."
-description_zh: "用于运行 ML 工作负载的无服务器 GPU 云平台。当您需要按需 GPU 访问而无需基础设施管理、将 ML 模型部署为 API 或通过自动扩展运行批处理作业时使用。"
+description_zh: "用于运行 ML 工作负载的无服务器 GPU 云平台。适用于需要无需管理基础设施即可按需获取 GPU、把 ML 模型部署为 API，或运行可自动扩缩的批处理作业时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

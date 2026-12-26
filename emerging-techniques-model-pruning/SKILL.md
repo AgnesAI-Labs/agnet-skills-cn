@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-model-pruning"
-name_zh: "Emerging Techniques 模型修剪"
+name_zh: "模型剪枝"
 description: "Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models without retraining, achieving 50% sparsity with minimal accuracy loss, or enabling faster inference on hardware accelerators. Covers unstructured pruning, structured pruning, N:M sparsity, magnitude pruning, and one-shot methods."
-description_zh: "使用 Wanda 和 SparseGPT 等修剪技术减少 LLM 大小并加速推理。在无需重新训练的情况下压缩模型、以最小的精度损失实现 50% 的稀疏度或在硬件加速器上实现更快的推理时使用。涵盖非结构化剪枝、结构化剪枝、N:M 稀疏性、幅度剪枝和一次性方法。"
+description_zh: "使用 Wanda、SparseGPT 等剪枝技术缩小 LLM 体积并加速推理。适用于无需重新训练即可压缩模型、以极小精度损失达到 50% 稀疏度，或在硬件加速器上获得更快推理。涵盖非结构化剪枝、结构化剪枝、N:M 稀疏、幅度剪枝和一次性方法。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

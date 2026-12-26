@@ -1,8 +1,8 @@
 ---
 name: "visual-edit"
-name_zh: "视觉编辑"
+name_zh: "Design 可视化编辑"
 description: "Open and collaboratively edit a running local app in Design, with shared fallback previews and source handoff. Use when the user asks to inspect, share, or edit a real local app in Design."
-description_zh: "在 Design 中打开并协作编辑正在运行的本地应用程序，并具有共享后备预览和源切换。当用户要求在 Design 中检查、共享或编辑真实的本地应用程序时使用。"
+description_zh: "在 Design 中打开并协作编辑正在运行的本地应用，带共享的备用预览与源码交接。适用于用户要求在 Design 中查看、分享或编辑真实的本地应用时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

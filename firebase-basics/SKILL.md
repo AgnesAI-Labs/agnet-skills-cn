@@ -1,8 +1,8 @@
 ---
 name: "firebase-basics"
-name_zh: "Firebase Basics"
+name_zh: "《Firebase》基础"
 description: "Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebase CLI setup, project configuration, and integration with Firebase platform services."
-description_zh: "使用 Firebase 产品和服务设置和开发项目，尤其是移动或网络应用程序。涵盖 Firebase CLI 设置、项目配置以及与 Firebase 平台服务的集成。"
+description_zh: "使用 Firebase 产品与服务搭建和开发项目，尤其适用于移动端或 Web 应用。涵盖 Firebase CLI 配置、项目配置，以及与其他 Firebase 平台服务的集成。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

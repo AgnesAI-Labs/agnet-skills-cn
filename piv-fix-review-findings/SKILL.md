@@ -1,8 +1,8 @@
 ---
 name: "piv-fix-review-findings"
-name_zh: "Piv 修复审查 Findings"
+name_zh: "修复评审问题"
 description: "Triage code-review findings (manual or AI), fix the ones you choose one at a time with tests, defer/log the rest, then validate — and if the work is on a PR, commit and push so the PR reflects the fixes. Use after a review has produced a list of issues or a review file."
-description_zh: "对代码审查结果进行分类（手动或人工智能），通过测试一次修复您选择的一个，推迟/记录其余的，然后验证 - 如果工作是在 PR 上，则提交并推送，以便 PR 反映修复。在审查产生问题列表或审查文件后使用。"
+description_zh: "对代码审查发现的问题（人工或 AI）进行分诊，逐条修复你选择的问题并配上测试，其余推迟或记录，然后进行验证；如果该工作位于某个 PR 上，则提交并推送，让 PR 反映这些修复。适用于一次审查产出了问题清单或审查文件之后。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

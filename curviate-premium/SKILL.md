@@ -1,8 +1,8 @@
 ---
 name: "curviate-premium"
-name_zh: "Curviate 溢价"
+name_zh: "《Curviate》高级功能"
 description: "Drive LinkedIn Sales Navigator and Recruiter through the Curviate CLI. Covers `sales-nav` (search, profile, message, lead and account lists, save-lead, save-account) and `recruiter` (projects, pipeline, talent-search, save-candidate, project jobs, applicants, message, profile, search), and what can refuse them: the LinkedIn subscription on the connected account, the Curviate seat, and the beta-operations gate. These commands carry no Curviate add-on paywall. Use when working a Sales Navigator or Recruiter seat, or when diagnosing why a premium command failed."
-description_zh: "通过 Curviate CLI 驱动 LinkedIn Sales Navigator 和 Recruiter。涵盖“销售导航”（搜索、个人资料、消息、潜在客户和客户列表、保存潜在客户、保存帐户）和“招聘人员”（项目、管道、人才搜索、保存候选人、项目工作、申请人、消息、个人资料、搜索），以及可以拒绝他们的内容：连接帐户上的 LinkedIn 订阅、Curviate 席位和 beta 操作门。这些命令不包含 Curviate 附加付费专区。在销售导航器或招聘人员席位上工作时，或者在诊断高级命令失败的原因时使用。"
+description_zh: "通过 Curviate CLI 使用 LinkedIn Sales Navigator 和 Recruiter。涵盖 `sales-nav`（search、profile、message、lead 与 account 列表、save-lead、save-account）和 `recruiter`（projects、pipeline、talent-search、save-candidate、project jobs、applicants、message、profile、search），以及可能拒绝这些命令的因素：所连接账号的 LinkedIn 订阅、Curviate 席位和 beta 操作门槛。这些命令没有 Curviate 附加付费墙。用于操作 Sales Navigator 或 Recruiter 席位，或诊断高级命令为何失败时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

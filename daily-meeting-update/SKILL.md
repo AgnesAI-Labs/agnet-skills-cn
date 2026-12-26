@@ -1,8 +1,8 @@
 ---
 name: "daily-meeting-update"
-name_zh: "每日会议更新"
+name_zh: "每日站会更新"
 description: "Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status update', 'what did I do yesterday', 'prepare for meeting', 'morning update', or 'team sync'. Pulls activity from GitHub, Jira, and Claude Code session history. Conducts 4-question interview (yesterday, today, blockers, discussion topics) and generates formatted Markdown update."
-description_zh: "交互式每日站立/会议更新生成器。当用户说“每日”、“站立”、“scrum 更新”、“状态更新”、“我昨天做了什么”、“准备会议”、“早上更新”或“团队同步”时使用。从 GitHub、Jira 和 Claude Code 会话历史记录中提取活动。进行 4 个问题访谈（昨天、今天、阻碍因素、讨论主题）并生成格式化的 Markdown 更新。"
+description_zh: "交互式每日站会/会议更新生成器。当用户说 'daily'、'standup'、'scrum update'、'status update'、'what did I do yesterday'、'prepare for meeting'、'morning update' 或 'team sync' 时使用。从 GitHub、Jira 和 Claude Code 会话历史中拉取活动，进行 4 问访谈（昨天、今天、阻塞、讨论话题），生成格式化 Markdown 更新。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

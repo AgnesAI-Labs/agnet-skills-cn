@@ -1,8 +1,8 @@
 ---
 name: "mascot-puppet-horror"
-name_zh: "吉祥物傀儡恐怖"
+name_zh: "吉祥物人偶恐怖"
 description: "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance."
-description_zh: "Blender 的吉祥物和恐怖木偶艺术指导，带有错误的欢快品牌角色、毛毡/泡沫材料和不可思议的性能。"
+description_zh: "为 Blender 提供吉祥物与人偶恐怖美术指导，包含被扭曲的欢快品牌角色、毛毡/泡沫材质与诡异表演感。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

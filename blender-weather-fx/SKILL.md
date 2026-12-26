@@ -1,8 +1,8 @@
 ---
 name: "blender-weather-fx"
-name_zh: "Blender 天气 FX"
+name_zh: "《Blender》天空与天气特效"
 description: "Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning."
-description_zh: "在黎明、黄金时刻、日落或有星星的月夜照亮 Blender 的天空。设置曝光和体积雾。创建循环的雨、雪、灰烬或余烬、潮湿的表面、水坑、涟漪、积雪和风暴闪电。"
+description_zh: "为 Blender 天空打光，营造黎明、黄金时段、日落或带星星的月夜。设置曝光与体积雾。制作循环雨、雪、灰烬或余烬，以及湿润表面、水洼、涟漪、积雪和风暴闪电。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

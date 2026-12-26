@@ -1,8 +1,8 @@
 ---
 name: "biome-worlds"
-name_zh: "生物群系世界"
+name_zh: "生态群系世界"
 description: "Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments."
-description_zh: "Blender 的生物群落和设定艺术指导涵盖水下、沙漠、北极、丛林、地下和浮岛环境。"
+description_zh: "用于 Blender 的生态群系与场景美术指导，涵盖水下、沙漠、极地、丛林、地下和浮空岛环境。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

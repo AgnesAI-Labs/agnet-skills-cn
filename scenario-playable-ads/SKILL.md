@@ -1,8 +1,8 @@
 ---
 name: "scenario-playable-ads"
-name_zh: "Scenario 可玩的广告"
+name_zh: "《Scenario》可玩广告"
 description: "Use when a mobile game's gameplay recording, screenshots, existing art and sound, or only an idea or a genre name should become a playable ad: an HTML5 interactive ad or end card for Meta, Google Ads App campaigns, AppLovin, Unity Ads, Mintegral, Moloco, Liftoff, TikTok Pangle or any MRAID network. Keywords: playable ad, HTML5 playable, MRAID, FbPlayableAd, ExitApi, crowd runner, merge, sort puzzle, survivor, tower defense, pin pull, reskin. Not for a video ad (scenario-game-ua-ads)."
-description_zh: "当移动游戏的游戏玩法记录、屏幕截图、现有艺术和声音，或仅一个想法或流派名称应成为可玩广告时使用：HTML5 互动广告或 Meta、Google Ads 应用广告系列、AppLovin、Unity Ads、Mintegral、Moloco、Liftoff、TikTok Pangle 或任何 MRAID 网络的结束卡。关键词：可播放广告、HTML5 可播放、MRAID、FbPlayableAd、ExitApi、人群跑步者、合并、排序谜题、幸存者、塔防、pin pull、reskin。不适用于视频广告 (scenario-game-ua-ads)。"
+description_zh: "当要把手游的实机录像、截图、现有美术和音效，或仅有一个创意或品类名称，做成可玩广告时使用：面向 Meta、Google Ads App campaigns、AppLovin、Unity Ads、Mintegral、Moloco、Liftoff、TikTok Pangle 或任何 MRAID 网络平台的 HTML5 互动广告或结束卡。关键词：可玩广告、HTML5 可玩广告、MRAID、FbPlayableAd、ExitApi、人群跑酷、合成、分类益智、幸存者、塔防、拔针、换皮。不适用于视频广告（scenario-game-ua-ads）。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

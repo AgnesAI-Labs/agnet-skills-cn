@@ -1,8 +1,8 @@
 ---
 name: "javascript-pro"
-name_zh: "JavaScript 亲"
+name_zh: "《JavaScript》开发专家"
 description: "Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility."
-description_zh: "使用 ES6+、异步模式和 Node.js API 掌握现代 JavaScript。处理承诺、事件循环和浏览器/节点兼容性。"
+description_zh: "掌握现代 JavaScript，包括 ES6+、异步模式和 Node.js API。处理 promise、事件循环以及浏览器/Node 兼容性。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

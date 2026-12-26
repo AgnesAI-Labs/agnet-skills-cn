@@ -1,8 +1,8 @@
 ---
 name: "character-archetypes"
-name_zh: "性格 Archetypes"
+name_zh: "角色原型设计"
 description: "Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.)."
-description_zh: "Blender 的角色原型艺术指导涵盖奇幻种族、恐怖生物、角色（骑士、刺客、侦探）和身体类型（机甲、机器人、赤壁等）。"
+description_zh: "用于 Blender 的角色原型美术指导，涵盖幻想种族、恐怖生物、角色定位（骑士、刺客、侦探）和体型类型（机甲、仿生人、Q 版等）。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

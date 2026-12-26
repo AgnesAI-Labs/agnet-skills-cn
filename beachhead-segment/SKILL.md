@@ -1,8 +1,8 @@
 ---
 name: "beachhead-segment"
-name_zh: "滩头阵地段"
+name_zh: "滩头市场选择"
 description: "Identify the first beachhead market segment for a product launch. Evaluates segments against burning pain, willingness to pay, winnable market share, and referral potential. Use when choosing a first market, targeting an initial customer segment, or planning market entry strategy."
-description_zh: "确定产品发布的第一个滩头市场细分。根据灼痛感、支付意愿、可赢得的市场份额和推荐潜力来评估细分市场。在选择第一个市场、瞄准初始客户群或规划市场进入策略时使用。"
+description_zh: "为产品发布找出首个滩头市场细分。从痛点强度、付费意愿、可赢得的市场份额和转介绍潜力四个维度评估各个细分。适用于挑选首个市场、锁定首批客户群，或规划市场进入策略。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

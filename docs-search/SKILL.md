@@ -1,8 +1,8 @@
 ---
 name: "docs-search"
-name_zh: "文档搜索"
+name_zh: "《AI Maestro》文档搜索"
 description: "Search auto-generated codebase documentation for function signatures, API docs, class definitions, and code comments. Use when the user asks to \"search docs\", \"find documentation\", \"look up a function\", \"check the API\", or before implementing changes to verify correct signatures and patterns."
-description_zh: "搜索自动生成的代码库文档以获取函数签名、API 文档、类定义和代码注释。当用户要求“搜索文档”、“查找文档”、“查找函数”、“检查 API”时或在实施更改以验证正确的签名和模式之前使用。"
+description_zh: "搜索自动生成的代码库文档，查找函数签名、API 文档、类定义和代码注释。适用于用户说 “search docs”、“find documentation”、“look up a function”、“check the API”，或在实施改动前核对正确的签名和模式时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

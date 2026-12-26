@@ -1,8 +1,8 @@
 ---
 name: "production-code-audit"
-name_zh: "生产代码审计"
+name_zh: "生产级代码审计"
 description: "Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform it to production-grade, corporate-level professional quality with optimizations"
-description_zh: "逐行自主深度扫描整个代码库，了解架构和模式，然后通过优化系统地将其转换为生产级、企业级专业质量"
+description_zh: "自主对整个代码库进行逐行深度扫描，理解架构与模式，然后系统地将其改造为生产级、企业级的专业质量并完成优化。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

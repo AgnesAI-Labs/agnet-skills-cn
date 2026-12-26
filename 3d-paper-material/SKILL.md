@@ -1,8 +1,8 @@
 ---
 name: "3d-paper-material"
-name_zh: "3D 论文材料"
+name_zh: "3D 纸张材质"
 description: "Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with baked fibre and tooth relief, laid and chain lines, a torn deckle edge with frayed fibres, four-layer thickness, a rolled corner and crease, ink that wicks along the fibres, toasted aged edges, contact shadows and back-lit translucency. Use for a hung sheet, scroll, page, label, shoji pane or card that must survive a macro close-up, or when paper looks like a flat white plane, has ruler-straight edges, no thickness, or does not glow when lit from behind. Use 3d-wood-material, 3d-cloth-material or 3d-metal-material for those materials, and paper-cinder-transition for burning paper."
-description_zh: "在 Three.js 中构建一张近距离阅读的纸张 - 和纸、棉布或牛皮纸，带有烘烤纤维和齿浮雕、直纹和链线、带有磨损纤维的撕裂定边边缘、四层厚度、卷角和折痕、沿着纤维吸走的墨水、烘烤老化边缘、接触阴影和背光半透明。用于悬挂的纸张、卷轴、页面、标签、障子窗格或卡片，这些纸张必须能在宏观特写中保存下来，或者当纸张看起来像平坦的白色平面、具有直尺边缘、没有厚度或从后面照亮时不发光时。对于这些材料使用 3d-wood-material、3d-cloth-material 或 3d-metal-material，对于燃烧纸张使用 paper-cinder-transition。"
+description_zh: "在 Three.js 中构建近看也像真纸的纸张：和纸、棉浆纸或牛皮纸，带烘焙的纤维与纸面凹凸、帘纹与链纹、带毛边的撕裂毛边、四层厚度、卷角和折痕、沿纤维渗开的墨水、焦黄做旧的边缘、接触阴影以及逆光透光。适用于悬挂纸张、卷轴、书页、标签、障子纸或卡片等需要经得起微距特写的场景，也适用于纸张看起来像扁平白色平面、边缘笔直、没有厚度或被背光照射时不透光的情况。木材、布料或金属材质请改用 3d-wood-material、3d-cloth-material 或 3d-metal-material，纸张燃烧请用 paper-cinder-transition。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

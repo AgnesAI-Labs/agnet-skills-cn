@@ -1,8 +1,8 @@
 ---
 name: "data912"
-name_zh: "Data912"
+name_zh: "《Data912》阿根廷市场数据"
 description: "API del mercado argentino: acciones, CEDEARs, bonos, MEP, CCL con datos live e históricos (OHLC)."
-description_zh: "阿根廷市场API：acciones、CEDEARs、bonos、MEP、CCL con datos live e históricos (OHLC)。"
+description_zh: "阿根廷市场 API：股票、CEDEAR、债券、MEP、CCL，提供实时与历史（OHLC）数据。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

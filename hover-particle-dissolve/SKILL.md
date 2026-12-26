@@ -1,8 +1,8 @@
 ---
 name: "hover-particle-dissolve"
-name_zh: "悬停粒子溶解"
+name_zh: "悬停粒子消散"
 description: "Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers."
-description_zh: "使悬停的 3D 表面在实际指针点击的周围分解成颗粒，并在指针离开时重新组合。用于交互式产品模型、英雄雕塑或标本观察器。"
+description_zh: "让被悬停的 3D 表面在实际指针命中处碎成颗粒，指针离开后再重新聚合。适用于交互式产品模型、主视觉雕塑或标本查看器。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

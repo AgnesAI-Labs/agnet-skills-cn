@@ -1,8 +1,8 @@
 ---
 name: "workspace-orchestration"
-name_zh: "Workspace 编排"
+name_zh: "《docko》工作区编排"
 description: "Use when working in a persistent-slot workspace that uses docko. Covers slot claims, delegated teammate inheritance, and the rule that code edits inside slots/ require an active claim."
-description_zh: "在使用docko的持久槽工作区中工作时使用。涵盖插槽声明、委托队友继承以及在插槽内编辑代码/需要有效声明的规则。"
+description_zh: "用于使用 docko 的持久化槽位工作区。涵盖槽位认领、被委派队友的继承，以及在 slots/ 内编辑代码必须持有有效认领的规则。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

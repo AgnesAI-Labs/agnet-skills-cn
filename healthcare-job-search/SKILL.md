@@ -1,8 +1,8 @@
 ---
 name: "healthcare-job-search"
-name_zh: "医疗工作搜索"
+name_zh: "美国医疗岗位搜索"
 description: "Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians and more) and the hourly pay employers post, using CareJobs.Now's free MCP server or its public JSON endpoints. Use when someone asks for healthcare or nursing jobs in a US place, what a healthcare job pays, or which hospitals are hiring."
-description_zh: "使用 CareJobs.Now 的免费 MCP 服务器或其公共 JSON 端点，查找空缺的美国医疗保健工作（护理、CNA、联合健康、治疗、成像、药房、医生等）和按小时付费的雇主职位。当有人在美国寻求医疗保健或护理工作、医疗保健工作的薪酬或哪些医院正在招聘时使用。"
+description_zh: "使用 CareJobs.Now 的免费 MCP server 或其公开 JSON 接口，查找美国在招的医疗岗位（护理、CNA、联合健康、康复治疗、影像、药学、医师等）以及雇主公布的时薪。适用于有人询问美国某地的医疗或护理岗位、某医疗岗位薪资多少，或哪些医院在招人时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

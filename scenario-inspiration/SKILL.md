@@ -1,8 +1,8 @@
 ---
 name: "scenario-inspiration"
-name_zh: "Scenario 灵感"
+name_zh: "《Scenario》创意灵感"
 description: "Use when a creative task has no direction yet: finding inspiration, exploring looks or styles, proposing concept directions to pick between, building a moodboard or reference board, doing visual research, mining existing assets for a style, or escaping generic AI-looking output. Also when a saved Scenario collection should drive a new batch as art direction. Keywords: inspiration, moodboard, references, art direction, style exploration, concepts, serendipity, ideation, surprise me."
-description_zh: "当创意任务尚无方向时使用：寻找灵感、探索外观或风格、提出可供选择的概念方向、构建情绪板或参考板、进行视觉研究、挖掘现有资产以寻找风格，或逃避通用的人工智能输出。此外，当保存的场景集合应该驱动新批次作为艺术指导时。关键词：灵感、情绪板、参考资料、艺术指导、风格探索、概念、偶然性、构思、让我惊喜。"
+description_zh: "适用于创意任务尚无方向时：寻找灵感、探索外观或风格、提出可供选择的概念方向、制作情绪板或参考板、做视觉调研、从现有资产中挖掘风格，或跳出千篇一律的 AI 感输出。也适用于想让已保存的 Scenario 集合作为新批次的美术指导时。关键词：inspiration、moodboard、references、art direction、style exploration、concepts、serendipity、ideation、surprise me。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

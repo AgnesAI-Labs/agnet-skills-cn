@@ -1,8 +1,8 @@
 ---
 name: "bigquery-basics"
-name_zh: "Bigquery Basics"
+name_zh: "《BigQuery》基础"
 description: "Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights. Use for SQL queries, resource management, data ingestion, or AI applications on BigQuery."
-description_zh: "管理 BigQuery 中的数据集、表和作业，并与 BigQuery ML 和 Gemini 集成以实现高级数据分析和 AI 驱动的见解。用于 BigQuery 上的 SQL 查询、资源管理、数据提取或 AI 应用程序。"
+description_zh: "管理 BigQuery 中的数据集、表和作业，并与 BigQuery ML 和 Gemini 集成，实现高级数据分析和 AI 洞察。用于 SQL 查询、资源管理、数据接入，或在 BigQuery 上构建 AI 应用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

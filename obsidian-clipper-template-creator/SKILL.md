@@ -1,8 +1,8 @@
 ---
 name: "obsidian-clipper-template-creator"
-name_zh: "Obsidian 快船模板创建器"
+name_zh: "《Obsidian Web Clipper》模板创建"
 description: "Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, understand available variables, or format clipped content."
-description_zh: "为 Obsidian Web Clipper 创建模板的指南。当您想要创建新的剪辑模板、了解可用变量或格式化剪辑内容时使用。"
+description_zh: "创建 Obsidian Web Clipper 模板的指南。适用于想创建新的剪藏模板、了解可用变量，或格式化剪藏内容时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

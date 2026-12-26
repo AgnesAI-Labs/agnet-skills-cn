@@ -1,8 +1,8 @@
 ---
 name: "brenda-database"
-name_zh: "布伦达数据库"
+name_zh: "《BRENDA》酶数据库"
 description: "Access BRENDA enzyme database via SOAP API. Retrieve kinetic parameters (Km, kcat), reaction equations, organism data, and substrate-specific enzyme information for biochemical research and metabolic pathway analysis."
-description_zh: "通过 SOAP API 访问 BRENDA 酶数据库。检索动力学参数（Km、kcat）、反应方程、有机体数据和底物特异性酶信息，用于生化研究和代谢途径分析。"
+description_zh: "通过 SOAP API 访问 BRENDA 酶数据库。获取动力学参数（Km、kcat）、反应方程式、生物体数据以及底物特异性酶信息，用于生物化学研究和代谢通路分析。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

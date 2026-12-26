@@ -1,8 +1,8 @@
 ---
 name: "yahoo-finance"
-name_zh: "雅虎财务"
+name_zh: "《Yahoo Finance》数据接口"
 description: "API no oficial de Yahoo Finance: precios, históricos, fundamentales, opciones, noticias en JSON puro sin wrappers."
-description_zh: "雅虎财经官方 API：precios、历史、基本面、选项、公告以及 JSON 包装器。"
+description_zh: "Yahoo Finance 非官方 API：价格、历史、基本面、期权、新闻，直接返回纯 JSON，无需封装。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

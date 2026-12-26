@@ -1,8 +1,8 @@
 ---
 name: "dump-collect"
-name_zh: "转储收集"
+name_zh: ".NET 崩溃转储采集"
 description: "Configure and collect crash dumps for modern .NET applications. USE FOR: enabling automatic crash dumps for CoreCLR or NativeAOT, capturing dumps from running .NET processes, setting up dump collection in Docker or Kubernetes, using dotnet-dump collect or createdump. DO NOT USE FOR: analyzing or debugging dumps, post-mortem investigation with lldb/windbg/dotnet-dump analyze, profiling or tracing, or for .NET Framework processes."
-description_zh: "配置和收集现代 .NET 应用程序的故障转储。用途：为 CoreCLR 或 NativeAOT 启用自动故障转储、从正在运行的 .NET 进程捕获转储、在 Docker 或 Kubernetes 中设置转储收集、使用 dotnet-dumpcollect 或 createdump。请勿用于：分析或调试转储、使用 lldb/windbg/dotnet-dump 分析进行事后调查、分析或跟踪，或用于 .NET Framework 进程。"
+description_zh: "为现代 .NET 应用配置并采集崩溃转储。适用：为 CoreCLR 或 NativeAOT 启用自动崩溃转储、从运行中的 .NET 进程采集转储、在 Docker 或 Kubernetes 中设置转储采集、使用 dotnet-dump collect 或 createdump。不适用于：分析或调试转储、用 lldb/windbg/dotnet-dump analyze 做事后调查、性能分析或跟踪，或 .NET Framework 进程。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

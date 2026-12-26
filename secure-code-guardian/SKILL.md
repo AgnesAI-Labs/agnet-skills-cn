@@ -1,8 +1,8 @@
 ---
 name: "secure-code-guardian"
-name_zh: "安全代码监护人"
+name_zh: "安全编码防护"
 description: "Use when implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities — including custom security implementations such as hashing passwords with bcrypt/argon2, sanitizing SQL queries with parameterized statements, configuring CORS/CSP headers, validating input with Zod, and setting up JWT tokens. Invoke for authentication, authorization, input validation, encryption, OWASP Top 10 prevention, secure session management, and security hardening. For pre-built OAuth/SSO integrations or standalone security audits, consider a more specialized skill."
-description_zh: "在实现身份验证/授权、保护用户输入或防止 OWASP Top 10 漏洞时使用 - 包括自定义安全实现，例如使用 bcrypt/argon2 对密码进行哈希处理、使用参数化语句清理 SQL 查询、配置 CORS/CSP 标头、使用 Zod 验证输入以及设置 JWT 令牌。调用进行身份验证、授权、输入验证、加密、OWASP Top 10 预防、安全会话管理和安全强化。对于预构建的 OAuth/SSO 集成或独立安全审核，请考虑更专业的技能。"
+description_zh: "在实现认证/授权、加固用户输入，或防范 OWASP Top 10 漏洞时使用——包括自行实现安全机制，例如用 bcrypt/argon2 做密码哈希、用参数化语句净化 SQL 查询、配置 CORS/CSP 响应头、用 Zod 校验输入、设置 JWT 令牌。调用场景：认证、授权、输入校验、加密、OWASP Top 10 防护、安全会话管理和安全加固。如果需要现成的 OAuth/SSO 集成或独立的安全审计，建议使用更专门的技能。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

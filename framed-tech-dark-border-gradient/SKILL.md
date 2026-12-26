@@ -1,8 +1,8 @@
 ---
 name: "framed-tech-dark-border-gradient"
-name_zh: "陷害的科技黑暗边界渐变"
+name_zh: "框式科技暗色渐变边框"
 description: "Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labeling, and restrained monochrome atmosphere."
-description_zh: "创建一个带有边框渐变外壳、不对称网格面板、单一实用标签和克制单色氛围的框架深色技术设计系统。"
+description_zh: "创建框式深色技术设计系统，包含渐变边框外壳、非对称网格面板、等宽工具标签和克制的单色氛围。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

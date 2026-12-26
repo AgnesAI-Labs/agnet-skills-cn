@@ -1,8 +1,8 @@
 ---
 name: "marketscreener"
-name_zh: "Marketscreener"
+name_zh: "《MarketScreener》全球财务数据"
 description: "Scraper de MarketScreener (S&P Capital IQ): earnings transcripts, cotizaciones, perfiles empresa, financials, valuation, consenso analistas, noticias, insider trading, ratings. Sin API key."
-description_zh: "Scraper de MarketScreener (S&P Capital IQ)：收益记录、cotizaciones、perfiles empresa、财务、估值、共识分析、公告、内幕交易、评级。 Sin API 密钥。"
+description_zh: "抓取 MarketScreener（S&P Capital IQ）：财报电话会记录、报价、公司简介、财务数据、估值、分析师一致预期、新闻、内部人交易、评级。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

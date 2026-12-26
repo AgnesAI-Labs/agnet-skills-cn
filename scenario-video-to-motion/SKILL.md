@@ -1,8 +1,8 @@
 ---
 name: "scenario-video-to-motion"
-name_zh: "Scenario 视频动效"
+name_zh: "《Scenario》视频转动作"
 description: "Use when animating a 3D character from a reference video or a text prompt through the Scenario MCP: motion capture from a phone clip or generated performance, text to motion from a described action, auto-rigging an uploaded FBX, GLB, or OBJ character, raw motion on a Mixamo or MetaHuman skeleton, in-place locomotion, looping clips, facial capture, several or occluded performers, or FBX exports for Blender, Maya, Unreal, Unity, or Roblox. Keywords: mocap, multi-person, video23d, txt23d."
-description_zh: "通过场景 MCP 从参考视频或文本提示制作 3D 角色动画时使用：从手机剪辑或生成的表演中进行动作捕捉、从描述的动作中将文本转换为动作、自动装配上传的 FBX、GLB 或 OBJ 角色、Mixamo 或 MetaHuman 骨架上的原始动作、就地运动、循环剪辑、面部捕捉、多个或被遮挡的表演者，或用于 Blender、Maya、Unreal、 Unity，或者 Roblox。关键词：动作捕捉、多人、video23d、txt23d。"
+description_zh: "当需要通过 Scenario MCP 依据参考视频或文字提示为 3D 角色做动画时使用：从手机拍摄的片段或生成的表演中捕捉动作、用文字描述的动作生成运动、为上传的 FBX、GLB 或 OBJ 角色自动绑定、在 Mixamo 或 MetaHuman 骨架上应用原始动作、原地移动、循环片段、面部捕捉、多人和被遮挡的表演者，或导出 FBX 供 Blender、Maya、Unreal、Unity 或 Roblox 使用。关键词：动作捕捉、多人、video23d、txt23d。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

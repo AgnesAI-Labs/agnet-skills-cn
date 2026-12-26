@@ -1,8 +1,8 @@
 ---
 name: "plan-writing"
-name_zh: "计划写作"
+name_zh: "任务计划撰写"
 description: "Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work."
-description_zh: "结构化任务规划，具有明确的细分、依赖性和验证标准。在实现功能、重构或任何多步骤工作时使用。"
+description_zh: "结构化任务规划，包含清晰的拆解、依赖关系与验证标准。适用于实现功能、重构或任何多步骤工作。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

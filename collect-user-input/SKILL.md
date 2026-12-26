@@ -1,8 +1,8 @@
 ---
 name: "collect-user-input"
-name_zh: "收集用户输入"
+name_zh: "《Blazor》表单与用户输入"
 description: "Build forms, validate data, and react to user input in Blazor. USE FOR adding forms, search boxes, filter panels, inline editing, data-entry UI, file uploads, validation (annotations or custom), handling form submissions, and binding input controls. Covers EditForm, built-in input components, DataAnnotationsValidator, custom validation, SSR form patterns (SupplyParameterFromForm, FormName, AntiforgeryToken, Enhance), and @bind for simple interactive controls. DO NOT USE for project scaffolding (see create-blazor-project) or prerendering issues (see support-prerendering)."
-description_zh: "在 Blazor 中构建表单、验证数据并对用户输入做出反应。用于添加表单、搜索框、过滤器面板、内联编辑、数据输入 UI、文件上传、验证（注释或自定义）、处理表单提交和绑定输入控件。涵盖 EditForm、内置输入组件、DataAnnotationsValidator、自定义验证、SSR 表单模式（SupplyParameterFromForm、FormName、AntiforgeryToken、Enhance）以及用于简单交互式控件的 @bind。请勿用于项目脚手架（请参阅 create-blazor-project）或预渲染问题（请参阅 support-prerendering）。"
+description_zh: "在 Blazor 中构建表单、校验数据并响应用户输入。适用：添加表单、搜索框、筛选面板、行内编辑、数据录入 UI、文件上传、校验（数据注解或自定义）、处理表单提交以及绑定输入控件。涵盖 EditForm、内置输入组件、DataAnnotationsValidator、自定义校验、SSR 表单模式（SupplyParameterFromForm、FormName、AntiforgeryToken、Enhance）以及用于简单交互控件的 @bind。不适用于项目脚手架（见 create-blazor-project）或预渲染问题（见 support-prerendering）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "deploy-pipeline"
-name_zh: "部署流水线"
+name_zh: "《Power Platform》流水线部署"
 description: "Triggers a Power Platform Pipeline deployment run for a Power Pages solution. Selects a target stage, validates the package, optionally configures deployment settings (environment variables, connection references), then deploys and polls for completion. Use when asked to: \"deploy pipeline\", \"run pipeline\", \"trigger deployment\", \"deploy to staging\", \"deploy to production\", \"run power platform pipeline\", \"deploy solution via pipeline\", \"promote solution\", \"push to staging\", \"push to production\"."
-description_zh: "触发针对 Power Pages 解决方案运行的 Power Platform Pipeline 部署。选择目标阶段，验证包，选择性地配置部署设置（环境变量、连接引用），然后部署并轮询是否完成。当被要求时使用：“部署管道”、“运行管道”、“触发部署”、“部署到暂存”、“部署到生产”、“运行电源平台管道”、“通过管道部署解决方案”、“升级解决方案”、“推送到暂存”、“推送到生产”。"
+description_zh: "为 Power Pages 解决方案触发 Power Platform Pipelines 部署运行。选择目标阶段、校验包、可选配置部署设置（环境变量、连接引用），然后部署并轮询直至完成。适用于用户要求：\"deploy pipeline\"、\"run pipeline\"、\"trigger deployment\"、\"deploy to staging\"、\"deploy to production\"、\"run power platform pipeline\"、\"deploy solution via pipeline\"、\"promote solution\"、\"push to staging\"、\"push to production\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

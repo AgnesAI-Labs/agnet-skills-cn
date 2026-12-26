@@ -1,8 +1,8 @@
 ---
 name: "blender-video-editing"
-name_zh: "Blender 视频剪辑"
+name_zh: "《Blender》视频剪辑"
 description: "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
-description_zh: "在 Blender 的 VSE 中将渲染的镜头、素材、音乐、标题和交叉淡入淡出编辑为 MP4 或图像序列。在实时剪辑编辑器中跟踪功能并解决摄像机的问题，以实现 VFX 匹配移动。"
+description_zh: "在 Blender VSE 中把渲染镜头、素材、音乐、标题和交叉淡化剪成 MP4 或图像序列。在实时 Clip Editor 中跟踪特征并求解相机，用于 VFX 匹配拍摄。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

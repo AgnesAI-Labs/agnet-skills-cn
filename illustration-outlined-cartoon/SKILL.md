@@ -1,8 +1,8 @@
 ---
 name: "illustration-outlined-cartoon"
-name_zh: "插画概述卡通"
+name_zh: "描边卡通插画"
 description: "Draws original hand-authored SVG spot illustrations in an outlined cartoon style for design and coding subjects. Identifying traits: a warm near-black ink outline on every flat fill in three weights (2.5 / 2 / 1.5 px), tapered ink slivers for folds, brows and finger splits, big-headed characters with huge white eyes, thick brows, open smiles and pink blush, blob hair with white highlight dashes, and a small decor set of \"+\" sparkle crosses, outline rings, squares and coloured dots on a transparent card. Covers one character with one hero prop, gripping and holding hands, sneakers, clothing folds and UI props. Use when someone asks for an outlined, inked, comic, sticker or doodle-style cartoon, a friendly character or mascot, or a spot illustration for an empty state, onboarding, 404 or error page, success state, blog header, feature spot or marketing card."
-description_zh: "以概述的卡通风格绘制原创的手工创作的 SVG 点插图，用于设计和编码主题。识别特征：每个平面上都有一个温暖的近乎黑色的墨水轮廓，三种粗细（2.5 / 2 / 1.5 px），用于折叠、眉毛和手指分开的锥形墨水条，大头人物，有巨大的白眼睛，浓密的眉毛，开放的微笑和粉红色的腮红，带有白色高光破折号的斑点头发，以及透明卡片上的一组小装饰，包括“+”闪闪发光的十字、轮廓环、正方形和彩色点。用一个英雄道具覆盖一个角色，包括抓握和牵手、运动鞋、衣服褶皱和 UI 道具。当有人要求提供轮廓、墨迹、漫画、贴纸或涂鸦风格的卡通、友好的角色或吉祥物，或者空状态、入门、404 或错误页面、成功状态、博客标题、特色点或营销卡的现场插图时使用。"
+description_zh: "以描边卡通风格为设计与编程题材绘制原创手工编写的 SVG 点缀插画。识别特征：每个扁平填充色上都有暖近黑色墨线描边，分三档线宽（2.5 / 2 / 1.5 px）；用渐细的墨条表现褶皱、眉毛和手指分缝；大头角色配巨大白眼、粗眉、张嘴微笑和粉色腮红；团块状头发带白色高光短划；以及一小组装饰元素——「+」形闪光十字、描边圆环、方块和彩色圆点，置于透明卡片上。涵盖一个角色配一个主道具、握持的手、运动鞋、衣物褶皱和 UI 道具。适用于用户需要描边、墨线、漫画、贴纸或涂鸦风格卡通，友好的人物或吉祥物，或用于空状态、引导、404 或错误页、成功状态、博客头图、功能点睛图或营销卡片的点缀插画。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

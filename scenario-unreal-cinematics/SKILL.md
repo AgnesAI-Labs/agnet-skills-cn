@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-cinematics"
-name_zh: "Scenario Unreal Cinematics"
+name_zh: "《Scenario》Unreal 影片制作"
 description: "Use when making a trailer, cutscene, cinematic or short film in Unreal Engine 5.8 with Sequencer: shot lists, master and shot sequences, cameras, lenses, depth of field, camera cuts, spawnables, character animation in shots, per-shot lighting, Movie Render Graph or Movie Render Queue EXR renders, \"render darker than the viewport\", \"first frames pop\", \"last frame missing\", ACES or OCIO to DaVinci Resolve, the 180-degree rule, Sequencer Python, or reviewing a cut."
-description_zh: "在带有 Sequencer 的虚幻引擎 5.8 中制作预告片、过场动画、电影或短片时使用：镜头列表、主镜头和镜头序列、摄像机、镜头、景深、摄像机剪切、可生成对象、镜头中的角色动画、每次镜头照明、影片渲染图或影片渲染队列 EXR 渲染、“渲染得比视口更暗”、“第一帧弹出”、“最后一帧丢失”、ACES 或 OCIO 到 DaVinci Resolve、 180 度规则、Sequencer Python 或审查剪辑。"
+description_zh: "用 Unreal Engine 5.8 的 Sequencer 制作预告片、过场动画、电影化镜头或短片时使用：镜头清单、主序列与单镜头序列、相机、镜头焦段、景深、切镜、spawnables、镜头中的角色动画、逐镜头灯光、Movie Render Graph 或 Movie Render Queue 的 EXR 渲染、「render darker than the viewport」、「first frames pop」、「last frame missing」、ACES 或 OCIO 输出到 DaVinci Resolve、180 度规则、Sequencer Python，或审看剪辑。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

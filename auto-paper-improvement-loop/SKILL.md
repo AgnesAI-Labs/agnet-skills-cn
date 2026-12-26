@@ -1,8 +1,8 @@
 ---
 name: "auto-paper-improvement-loop"
-name_zh: "自动论文改进循环"
+name_zh: "论文自动润色循环"
 description: "Autonomously improve a generated paper via GPT-6-Astra xhigh review → implement fixes → recompile, for 2 rounds. Use when user says \"改论文\", \"improve paper\", \"论文润色循环\", \"auto improve\", or wants to iteratively polish a generated paper."
-description_zh: "通过 GPT-6-Astra xhigh 审查→实施修复→重新编译自主改进生成的论文，共 2 轮。当用户说“改论文”、“改进论文”、“论文润色循环”、“自动改进”或想要迭代润色生成的论文时使用。"
+description_zh: "通过 GPT-6-Astra xhigh 评审 → 实施修改 → 重新编译，自主改进生成的论文，共 2 轮。当用户说 \"改论文\"、\"improve paper\"、\"论文润色循环\"、\"auto improve\"，或想迭代打磨生成的论文时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

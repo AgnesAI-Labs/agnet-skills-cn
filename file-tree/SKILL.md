@@ -1,8 +1,8 @@
 ---
 name: "file-tree"
-name_zh: "文件树"
+name_zh: "文件树展示"
 description: "Manually-invoked skill that prints a nice file tree of the current topic in a code block. Use when the user says \"file-tree\" or \"file tree\"."
-description_zh: "手动调用的技能，在代码块中打印当前主题的漂亮文件树。当用户说“文件树”或“文件树”时使用。"
+description_zh: "手动调用的技能：用代码块打印当前主题的美观文件树。适用于用户说 “file-tree” 或 “file tree” 时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "slack-automation"
-name_zh: "Slack 自动化"
+name_zh: "《Slack》自动化（Rube MCP）"
 description: "Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit."
-description_zh: "通过 Composio 的 Slack 工具包自动化 Slack 工作区操作，包括消息传递、搜索、渠道管理和反应工作流程。"
+description_zh: "通过 Composio 的 Slack 工具集自动化 Slack 工作区操作，包括消息发送、搜索、频道管理和表情回应流程。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

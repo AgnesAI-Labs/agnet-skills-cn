@@ -1,8 +1,8 @@
 ---
 name: "build-wayfinder-hud"
-name_zh: "构建 Wayfinder 平视显示器"
+name_zh: "《Wayfinder》HUD 构建"
 description: "Design and implement a responsive fantasy game HUD with a compass minimap, character portrait and vitals, equipped skill icons and a transparent game logo. Use for Three.js gameplay overlays and their expanded maps."
-description_zh: "设计并实现一个响应式奇幻游戏 HUD，带有指南针小地图、人物肖像和生命体征、配备的技能图标和透明的游戏徽标。用于 Three.js 游戏叠加层及其扩展地图。"
+description_zh: "设计并实现响应式的奇幻游戏 HUD，包含指南针小地图、角色头像与生命体征、已装备技能图标和透明游戏标志。适用于 Three.js 玩法叠加层及其展开地图。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

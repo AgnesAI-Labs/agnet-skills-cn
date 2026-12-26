@@ -1,8 +1,8 @@
 ---
 name: "internet-court"
-name_zh: "Internet 法庭"
+name_zh: "Internet Court 智能体商务"
 description: "The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments, escrow, and dispute resolution as one open, catch-all skill. Use for agent mandates, delegated permissions, GenLayer supervision, revocation, x402 payments, escrow, verification, dispute resolution, and agent-to-agent commerce."
-description_zh: "代理间商务的信任层 — 自然语言授权、委托权限 (ERC-7710)、x402 支付、托管和争议解决作为一项开放的、包罗万象的技能。用于代理授权、委派权限、GenLayer 监督、撤销、x402 付款、托管、验证、争议解决和代理间商务。"
+description_zh: "智能体到智能体商务的信任层——自然语言授权（mandate）、委托权限（ERC-7710）、x402 支付、托管和争议解决，作为一个开放的、全包式技能。用于智能体授权、委托权限、GenLayer 监督、撤销、x402 支付、托管、验证、争议解决以及智能体间商务。"
 author: "Internet Court Consortium"
 version: "1.0.0"
 license: MIT

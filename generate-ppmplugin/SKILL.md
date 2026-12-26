@@ -1,8 +1,8 @@
 ---
 name: "generate-ppmplugin"
-name_zh: "生成 Ppmplugin"
+name_zh: "生成 .ppmplugin 包"
 description: "Build and verify a third-party `.ppmplugin` end to end. This recommended entry point detects Android and iOS source, confirms target platforms, then invokes the manifest, platform build, assemble, and audit stages in order. Advanced users can invoke a stage directly for focused reruns or debugging. Produces a native-only bundle (`manifest.json` plus an Android DEX and/or iOS framework) and stops on any failed stage rather than emitting an unverified partial build. Run after the native module exists."
-description_zh: "端到端构建并验证第三方“.ppmplugin”。 This recommended entry point detects Android and iOS source, confirms target platforms, then invokes the manifest, platform build, assemble, and audit stages in order.高级用户可以直接调用阶段来进行重点重新运行或调试。 Produces a native-only bundle (`manifest.json` plus an Android DEX and/or iOS framework) and stops on any failed stage rather than emitting an unverified partial build.在本机模块存在后运行。"
+description_zh: "端到端构建并验证第三方 `.ppmplugin`。这是推荐的入口：它会探测 Android 和 iOS 源码、确认目标平台，然后依次调用清单、平台构建、组装和审计阶段。高级用户可直接调用单个阶段以做定向重跑或调试。产出纯原生包（`manifest.json` 加上 Android DEX 和/或 iOS framework），任何阶段失败都会停止，而不会输出未经验证的部分构建。在原生模块存在之后运行。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

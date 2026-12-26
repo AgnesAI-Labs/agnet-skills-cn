@@ -1,8 +1,8 @@
 ---
 name: "playwright-expert"
-name_zh: "剧作家专家"
+name_zh: "《Playwright》端到端测试"
 description: "Use when writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests. Invoke to write test scripts, create page objects, configure test fixtures, set up reporters, add CI integration, implement API mocking, or perform visual regression testing. Trigger terms: Playwright, E2E test, end-to-end, browser testing, automation, UI testing, visual testing, Page Object Model, test flakiness."
-description_zh: "在使用 Playwright 编写 E2E 测试、设置测试基础设施或调试不稳定的浏览器测试时使用。调用以编写测试脚本、创建页面对象、配置测试装置、设置报告器、添加 CI 集成、实施 API 模拟或执行可视化回归测试。触发术语：剧作家、E2E 测试、端到端、浏览器测试、自动化、UI 测试、可视化测试、页面对象模型、测试不稳定。"
+description_zh: "在编写 Playwright E2E 测试、搭建测试基础设施，或排查不稳定的浏览器测试时使用。调用后可编写测试脚本、创建 Page Object、配置 test fixtures、设置 reporter、接入 CI、实现 API mocking，或做视觉回归测试。触发词：Playwright、E2E test、end-to-end、browser testing、automation、UI testing、visual testing、Page Object Model、test flakiness。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "maui-data-binding"
-name_zh: "MAUI 数据绑定"
+name_zh: "《.NET MAUI》数据绑定"
 description: "Guidance for .NET MAUI XAML and C# data bindings — compiled bindings, INotifyPropertyChanged / ObservableObject, value converters, binding modes, multi-binding, relative bindings, fallbacks, and MVVM best practices. USE FOR: setting up compiled bindings with x:DataType, implementing INotifyPropertyChanged or CommunityToolkit ObservableObject, creating IValueConverter / IMultiValueConverter, choosing binding modes, configuring BindingContext, relative bindings, binding fallbacks, StringFormat, code-behind SetBinding with lambdas, and enforcing XC0022/XC0025 warnings. DO NOT USE FOR: CollectionView item templates and layouts (use maui-collectionview), Shell navigation data passing (use maui-shell-navigation), dependency injection (use maui-dependency-injection), or animations triggered by property changes (use .NET MAUI animation APIs)."
-description_zh: ".NET MAUI XAML 和 C# 数据绑定指南 — 编译绑定、INotifyPropertyChanged / ObservableObject、值转换器、绑定模式、多重绑定、相对绑定、回退和 MVVM 最佳实践。用途：使用 x:DataType 设置编译绑定、实现 INotifyPropertyChanged 或 CommunityToolkit ObservableObject、创建 IValueConverter / IMultiValueConverter、选择绑定模式、配置 BindingContext、相对绑定、绑定后备、StringFormat、使用 lambda 的代码隐藏 SetBinding 以及强制执行 XC0022/XC0025 警告。…"
+description_zh: ".NET MAUI XAML 与 C# 数据绑定指导——编译绑定、INotifyPropertyChanged / ObservableObject、值转换器、绑定模式、多重绑定、相对绑定、绑定回退以及 MVVM 最佳实践。适用：用 x:DataType 设置编译绑定、实现 INotifyPropertyChanged 或 CommunityToolkit 的 ObservableObject、创建 IValueConverter / IMultiValueConverter、选择绑定模式、配置 BindingContext、相对绑定、绑定回退、StringFormat、在 code-behind 中用 lambda 调用 SetBinding，以及落实 XC0022/XC0025 警告。不适用于：CollectionView 项模板与布局（改用 maui-collectionview）、Shell 导航传参（改用 maui-shell-navigation）、依赖注入（改用 maui-dependency-injection），或由属性变化触发的动画（改用 .NET MAUI 动画 API）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

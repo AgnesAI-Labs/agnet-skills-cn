@@ -1,8 +1,8 @@
 ---
 name: "migrate-nullable-references"
-name_zh: "迁移可为空的参考"
+name_zh: "可空引用迁移"
 description: "Enable nullable reference types in a C# project and systematically resolve all warnings. USE FOR: adopting NRTs in existing codebases, file-by-file or project-wide migration, fixing CS8602/CS8618/CS86xx warnings, annotating APIs for nullability, cleaning up null-forgiving operators, upgrading dependencies with new nullable annotations. DO NOT USE FOR: projects already fully migrated with zero warnings (unless auditing suppressions), fixing a handful of nullable warnings in code that already has NRTs enabled, suppressing warnings without fixing them, C# 7.3 or earlier projects. INVOKES: Get-NullableReadiness.ps1 scanner script."
-description_zh: "在 C# 项目中启用可为 null 的引用类型并系统地解决所有警告。用途：在现有代码库中采用 NRT、逐个文件或项目范围的迁移、修复 CS8602/CS8618/CS86xx 警告、为 API 注释可空性、清理空值宽容运算符、使用新的可空注释升级依赖项。请勿用于：已完全迁移且零警告的项目（除非审核抑制）、修复已启用 NRT 的代码中的少数可空警告、抑制警告而不修复它们、C# 7.3 或更早的项目。调用：Get-NullableReadiness.ps1 扫描仪脚本。"
+description_zh: "在 C# 项目中启用可空引用类型，并系统性地消除所有警告。适用场景：在现有代码库中引入 NRT、逐文件或全项目迁移、修复 CS8602/CS8618/CS86xx 警告、为 API 添加可空性注解、清理 null-forgiving 运算符、升级带新可空性注解的依赖。不适用：已完成迁移且零警告的项目（除非审计抑制项）、在已启用 NRT 的代码中修复少量可空性警告、只抑制不修复、C# 7.3 或更早版本的项目。调用：Get-NullableReadiness.ps1 扫描脚本。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

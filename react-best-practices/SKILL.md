@@ -1,8 +1,8 @@
 ---
 name: "react-best-practices"
-name_zh: "React 最佳 Practices"
+name_zh: "《Vercel》React 最佳实践"
 description: "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements."
-description_zh: "Vercel Engineering 的 React 和 Next.js 性能优化指南。在编写、审查或重构 React/Next.js 代码时应使用此技能，以确保最佳性能模式。触发涉及 React 组件、Next.js 页面、数据获取、捆绑优化或性能改进的任务。"
+description_zh: "来自 Vercel Engineering 的 React 与 Next.js 性能优化指南。在编写、审查或重构 React/Next.js 代码时使用，以确保采用最优性能模式。适用于涉及 React 组件、Next.js 页面、数据获取、打包优化或性能改进的任务。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

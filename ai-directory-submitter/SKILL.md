@@ -1,8 +1,8 @@
 ---
 name: "ai-directory-submitter"
-name_zh: "AI 目录提交者"
+name_zh: "AI 目录提交"
 description: "Lists an AI product on free AI directories, launch sites and MCP or agent directories, one at a time, from FalcoScan's checked list of free directories, and keeps a record of each submission. Use when the user wants to list, launch or promote an AI tool, SaaS, MCP server or agent on directories, or asks where to submit their product."
-description_zh: "从 FalcoScan 的免费目录检查列表中，在免费 AI 目录、启动站点和 MCP 或代理目录中一次列出一个 AI 产品，并保留每次提交的记录。当用户想要在目录中列出、启动或推广 AI 工具、SaaS、MCP 服务器或代理，或询问在哪里提交其产品时使用。"
+description_zh: "从 FalcoScan 已核验的免费目录清单中，逐个把 AI 产品提交到免费 AI 目录、发布站点以及 MCP 或智能体目录，并记录每次提交。适用于用户想要在目录中上架、发布或推广 AI 工具、SaaS、MCP server 或智能体，或询问该到哪里提交产品时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

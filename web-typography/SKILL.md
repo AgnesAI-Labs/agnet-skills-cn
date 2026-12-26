@@ -1,8 +1,8 @@
 ---
 name: "web-typography"
-name_zh: "网页排版"
+name_zh: "网页字体排版"
 description: "Load before you choose or pair website fonts, set text size and line height, fix slow or flashing fonts, or judge if text is readable, even when the user supplies all the facts. Use for \"which font should I use\" or \"text is too small on mobile\". Look of the whole UI: refactoring-ui."
-description_zh: "在选择或配对网站字体、设置文本大小和行高、修复缓慢或闪烁的字体或判断文本是否可读之前加载，即使用户提供了所有事实。用于“我应该使用哪种字体”或“移动设备上的文字太小”。整个UI的样子：refactoring-ui。"
+description_zh: "在选择或搭配网站字体、设定字号与行高、修复加载慢或闪烁的字体，或判断文字是否易读之前加载，即使用户已给出全部事实也应加载。适用于「我该用什么字体」「手机上字太小了」。整体界面观感请参考 refactoring-ui。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

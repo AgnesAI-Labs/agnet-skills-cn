@@ -1,8 +1,8 @@
 ---
 name: "binlog-failure-analysis"
-name_zh: "Binlog 失败分析"
+name_zh: "《MSBuild》日志失败分析"
 description: "Analyze MSBuild binary logs to diagnose build failures. USE FOR: build errors that are unclear from console output, diagnosing cascading failures across multi-project builds, tracing MSBuild target execution order, and generally any MSBuild build issues. Requires an existing .binlog file. DO NOT USE FOR: generating binlogs (use binlog-generation), binlog MCP startup or connection failures (use troubleshoot-binlog-mcp), non-MSBuild build systems."
-description_zh: "分析 MSBuild 二进制日志以诊断构建失败。用途：控制台输出中不清楚的构建错误、诊断多项目构建中的级联故障、跟踪 MSBuild 目标执行顺序以及通常的任何 MSBuild 构建问题。需要现有的 .binlog 文件。请勿用于：生成二进制日志（使用 binlog- Generation）、binlog MCP 启动或连接失败（使用 Troubleshoot-binlog-mcp）、非 MSBuild 构建系统。"
+description_zh: "分析 MSBuild 二进制日志以诊断构建失败。适用：控制台输出中看不清的构建错误、诊断多项目构建中的级联失败、追踪 MSBuild target 执行顺序，以及一般的各类 MSBuild 构建问题。需要已有 .binlog 文件。不适用于：生成 binlog（改用 binlog-generation）、binlog MCP 启动或连接失败（改用 troubleshoot-binlog-mcp）、非 MSBuild 构建系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

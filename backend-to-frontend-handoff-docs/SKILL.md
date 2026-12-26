@@ -1,8 +1,8 @@
 ---
 name: "backend-to-frontend-handoff-docs"
-name_zh: "后端前端 Handoff 文档"
+name_zh: "前后端交接文档"
 description: "Create API handoff documentation for frontend developers. Use when backend work is complete and needs to be documented for frontend integration, or user says 'create handoff', 'document API', 'frontend handoff', or 'API documentation'."
-description_zh: "为前端开发人员创建 API 移交文档。当后端工作完成并且需要记录前端集成的情况，或者用户说“创建交接”、“文档 API”、“前端交接”或“API 文档”时使用。"
+description_zh: "为前端开发者编写 API 交接文档。适用于后端工作完成、需要为前端集成编写文档时，或用户说 'create handoff'、'document API'、'frontend handoff'、'API documentation' 时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

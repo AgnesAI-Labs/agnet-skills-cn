@@ -1,8 +1,8 @@
 ---
 name: "unity-tilemap-2d"
-name_zh: "Unity Tilemap 2D"
+name_zh: "《Unity》2D 瓦片地图"
 description: "Unity 6.7 and 6.3 LTS 2D tilemaps. Use for the Tile Palette, Rule Tiles, runtime SetTile, hex and isometric grids and TilemapCollider2D issues including gaps, characters falling through tiles and Composite Collider setup. Not for level design (`level-design`), algorithms (`procedural-gen`) or Godot tile layers (`godot-tilemap`)."
-description_zh: "Unity 6.7 和 6.3 LTS 2D 图块地图。用于图块调色板、规则图块、运行时 SetTile、六角形和等距网格以及 TilemapCollider2D 问题，包括间隙、字符穿过图块和复合碰撞器设置。不适用于关卡设计（`level-design`）、算法（`procedural-gen`）或 Godot 切片图层（`godot-tilemap`）。"
+description_zh: "Unity 6.7 与 6.3 LTS 的 2D 图块地图。适用于 Tile Palette、Rule Tile、运行时 SetTile、六边形与等距网格，以及 TilemapCollider2D 相关问题（含缝隙、角色穿过图块掉落、Composite Collider 配置）。不适用于关卡设计（`level-design`）、算法（`procedural-gen`）或 Godot 图块层（`godot-tilemap`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

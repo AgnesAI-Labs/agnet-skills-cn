@@ -1,8 +1,8 @@
 ---
 name: "apple-hig-designer"
-name_zh: "Apple Hig 设计师"
+name_zh: "《Apple HIG》界面设计"
 description: "Design iOS apps following Apple's Human Interface Guidelines. Generate native components, validate designs, and ensure accessibility compliance for iPhone, iPad, and Apple Watch."
-description_zh: "遵循 Apple 的人机界面指南设计 iOS 应用程序。生成本机组件、验证设计并确保 iPhone、iPad 和 Apple Watch 的辅助功能合规性。"
+description_zh: "遵循 Apple 的 Human Interface Guidelines（HIG）设计 iOS 应用。生成原生组件、校验设计，并确保 iPhone、iPad 与 Apple Watch 上的无障碍合规。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

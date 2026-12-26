@@ -1,8 +1,8 @@
 ---
 name: "setup-pipeline"
-name_zh: "配置流水线"
+name_zh: "《Power Platform》流水线搭建"
 description: "Sets up a Power Platform Pipeline for automated Power Pages deployments. Power Platform Pipelines is Microsoft's native CI/CD tool built into the Power Platform — no external infrastructure required. Use when asked to: \"set up ci/cd\", \"create pipeline\", \"setup pipeline\", \"set up power platform pipelines\", \"create power pipelines\", \"automate deployments\", \"set up automated deployment\", \"create deployment pipeline\", \"use power pipelines\". Also handles: \"set up github actions\" or \"set up azure devops pipeline\" (shows coming-soon guidance for those platforms)."
-description_zh: "为自动 Power Pages 部署设置 Power Platform Pipeline。 Power Platform Pipelines 是内置于 Power Platform 中的 Microsoft 原生 CI/CD 工具，无需外部基础设施。当要求执行以下操作时使用：“设置 ci/cd”、“创建管道”、“设置管道”、“设置电源平台管道”、“创建电源管道”、“自动化部署”、“设置自动化部署”、“创建部署管道”、“使用电源管道”。还处理：“设置 github 操作”或“设置 azure devops 管道”（显示这些平台即将推出的指南）。"
+description_zh: "为自动化 Power Pages 部署搭建 Power Platform Pipeline。Power Platform Pipelines 是 Microsoft 内置在 Power Platform 中的原生 CI/CD 工具，无需外部基础设施。适用于用户要求：\"set up ci/cd\"、\"create pipeline\"、\"setup pipeline\"、\"set up power platform pipelines\"、\"create power pipelines\"、\"automate deployments\"、\"set up automated deployment\"、\"create deployment pipeline\"、\"use power pipelines\"。也处理：\"set up github actions\" 或 \"set up azure devops pipeline\"（对这些平台会给出即将推出的说明）。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

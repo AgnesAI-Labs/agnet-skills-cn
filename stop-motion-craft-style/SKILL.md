@@ -1,8 +1,8 @@
 ---
 name: "stop-motion-craft-style"
-name_zh: "停止动效工艺风格"
+name_zh: "定格动画与手工风格"
 description: "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues."
-description_zh: "Blender 的定格动画和工艺美学，包括粘土动画、纸工艺和手工制作的物理材料提示。"
+description_zh: "为 Blender 提供定格动画与手工美学，包含黏土动画、纸艺与手作实体材质的质感暗示。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

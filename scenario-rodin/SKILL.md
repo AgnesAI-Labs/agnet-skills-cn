@@ -1,8 +1,8 @@
 ---
 name: "scenario-rodin"
-name_zh: "Scenario Rodin"
+name_zh: "《Scenario》Rodin 3D 建模"
 description: "Use when generating 3D assets with Rodin Hyper3D models on Scenario via MCP: image-to-3D from up to five multiview stills, text-to-3D from a prompt, fast prototyping versus full quality tiers, quad or triangle topology, PBR materials, HighPack 4K textures, T-pose or A-pose characters for rigging, or splitting a finished mesh into parts and retexturing it with Bang!. Keywords: Rodin Gen-2.5, Hyper3D, Deemos, image to 3D, text to 3D, part segmentation, texture delight."
-description_zh: "通过 MCP 在 Scenario 上使用 Rodin Hyper3D 模型生成 3D 资源时使用：从最多 5 个多视图静止图像到 3D、从提示到文本到 3D、快速原型制作与全质量层、四边形或三角形拓扑、PBR 材质、HighPack 4K 纹理、用于绑定的 T 姿势或 A 姿势角色，或者将完成的网格分割成多个部分并使用 Bang! 重新纹理化。关键词：Rodin Gen-2.5、Hyper3D、Deemos、图像转 3D、文本转 3D、部分分割、纹理愉悦。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Rodin Hyper3D 模型生成 3D 资产时使用：用最多五张多视角静帧做图生 3D、用提示词做文生 3D、快速原型与全质量档位、四边面或三角面拓扑、PBR 材质、HighPack 4K 贴图、用于绑定的 T-pose 或 A-pose 角色，或把成品网格拆成部件并用 Bang! 重新贴图。关键词：Rodin Gen-2.5、Hyper3D、Deemos、图生 3D、文生 3D、部件分割、texture delight。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

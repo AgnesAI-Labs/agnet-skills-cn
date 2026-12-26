@@ -1,8 +1,8 @@
 ---
 name: "clinicaltrials-database"
-name_zh: "Clinicaltrials 数据库"
+name_zh: "《ClinicalTrials.gov》临床试验数据库"
 description: "Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial details by NCT ID, export data, for clinical research and patient matching."
-description_zh: "通过 API v2 查询 ClinicalTrials.gov。按条件、药物、地点、状态或阶段搜索试验。通过 NCT ID 检索试验详细信息，导出数据，用于临床研究和患者匹配。"
+description_zh: "通过 API v2 查询 ClinicalTrials.gov。按疾病、药物、地点、状态或分期检索试验；按 NCT ID 获取试验详情、导出数据，用于临床研究和患者匹配。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

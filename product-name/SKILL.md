@@ -1,8 +1,8 @@
 ---
 name: "product-name"
-name_zh: "产品姓名"
+name_zh: "产品命名"
 description: "Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when naming a new product, rebranding, or exploring product name ideas."
-description_zh: "集体讨论 5 个独特、令人难忘的产品名称，其基本原理与品牌价值和目标受众相符。在命名新产品、重塑品牌或探索产品名称创意时使用。"
+description_zh: "头脑风暴 5 个独特、易记的产品名，并说明与品牌价值观和目标受众的契合理由。适用于给新产品命名、品牌重塑，或寻找产品命名灵感。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

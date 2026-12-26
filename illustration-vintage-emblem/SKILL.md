@@ -1,8 +1,8 @@
 ---
 name: "illustration-vintage-emblem"
-name_zh: "插画复古徽章"
+name_zh: "复古徽章插画"
 description: "Draws original hand-authored SVG badge illustrations in a vintage emblem style for design and coding subjects. Identifying traits: a seven-colour screen-print palette (green-black ink, cream, terracotta, sand, tan, pale, a touch of teal) with no gradients; one chunky hero object in thick 3.6 px ink outlines, shaded with woodcut gouges and lit with pale streaks; a terracotta sun disc behind it, cut free by a 7.5 px cream keyline; a hard horizontal edge slicing the scene into a dark splash band with cream droplets punched out; a heavy condensed wordmark over a letterspaced serif tagline. Covers lockups, hero objects, gulls, splash bands and lettering. Use when someone asks for a vintage emblem, retro badge, crest, logo-style, screen-print, poster, sticker, patch or merch-style illustration, or a badge card for a team, event, release, empty state, 404 page, blog header or marketing card."
-description_zh: "以复古徽章风格绘制原创手工创作的 SVG 徽章插图，用于设计和编码主题。识别特征：七色丝网印刷调色板（绿黑墨水、奶油色、赤土色、沙色、棕褐色、浅色、淡淡的青色），无渐变；一个厚实的英雄物体，采用厚厚的 3.6 像素墨水轮廓，用木刻凿刻阴影并用浅色条纹照亮；后面有一个赤土色太阳盘，被 7.5 像素的奶油色键线切割；坚硬的水平边缘将场景切成一条黑色的飞溅带，并打出奶油滴；字母间隔的衬线标语上有一个沉重的压缩文字标记。涵盖锁定、英雄物品、海鸥、飞溅带和刻字。当有人需要复古徽章、复古徽章、徽章、徽标风格、丝网印刷、海报、贴纸、补丁或商品风格插图，或团队、活动、发布、空状态、404 页面、博客标题或营销卡的徽章卡时使用。"
+description_zh: "以复古徽章风格为设计与编程主题绘制原创手工 SVG 徽章插画。识别特征：七色丝网印刷调色板（墨绿偏黑、奶油色、赤陶色、沙色、棕褐色、浅色、少量青色），不使用渐变；粗壮的单个主体对象配 3.6 px 粗墨线轮廓，以版画刻痕表现明暗并用浅色光条打光；其背后是赤陶色太阳圆盘，由 7.5 px 奶油色轮廓线勾出；一道硬质水平边缘将画面切出深色飞溅色带，其上抠出奶油色液滴；底部是粗体窄体字标与加宽字距的衬线标语。涵盖文字组合、主体对象、海鸥、飞溅色带和字体设计。适用于用户要求复古徽章、复古徽章牌、盾徽、徽标风格、丝网印刷、海报、贴纸、布贴或周边风格插画，或团队、活动、发布、空状态、404 页面、博客头图、营销卡片的徽章卡片时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

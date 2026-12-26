@@ -1,8 +1,8 @@
 ---
 name: "unity-navmesh"
-name_zh: "Unity Navmesh"
+name_zh: "《Unity》NavMesh 寻路"
 description: "Unity 6.7 and 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes. Use when a Unity enemy should chase or patrol, an agent will not move or warps, a path is partial, or the Bake tab is missing. Not for deciding when NPCs move (`game-ai`, `ai-behavior-trees-utility-ai`) or force-driven movement (`unity-physics`)."
-description_zh: "Unity 6.7 和 6.3 LTS 使用 AI 导航包进行寻路：NavMeshSurface 烘焙、NavMeshAgent、NavMeshLink 跳转和运行时重新烘焙。当 Unity 敌人应该追逐或巡逻、代理无法移动或扭曲、路径不完整或“烘焙”选项卡丢失时使用。不适用于决定 NPC 何时移动（“game-ai”、“ai-behavior-trees-utility-ai”）或力驱动移动（“unity-physical”）。"
+description_zh: "用 AI Navigation 包实现 Unity 6.7 与 6.3 LTS 的寻路：NavMeshSurface 烘焙、NavMeshAgent、NavMeshLink 跳跃与运行时重新烘焙。适用于 Unity 敌人需要追击或巡逻、agent 不移动或瞬移、路径不完整，或缺少 Bake 标签页的情况。不适用于决定 NPC 何时移动（`game-ai`、`ai-behavior-trees-utility-ai`）或力驱动的移动（`unity-physics`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

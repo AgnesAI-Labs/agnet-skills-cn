@@ -1,8 +1,8 @@
 ---
 name: "steam-publish"
-name_zh: "蒸汽发布"
+name_zh: "《Steam》发布"
 description: "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon. Use for steamcmd, ContentBuilder, \"Failed to get application info\", Steam Deck Verified or \"ship it on Steam\". Not for itch.io (`itch-publish`) or Steamworks SDK calls in game code."
-description_zh: "使用 Steamworks 和 SteamPipe 在 Steam 上发布或更新游戏：软件仓库、app_build .vdf 脚本、steamcmd 上传、测试版分支、SetLive、商店审核和即将推出。用于 steamcmd、ContentBuilder、“无法获取应用程序信息”、Steam Deck 已验证或“在 Steam 上发布”。不适用于游戏代码中的 itch.io (`itch-publish`) 或 Steamworks SDK 调用。"
+description_zh: "用 Steamworks 与 SteamPipe 在 Steam 上发布或更新游戏：depot、app_build 的 .vdf 脚本、steamcmd 上传、beta 分支、SetLive、商店审核与 Coming Soon。适用于 steamcmd、ContentBuilder、「Failed to get application info」、Steam Deck Verified 或「ship it on Steam」。不适用于 itch.io（`itch-publish`）或游戏代码中的 Steamworks SDK 调用。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

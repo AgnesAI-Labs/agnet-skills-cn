@@ -1,8 +1,8 @@
 ---
 name: "muse-review"
-name_zh: "缪斯审查"
+name_zh: "《Muse》代码审查"
 description: "Launch an independent Meta Muse Wonder Max code review through Pi and OpenRouter, and return it verbatim. Use for /muse-review, or when the user or another agent asks for a Muse review."
-description_zh: "通过 Pi 和 OpenRouter 启动独立的 Meta Muse Wonder Max 代码审查，并逐字返回。用于 /muse-review，或者当用户或其他代理请求 Muse 审核时。"
+description_zh: "通过 Pi 和 OpenRouter 启动独立的 Meta Muse Wonder Max 代码审查，并原样返回结果。适用于 /muse-review，或用户/其他智能体要求进行 Muse 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "optimizing-ef-core-queries"
-name_zh: "Optimizing Ef 核心查询"
+name_zh: "《EF Core》查询优化"
 description: "Review and optimize application data access that uses Entity Framework Core (EF Core). Use for EF Core performance and correctness reviews of services, repositories, imports, and background jobs: slow or memory-heavy queries, excessive round-trips, hidden SaveChanges, premature materialization, dynamic query construction, result-graph tracking, bulk writes, DbContext lifetime or overlapping operations, search semantics, paging, raw SQL, and model/index coverage. Use whether or not EF Core owns the schema. For EF Core, not Dapper or raw ADO.NET."
-description_zh: "检查和优化使用 Entity Framework Core (EF Core) 的应用程序数据访问。用于服务、存储库、导入和后台作业的 EF Core 性能和正确性审查：缓慢或占用大量内存的查询、过多的往返、隐藏的 SaveChanges、过早实现、动态查询构造、结果图跟踪、批量写入、DbContext 生命周期或重叠操作、搜索语义、分页、原始 SQL 和模型/索引覆盖率。无论 EF Core 是否拥有架构，都使用。对于 EF Core，而不是 Dapper 或原始 ADO.NET。"
+description_zh: "评审并优化使用 Entity Framework Core（EF Core）的应用数据访问。适用于对 service、repository、数据导入和后台任务做 EF Core 性能与正确性评审：慢查询或高内存查询、过多的数据库往返、隐式 SaveChanges、过早物化、动态查询构造、结果图跟踪、批量写入、DbContext 生命周期或重叠操作、搜索语义、分页、原生 SQL，以及模型/索引覆盖度。无论 schema 是否由 EF Core 拥有均适用。只针对 EF Core，不针对 Dapper 或原生 ADO.NET。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

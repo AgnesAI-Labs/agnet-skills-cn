@@ -1,8 +1,8 @@
 ---
 name: "porters-five-forces"
-name_zh: "Porters 五 Forces"
+name_zh: "Porter's Five Forces 分析"
 description: "Perform Porter's Five Forces analysis — competitive rivalry, supplier power, buyer power, threat of substitutes, and threat of new entrants. Use when analyzing industry dynamics, assessing competitive forces, or evaluating market attractiveness."
-description_zh: "进行波特的五力分析——竞争性竞争、供应商力量、购买者力量、替代品的威胁和新进入者的威胁。在分析行业动态、评估竞争力量或评估市场吸引力时使用。"
+description_zh: "开展 Porter's Five Forces 分析——竞争对抗、供应商议价能力、买方议价能力、替代品威胁与新进入者威胁。适用于分析行业格局、评估竞争力量，或评判市场吸引力。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

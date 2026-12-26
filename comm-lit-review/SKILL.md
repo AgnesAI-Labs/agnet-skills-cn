@@ -1,8 +1,8 @@
 ---
 name: "comm-lit-review"
-name_zh: "Comm 点亮审查"
+name_zh: "通信领域文献综述"
 description: "Communications-domain literature review with Claude-style knowledge-base-first retrieval. Use when the task is about communications, wireless, networking, satellite/NTN, Wi-Fi, cellular, transport protocols, congestion control, routing, scheduling, MAC/PHY, rate adaptation, channel estimation, beamforming, or communication-system research and the user wants papers, related work, a survey, or a landscape summary."
-description_zh: "使用克劳德式知识库优先检索的通信领域文献综述。当任务涉及通信、无线、网络、卫星/NTN、Wi-Fi、蜂窝、传输协议、拥塞控制、路由、调度、MAC/PHY、速率自适应、信道估计、波束成形或通信系统研究，并且用户需要论文、相关工作、调查或景观摘要时使用。"
+description_zh: "通信领域的文献综述，采用类似 Claude 的知识库优先检索方式。当任务涉及通信、无线、网络、卫星/NTN、Wi-Fi、蜂窝、传输协议、拥塞控制、路由、调度、MAC/PHY、速率自适应、信道估计、波束成形或通信系统研究，且用户想要论文、相关工作、综述或研究全景总结时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

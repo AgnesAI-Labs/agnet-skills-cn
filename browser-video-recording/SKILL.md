@@ -1,8 +1,8 @@
 ---
 name: "browser-video-recording"
-name_zh: "浏览器视频录音"
+name_zh: "浏览器录屏"
 description: "Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-only crop, natural macOS cursor styling, deliberate click choreography, zoom-follow framing, ffprobe/thumbnail verification, and optional native recording compatibility checks. Use when the user asks to record or re-record browser actions, show cursor clicks and zooms, make Dribbble/UI inspiration or product demo recordings, or asks whether Codex, Playwright, or an MCP can produce a natural browser demo video."
-description_zh: "从 Codex 应用内浏览器捕获的内容创建精美的 60 fps 4:3 4K 浏览器屏幕录制风格视频，具有仅限浏览器的裁剪、自然的 macOS 光标样式、有意的点击编排、缩放跟随取景、ffprobe/缩略图验证以及可选的本机录制兼容性检查。当用户要求录制或重新录制浏览器操作、显示光标单击和缩放、制作 Dribbble/UI 灵感或产品演示录制，或询问 Codex、Playwright 或 MCP 是否可以制作自然的浏览器演示视频时使用。"
+description_zh: "用 Codex 内置浏览器的采集内容制作精致的 60 fps、4:3、4K 浏览器录屏风格视频，支持仅浏览器画面裁切、自然的 macOS 光标样式、精心设计的点击编排、缩放跟随构图、ffprobe/缩略图校验，以及可选的系统原生录屏兼容性检查。适用于用户要求录制或重录浏览器操作、展示光标点击与缩放、制作 Dribbble/UI 灵感或产品演示录屏，或询问 Codex、Playwright、MCP 能否生成自然的浏览器演示视频。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

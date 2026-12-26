@@ -1,8 +1,8 @@
 ---
 name: "model-procedural-3d-cars"
-name_zh: "模型程序性的 3D Cars"
+name_zh: "程序化 3D 汽车建模"
 description: "Model a playable fleet directly in Three.js from front, side and rear references. Fit body panels, wheel arches, glazing, lamps, cockpit and traffic detail levels on one measured chassis."
-description_zh: "直接在 Three.js 中根据正面、侧面和背面参考对可玩的舰队进行建模。将车身面板、轮拱、玻璃、灯具、驾驶舱和交通细节水平安装在一个测量的底盘上。"
+description_zh: "直接依据正面、侧面和背面参考，在 Three.js 中建模一支可玩的车辆车队。在同一套经过实测的底盘上装配车身面板、轮拱、玻璃、车灯、座舱以及各种交通细节层级。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

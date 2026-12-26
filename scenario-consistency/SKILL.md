@@ -1,8 +1,8 @@
 ---
 name: "scenario-consistency"
-name_zh: "Scenario 一致性"
+name_zh: "《Scenario》一致性控制"
 description: "Use when one look must hold across Scenario generations: one character across scenes, a turnaround, or a video animated from its references, one product across angles, one style across icon sets, a character from an uploaded drawing, a variant off an approved baseline, or deciding when references stop scaling and a trained model is due. Triggers: make this match, same character, on-model, reference to video, style reference. Keywords: consistency, identity, control map, seed, LoRA."
-description_zh: "当一种外观必须跨场景生成时使用：跨场景的一个角色、一次周转或根据其参考制作的动画视频、跨角度的一种产品、跨图标集的一种风格、上传绘图中的角色、偏离批准基线的变体，或者决定参考何时停止缩放以及训练模型到期。触发因素：匹配、相同角色、模特、视频参考、风格参考。关键词：一致性、同一性、控制图、种子、LoRA。"
+description_zh: "适用于需要一次外观贯穿多次 Scenario 生成时：同一角色跨场景、角色三视图，或依据参考生成动画视频；同一产品跨角度；同一风格跨图标集；依据上传的图画生成角色；基于已批准基线做变体；以及判断参考何时不再够用、应改用训练模型。触发词：make this match、same character、on-model、reference to video、style reference。关键词：consistency、identity、control map、seed、LoRA。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

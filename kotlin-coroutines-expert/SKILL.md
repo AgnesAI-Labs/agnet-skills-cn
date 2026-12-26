@@ -1,8 +1,8 @@
 ---
 name: "kotlin-coroutines-expert"
-name_zh: "Kotlin Coroutines 专家"
+name_zh: "《Kotlin》协程专家"
 description: "Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing."
-description_zh: "Kotlin 协程和 Flow 的专家模式，涵盖结构化并发、错误处理和测试。"
+description_zh: "Kotlin 协程与 Flow 的专家模式，涵盖结构化并发、错误处理和测试。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

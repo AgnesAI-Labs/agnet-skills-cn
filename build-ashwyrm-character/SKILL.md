@@ -1,8 +1,8 @@
 ---
 name: "build-ashwyrm-character"
-name_zh: "构建 Ashwyrm 性格"
+name_zh: "《Ashwyrm》角色制作"
 description: "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library, or a character with broken shoulders, proportions, attachment seams or missing original parts."
-description_zh: "使用经过批准的艺术、独立的 Tripo 网格和 HumGen 或 Rigify 绑定构建或修复 Ashwyrm 风格的模块化奇幻角色。用于 Ashwyrm、象牙骑士 II、共享相同骨架和动作库的新演员，或者肩膀、比例、连接缝或缺失原始部件的角色。"
+description_zh: "依据已通过的美术设定、分离的 Tripo 网格以及 HumGen 或 Rigify 绑定，构建或修复 Ashwyrm 风格的模块化奇幻角色。适用于 Ashwyrm、Ivory Knight II、共享同一套骨架与动作库的新角色，或肩部损坏、比例失调、部件接缝异常、缺失原始部件的角色。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

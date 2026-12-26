@@ -1,8 +1,8 @@
 ---
 name: "procedural-gen"
-name_zh: "程序性的根"
+name_zh: "程序化生成"
 description: "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables. Use for a dungeon generator, WFC or Perlin terrain, or seeds that give different maps. Not for roguelike run structure (`roguelike`), deckbuilders (`card-game`) or painting tiles (`godot-tilemap`, `unity-tilemap-2d`)."
-description_zh: "使用 Godot 和 Unity 映射在 Python 中进行与引擎无关的程序生成：种子 RNG、地下城布局、波函数崩溃、噪声地形和战利品表。用于地下城生成器、WFC 或 Perlin 地形，或提供不同地图的种子。不适用于 roguelike 运行结构 (`roguelike`)、牌组构建器 (`card-game`) 或绘画图块 (`godot-tilemap`、`unity-tilemap-2d`)。"
+description_zh: "用 Python 实现与引擎无关的程序化生成，并给出 Godot 与 Unity 的对应做法：带种子的 RNG、地牢布局、wave function collapse、噪声地形与战利品表。适用于地牢生成器、WFC 或 Perlin 地形，或让不同种子生成不同地图。不适用于 roguelike 局内结构（`roguelike`）、构筑类卡牌游戏（`card-game`）或绘制图块（`godot-tilemap`、`unity-tilemap-2d`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "target-authoring"
-name_zh: "目标编写"
+name_zh: "《MSBuild》自定义 Target 编写"
 description: "Canonical patterns for writing custom MSBuild targets. USE FOR: diagnosing and fixing custom target authoring anti-patterns; broken SDK target chains across files (e.g., Directory.Build.targets silently redefining SDK targets); targets that replace CompileDependsOn instead of extending it with $(CompileDependsOn); query targets returning stale results from Outputs vs Returns misuse; missing Inputs/Outputs causing unnecessary rebuilds; missing FileWrites registration. Covers DependsOnTargets vs BeforeTargets vs AfterTargets, the Build→CoreBuild three-level pattern, and the $(XxxDependsOn) chain-extension pattern. DO NOT USE FOR: incremental build tuning (use incremental-build), parallelization (use build-parallelism), general anti-patterns (use msbuild-antipatterns), non-MSBuild build systems."
-description_zh: "用于编写自定义 MSBuild 目标的规范模式。用途：诊断和修复自定义目标创作反模式；跨文件的 SDK 目标链被破坏（例如，Directory.Build.targets 默默地重新定义 SDK 目标）；替换 CompileDependsOn 的目标，而不是用 $(CompileDependsOn) 扩展它；查询目标因输出与返回误用而返回过时的结果；缺少输入/输出导致不必要的重建；缺少 FileWrites 注册。涵盖 DependsOnTargets、BeforeTargets、AfterTargets、Build→CoreBuild 三级模式以及 $(XxxDependsOn) 链扩展模式。请勿用于：增量构建调整（使用增量构建）、并行化（使用构建并行性）、一般反模式（使用 msbuild-antipatterns）、非 MSBuild 构建系统。"
+description_zh: "编写自定义 MSBuild target 的规范模式。适用：诊断并修复自定义 target 编写中的反模式；跨文件破坏 SDK target 链（如 Directory.Build.targets 悄悄重定义 SDK target）；替换掉 CompileDependsOn 而非用 $(CompileDependsOn) 扩展它；因误用 Outputs 与 Returns 而返回陈旧结果的查询 target；缺失 Inputs/Outputs 导致不必要的重建；缺失 FileWrites 注册。涵盖 DependsOnTargets、BeforeTargets 与 AfterTargets 的取舍，Build→CoreBuild 三级模式，以及 $(XxxDependsOn) 链扩展模式。不适用于：增量构建调优（改用 incremental-build）、并行化（改用 build-parallelism）、通用反模式（改用 msbuild-antipatterns）、非 MSBuild 构建系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

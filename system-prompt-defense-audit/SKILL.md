@@ -1,8 +1,8 @@
 ---
 name: "system-prompt-defense-audit"
-name_zh: "系统提示词防御审计"
+name_zh: "系统提示词注入防护审计"
 description: "Audit a system prompt, agent instructions file or MCP tool descriptions for missing prompt-injection defenses before they ship, using the open-source UltraProbe CLI (MIT, zero dependencies, no API key; the scan itself makes no network calls). Checks 25 defenses mapped to the OWASP LLM Top 10 2026 and the OWASP Agentic Top 10 (ASI01 to ASI09), proposes the missing defensive wording, and rescans. Use when the user writes or edits a system prompt, a chatbot or agent persona, a CLAUDE.md-style instruction file meant for a deployed agent, or the descriptions of tools an agent can call, or asks \"is my prompt safe against prompt injection\", \"harden this system prompt\", or wants a pre-commit or CI gate on prompt files."
-description_zh: "使用开源 UltraProbe CLI（MIT、零依赖性、无 API 密钥；扫描本身不进行网络调用），在发货前审核系统提示、代理指令文件或 MCP 工具描述是否缺少提示注入防御。检查映射到 OWASP LLM Top 10 2026 和 OWASP Agentic Top 10（ASI01 至 ASI09）的 25 个防御措施，提出缺失的防御措辞，并重新扫描。当用户编写或编辑系统提示、聊天机器人或代理角色、用于已部署代理的 CLAUDE.md 样式指令文件或代理可以调用​​的工具的描述，或询问“我的提示是否可以安全地防止提示注入”、“强化此系统提示”，或想要在提示文件上进行预提交或 CI 门时使用。"
+description_zh: "在交付前审计系统提示词、智能体指令文件或 MCP 工具描述是否缺少提示词注入防护，使用开源 UltraProbe CLI（MIT 许可、零依赖、无需 API key，扫描本身不发起任何网络请求）。检查映射到 OWASP LLM Top 10 2026 和 OWASP Agentic Top 10（ASI01 至 ASI09）的 25 项防护，给出缺失的防护措辞建议并重新扫描。当用户编写或编辑系统提示词、聊天机器人或智能体人设、面向已部署智能体的 CLAUDE.md 式指令文件、智能体可调用的工具描述，或询问 “is my prompt safe against prompt injection”、“harden this system prompt”，或希望为提示词文件设置预提交或 CI 卡点时使用。"
 author: "ppcvote"
 version: "1.0"
 license: MIT

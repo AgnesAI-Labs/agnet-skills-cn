@@ -1,8 +1,8 @@
 ---
 name: "developer-growth-analysis"
-name_zh: "开发者增长分析"
+name_zh: "开发者成长分析"
 description: "Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNews, and automatically sends a personalized growth report to your Slack DMs."
-description_zh: "分析您最近的 Claude Code 聊天历史记录，以确定编码模式、开发差距和需要改进的领域，从 HackerNews 策划相关学习资源，并自动向您的 Slack DM 发送个性化成长报告。"
+description_zh: "分析你最近的 Claude Code 聊天记录，识别编码模式、开发短板和可改进之处，从 HackerNews 精选相关学习资源，并自动把个性化成长报告发送到你的 Slack 私信。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

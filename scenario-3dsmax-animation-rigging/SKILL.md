@@ -1,8 +1,8 @@
 ---
 name: "scenario-3dsmax-animation-rigging"
-name_zh: "Scenario 3ds Max 动画索具"
+name_zh: "《Scenario》3ds Max 动画与绑定"
 description: "Use when animating or rigging in 3ds Max: keyframes by script, tangents, Curve Editor, camera walkthrough on a path, choppy or jerky camera, LookAt or Path constraint flips, part spins or flips when linked, Reset XForm before linking, bones and IK solvers, mechanical rig with pistons that come apart, excavator or linkage, collision between moving parts, Skin modifier, voxel or heat map weights, bad deformation at shoulders or fingers, skin transfer to a new rig, CAT or Biped, Morpher lip sync, wire parameters and custom attributes, Reaction Manager, animation layers, mocap cleanup, foot sliding, retarget animation to another skeleton, rigged character from a generator with odd bone names or wrong scale, export animation FBX to Unreal or Unity, bones missing from bind pose."
-description_zh: "在 3ds Max 中制作动画或装备时使用：脚本关键帧、切线、曲线编辑器、路径上的摄像机演练、摄像机不稳定或不稳定、LookAt 或路径约束翻转、链接时零件旋转或翻转、链接前重置 XForm、骨骼和 IK 解算器、活塞分离的机械装备、挖掘机或连杆、移动部件之间的碰撞、蒙皮修改器、体素或热图权重、肩膀或手指的不良变形、皮肤传输到新装备、CAT 或 Biped、Morpher 唇形同步、线参数和自定义属性、反应管理器、动画层、动作捕捉清理、脚部滑动、将动画重新定位到另一个骨骼、从具有奇怪骨骼名称或错误比例的生成器中装备角色、将动画 FBX 导出到 Unreal 或 Unity、绑定姿势中缺少骨骼。"
+description_zh: "当要在 3ds Max 中做动画或绑定时使用：用脚本打关键帧、切线、Curve Editor、沿路径的摄像机漫游、卡顿或抖动的摄像机、LookAt 或 Path 约束翻转、父子链接后部件旋转或翻转异常、链接前重置 XForm、骨骼与 IK 求解器、活塞会散开的机械绑定、挖掘机或连杆机构、运动部件间的碰撞、Skin 修改器、体素或热力图权重、肩膀或手指变形不佳、蒙皮转移到新绑定、CAT 或 Biped、Morpher 口型同步、连线参数与自定义属性、Reaction Manager、动画层、动作捕捉清理、脚底打滑、把动画重定向到另一套骨架、生成的绑定角色骨骼命名怪异或缩放错误、导出动画 FBX 到 Unreal 或 Unity、绑定姿势中缺失骨骼。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

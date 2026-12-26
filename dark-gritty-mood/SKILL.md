@@ -1,8 +1,8 @@
 ---
 name: "dark-gritty-mood"
-name_zh: "黑暗坚韧不拔的心情"
+name_zh: "暗黑粗粝氛围"
 description: "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender."
-description_zh: "Blender 的黑暗、冷酷、坚韧、生锈、废弃、腐烂、工业、孤独和忧郁的情绪方向。"
+description_zh: "为 Blender 提供暗黑、阴郁、粗粝、锈蚀、废弃、衰败、工业感、孤独与忧郁的氛围指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

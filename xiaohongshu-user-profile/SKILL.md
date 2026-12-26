@@ -1,8 +1,8 @@
 ---
 name: "xiaohongshu-user-profile"
-name_zh: "小红书用户配置"
+name_zh: "小红书用户主页与笔记"
 description: "Fetch Xiaohongshu (RedNote / xhs) user profile information and their published notes list by user ID, returning nickname, bio, follower/following counts, engagement totals, tags, and paginated notes with engagement stats. Use when user mentions user profile xiaohongshu, rednote creator profile, xhs influencer data, scrape xiaohongshu user, get blogger notes, xiaohongshu author info, KOL discovery xiaohongshu, rednote user stats, creator profile rednote, xiaohongshu blogger analysis, get xhs user followers, rednote influencer profile, xiaohongshu account info, xhs creator data, user notes list xiaohongshu, rednote account scrape, xiaohongshu KOL research."
-description_zh: "按用户 ID 获取小红书 (RedNote / xhs) 用户个人资料信息及其发布的笔记列表，返回昵称、简介、关注者/关注计数、参与度总数、标签以及包含参与度统计信息的分页笔记。当用户提及用户资料小红书、rednote创建者资料、xhs影响者数据、抓取小红书用户、获取博主笔记、小红书作者信息、KOL发现小红书、rednote用户统计、创建者资料rednote、小红书博主分析、获取xhs用户关注者、rednote影响者资料、小红书账户信息、xhs创建者数据、用户笔记列表小红书、rednote账户抓取、小红书KOL时使用研究。"
+description_zh: "按用户 ID 获取小红书（RedNote / xhs）用户主页信息及其发布的笔记列表，返回昵称、简介、粉丝数/关注数、互动总量、标签和带互动数据的分页笔记列表。适用于用户提到 user profile xiaohongshu、rednote creator profile、xhs influencer data、scrape xiaohongshu user、get blogger notes、xiaohongshu author info、KOL discovery xiaohongshu、rednote user stats、creator profile rednote、xiaohongshu blogger analysis、get xhs user followers、rednote influencer profile、xiaohongshu account info、xhs creator data、user notes list xiaohongshu、rednote account scrape、xiaohongshu KOL research 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

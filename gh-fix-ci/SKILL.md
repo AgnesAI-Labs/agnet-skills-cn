@@ -1,8 +1,8 @@
 ---
 name: "gh-fix-ci"
-name_zh: "GH 修复 Ci"
+name_zh: "《GitHub》PR 检查修复"
 description: "Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan and implement after user approval. Use when a user asks to debug or fix failing PR CI/CD checks on GitHub Actions and wants a plan + code changes; for external checks (e.g., Buildkite), only report the details URL and mark them out of scope."
-description_zh: "使用 gh 检查 GitHub PR 检查，提取失败的 GitHub Actions 日志，总结失败上下文，然后创建修复计划并在用户批准后实施。当用户要求调试或修复 GitHub Actions 上失败的 PR CI/CD 检查并希望计划 + 代码更改时使用；对于外部检查（例如 Buildkite），仅报告详细 URL 并将其标记为超出范围。"
+description_zh: "使用 gh 检查 GitHub PR 的检查项，拉取失败的 GitHub Actions 日志，总结失败上下文，然后制定修复计划并在用户批准后实施。当用户想调试或修复 GitHub Actions 上失败的 PR CI/CD 检查，并希望得到计划加代码改动时使用；对于外部检查（例如 Buildkite），只报告详情 URL 并标记为不在范围内。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

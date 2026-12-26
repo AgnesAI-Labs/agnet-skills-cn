@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-grease-pencil"
-name_zh: "Scenario Blender 油脂铅笔"
+name_zh: "《Scenario》Blender Grease Pencil 绘制"
 description: "Use when drawing or animating with Grease Pencil in Blender 5.x from Python: 2D or 2.5D illustration, frame-by-frame animation, a cutout or part-based 2D character, strokes with pressure, filled shapes with holes, in-betweens and interpolation, onion skin, Line Art outlines, strokes on 3D meshes, NPR or hybrid motion graphics. Also when GP code fails (GPENCIL, frame.strokes, grease_pencil_modifiers), fills do not show, colors render dark, or draw brushes will not run from a script."
-description_zh: "在来自 Python 的 Blender 5.x 中使用油性铅笔进行绘图或制作动画时使用：2D 或 2.5D 插图、逐帧动画、剪切或基于部分的 2D 角色、带压力的笔画、带孔的填充形状、中间和插值、洋葱皮、艺术线条轮廓、3D 网格上的笔画、NPR 或混合动态图形。此外，当 GP 代码失败（GPENCIL、frame.lines、grease_pencil_modifiers）时，填充不显示、颜色呈现深色或绘制画笔不会从脚本运行。"
+description_zh: "当要通过 Python 在 Blender 5.x 中用 Grease Pencil 绘制或做动画时使用：2D 或 2.5D 插画、逐帧动画、剪纸或基于部件的 2D 角色、带压感的笔触、带孔洞的填充形状、中间帧与插值、洋葱皮、Line Art 描边、3D 网格上的笔触、NPR 或混合动态图形。也适用于 GP 代码报错（GPENCIL、frame.strokes、grease_pencil_modifiers）、填充不显示、颜色渲染偏暗，或绘制笔刷无法从脚本运行的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

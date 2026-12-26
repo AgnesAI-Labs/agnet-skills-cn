@@ -1,8 +1,8 @@
 ---
 name: "n8n-validation-expert"
-name_zh: "N8N 校验专家"
+name_zh: "《n8n》校验专家"
 description: "Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or need help understanding validation results. Also use when asking about validation profiles, error types, or the validation loop process."
-description_zh: "解释验证错误并指导修复它们。当遇到验证错误、验证警告、误报、运算符结构问题或需要帮助理解验证结果时使用。也可在询问验证配置文件、错误类型或验证循环过程时使用。"
+description_zh: "解读校验错误并指导修复。适用于遇到校验错误、校验警告、误报、operator 结构问题，或需要帮助理解校验结果时；也适用于询问校验 profile、错误类型或校验循环流程。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

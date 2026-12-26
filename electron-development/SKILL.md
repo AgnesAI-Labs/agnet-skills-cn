@@ -1,8 +1,8 @@
 ---
 name: "electron-development"
-name_zh: "电子开发"
+name_zh: "《Electron》桌面应用开发"
 description: "Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder packaging, code signing, and auto-update."
-description_zh: "通过安全 IPC、contextIsolation、预加载脚本、多进程架构、电子构建器打包、代码签名和自动更新掌握 Electron 桌面应用程序开发。"
+description_zh: "精通 Electron 桌面应用开发，涵盖安全 IPC、contextIsolation、preload 脚本、多进程架构、electron-builder 打包、代码签名和自动更新。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

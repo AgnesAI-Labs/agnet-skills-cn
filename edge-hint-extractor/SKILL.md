@@ -1,8 +1,8 @@
 ---
 name: "edge-hint-extractor"
-name_zh: "边缘提示提取器"
+name_zh: "交易优势线索提取器"
 description: "Extract edge hints from daily market observations and news reactions, with optional LLM ideation, and output canonical hints.yaml for downstream concept synthesis and auto detection."
-description_zh: "通过可选的 LLM 构思，从日常市场观察和新闻反应中提取边缘提示，并输出规范的hints.yaml 用于下游概念合成和自动检测。"
+description_zh: "从每日市场观察和新闻反应中提取交易优势线索，可选启用 LLM 创意生成，输出标准化的 hints.yaml 供下游概念综合与自动检测使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

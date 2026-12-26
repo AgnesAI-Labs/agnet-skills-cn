@@ -1,8 +1,8 @@
 ---
 name: "star-history-chart"
-name_zh: "明星历史图表"
+name_zh: "Star 历史图表"
 description: "Add a self-hosted \"Stargazers over time\" chart to any GitHub repo's README. GitHub now restricts the stargazers endpoint to a repo's own admins/collaborators, so third-party live services (star-history free tier, starchart.cc) return \"Requires authentication\" for everyone. This generates a static, theme-aware SVG in-repo and auto-refreshes it weekly with a GitHub Action using the repo's own GITHUB_TOKEN. Use when the star chart in a README is broken, shows \"Requires authentication\", or you want a star history that never breaks."
-description_zh: "将自托管的“Stargazers over time”图表添加到任何 GitHub 存储库的自述文件中。 GitHub 现在将 stargazers 端点限制为存储库自己的管理员/协作者，因此第三方实时服务（star-history 免费层、starart.cc）为每个人返回“需要身份验证”。这会在存储库中生成一个静态的、主题感知的 SVG，并使用存储库自己的 GITHUB_TOKEN 通过 GitHub Action 每周自动刷新它。当自述文件中的星图损坏、显示“需要身份验证”或者您想要永不损坏的星形历史记录时使用。"
+description_zh: "为任意 GitHub 仓库的 README 添加自托管的 \"Stargazers over time\" 图表。GitHub 现已将 stargazers 接口限制为仅仓库管理员/协作者可用，因此第三方在线服务（star-history 免费版、starchart.cc）对所有人都会返回 \"Requires authentication\"。本 skill 会在仓库内生成静态、主题感知的 SVG，并通过 GitHub Action 使用仓库自身的 GITHUB_TOKEN 每周自动刷新。适用于 README 中的 star 图表损坏、显示 \"Requires authentication\"，或想要一个永不损坏的 star 历史图表时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

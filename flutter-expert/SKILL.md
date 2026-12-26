@@ -1,8 +1,8 @@
 ---
 name: "flutter-expert"
-name_zh: "扑动专家"
+name_zh: "Flutter 开发专家"
 description: "Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment."
-description_zh: "使用 Dart 3、高级小部件和多平台部署掌握 Flutter 开发。"
+description_zh: "掌握 Flutter 开发，包括 Dart 3、高级 Widget 和多平台部署。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

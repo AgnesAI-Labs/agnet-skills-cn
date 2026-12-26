@@ -1,8 +1,8 @@
 ---
 name: "offer-comparison-analyzer"
-name_zh: "报价比较分析器"
+name_zh: "录用对比分析"
 description: "Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and wants to compare salary, equity, benefits, or total comp."
-description_zh: "通过总薪酬分析并排比较多个工作机会。当用户有多个工作机会并想要比较工资、股权、福利或总薪酬时使用。"
+description_zh: "并排比较多个录用通知，并进行总薪酬分析。适用于用户手上有多个 offer，想比较薪资、股权、福利或总薪酬时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

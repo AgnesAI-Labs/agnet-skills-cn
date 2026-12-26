@@ -1,8 +1,8 @@
 ---
 name: "author-component"
-name_zh: "作者组件"
+name_zh: "《Blazor》组件编写"
 description: "Create or review Blazor components (.razor files) with correct architecture. USE FOR: writing new Blazor components that do NOT involve JavaScript interop, implementing parameters and EventCallback, RenderFragment slots, component lifecycle (OnInitializedAsync, OnParametersSet), async patterns, IAsyncDisposable, CancellationToken, CSS isolation, code-behind. DO NOT USE FOR: creating new projects (use create-blazor-project), JavaScript interop or calling browser APIs from Blazor (use use-js-interop), forms and validation (use collect-user-input), prerendering issues (use support-prerendering), HTTP data fetching patterns (use fetch-and-send-data), coordinating state between unrelated components (use coordinate-components)."
-description_zh: "创建或查看具有正确架构的 Blazor 组件（.razor 文件）。用途：编写不涉及 JavaScript 互操作的新 Blazor 组件、实现参数和 EventCallback、RenderFragment 插槽、组件生命周期（OnInitializedAsync、OnParametersSet）、异步模式、IAsyncDisposable、CancellationToken、CSS 隔离、代码隐藏。…"
+description_zh: "以正确的架构创建或评审 Blazor 组件（.razor 文件）。适用：编写不涉及 JavaScript 互操作的新 Blazor 组件；实现参数与 EventCallback、RenderFragment 插槽、组件生命周期（OnInitializedAsync、OnParametersSet）、异步模式、IAsyncDisposable、CancellationToken、CSS 隔离、code-behind。不适用于：创建新项目（改用 create-blazor-project）、JavaScript 互操作或从 Blazor 调用浏览器 API（改用 use-js-interop）、表单与校验（改用 collect-user-input）、预渲染问题（改用 support-prerendering）、HTTP 数据获取模式（改用 fetch-and-send-data）、无关组件之间的状态协调（改用 coordinate-components）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "unity-scriptableobjects"
-name_zh: "Unity Scriptableobjects"
+name_zh: "《Unity》ScriptableObject 架构"
 description: "Unity 6.7 and 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code. Use for replacing singletons, data-driven items or cards, or values that persist after leaving Play mode. Not for saving progress (`save-systems`) or Godot Resources (`godot-resources`)."
-description_zh: "Unity 6.7 和 6.3 LTS 数据以及与 ScriptableObjects 的解耦：CreateAssetMenu 配置资源、共享运行时变量、事件通道和由代码制作的 .asset 文件。用于替换单例、数据驱动的项目或卡片，或离开“播放”模式后仍然存在的值。不适用于保存进度（`save-systems`）或 Godot 资源（`godot-resources`）。"
+description_zh: "用 ScriptableObject 实现 Unity 6.7 与 6.3 LTS 的数据与解耦：CreateAssetMenu 配置资产、共享运行时变量、事件通道以及由代码生成的 .asset 文件。适用于替代单例、数据驱动的物品或卡牌，或退出 Play 模式后数值仍然保留的问题。不适用于保存进度（`save-systems`）或 Godot Resource（`godot-resources`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

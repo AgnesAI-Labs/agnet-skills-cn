@@ -1,8 +1,8 @@
 ---
 name: "fda-database"
-name_zh: "Fda 数据库"
+name_zh: "《FDA》监管数据库"
 description: "Query openFDA API for drugs, devices, adverse events, recalls, regulatory submissions (510k, PMA), substance identification (UNII), for FDA regulatory data analysis and safety research."
-description_zh: "查询 openFDA API 的药物、设备、不良事件、召回、监管提交（510k、PMA）、物质识别（UNII），用于 FDA 监管数据分析和安全研究。"
+description_zh: "查询 openFDA API，获取药品、医疗器械、不良事件、召回、监管申请（510k、PMA）、物质识别（UNII）等数据，用于 FDA 监管数据分析与安全性研究。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

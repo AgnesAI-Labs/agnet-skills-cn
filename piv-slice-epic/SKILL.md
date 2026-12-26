@@ -1,8 +1,8 @@
 ---
 name: "piv-slice-epic"
-name_zh: "Piv 切片史诗"
+name_zh: "大需求拆分为工单"
 description: "Slice an epic (with its architecture decisions) into PIV-sized tickets with a dependency graph, then create them in your tracker (Jira via the Atlassian MCP, or GitHub/Linear/local). Accepts the epic and its architecture as one doc or as an epic plus a separate linked architecture page. Turns a large strategic doc into the discrete units of work that the PIV loop consumes."
-description_zh: "将史诗（及其架构决策）切成带有依赖图的 PIV 大小的票据，然后在跟踪器中创建它们（通过 Atlassian MCP 的 Jira 或 GitHub/Linear/local）。接受史诗及其架构作为一个文档或作为史诗加上单独的链接架构页面。将大型战略文档转变为 PIV 循环消耗的离散工作单元。"
+description_zh: "把一个 epic（连同其架构决策）拆分为 PIV 规模的工单并附带依赖图，然后在你的追踪工具中创建（通过 Atlassian MCP 的 Jira，或 GitHub/Linear/本地）。接受将 epic 及其架构作为一份文档，或 epic 加一份单独链接的架构页面。把一份大型战略文档转成 PIV 循环可消费的离散工作单元。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "unity-input-system"
-name_zh: "Unity 输入系统"
+name_zh: "《Unity》输入系统"
 description: "Wires Unity 6.7 and 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. Use when input does nothing or fires under a menu, FindAction returns null, the old Input class throws, or Input.GetAxis code needs porting. Not for engine-neutral buffering, remapping or deadzones (`input-systems`) or jump feel (`platformer`)."
-description_zh: "使用输入系统包连接 Unity 6.7 和 6.3 LTS 玩家输入：.inputactions 资源、动作图、PlayerInput 和控制方案。当输入不执行任何操作或在菜单下触发、FindAction 返回 null、旧的 Input 类抛出异常或 Input.GetAxis 代码需要移植时使用。不适用于与引擎无关的缓冲、重新映射或死区（“输入系统”）或跳跃感（“平台游戏”）。"
+description_zh: "用 Input System 包接入 Unity 6.7 与 6.3 LTS 的玩家输入：.inputactions 资产、action map、PlayerInput 与 control scheme。适用于输入无反应或在菜单下仍然触发、FindAction 返回 null、旧 Input 类抛异常，或 Input.GetAxis 代码需要移植。不适用于与引擎无关的缓冲、重映射或死区（`input-systems`）或跳跃手感（`platformer`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

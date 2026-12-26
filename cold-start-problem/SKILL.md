@@ -1,8 +1,8 @@
 ---
 name: "cold-start-problem"
-name_zh: "冷开始问题"
+name_zh: "《The Cold Start Problem》冷启动框架"
 description: "Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for \"chicken and egg\" or \"no buyers or sellers yet\". To get people to share a product, see contagious."
-description_zh: "在启动或开发市场、社交或团队应用程序、找到其第一个用户或城市、或判断其启动计划之前加载，即使用户提供了所有事实。用于“先有鸡还是先有蛋”或“还没有买家或卖家”。要让人们分享产品，请参阅“传染性”。"
+description_zh: "在发布或增长一个 marketplace（双边市场）、社交或团队应用，寻找它的首批用户或首个城市，或评估其上线计划之前加载，即使用户已给出全部事实也应加载。适用于「先有鸡还是先有蛋」「还没有买家也没有卖家」。要让用户主动传播产品，请参考 contagious。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

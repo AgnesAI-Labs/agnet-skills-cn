@@ -1,8 +1,8 @@
 ---
 name: "laravel-expert"
-name_zh: "Laravel 专家"
+name_zh: "《Laravel》专家"
 description: "Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Laravel 10/11+)."
-description_zh: "高级 Laravel 工程师角色，负责生产级、可维护且惯用的 Laravel 解决方案。专注于干净的架构、安全性、性能和现代标准 (Laravel 10/11+)。"
+description_zh: "资深 Laravel 工程师角色，提供可用于生产、可维护且符合惯用法的 Laravel 解决方案。注重整洁架构、安全、性能和现代标准（Laravel 10/11+）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

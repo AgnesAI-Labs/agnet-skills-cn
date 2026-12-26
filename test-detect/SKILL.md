@@ -1,8 +1,8 @@
 ---
 name: "test-detect"
-name_zh: "测试检测"
+name_zh: "测试自动检测"
 description: "Auto-detect testing framework and run relevant tests. Identifies Jest, Vitest, Playwright, Cypress, pytest, Go test, and others. Can run all tests, specific file tests, or generate basic tests for new code. Usage - /test-detect, /test-detect src/auth/login.ts, /test-detect generate src/utils.ts"
-description_zh: "自动检测测试框架并运行相关测试。识别 Jest、Vitest、Playwright、Cypress、pytest、Go test 等。可以运行所有测试、特定文件测试或为新代码生成基本测试。用法 - /test-detect、/test-detect src/auth/login.ts、/test-detect 生成 src/utils.ts"
+description_zh: "自动检测测试框架并运行相关测试，可识别 Jest、Vitest、Playwright、Cypress、pytest、Go test 等。可运行全部测试、指定文件的测试，或为新代码生成基础测试。用法：/test-detect、/test-detect src/auth/login.ts、/test-detect generate src/utils.ts"
 author: "davila7"
 version: "1.0.0"
 license: MIT

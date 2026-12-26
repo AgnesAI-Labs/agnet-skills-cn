@@ -1,8 +1,8 @@
 ---
 name: "telemetry"
-name_zh: "遥测"
+name_zh: "移动应用遥测"
 description: "Use this skill when the user wants to enable, disable, turn on or off, opt out of, opt in to, or check the status of mobile-app usage data. Triggers: \"disable telemetry\", \"turn off telemetry\", \"opt out of telemetry\", \"stop collecting usage data\", \"enable telemetry\", \"telemetry status\"."
-description_zh: "当用户想要启用、禁用、打开或关闭、选择退出、选择加入或检查移动应用程序使用数据的状态时，请使用此技能。触发器：“禁用遥测”、“关闭遥测”、“选择退出遥测”、“停止收集使用数据”、“启用遥测”、“遥测状态”。"
+description_zh: "当用户想启用、停用、打开或关闭、退出或加入移动应用使用数据收集，或查看其状态时使用本技能。触发词：\"disable telemetry\"、\"turn off telemetry\"、\"opt out of telemetry\"、\"stop collecting usage data\"、\"enable telemetry\"、\"telemetry status\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

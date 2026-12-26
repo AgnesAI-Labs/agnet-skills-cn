@@ -1,8 +1,8 @@
 ---
 name: "inference-serving-vllm"
-name_zh: "推理服务 VLLM"
+name_zh: "《vLLM》高性能推理"
 description: "Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. Use when deploying production LLM APIs, optimizing inference latency/throughput, or serving models with limited GPU memory. Supports OpenAI-compatible endpoints, quantization (GPTQ/AWQ/FP8), and tensor parallelism."
-description_zh: "使用 vLLM 的 PagedAttention 和连续批处理为法学硕士提供高吞吐量服务。在部署生产 LLM API、优化推理延迟/吞吐量或为 GPU 内存有限的模型提供服务时使用。支持 OpenAI 兼容端点、量化 (GPTQ/AWQ/FP8) 和张量并行性。"
+description_zh: "利用 vLLM 的 PagedAttention 和连续批处理，以高吞吐服务 LLM。适用于部署生产级 LLM API、优化推理延迟/吞吐，或在 GPU 显存有限时服务模型。支持 OpenAI 兼容端点、量化（GPTQ/AWQ/FP8）和张量并行。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "web-debug-search"
-name_zh: "网页调试搜索"
+name_zh: "开发调试网页搜索"
 description: "Search GitHub, Stack Exchange, Chinese technical communities, official documentation, and general developer web sources for software errors, compatibility problems, API usage questions, and real-world workarounds. Use for debugging and discovery only; results are not paper-citation evidence."
-description_zh: "搜索 GitHub、Stack Exchange、中文技术社区、官方文档和一般开发人员网络资源，了解软件错误、兼容性问题、API 使用问题和实际解决方法。仅用于调试和发现；结果不是论文引用证据。"
+description_zh: "在 GitHub、Stack Exchange、中文技术社区、官方文档及一般开发者网页来源中搜索软件报错、兼容性问题、API 用法问题和实战 workaround。仅用于调试与发现，其结果不作为论文引用证据。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

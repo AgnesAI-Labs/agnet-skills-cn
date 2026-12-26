@@ -1,8 +1,8 @@
 ---
 name: "it-operations"
-name_zh: "It Operations"
+name_zh: "IT 运维专家"
 description: "Manages IT infrastructure, monitoring, incident response, and service reliability. Provides frameworks for ITIL service management, observability strategies, automation, backup/recovery, capacity planning, and operational excellence practices."
-description_zh: "管理 IT 基础设施、监控、事件响应和服务可靠性。提供 ITIL 服务管理、可观察性策略、自动化、备份/恢复、容量规划和卓越运营实践的框架。"
+description_zh: "管理 IT 基础设施、监控、事件响应和服务可靠性。提供 ITIL 服务管理框架、可观测性策略、自动化、备份/恢复、容量规划和运维卓越实践。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "api-security-best-practices"
-name_zh: "API 安全最佳 Practices"
+name_zh: "API 安全最佳实践"
 description: "Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities"
-description_zh: "实施安全的 API 设计模式，包括身份验证、授权、输入验证、速率限制和针对常见 API 漏洞的防护"
+description_zh: "实现安全的 API 设计模式，包括身份认证、授权、输入校验、限流，以及针对常见 API 漏洞的防护。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

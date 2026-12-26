@@ -1,8 +1,8 @@
 ---
 name: "overleaf-sync"
-name_zh: "背页同步"
+name_zh: "《Overleaf》双向同步"
 description: "Two-way sync between a local paper directory and an Overleaf project, so ARIS audit/edit workflows stay on the local copy while collaborators edit in the Overleaf web UI. Use when user says \"同步 overleaf\", \"overleaf sync\", \"推送到 overleaf\", \"connect overleaf\", \"Overleaf 桥接\", \"pull overleaf\", \"push overleaf\", or wants to bridge their ARIS paper directory with an Overleaf project."
-description_zh: "本地纸张目录和 Overleaf 项目之间的双向同步，因此 ARIS 审核/编辑工作流程保留在本地副本上，而协作者则在 Overleaf Web UI 中进行编辑。当用户说“同步背页”、“背页同步”、“自动到背页”、“连接背页”、“背页桥接”、“拉背页”、“推背页”或想要将其 ARIS 纸张目录与背页项目桥接时使用。"
+description_zh: "本地论文目录与 Overleaf 项目之间的双向同步，使 ARIS 的审计/编辑工作流留在本地副本上，而合作者在 Overleaf 网页端编辑。当用户说 \"同步 overleaf\"、\"overleaf sync\"、\"推送到 overleaf\"、\"connect overleaf\"、\"Overleaf 桥接\"、\"pull overleaf\"、\"push overleaf\"，或想把自己的 ARIS 论文目录与 Overleaf 项目打通时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

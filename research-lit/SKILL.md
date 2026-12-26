@@ -1,8 +1,8 @@
 ---
 name: "research-lit"
-name_zh: "研究点亮"
+name_zh: "研究文献综述"
 description: "Search and analyze research papers, find related work, summarize key ideas. Use when user says \"find papers\", \"related work\", \"literature review\", \"what does this paper say\", or needs to understand academic papers."
-description_zh: "搜索和分析研究论文，查找相关工作，总结关键思想。当用户说“查找论文”、“相关工作”、“文献综述”、“这篇论文说了什么”或需要理解学术论文时使用。"
+description_zh: "搜索并分析研究论文、查找相关工作、总结核心思想。当用户说 \"find papers\"、\"related work\"、\"literature review\"、\"what does this paper say\"，或需要理解学术论文时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

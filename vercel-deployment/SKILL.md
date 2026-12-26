@@ -1,8 +1,8 @@
 ---
 name: "vercel-deployment"
-name_zh: "Vercel 部署"
+name_zh: "《Vercel》Next.js 部署"
 description: "Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production."
-description_zh: "使用 Next.js 部署到 Vercel 的专业知识 用途：vercel、部署、部署、托管、生产。"
+description_zh: "使用 Next.js 部署到 Vercel 的专业知识。触发关键词：vercel、deploy、deployment、hosting、production。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

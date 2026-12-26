@@ -1,8 +1,8 @@
 ---
 name: "analyze-results"
-name_zh: "分析 Results"
+name_zh: "实验结果分析"
 description: "Analyze ML experiment results, compute statistics, generate comparison tables and insights. Use when user says \"analyze results\", \"compare\", or needs to interpret experimental data."
-description_zh: "分析机器学习实验结果、计算统计数据、生成比较表和见解。当用户说“分析结果”、“比较”或需要解释实验数据时使用。"
+description_zh: "分析机器学习实验结果，计算统计量，生成对比表格与洞察。当用户说 \"analyze results\"、\"compare\"，或需要解读实验数据时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

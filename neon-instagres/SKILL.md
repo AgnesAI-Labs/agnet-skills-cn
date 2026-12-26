@@ -1,8 +1,8 @@
 ---
 name: "neon-instagres"
-name_zh: "霓虹灯 Instagres"
+name_zh: "《Neon Instagres》数据库"
 description: "Instantly provision production-ready Postgres databases with Neon Instagres. Use when setting up databases, when users mention PostgreSQL/Postgres, database setup, or need a development database. Works with Drizzle, Prisma, raw SQL."
-description_zh: "使用 Neon Instagre 即时配置生产就绪的 Postgres 数据库。当设置数据库时、当用户提及 PostgreSQL/Postgres、数据库设置或需要开发数据库时使用。适用于 Drizzle、Prisma、原始 SQL。"
+description_zh: "使用 Neon Instagres 即时开通可用于生产的 Postgres 数据库。适用于搭建数据库、用户提到 PostgreSQL/Postgres、数据库初始化，或需要开发用数据库时。可配合 Drizzle、Prisma 和原生 SQL 使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

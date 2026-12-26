@@ -1,8 +1,8 @@
 ---
 name: "scenario-veo"
-name_zh: "Scenario Veo"
+name_zh: "《Scenario》Veo 视频生成"
 description: "Use when generating or extending video with Google Veo models on Scenario via MCP: text-to-video, image-to-video from a first frame, first and last frame transitions, reference-to-video (R2V) with asset or style reference images, native audio with dialogue, sound effects, and ambience, negative prompts, seeded reruns, extending a 16:9 clip, or choosing a quality, fast, or lite tier. Keywords: Veo 3.1, Veo 3.1 Fast, Veo 3.1 Lite, Extend Video, Google, T2V, I2V, V2V, 720p, 1080p."
-description_zh: "通过 MCP 在场景上使用 Google Veo 模型生成或扩展视频时使用：从第一帧开始的文本到视频、图像到视频、第一帧和最后一帧过渡、具有资产或风格参考图像的视频参考 (R2V)、具有对话、音效和氛围的原生音频、负面提示、种子重播、扩展 16:9 剪辑或选择质量、快速或精简层。关键词：Veo 3.1、Veo 3.1 Fast、Veo 3.1 Lite、扩展视频、Google、T2V、I2V、V2V、720p、1080p。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Google Veo 模型生成或延长视频时使用：文生视频、从首帧做图生视频、首尾帧过渡、用素材或风格参考图做参考转视频（R2V）、带对白/音效/环境音的原生音频、负向提示词、固定种子重跑、延长 16:9 片段，或在质量、快速或轻量档位间选择。关键词：Veo 3.1、Veo 3.1 Fast、Veo 3.1 Lite、Extend Video、Google、T2V、I2V、V2V、720p、1080p。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

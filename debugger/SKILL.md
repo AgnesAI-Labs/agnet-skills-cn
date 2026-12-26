@@ -1,8 +1,8 @@
 ---
 name: "debugger"
-name_zh: "调试器"
+name_zh: "调试专家"
 description: "'Debugging specialist for errors, test failures, and unexpected"
-description_zh: "'错误、测试失败和意外的调试专家"
+description_zh: "调试专家，处理错误、测试失败和意外行为。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

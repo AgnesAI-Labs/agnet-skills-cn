@@ -1,8 +1,8 @@
 ---
 name: "edge-signal-aggregator"
-name_zh: "边缘信号聚合器"
+name_zh: "交易优势信号聚合器"
 description: "Aggregate and rank signals from multiple edge-finding skills (edge-candidate-agent, theme-detector, sector-analyst, institutional-flow-tracker) into a prioritized conviction dashboard with weighted scoring, deduplication, and contradiction detection."
-description_zh: "将来自多种边缘发现技能（边缘候选代理、主题检测器、部门分析师、机构流程跟踪器）的信号聚合并排序到具有加权评分、重复数据删除和矛盾检测功能的优先信念仪表板中。"
+description_zh: "汇总多个寻找交易优势的技能（edge-candidate-agent、theme-detector、sector-analyst、institutional-flow-tracker）发出的信号并排序，生成带权重打分、去重和矛盾检测的优先级信心面板。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "x-tweet-search"
-name_zh: "X 推特搜索"
+name_zh: "《X (Twitter)》推文搜索与抓取"
 description: "Scrapes tweets from X (Twitter) by search query, user handle, or direct URL — returns full tweet data including text, author info, engagement metrics, media, and hashtags. Use when user mentions X, Twitter, tweet scraping, scrape tweets, get tweets, fetch tweets, twitter data, x.com data, tweet collector, tweet search, twitter search, social media scraping, twitter handle scraping, scrape user tweets, from:username, twitter keyword search, hashtag search, twitter timeline, twitter list scraping, collect twitter posts, export tweets, tweet analysis, twitter monitoring, search twitter, get twitter data, twitter api alternative, tweet dump."
-description_zh: "通过搜索查询、用户句柄或直接 URL 从 X (Twitter) 抓取推文 — 返回完整的推文数据，包括文本、作者信息、参与度指标、媒体和主题标签。当用户提到 X、Twitter、推文抓取、抓取推文、获取推文、获取推文、推特数据、x.com 数据、推文收集器、推文搜索、推特搜索、社交媒体抓取、推特句柄抓取、抓取用户推文时使用，来自：用户名、推特关键词搜索、主题标签搜索、推特时间轴、推特列表抓取、收集推特帖子、导出推文、推文分析、推特监控、搜索推特、获取推特数据、推特 api替代方案，推文转储。"
+description_zh: "按搜索查询、用户 handle 或直接 URL 抓取 X (Twitter) 推文——返回完整推文数据，包括文本、作者信息、互动指标、媒体和话题标签。适用于用户提到 X、Twitter、tweet scraping、scrape tweets、get tweets、fetch tweets、twitter data、x.com data、tweet collector、tweet search、twitter search、social media scraping、twitter handle scraping、scrape user tweets、from:username、twitter keyword search、hashtag search、twitter timeline、twitter list scraping、collect twitter posts、export tweets、tweet analysis、twitter monitoring、search twitter、get twitter data、twitter api alternative、tweet dump 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

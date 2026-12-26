@@ -1,8 +1,8 @@
 ---
 name: "platformer"
-name_zh: "平台游戏"
+name_zh: "平台跳跃游戏设计"
 description: "Designs 2D platformer movement and levels. Use for jump or dash tutorials, gap sizing, checkpoints, wall jumps, one-way platforms, floaty controls, coyote time, jump buffering and variable height. Pair with the project's movement skill. Not for generic input buffering (`input-systems`) or juice (`game-feel`)."
-description_zh: "设计 2D 平台游戏运动和关卡。用于跳跃或冲刺教程、间隙大小、检查点、墙壁跳跃、单向平台、浮动控件、土狼时间、跳跃缓冲和可变高度。与项目的运动技能配对。不适用于通用输入缓冲（“输入系统”）或果汁（“游戏感觉”）。"
+description_zh: "设计 2D 平台跳跃的移动与关卡。适用于跳跃或冲刺教程、间隙尺寸、检查点、蹬墙跳、单向平台、手感轻飘的控制、coyote time、跳跃缓冲与可变跳跃高度。请配合项目的移动技能使用。不适用于通用输入缓冲（`input-systems`）或「juice」手感强化（`game-feel`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

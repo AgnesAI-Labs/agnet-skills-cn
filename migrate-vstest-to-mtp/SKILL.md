@@ -1,8 +1,8 @@
 ---
 name: "migrate-vstest-to-mtp"
-name_zh: "迁移 Vstest MTP"
+name_zh: "《VSTest》迁移到 MTP"
 description: "Use this skill before answering, planning, or editing whenever .NET tests or CI are switching from VSTest to Microsoft.Testing.Platform (MTP), or an MTP migration behaves differently. Triggers include \"switch from VSTest\"; MSTest/NUnit/xUnit MTP enablement; OutputType=Exe only for test projects in Directory.Build.props; EnableMSTestRunner, EnableNUnitRunner, UseMicrosoftTestingPlatformRunner, or YTest.MTP.XUnit2; .NET 10 global.json test.runner and TestingPlatformDotnetTestSupport; translating VSTest filters, logger, coverage, blame, or dump arguments; replacing VSTest@3; and exit code 8 or zero tests. Also use for xUnit v3 MTP filters during a v2-to-v3 upgrade. Do not use for framework conversion, TFM, UWP, or WinUI, or for moving .runsettings content into testconfig.json (use migrate-runsettings-to-testconfig)."
-description_zh: "当 .NET 测试或 CI 从 VSTest 切换到 Microsoft.Testing.Platform (MTP) 或 MTP 迁移行为不同时，请在回答、规划或编辑之前使用此技能。触发器包括“从 VSTest 切换”； MSTest/NUnit/xUnit MTP 支持； OutputType=Exe 仅适用于 Directory.Build.props 中的测试项目； EnableMSTestRunner、EnableNUnitRunner、UseMicrosoftTestingPlatformRunner 或 YTest.MTP.XUnit2； .NET 10 global.json test.runner和TestingPlatformDotnetTestSupport；翻译 VSTest 过滤器、记录器、覆盖范围、责备或转储参数；替换 VSTest@3；…"
+description_zh: "只要 .NET 测试或 CI 正从 VSTest 切换到 Microsoft.Testing.Platform（MTP），或 MTP 迁移行为与预期不符，在回答、规划或修改前先使用本技能。触发场景包括：“switch from VSTest”；为 MSTest/NUnit/xUnit 启用 MTP；在 Directory.Build.props 中仅对测试项目设置 OutputType=Exe；EnableMSTestRunner、EnableNUnitRunner、UseMicrosoftTestingPlatformRunner 或 YTest.MTP.XUnit2；.NET 10 global.json 中的 test.runner 与 TestingPlatformDotnetTestSupport；转换 VSTest 的筛选器、logger、coverage、blame 或 dump 参数；替换 VSTest@3；以及退出码 8 或零测试。xUnit v2 升 v3 时涉及 xUnit v3 MTP 筛选器也适用。不适用于框架切换、TFM、UWP 或 WinUI，也不用于把 .runsettings 内容迁到 testconfig.json（用 migrate-runsettings-to-testconfig）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

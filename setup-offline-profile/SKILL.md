@@ -1,8 +1,8 @@
 ---
 name: "setup-offline-profile"
-name_zh: "配置离线配置"
+name_zh: "设置离线配置文件"
 description: "Use when the user wants to enable offline mode for a Power Apps mobile app and create a Mobile Offline Profile in Dataverse — designs per-table row scope, relationships, columns, and sync frequency through a 3-gate approval flow."
-description_zh: "当用户想要为 Power Apps 移动应用启用离线模式并在 Dataverse 中创建移动离线配置文件时使用 - 通过 3 门审批流程设计每个表的行范围、关系、列和同步频率。"
+description_zh: "当用户想为 Power Apps 移动应用启用离线模式并在 Dataverse 中创建 Mobile Offline Profile 时使用——通过 3 道审批关卡设计每张表的行范围、关系、列和同步频率。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

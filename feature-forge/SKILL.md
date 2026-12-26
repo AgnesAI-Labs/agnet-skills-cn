@@ -1,8 +1,8 @@
 ---
 name: "feature-forge"
-name_zh: "特征锻造"
+name_zh: "需求特性工坊"
 description: "Conducts structured requirements workshops to produce feature specifications, user stories, EARS-format functional requirements, acceptance criteria, and implementation checklists. Use when defining new features, gathering requirements, or writing specifications. Invoke for feature definition, requirements gathering, user stories, EARS format specs, PRDs, acceptance criteria, or requirement matrices."
-description_zh: "举办结构化需求研讨会，以生成功能规范、用户故事、EARS 格式的功能需求、验收标准和实施检查表。在定义新功能、收集需求或编写规范时使用。调用功能定义、需求收集、用户故事、EARS 格式规范、PRD、验收标准或需求矩阵。"
+description_zh: "通过结构化的需求研讨会产出功能规格、用户故事、EARS 格式的功能需求、验收标准和实现检查清单。适用于定义新功能、收集需求或编写规格说明时。可用于功能定义、需求收集、用户故事、EARS 格式规格、PRD、验收标准或需求矩阵。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

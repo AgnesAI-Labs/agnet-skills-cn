@@ -1,8 +1,8 @@
 ---
 name: "crossing-the-chasm"
-name_zh: "穿越鸿沟"
+name_zh: "《Crossing the Chasm》市场跨越框架"
 description: "Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for \"growth stalled after early adopters\" or \"which segment first\". Naming or framing a product: obviously-awesome."
-description_zh: "在为科技产品选择第一个市场、计划其上市、赢得主流买家或排队参考之前进行加载，即使用户提供了所有事实。用于“早期采用者之后增长停滞”或“哪个细分市场首先出现”。为产品命名或框架：显然很棒。"
+description_zh: "在为科技产品挑选首个市场、规划其上市推广（go-to-market）、赢取主流买家或积累参考客户之前加载，即使用户给出全部事实也应加载。适用于「早期用户之后增长就停滞了」「应该先打哪个细分市场」。为产品命名或定位，请参考 obviously-awesome。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

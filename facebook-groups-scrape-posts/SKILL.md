@@ -1,8 +1,8 @@
 ---
 name: "facebook-groups-scrape-posts"
-name_zh: "Facebook Groups 抓取帖子"
+name_zh: "《Facebook Groups》帖子抓取"
 description: "Scrapes posts from a Facebook group given a group URL, sort order, and desired count — returns structured post metadata including post_id, permalink, author, timestamp, body text, images/videos, reaction counts, reaction type breakdown, comment count, and share count. Use when: user wants to scrape/extract Facebook group posts, collect FB group content, harvest group data, get posts from a Facebook group, monitor Facebook group activity, bulk export group posts, facebook groups scraping, facebook-groups-scrape-posts, fetch FB group feed."
-description_zh: "给定群组 URL、排序顺序和所需计数，从 Facebook 群组中抓取帖子 — 返回结构化帖子元数据，包括 post_id、永久链接、作者、时间戳、正文、图像/视频、反应计数、反应类型细分、评论计数和分享计数。使用场合：用户想要抓取/提取 Facebook 群组帖子、收集 FB 群组内容、收获群组数据、从 Facebook 群组获取帖子、监控 Facebook 群组活动、批量导出群组帖子、Facebook 群组抓取、facebook-groups-scrape-posts、获取 FB 群组提要。"
+description_zh: "给定群组 URL、排序方式和所需数量，抓取 Facebook 群组中的帖子——返回结构化帖子元数据，包括 post_id、permalink、作者、时间戳、正文、图片/视频、互动数、表情反应类型明细、评论数和分享数。适用于用户想要抓取或提取 Facebook 群组帖子、收集 FB 群组内容、采集群组数据、获取某个 Facebook 群组的帖子、监控 Facebook 群组动态、批量导出群组帖子，或提到 facebook groups scraping、facebook-groups-scrape-posts、fetch FB group feed 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

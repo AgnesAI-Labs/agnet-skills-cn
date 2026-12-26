@@ -1,8 +1,8 @@
 ---
 name: "defold-core"
-name_zh: "Defold 核心"
+name_zh: "《Defold》核心开发"
 description: "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. Use for .collection or .script files, on_input never firing, a proxy that never loads, or \"could not be found when dispatching message\". Not for LÖVE (`love2d-core`), HUD rules (`game-ui-ux`) or physics feel (`physics-tuning`)."
-description_zh: "在 Lua 中构建和调试 Defold 1.14 游戏：集合、游戏对象、输入焦点、msg.post 消息传递、工厂、集合代理和 Bob 构建。用于 .collection 或 .script 文件，on_input 永远不会触发，代理永远不会加载，或者“在分派消息时找不到”。不适用于 LÖVE（`love2d-core`）、HUD 规则（`game-ui-ux`）或物理感觉（`physical-tuning`）。"
+description_zh: "用 Lua 构建并调试 Defold 1.14 游戏：collection、game object、输入焦点、msg.post 消息传递、factory、collection proxy 以及 Bob 构建。适用于 .collection 或 .script 文件、on_input 从不触发、proxy 始终不加载，或「could not be found when dispatching message」。不适用于 LÖVE（`love2d-core`）、HUD 规则（`game-ui-ux`）或物理手感（`physics-tuning`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

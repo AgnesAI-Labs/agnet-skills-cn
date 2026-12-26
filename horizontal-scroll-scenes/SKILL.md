@@ -1,8 +1,8 @@
 ---
 name: "horizontal-scroll-scenes"
-name_zh: "水平的滚动 Scenes"
+name_zh: "横向滚动分镜"
 description: "Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with native scroll as the only input. One pure function turns scrollY into scene, dwell and move, so forward, reverse, scrollbar drags, fast skips and reload at depth all land on the right frame. Covers dwell versus transition budgets, a burn-wipe or pan between scenes, chapter index and progress UI, glide-to-scene links that skip intermediate scenes, keyboard and reduced-motion behaviour. Use for horizontal scrollytelling, multi-scene product tours, \"scroll down to travel sideways\", chapter carousels driven by the wheel, or any piece where a wheel-jacked slider keeps breaking on touch, keys, refresh or back."
-description_zh: "构建逐个场景的章节，这些章节在一个固定舞台上从左到右前进，同时用户垂直滚动，并将本机滚动作为唯一的输入。一个纯函数将scrollY 转换为场景、停留和移动，因此前进、后退、滚动条拖动、快速跳过和深度重新加载都落在右侧帧上。涵盖停留与过渡预算、场景之间的烧录或平移、章节索引和进度 UI、跳过中间场景的滑行到场景链接、键盘和简化运动行为。用于水平滚动讲述、多场景产品导览、“向下滚动以横向移动”、由轮子驱动的章节轮播，或轮式滑块在触摸、按键、刷新或返回时不断中断的任何部分。"
+description_zh: "构建逐场景的章节，在一个固定舞台内随用户垂直滚动而自左向右推进，只以原生滚动作为输入。由单个纯函数把 scrollY 转成场景、停留和移动，因此正向、反向、拖动滚动条、快速跳过和带深度刷新都能落在正确的帧上。涵盖停留与转场的时长预算、场景间的烧蚀擦除或平移、章节索引与进度 UI、跳过中间场景的直达链接、键盘和减少动效行为。适用于横向滚动叙事、多场景产品导览、“scroll down to travel sideways”、由滚轮驱动的章节轮播，或任何滚轮劫持滑块在触摸、按键、刷新或返回时不断失灵的作品。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

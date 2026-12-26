@@ -1,8 +1,8 @@
 ---
 name: "build-retrofuturistic-3d-worlds"
-name_zh: "构建 Retrofuturistic 3D 世界"
+name_zh: "复古未来 3D 世界"
 description: "Build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials, lighting, cockpit presentation and repeatable gameplay review."
-description_zh: "从代码、参考和道路布局到时代建筑、湿材料、照明、驾驶舱演示和可重复的游戏回顾，构建一个现实的复古未来主义 Three.js 区。"
+description_zh: "用代码从零构建写实的复古未来风 Three.js 街区，从参考与道路布局到时代建筑、湿润材质、光照、座舱视角呈现，以及可重复执行的玩法审查。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

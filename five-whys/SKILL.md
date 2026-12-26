@@ -1,8 +1,8 @@
 ---
 name: "five-whys"
-name_zh: "五 Whys"
+name_zh: "五问法根因分析"
 description: "Use for the 5 Whys, or when the user wants the root cause of a failure: \"why did this happen?\", \"this keeps breaking\", \"write the postmortem\", \"find the real cause\". Asks why repeatedly with evidence at each step, then sets countermeasures. Skip for one-off typos or when the cause is already proven."
-description_zh: "用于 5 个为什么，或者当用户想要失败的根本原因时：“为什么会发生这种情况？”、“这一直在破坏”、“写事后分析”、“找到真正的原因”。每一步都反复询问原因并提供证据，然后制定对策。跳过一次性错别字或原因已被证实的情况。"
+description_zh: "用于 5 Whys，或当用户想要找出失败根因时：\"why did this happen?\"、\"this keeps breaking\"、\"write the postmortem\"、\"find the real cause\"。每一步都带着证据反复追问为什么，然后设定对策。一次性拼写错误或原因已被证实的情况下跳过。"
 author: "ysskrishna"
 version: "2026.10.5"
 license: MIT

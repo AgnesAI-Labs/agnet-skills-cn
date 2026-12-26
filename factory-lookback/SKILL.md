@@ -1,8 +1,8 @@
 ---
 name: "factory-lookback"
-name_zh: "工厂 Lookback"
+name_zh: "《Factory》跨源回溯"
 description: "Experimental workflow for auditing recurring feedback, telemetry, errors, and brittle delivery paths to find systemic fixes. Use for periodic or requested cross-source lookbacks, not routine single-item intake."
-description_zh: "用于审核重复反馈、遥测、错误和脆弱交付路径以查找系统修复的实验工作流程。用于定期或请求的跨源回顾，而不是常规的单项摄入。"
+description_zh: "用于审计反复出现的反馈、遥测、错误与脆弱交付路径、以找出系统性修复的实验性工作流。适用于周期性或按需的跨来源回溯，而不是例行的单项处理。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

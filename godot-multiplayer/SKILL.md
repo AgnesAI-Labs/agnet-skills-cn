@@ -1,8 +1,8 @@
 ---
 name: "godot-multiplayer"
-name_zh: "Godot Multiplayer"
+name_zh: "《Godot》多人联机"
 description: "Godot 4 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. Use for online or LAN co-op in Godot, or a rejected RPC, spawned nodes missing on clients, or state that does not sync. Not for Roblox (`roblox-networking`), server exports (`godot-export`) or local split-screen (`camera-systems`)."
-description_zh: "Godot 4 高级多人游戏：ENet 主机和加入、带有 rpc_id() 的 @rpc、MultiplayerSpawner 和 MultiplayerSynchronizer，以及两个实例无头测试。用于 Godot 中的在线或 LAN 合作，或者拒绝 RPC，客户端上缺少生成的节点，或者状态不同步。不适用于 Roblox (`roblox-networking`)、服务器导出 (`godot-export`) 或本地分屏 (`camera-systems`)。"
+description_zh: "Godot 4 高层多人联机：ENet 主持与加入、@rpc 与 rpc_id()、MultiplayerSpawner 与 MultiplayerSynchronizer，并附双实例无头测试。适用于 Godot 中的在线或局域网合作，或 RPC 被拒、客户端缺少生成节点、状态不同步的问题。不适用于 Roblox（`roblox-networking`）、服务端导出（`godot-export`）或本地分屏（`camera-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

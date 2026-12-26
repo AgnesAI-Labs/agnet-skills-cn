@@ -1,8 +1,8 @@
 ---
 name: "specification-writing"
-name_zh: "规格写作"
+name_zh: "专利说明书撰写"
 description: "Write the full patent specification from claims and invention disclosure. Use when user says \"撰写说明书\", \"write specification\", \"写说明书\", \"patent description\", or wants to draft the complete patent specification."
-description_zh: "根据权利要求和发明公开内容撰写完整的专利说明书。当用户说“撰写说明书”、“写说明书”、“写说明书”、“专利说明书”或想要起草完整的专利说明书时使用。"
+description_zh: "根据权利要求书和发明披露撰写完整的专利说明书。当用户说 \"撰写说明书\"、\"write specification\"、\"写说明书\"、\"patent description\"，或想要起草完整的专利说明书时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

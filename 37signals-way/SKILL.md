@@ -1,8 +1,8 @@
 ---
 name: "37signals-way"
-name_zh: "37signals 方式"
+name_zh: "《37signals》产品开发框架"
 description: "Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team's plan or backlog, even when the user supplies all the facts. Use for \"projects keep overrunning\" or \"scope keeps growing\". To test demand, see lean-startup."
-description_zh: "在将项目范围限定到固定期限、削减或拒绝某个功能、替换冲刺或审查小团队的计划或积压工作之前进行加载，即使用户提供了所有事实。用于“项目不断超支”或“范围不断扩大”。要测试需求，请参阅精益创业。"
+description_zh: "在为固定截止日期划定项目范围、砍掉或拒绝功能、取代 sprint，或评审小团队的计划与待办清单之前加载，即使用户已给出全部事实也应加载。适用于「项目总是超期」「范围一直在膨胀」这类问题。要验证市场需求，请参考 lean-startup。"
 author: "wondelai"
 version: "1.5.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "godot-gdscript-headless-testing"
-name_zh: "Godot Gdscript 无头的测试"
+name_zh: "《Godot》GDScript 无头测试"
 description: "Runs Godot 4 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges. Owns Godot tests in CI. Use for GitHub Actions jobs or a headless run that hangs or exits 0 despite SCRIPT ERROR lines. Not for export in CI (`godot-export`), GDScript language (`godot-gdscript`) or Unity tests (`unity-csharp-scripting`)."
-description_zh: "使用 godot --headless 和在失败时以非零值退出的 SceneTree 运行器运行 Godot 4 GDScript 测试，因此 CI 可以控制合并。拥有 CI 中的 Godot 测试。用于 GitHub Actions 作业或无头运行，尽管存在 SCRIPT ERROR 行，但仍会挂起或退出 0。不适用于 CI (`godot-export`)、GDScript 语言 (`godot-gdscript`) 或 Unity 测试 (`unity-csharp-scripting`) 中的导出。"
+description_zh: "用 godot --headless 和 SceneTree 运行器执行 Godot 4 GDScript 测试，失败时以非零码退出，让 CI 可以拦截合并。负责 CI 中的 Godot 测试。适用于 GitHub Actions 作业，或无头运行挂起、虽出现 SCRIPT ERROR 行却以 0 退出。不适用于 CI 中的导出（`godot-export`）、GDScript 语言本身（`godot-gdscript`）或 Unity 测试（`unity-csharp-scripting`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

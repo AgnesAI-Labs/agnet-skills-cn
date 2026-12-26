@@ -1,8 +1,8 @@
 ---
 name: "investing"
-name_zh: "投资"
+name_zh: "《Investing.com》金融数据抓取"
 description: "Investing.com via HTML scrape: cotizaciones, historico OHLCV, fundamentals (income/balance/cashflow/ratios), dividendos, earnings, perfil de empresa. 81K+ equities, 344 commodities, 10K indices, 2.4K currencies, 10K ETFs, 4.1K cryptos. Cobertura global."
-description_zh: "Investing.com 通过 HTML 抓取：cotizaciones、historyo OHLCV、基本面（收入/余额/现金流/比率）、股息、收益、perfil de empresa。 81K+ 股票、344 种商品、10K 指数、2.4K 货币、10K ETF、4.1K 加密货币。科贝图拉全球。"
+description_zh: "通过 HTML 抓取 Investing.com：报价、OHLCV 历史、基本面（利润表/资产负债表/现金流/比率）、股息、盈利、公司简介。覆盖 81K+ 股票、344 种大宗商品、1 万指数、2.4K 货币、1 万 ETF、4.1K crypto。全球覆盖。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

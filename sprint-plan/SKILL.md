@@ -1,8 +1,8 @@
 ---
 name: "sprint-plan"
-name_zh: "迭代计划"
+name_zh: "迭代规划"
 description: "Plan a sprint with capacity estimation, story selection, dependency mapping, and risk identification. Use when preparing for sprint planning, estimating team capacity, selecting stories, or balancing sprint scope against velocity."
-description_zh: "通过容量估计、故事选择、依赖关系映射和风险识别来规划冲刺。在准备冲刺计划、评估团队能力、选择故事或平衡冲刺范围与速度时使用。"
+description_zh: "规划一个 sprint：估算产能、挑选 story、梳理依赖关系并识别风险。适用于准备 sprint 规划会、估算团队产能、挑选 story，或让 sprint 范围与团队速度（velocity）相匹配。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

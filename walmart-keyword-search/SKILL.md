@@ -1,8 +1,8 @@
 ---
 name: "walmart-keyword-search"
-name_zh: "Walmart Keyword 搜索"
+name_zh: "《Walmart》关键词搜索"
 description: "Walmart keyword search scraper: input a search keyword and page number, navigate to walmart.com search results, extract paginated product listings with itemId, url, title, brand, image, price, wasPrice, rating, reviewCount, availability, seller info, fulfillmentBadge, classType, and shortDescription. Use when user mentions walmart search, walmart keyword search, search walmart products, scrape walmart search results, walmart search scraper, walmart product search, search items on walmart, walmart search by keyword, walmart product listing, get walmart search data, extract walmart products, walmart search results scraper, walmart shop search, walmart catalog search, walmart product list by keyword, walmart browse by keyword. Also applies to price comparison research on walmart, finding walmart product URLs in bulk, monitoring walmart search rankings, collecting walmart product data by category keyword."
-description_zh: "沃尔玛关键字搜索抓取工具：输入搜索关键字和页码，导航到 walmart.com 搜索结果，提取包含 itemId、url、标题、品牌、图像、价格、wasPrice、评级、reviewCount、可用性、卖家信息、fulfillmentBadge、classType 和 ShortDescription 的分页产品列表。当用户提到沃尔玛搜索、沃尔玛关键词搜索、搜索沃尔玛产品、抓取沃尔玛搜索结果、沃尔玛搜索抓取工具、沃尔玛产品搜索、在沃尔玛搜索商品、按关键字沃尔玛搜索、沃尔玛产品列表、获取沃尔玛搜索数据、提取沃尔玛产品、沃尔玛搜索结果抓取、沃尔玛商店搜索、沃尔玛目录搜索、按关键字沃尔玛产品列表、按关键字沃尔玛浏览时使用。也适用于沃尔玛比价研究、批量查找沃尔玛产品URL、监控沃尔玛搜索排名、按类别关键词收集沃尔玛产品数据。"
+description_zh: "Walmart 关键词搜索抓取：输入搜索关键词与页码，跳转到 walmart.com 搜索结果页，提取分页商品列表，含 itemId、url、title、brand、image、price、wasPrice、rating、reviewCount、availability、卖家信息、fulfillmentBadge、classType 与 shortDescription。当用户提到 walmart search、walmart keyword search、search walmart products、scrape walmart search results、walmart search scraper、walmart product search、search items on walmart、walmart search by keyword、walmart product listing、get walmart search data、extract walmart products、walmart search results scraper、walmart shop search、walmart catalog search、walmart product list by keyword、walmart browse by keyword 时使用。也适用于：walmart 上的比价调研、批量查找 walmart 商品 URL、监控 walmart 搜索排名，以及按品类关键词采集 walmart 商品数据。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

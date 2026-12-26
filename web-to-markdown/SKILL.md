@@ -1,8 +1,8 @@
 ---
 name: "web-to-markdown"
-name_zh: "网页 Markdown"
+name_zh: "网页转 Markdown"
 description: "Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by calling the local web2md CLI (Puppeteer + Readability), suitable for JS-rendered pages."
-description_zh: "仅当用户明确表示：“使用 web-to-markdown 技能...”（或“使用 web-to-markdown 技能...”）时才使用。通过调用本地 web2md CLI（Puppeteer + Readability）将网页 URL 转换为干净的 Markdown，适合 JS 渲染的页面。"
+description_zh: "仅在用户明确说 'use the skill web-to-markdown ...'（或 'use a skill web-to-markdown ...'）时使用。通过调用本地 web2md CLI（Puppeteer + Readability）将网页 URL 转换为干净的 Markdown，适用于 JS 渲染的页面。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

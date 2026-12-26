@@ -1,8 +1,8 @@
 ---
 name: "pestle-analysis"
-name_zh: "杵分析"
+name_zh: "《PESTLE》分析"
 description: "Perform a PESTLE analysis covering Political, Economic, Social, Technological, Legal, and Environmental factors. Use when assessing the macro environment, doing strategic planning, or evaluating external factors affecting your business."
-description_zh: "执行涵盖政治、经济、社会、技术、法律和环境因素的 PESTLE 分析。在评估宏观环境、制定战略规划或评估影响您业务的外部因素时使用。"
+description_zh: "开展 PESTLE 分析，覆盖政治（Political）、经济（Economic）、社会（Social）、技术（Technological）、法律（Legal）和环境（Environmental）因素。适用于评估宏观环境、进行战略规划，或审视影响业务的外部因素。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

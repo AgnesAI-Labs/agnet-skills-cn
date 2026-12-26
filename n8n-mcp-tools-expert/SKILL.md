@@ -1,8 +1,8 @@
 ---
 name: "n8n-mcp-tools-expert"
-name_zh: "N8N MCP 工具专家"
+name_zh: "《n8n》MCP 工具专家"
 description: "Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using any n8n-mcp tool. Provides tool selection guidance, parameter formats, and common patterns."
-description_zh: "有效使用 n8n-mcp MCP 工具的专家指南。在搜索节点、验证配置、访问模板、管理工作流程或使用任何 n8n-mcp 工具时使用。提供工具选择指南、参数格式和常见模式。"
+description_zh: "高效使用 n8n-mcp MCP 工具的专家指南。适用于搜索节点、校验配置、获取模板、管理工作流或使用任何 n8n-mcp 工具时，提供工具选择指引、参数格式和常见模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

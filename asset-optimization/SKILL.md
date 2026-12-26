@@ -2,7 +2,7 @@
 name: "asset-optimization"
 name_zh: "资产优化"
 description: "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP."
-description_zh: "验证和优化 Blender 资源的多边形数、拓扑、UV 效率、材料计数、命名、集合和游戏就绪性能。在通过 MCP 导出所有生产资产之前使用。"
+description_zh: "校验并优化 Blender 资产的面数、拓扑、UV 效率、材质数量、命名、集合和游戏就绪性能。适用于所有生产资产导出前的检查，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "design-game-encounters"
-name_zh: "设计游戏 Encounters"
+name_zh: "游戏遭遇战设计"
 description: "Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and difficulty validation."
-description_zh: "设计、实现、调整或测试 Three.js 动作游戏遭遇。用于竞技场布局、敌人构成、生成节奏、目标、Boss 阶段、奖励节奏、遭遇装置和难度验证。"
+description_zh: "设计、实现、调优或测试 Three.js 动作游戏的遭遇战。适用于场地布局、敌人组合、刷新节奏、目标、Boss 阶段、奖励节奏、遭遇战夹具以及难度验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

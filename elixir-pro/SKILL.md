@@ -1,8 +1,8 @@
 ---
 name: "elixir-pro"
-name_zh: "灵丹妙药亲"
+name_zh: "《Elixir》开发专家"
 description: "Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems."
-description_zh: "使用 OTP 模式、监督树和 Phoenix LiveView 编写惯用的 Elixir 代码。掌握并发、容错和分布式系统。"
+description_zh: "编写符合惯用法的 Elixir 代码，运用 OTP 模式、监督树和 Phoenix LiveView。精通并发、容错和分布式系统。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

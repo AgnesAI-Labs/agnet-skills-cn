@@ -1,8 +1,8 @@
 ---
 name: "release-threeui-demo"
-name_zh: "发布 Threeui 演示"
+name_zh: "《ThreeUI》交互作品发布"
 description: "Release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills, and one Fil post with platform variants for X, Threads and LinkedIn."
-description_zh: "在 ThreeUI 上发布一个交互式 Web 项目，其中包含直接 HTML 预览、经过验证的 4K60 MP4、开源技术技能以及一篇包含 X、Threads 和 LinkedIn 平台变体的 Fil 帖子。"
+description_zh: "在 ThreeUI 上发布交互式 Web 项目，包含直接可看的 HTML 预览、经核验的 4K60 MP4、开源技术技能，以及一条带 X、Threads 和 LinkedIn 平台变体的 Fil 帖子。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

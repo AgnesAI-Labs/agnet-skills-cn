@@ -1,8 +1,8 @@
 ---
 name: "geo-database"
-name_zh: "地理数据库"
+name_zh: "NCBI GEO 表达数据库"
 description: "Access NCBI GEO for gene expression/genomics data. Search/download microarray and RNA-seq datasets (GSE, GSM, GPL), retrieve SOFT/Matrix files, for transcriptomics and expression analysis."
-description_zh: "访问 NCBI GEO 获取基因表达/基因组数据。搜索/下载微阵列和 RNA-seq 数据集（GSE、GSM、GPL），检索 SOFT/Matrix 文件，用于转录组学和表达分析。"
+description_zh: "访问 NCBI GEO 的基因表达与基因组学数据。检索或下载微阵列和 RNA-seq 数据集（GSE、GSM、GPL），获取 SOFT/Matrix 文件，用于转录组学和表达分析。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

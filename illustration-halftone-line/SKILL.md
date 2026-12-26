@@ -1,8 +1,8 @@
 ---
 name: "illustration-halftone-line"
-name_zh: "插画 Halftone 线"
+name_zh: "半调网点线稿插画"
 description: "Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits are a confident black line with a slight hand wobble and contours left open, grey tones made only of fine halftone dots clipped to shapes, a few solid black masses (hair, leaves, a bag, a black tee), warm off-white paper and no colour at all. Covers the two-ink palette, line weights, the open-contour and stipple techniques, a seeded compiler that turns tone tags into dot fills, rubbery long-limbed characters and expressive hands, doodles, floor pools and a render-and-critique loop. Use when someone asks for halftone, stipple, dotted, risograph-like, newsprint, black-and-white, monochrome line, editorial line or zine-style illustrations, or for empty states, onboarding, 404 pages, blog headers, feature spots and marketing cards in that look."
-description_zh: "以半色调线条风格绘制手工创作的 SVG 点插图，用于设计和编码场景。识别特征是一条自信的黑色线条，手部轻微晃动，轮廓保持开放，灰色调仅由剪裁成形状的精细半色调点组成，一些纯黑色块（头发、树叶、一个包、一件黑色 T 恤）、温暖的灰白色纸张和根本没有颜色。涵盖两种墨水调色板、线条粗细、开放轮廓和点画技术、将色调标签转换为点填充的种子编译器、橡胶般的长肢角色和富有表现力的手、涂鸦、地板池以及渲染和评论循环。当有人要求提供半色调、点画、点画、类似版画、新闻纸、黑白、单色线条、编辑线条或杂志风格的插图，或者需要空状态、入门、404 页面、博客标题、特色点和营销卡等外观时使用。"
+description_zh: "以半调网点线条风格为设计与编程场景绘制手工编写的 SVG 点缀插画。识别特征是自信的黑色线条并带轻微手绘抖动、轮廓保持开放，灰色调仅由裁切到形状内的细密半调圆点构成，少量实心黑色块（头发、叶子、包、黑色 T 恤），暖米白纸张，完全不用彩色。涵盖双墨配色、线宽、开放轮廓与点描技法、把色调标签转成圆点填充的带种子编译器、柔软长肢的角色和富有表现力的手、涂鸦、地面水洼，以及渲染—批评循环。适用于用户需要半调、点描、圆点、类孔版、新闻纸、黑白、单色线条、编辑线条或 zine 风格插画，或用于该风格的空状态、引导、404 页、博客头图、功能点睛图和营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

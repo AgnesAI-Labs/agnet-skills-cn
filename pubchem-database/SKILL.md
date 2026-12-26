@@ -1,8 +1,8 @@
 ---
 name: "pubchem-database"
-name_zh: "Pubchem 数据库"
+name_zh: "《PubChem》化合物数据库"
 description: "Query PubChem via PUG-REST API/PubChemPy (110M+ compounds). Search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics."
-description_zh: "通过 PUG-REST API/PubChemPy 查询 PubChem（1.1 亿+化合物）。按名称/CID/SMILES 搜索、检索属性、相似性/子结构搜索、生物活性、化学信息学。"
+description_zh: "通过 PUG-REST API / PubChemPy 查询 PubChem（1.1 亿+ 化合物）。按名称、CID、SMILES 搜索，获取化合物性质，进行相似性或子结构搜索、生物活性查询，用于化学信息学。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

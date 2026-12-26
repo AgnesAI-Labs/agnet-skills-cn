@@ -1,8 +1,8 @@
 ---
 name: "ansoff-matrix"
-name_zh: "Ansoff 矩阵"
+name_zh: "《Ansoff》矩阵分析"
 description: "Generate an Ansoff Matrix analysis mapping growth strategies across market penetration, market development, product development, and diversification. Use when considering growth options, planning market expansion, or evaluating strategic growth paths."
-description_zh: "生成安索夫矩阵分析，映射市场渗透、市场开发、产品开发和多元化的增长战略。在考虑增长选项、规划市场扩张或评估战略增长路径时使用。"
+description_zh: "生成 Ansoff 矩阵分析，把增长策略映射到市场渗透、市场开发、产品开发和多元化四个方向。适用于考量增长选项、规划市场扩张，或评估战略增长路径。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

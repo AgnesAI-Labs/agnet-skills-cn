@@ -1,8 +1,8 @@
 ---
 name: "threejs-towers"
-name_zh: "Three.js Towers"
+name_zh: "《Three.js》程序化塔楼"
 description: "Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas, castles, domes and spires from parameters instead of mesh files, hip roofs with flying eaves driven by a single profile function, and a clipping-plane build animation where everything below a rising line is finished work and scaffolding stands above it. Use for construction studies, architectural title sequences, procedural landmarks, or any hero object that should build itself rather than fade in."
-description_zh: "在 Three.js 中按程序生成建筑并拍摄其组装过程 - 一个小型几何词汇，可根据参数而不是网格文件构建宝塔、城堡、圆顶和尖顶、由单个轮廓函数驱动的带有飞檐的四坡屋顶，以及一个剪裁平面构建动画，其中上升线下方的所有内容均已完成，脚手架位于其上方。用于构造研究、建筑标题序列、程序地标或任何应该自行构建而不是淡入的英雄对象。"
+description_zh: "在 Three.js 中程序化生成建筑并拍摄其组装过程：一套小型的几何语汇，依据参数而非网格文件构建塔、城堡、穹顶和尖塔；由单个轮廓函数驱动的飞檐庑殿屋顶；以及裁剪平面的建造动画，升起的线以下都是已完成的工程，线上方则是脚手架。适用于建构研究、建筑片头序列、程序化地标，或任何应当自行构建而不是淡入的主视觉物件。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

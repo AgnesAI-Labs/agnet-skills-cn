@@ -1,8 +1,8 @@
 ---
 name: "powershell-windows"
-name_zh: "PowerShell Windows"
+name_zh: "《PowerShell》Windows 模式"
 description: "PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling."
-description_zh: "PowerShell Windows 模式。关键陷阱、运算符语法、错误处理。"
+description_zh: "PowerShell 在 Windows 上的常见模式，涵盖关键陷阱、运算符语法与错误处理。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

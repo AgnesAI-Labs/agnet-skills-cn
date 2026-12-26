@@ -1,8 +1,8 @@
 ---
 name: "grammar-check"
-name_zh: "语法检查"
+name_zh: "语法与行文检查"
 description: "Identify grammar, logical, and flow errors in text and suggest targeted fixes without rewriting the entire text. Use when proofreading content, checking writing quality, or reviewing a draft."
-description_zh: "识别文本中的语法、逻辑和流程错误，并提出有针对性的修复建议，而无需重写整个文本。在校对内容、检查写作质量或审阅草稿时使用。"
+description_zh: "找出文本中的语法、逻辑和行文流畅问题，并给出针对性的修改建议，不重写全文。适用于校对内容、检查写作质量或审阅草稿。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

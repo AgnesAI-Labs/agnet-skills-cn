@@ -1,8 +1,8 @@
 ---
 name: "one-page-marketing"
-name_zh: "一页面营销"
+name_zh: "《The 1-Page Marketing Plan》营销规划"
 description: "Load before you write or review a small business marketing plan, pick a target customer, choose channels or fix follow-up and referrals, even when given all the facts. Use for \"we need a marketing plan\" or \"leads go cold\". For one page that doesn't convert: cro-methodology."
-description_zh: "在编写或审查小型企业营销计划、选择目标客户、选择渠道或修复后续行动和推荐之前加载，即使提供了所有事实。用于“我们需要一个营销计划”或“销售线索变冷”。对于无法转换的页面：cro-methodology。"
+description_zh: "在撰写或评审小企业营销计划、选定目标客户、挑选渠道，或修复跟进与转介绍流程之前加载，即使已给出全部事实也应加载。适用于「我们需要一份营销计划」「线索进来后就凉了」。落地页转化不佳请参考 cro-methodology。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

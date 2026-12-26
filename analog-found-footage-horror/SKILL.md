@@ -1,8 +1,8 @@
 ---
 name: "analog-found-footage-horror"
-name_zh: "Analog 发现镜头恐怖"
+name_zh: "模拟录像与伪纪录片恐怖"
 description: "Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing."
-description_zh: "Blender 镜头的模拟、VHS、CRT 和现成片段恐怖美学，包括相机缺陷和纪录片取景。"
+description_zh: "用于 Blender 镜头的模拟信号、VHS、CRT 和伪纪录片恐怖美学，包括镜头瑕疵和纪录片式取景。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

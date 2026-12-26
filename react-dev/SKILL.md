@@ -1,8 +1,8 @@
 ---
 name: "react-dev"
-name_zh: "React 开发"
+name_zh: "《React》TypeScript 开发"
 description: "This skill should be used when building React components with TypeScript, typing hooks, handling events, or when React TypeScript, React 19, Server Components are mentioned. Covers type-safe patterns for React 18-19 including generic components, proper event typing, and routing integration (TanStack Router, React Router)."
-description_zh: "当使用 TypeScript 构建 React 组件、键入挂钩、处理事件或提到 React TypeScript、React 19、服务器组件时，应该使用此技能。涵盖 React 18-19 的类型安全模式，包括通用组件、正确的事件类型和路由集成（TanStack Router、React Router）。"
+description_zh: "在使用 TypeScript 构建 React 组件、为 hooks 添加类型、处理事件，或提到 React TypeScript、React 19、Server Components 时使用。涵盖 React 18-19 的类型安全模式，包括泛型组件、事件类型标注与路由集成（TanStack Router、React Router）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "technical-analyst"
-name_zh: "技术性的分析师"
+name_zh: "技术图表分析"
 description: "This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs. Use this skill when the user provides chart images and requests technical analysis, trend identification, support/resistance levels, scenario planning, or probability assessments based purely on chart data without consideration of news or fundamental factors."
-description_zh: "在分析股票、股指、加密货币或外汇对的每周价格图表时应使用此技能。当用户提供图表图像并请求技术分析、趋势识别、支撑/阻力水平、情景规划或纯粹基于图表数据而不考虑新闻或基本面因素的概率评估时，请使用此技能。"
+description_zh: "本技能适用于分析股票、股指、加密货币或外汇货币对的周线价格图表。当用户提供图表图片，并请求仅基于图表数据（不考虑新闻或基本面因素）做技术分析、趋势识别、支撑/压力位、情景规划或概率评估时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

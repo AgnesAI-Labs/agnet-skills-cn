@@ -1,8 +1,8 @@
 ---
 name: "amazon-asin-lookup-api-skill"
-name_zh: "Amazon Asin 查找 API 技能"
+name_zh: "《Amazon》ASIN 查询"
 description: "This skill helps users extract structured product details from Amazon using a specific ASIN (Amazon Standard Identification Number). Use this skill when the user asks to get Amazon product details by ASIN, lookup Amazon product title and price using ASIN, extract Amazon product ratings and reviews count for a specific ASIN, check Amazon product availability and current price, get Amazon product description and features via ASIN, enrich product catalog with Amazon data using ASIN, monitor Amazon product price changes for specific ASINs, retrieve Amazon product brand and material information, fetch Amazon product images and specifications by ASIN, validate Amazon ASIN and get product metadata."
-description_zh: "此技能可帮助用户使用特定的 ASIN（亚马逊标准识别号）从亚马逊提取结构化产品详细信息。当用户要求按 ASIN 获取亚马逊产品详细信息、使用 ASIN 查找亚马逊产品标题和价格、提取特定 ASIN 的亚马逊产品评级和评论计数、检查亚马逊产品可用性和当前价格、通过 ASIN 获取亚马逊产品描述和功能、使用 ASIN 使用亚马逊数据丰富产品目录、监控特定 ASIN 的亚马逊产品价格变化、检索亚马逊产品品牌和材料信息、按 ASIN 获取亚马逊产品图像和规格、验证亚马逊 ASIN 并获取产品元数据时，请使用此技能。"
+description_zh: "本技能帮助用户通过指定 ASIN（Amazon Standard Identification Number）提取结构化的 Amazon 商品详情。当用户要求按 ASIN 获取 Amazon 商品详情、用 ASIN 查询商品标题与价格、提取指定 ASIN 的评分与评价数、查询商品库存与当前价格、通过 ASIN 获取商品描述与卖点、用 ASIN 丰富商品目录数据、监控特定 ASIN 的价格变化、获取商品品牌与材质信息、按 ASIN 抓取商品图片与规格、校验 Amazon ASIN 并获取商品元数据时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

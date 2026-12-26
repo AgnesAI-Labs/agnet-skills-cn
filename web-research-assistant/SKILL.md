@@ -1,8 +1,8 @@
 ---
 name: "web-research-assistant"
-name_zh: "网页研究助手"
+name_zh: "网络调研助手"
 description: "AI-powered web research assistant that leverages BrowserAct API to supplement restricted web access by searching the internet for additional information. Designed for OpenClaw and Claude Code."
-description_zh: "由人工智能驱动的网络研究助理，利用 BrowserAct API 通过搜索互联网获取更多信息来补充受限的网络访问。专为 OpenClaw 和 Claude 代码而设计。"
+description_zh: "基于 AI 的网络调研助手，借助 BrowserAct API 在互联网上搜索补充信息，用于弥补受限的网络访问。面向 OpenClaw 和 Claude Code 设计。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

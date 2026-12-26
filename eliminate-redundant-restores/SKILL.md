@@ -1,8 +1,8 @@
 ---
 name: "eliminate-redundant-restores"
-name_zh: "消除冗余还原"
+name_zh: "消除重复 NuGet 还原"
 description: "Remove repeated NuGet restores from multi-step .NET builds safely. USE FOR: build/test/publish steps that each restore, Directory.Build.rsp with -restore, safe restore suppression, NETSDK1004/NETSDK1047 after --no-restore. DO NOT USE FOR: slow first restore, only one restore, version or lock errors, unranked build slowness (use build-perf-baseline)."
-description_zh: "安全地从多步骤 .NET 构建中删除重复的 NuGet 恢复。用于：每次恢复的构建/测试/发布步骤、带有 -restore 的 Directory.Build.rsp、安全恢复抑制、--no-restore 之后的 NETSDK1004/NETSDK1047。请勿用于：第一次恢复缓慢、仅一次恢复、版本或锁定错误、未排序的构建缓慢（使用 build-perf-baseline）。"
+description_zh: "安全地去除多步骤 .NET 构建中的重复 NuGet 还原。适用：每个都做还原的 build/test/publish 步骤、带 -restore 的 Directory.Build.rsp、安全地抑制还原、使用 --no-restore 后出现 NETSDK1004/NETSDK1047。不适用于：首次还原缓慢、仅有一次还原、版本或锁文件错误、未排序的构建缓慢（改用 build-perf-baseline）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

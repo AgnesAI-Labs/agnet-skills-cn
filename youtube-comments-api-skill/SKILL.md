@@ -1,8 +1,8 @@
 ---
 name: "youtube-comments-api-skill"
-name_zh: "YouTube Comments API 技能"
+name_zh: "《YouTube》评论数据提取"
 description: "This skill helps users extract structured video list data and comment data from YouTube using the BrowserAct API. The Agent should proactively apply this skill when users request searching for YouTube videos and their comments, analyzing viewer sentiment for a specific video topic, gathering audience feedback on AI or automation, extracting a list of top videos and their viewer reactions, compiling YouTube video data along with user opinions, retrieving competitor video titles and related audience discussions, monitoring public response to specific YouTube search keywords, summarizing comments from search results for market research, tracking viewer engagement metrics and replies for trending topics, collecting YouTube video URLs and author details alongside community discussions, or automating the extraction of YouTube comments without manual scraping."
-description_zh: "此技能可帮助用户使用 BrowserAct API 从 YouTube 提取结构化视频列表数据和评论数据。当用户请求搜索 YouTube 视频及其评论、分析观众对特定视频主题的情绪、收集观众对人工智能或自动化的反馈、提取热门视频列表及其观众反应、编译 YouTube 视频数据以及用户意见、检索竞争对手视频标题和相关观众讨论、监控公众对特定 YouTube 搜索关键字的反应、总结搜索结果中的评论以进行市场研究、跟踪观众参与度指标和热门主题的回复、收集 YouTube 视频 URL 和作者详细信息以及社区讨论或自动化时，代理应主动应用此技能无需手动抓取即可提取 YouTube 评论。"
+description_zh: "该技能帮助用户通过 BrowserAct API 从 YouTube 提取结构化视频列表数据与评论数据。当用户提出以下需求时，Agent 应主动应用：搜索 YouTube 视频及其评论、分析特定视频主题的观众情绪、收集观众对 AI 或自动化的反馈、提取热门视频列表及其观众反应、汇总 YouTube 视频数据与用户观点、获取竞品视频标题及相关观众讨论、监控特定 YouTube 搜索关键词的公众反应、汇总搜索结果中的评论用于市场研究、追踪热点话题的观众互动指标与回复、收集 YouTube 视频 URL 与作者详情及社区讨论，或无需手动抓取即可自动提取 YouTube 评论。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

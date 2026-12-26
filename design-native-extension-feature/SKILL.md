@@ -1,8 +1,8 @@
 ---
 name: "design-native-extension-feature"
-name_zh: "设计本地人扩展特征"
+name_zh: "设计原生扩展功能"
 description: "Capture a 2-3 line pitch from the user, draft a product overview (PRD.md) and a technical design (ARCHITECTURE.md) for a third-party `.ppmplugin` native control, then walk through every operation's iOS + Android implementation strategy with opinionated recommendations (library choice, hosting, key APIs, edge cases) and capture the agreed spec in ARCHITECTURE.md §3.<n>. The depth of ARCHITECTURE.md is what lets the scaffold skill generate complete working code instead of TODO placeholders. Iterates with the user until they approve both docs. Optionally seeds from a design doc / FRD URL. PRD.md + ARCHITECTURE.md are the source of truth for every downstream skill (generate, build, assemble). Run this BEFORE any code is generated."
-description_zh: "捕获用户的 2-3 行推介，为第三方“.ppmplugin”本机控件起草产品概述 (PRD.md) 和技术设计 (ARCHITECTURE.md)，然后通过固执己见的建议（库选择、托管、关键 API、边缘案例）遍历每个操作的 iOS + Android 实施策略，并捕获 ARCHITECTURE.md §3.<n> 中商定的规范。 ARCHITECTURE.md 的深度使得脚手架技能能够生成完整的工作代码而不是 TODO 占位符。与用户进行迭代，直到他们批准两个文档。可以选择从设计文档/FRD URL 获取种子。 PRD.md + ARCHITECTURE.md 是每个下游技能（生成、构建、组装）的事实来源。在生成任何代码之前运行此命令。"
+description_zh: "先获取用户 2-3 行的构想，为第三方 `.ppmplugin` 原生控件起草产品概述（PRD.md）和技术设计（ARCHITECTURE.md），再逐一讨论每项操作的 iOS + Android 实现策略并给出有主见的建议（库选型、托管方式、关键 API、边界情况），把达成一致的规格记录在 ARCHITECTURE.md §3.<n>。ARCHITECTURE.md 的深度决定了脚手架技能能否生成完整可运行的代码，而不是 TODO 占位符。与用户反复迭代直到两份文档都获批准。可选择性地从设计文档 / FRD URL 起步。PRD.md + ARCHITECTURE.md 是所有下游技能（generate、build、assemble）的事实来源。必须在生成任何代码之前运行本技能。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

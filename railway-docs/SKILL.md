@@ -1,8 +1,8 @@
 ---
 name: "railway-docs"
-name_zh: "铁路文档"
+name_zh: "《Railway》文档查询"
 description: "Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Railway works, or shares a docs.railway.com URL."
-description_zh: "获取最新的铁路文档以准确回答问题。当用户询问 Railway 功能、Railway 工作原理或共享 docs.railway.com URL 时使用。"
+description_zh: "获取最新的 Railway 文档以准确回答问题。当用户询问 Railway 功能、Railway 如何工作，或提供 docs.railway.com 链接时使用。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

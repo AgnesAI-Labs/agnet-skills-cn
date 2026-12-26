@@ -1,8 +1,8 @@
 ---
 name: "rag-sentence-transformers"
-name_zh: "RAG 句子 Transformers"
+name_zh: "《Sentence Transformers》嵌入"
 description: "Framework for state-of-the-art sentence, text, and image embeddings. Provides 5000+ pre-trained models for semantic similarity, clustering, and retrieval. Supports multilingual, domain-specific, and multimodal models. Use for generating embeddings for RAG, semantic search, or similarity tasks. Best for production embedding generation."
-description_zh: "最先进的句子、文本和图像嵌入框架。提供 5000 多个预训练模型，用于语义相似性、聚类和检索。支持多语言、特定领域和多模式模型。用于生成 RAG、语义搜索或相似性任务的嵌入。最适合生产嵌入生成。"
+description_zh: "用于句、文本和图像嵌入的前沿框架。提供 5000+ 预训练模型，适用于语义相似度、聚类和检索。支持多语言、领域专用和多模态模型。适用于为 RAG、语义搜索或相似度任务生成嵌入，最适合生产级嵌入生成。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

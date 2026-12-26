@@ -1,8 +1,8 @@
 ---
 name: "unreal-enhanced-input"
-name_zh: "Unreal 增强型输入"
+name_zh: "《Unreal》增强输入"
 description: "Unreal Engine 5 player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys. Use when wiring move, look or fire, building a rebind menu, or input does nothing, stops after respawn or fires every frame. Not for engine-neutral input design (`input-systems`) or the Character class (`unreal-cpp-gameplay`)."
-description_zh: "具有增强输入功能的虚幻引擎 5 玩家输入：输入操作 (IA_)、映射上下文 (IMC_)、ETriggerEvent 绑定和可重映射键。当连线移动、查看或触发、构建重新绑定菜单或输入不执行任何操作、重生后停止或每帧触发时使用。不适用于与引擎无关的输入设计（“输入系统”）或角色类（“unreal-cpp-gameplay”）。"
+description_zh: "用 Enhanced Input 处理 Unreal Engine 5 的玩家输入：Input Action（IA_）、Mapping Context（IMC_）、ETriggerEvent 绑定与可重映射按键。适用于连接移动、视角或开火逻辑、制作重绑定菜单，或输入无反应、重生后失效、每帧都触发。不适用于与引擎无关的输入设计（`input-systems`）或 Character 类（`unreal-cpp-gameplay`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

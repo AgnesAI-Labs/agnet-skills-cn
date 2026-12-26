@@ -1,8 +1,8 @@
 ---
 name: "post-training-simpo"
-name_zh: "帖子训练 Simpo"
+name_zh: "《SimPO》偏好优化"
 description: "Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 points on AlpacaEval 2.0). No reference model needed, more efficient than DPO. Use for preference alignment when want simpler, faster training than DPO/PPO."
-description_zh: "LLM 对齐的简单偏好优化。 DPO 的无参考替代方案，具有更好的性能（在 AlpacaEval 2.0 上+6.4 分）。无需参考模型，比DPO更高效。当需要比 DPO/PPO 更简单、更快的培训时，可用于偏好调整。"
+description_zh: "面向 LLM 对齐的简单偏好优化。作为 DPO 的无参考模型替代方案，性能更好（在 AlpacaEval 2.0 上提升 6.4 分）。无需参考模型，比 DPO 更高效。适用于希望训练比 DPO/PPO 更简单、更快时的偏好对齐。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

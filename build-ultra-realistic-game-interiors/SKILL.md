@@ -1,8 +1,8 @@
 ---
 name: "build-ultra-realistic-game-interiors"
-name_zh: "构建超现实的游戏 Interiors"
+name_zh: "超写实游戏室内场景"
 description: "Build or refine photoreal, walkable first-person interiors in Three.js. Use for the worn cyberpunk look of Nocturne Hotel, for rooms that lose realism when the camera moves, or for a reference-matched 9/10 pass on room lighting, materials and in-game interactions."
-description_zh: "在 Three.js 中构建或完善逼真、适合步行的第一人称室内设计。用于夜曲酒店的破旧赛博朋克外观、相机移动时失去真实感的房间，或用于房间照明、材质和游戏内交互的参考匹配 9/10 通行证。"
+description_zh: "在 Three.js 中构建或改进写实、可步行探索的第一人称室内场景。适用于 Nocturne Hotel 那种做旧赛博朋克质感、相机移动时失去真实感的房间，或要在房间光照、材质和游戏内交互上达到对照参考的 9/10 分水平。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

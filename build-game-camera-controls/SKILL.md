@@ -1,8 +1,8 @@
 ---
 name: "build-game-camera-controls"
-name_zh: "构建游戏相机 Controls"
+name_zh: "游戏相机控制"
 description: "Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls, and camera regression tests."
-description_zh: "实施或调整 Three.js 游戏摄像机。用于等距取景、跟随行为、轨道/变焦限制、遮挡、锁定、相机抖动、触摸相机控制和相机回归测试。"
+description_zh: "实现或调校 Three.js 游戏相机。适用于等距构图、跟随行为、环绕/缩放限制、遮挡处理、锁定、相机震动、触屏相机操控以及相机回归测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

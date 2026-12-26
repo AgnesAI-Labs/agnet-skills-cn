@@ -1,8 +1,8 @@
 ---
 name: "multimodal-llava"
-name_zh: "多式联运 Llava"
+name_zh: "《LLaVA》视觉语言助手"
 description: "Large Language and Vision Assistant. Enables visual instruction tuning and image-based conversations. Combines CLIP vision encoder with Vicuna/LLaMA language models. Supports multi-turn image chat, visual question answering, and instruction following. Use for vision-language chatbots or image understanding tasks. Best for conversational image analysis."
-description_zh: "大型语言和视觉助手。实现视觉指令调整和基于图像的对话。将 CLIP 视觉编码器与 Vicuna/LLaMA 语言模型相结合。支持多轮图像聊天、可视化问答、跟随指令。用于视觉语言聊天机器人或图像理解任务。最适合对话式图像分析。"
+description_zh: "大语言与视觉助手。支持视觉指令微调与基于图像的对话。将 CLIP 视觉编码器与 Vicuna/LLaMA 语言模型结合。支持多轮图像对话、视觉问答和指令遵循。适用于视觉语言聊天机器人或图像理解任务，最适合对话式图像分析。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

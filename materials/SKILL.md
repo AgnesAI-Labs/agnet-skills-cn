@@ -1,8 +1,8 @@
 ---
 name: "materials"
-name_zh: "Materials"
+name_zh: "材质制作"
 description: "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP."
-description_zh: "Blender PBR 和用于金属、木材、混凝土、织物、玻璃、污垢、铁锈和程序着色器的风格化材质创建。通过 MCP 在 Blender 中用于外观开发、材质重用和生产着色。"
+description_zh: "在 Blender 中创建 PBR 与风格化材质，涵盖金属、木材、混凝土、布料、玻璃、污垢、锈迹与程序化着色器。适用于通过 MCP 进行外观开发、材质复用与生产级着色。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

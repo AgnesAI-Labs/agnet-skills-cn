@@ -1,8 +1,8 @@
 ---
 name: "review-video-scenes"
-name_zh: "审查视频 Scenes"
+name_zh: "视频场景审校"
 description: "Use for video editing QA, rough cuts, tutorials and shot reviews. Find filler, AI slop, invented claims, accent drift, low-res footage, excess zoom, visual overlap, poor 3D work and misleading demos. List timecoded fixes for approval before changing existing scenes. Check and correct new scenes as you build them."
-description_zh: "用于视频编辑质量保证、粗剪、教程和镜头审查。查找填充内容、AI 废话、发明声明、口音漂移、低分辨率素材、过度变焦、视觉重叠、糟糕的 3D 作品和误导性演示。在更改现有场景之前列出时间编码的修复程序以供批准。在构建新场景时检查并更正它们。"
+description_zh: "用于视频剪辑质检、粗剪、教程和镜头审阅。找出废话、AI 味套话、杜撰的说法、口音漂移、低分辨率素材、过度缩放、视觉重叠、粗糙的 3D 效果和误导性演示。在改动现有场景前，先列出带时间码的修改建议待确认。构建新场景时同步检查并修正。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

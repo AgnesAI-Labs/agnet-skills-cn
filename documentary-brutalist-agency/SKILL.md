@@ -1,8 +1,8 @@
 ---
 name: "documentary-brutalist-agency"
-name_zh: "纪录片野兽派代理机构"
+name_zh: "纪实粗野派机构站"
 description: "Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, hard black-and-white chapters, exposed grids, documentary imagery, irregular collages, restrained parallax, brutalist navigation, and accessible FAQ controls."
-description_zh: "创建或重新设计创意机构、制作工作室、建筑、文化和作品集网站，其中包括广告牌排版、硬质黑白章节、暴露网格、纪实图像、不规则拼贴、受限视差、野兽派导航和易于访问的常见问题解答控件。"
+description_zh: "创建或重新设计创意机构、制作工作室、建筑、文化和作品集网站，采用广告牌式排印、黑白分明的硬朗章节、裸露网格、纪实影像、不规则拼贴、克制的视差、粗野派导航和无障碍的 FAQ 控件。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

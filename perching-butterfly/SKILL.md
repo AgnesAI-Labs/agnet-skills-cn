@@ -1,8 +1,8 @@
 ---
 name: "perching-butterfly"
-name_zh: "Perching 蝴蝶"
+name_zh: "蝴蝶栖停动画"
 description: "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed."
-description_zh: "制作一只小型 3D 蝴蝶的动画，它在飞行中倾斜，接近实际的植物表面，用铰接的翅膀停住，并在受到干扰时起飞。"
+description_zh: "动画化一只 3D 小蝴蝶：飞行时侧倾、靠近真实的植物表面、以铰接的翅膀停落，受到惊扰时起飞。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

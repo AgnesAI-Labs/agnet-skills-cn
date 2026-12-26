@@ -1,8 +1,8 @@
 ---
 name: "router"
-name_zh: "路由器"
+name_zh: "游戏开发技能路由"
 description: "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill. Use for making a game, or when unsure which gamedev skill fits a gameplay, art, UI, audio, AI, genre or shipping task."
-description_zh: "将任何游戏开发请求路由到正确的技能：检测引擎（Godot、Unity、Unreal、Ebitengine、Bevy、Phaser、PixiJS、 Three.js、Defold、LÖVE、pygame、Roblox）和任务，然后读取所选技能。用于制作游戏，或不确定哪种游戏开发技能适合游戏玩法、美术、UI、音频、AI、类型或运输任务时。"
+description_zh: "把任何游戏开发请求路由到合适的技能：识别引擎（Godot、Unity、Unreal、Ebitengine、Bevy、Phaser、PixiJS、three.js、Defold、LÖVE、pygame、Roblox）与任务类型，再读取选中的技能。适用于制作游戏，或不确定哪个游戏开发技能适合玩法、美术、UI、音频、AI、品类或发布任务时。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

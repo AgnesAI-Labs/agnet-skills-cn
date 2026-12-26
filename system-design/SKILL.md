@@ -1,8 +1,8 @@
 ---
 name: "system-design"
-name_zh: "系统设计"
+name_zh: "系统架构设计"
 description: "Load before you plan servers, databases, caches or queues, size them for growth, or review a system design, even when the user supplies all the facts. Use for \"will this scale\", \"how many servers do we need\" or \"system design interview\". Database choice or data races: ddia-systems."
-description_zh: "在规划服务器、数据库、缓存或队列、调整它们的增长规模或审查系统设计之前加载，即使用户提供了所有事实。用于“是否可以扩展”、“我们需要多少台服务器”或“系统设计面试”。数据库选择或数据竞争：ddia-systems。"
+description_zh: "在规划服务器、数据库、缓存或队列，为增长做容量估算，或评审系统设计之前加载，即使用户已给出全部事实也应加载。适用于「这个能扩展吗」「我们需要多少台服务器」「系统设计面试」。数据库选型或数据竞态请参考 ddia-systems。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

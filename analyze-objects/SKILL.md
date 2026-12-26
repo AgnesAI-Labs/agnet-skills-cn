@@ -1,8 +1,8 @@
 ---
 name: "analyze-objects"
-name_zh: "分析 Objects"
+name_zh: "对象中心流程分析"
 description: "Use when analyzing interacting object types, object-centric processes, leading-object executions or cross-object delay."
-description_zh: "在分析交互对象类型、以对象为中心的流程、引导对象执行或跨对象延迟时使用。"
+description_zh: "适用于分析相互作用的物件类型、对象中心流程、主导对象执行或跨对象延迟时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

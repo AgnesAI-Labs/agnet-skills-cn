@@ -1,8 +1,8 @@
 ---
 name: "agents-langchain"
-name_zh: "智能体 Langchain"
+name_zh: "LangChain LLM 应用开发"
 description: "Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, Anthropic, Google), 500+ integrations, ReAct agents, tool calling, memory management, and vector store retrieval. Use for building chatbots, question-answering systems, autonomous agents, or RAG applications. Best for rapid prototyping and production deployments."
-description_zh: "用于使用代理、链和 RAG 构建 LLM 支持的应用程序的框架。支持多个提供商（OpenAI、Anthropic、Google）、500 多个集成、ReAct 代理、工具调用、内存管理和向量存储检索。用于构建聊天机器人、问答系统、自主代理或 RAG 应用程序。最适合快速原型设计和生产部署。"
+description_zh: "用于构建带智能体、链和 RAG 的 LLM 应用的框架。支持多种模型提供方（OpenAI、Anthropic、Google）、500+ 集成、ReAct 智能体、工具调用、记忆管理和向量存储检索。适用于构建聊天机器人、问答系统、自主智能体或 RAG 应用，最适合快速原型开发和生产部署。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

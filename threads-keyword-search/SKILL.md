@@ -1,8 +1,8 @@
 ---
 name: "threads-keyword-search"
-name_zh: "Threads Keyword 搜索"
+name_zh: "《Threads》关键词与话题搜索"
 description: "Searches Threads posts by keyword or hashtag and returns matching posts with engagement metrics, extracted from SSR-embedded JSON. Use when user asks to search Threads posts, find Threads content by topic, scrape Threads search results, collect Threads posts about a keyword, monitor Threads hashtag activity, pull Threads posts mentioning a term, gather Threads content by hashtag, search for posts on Threads, extract Threads search feed, get trending posts on Threads, find Threads discussions about a subject, or fetch recent or top Threads posts by keyword."
-description_zh: "按关键字或主题标签搜索 Threads 帖子，并返回具有从 SSR 嵌入的 JSON 中提取的参与度指标的匹配帖子。当用户要求搜索 Threads 帖子、按主题查找 Threads 内容、抓取 Threads 搜索结果、收集有关关键字的 Threads 帖子、监控 Threads 主题标签活动、拉取提及某个术语的 Threads 帖子、按主题标签收集 Threads 内容、搜索 Threads 上的帖子、提取 Threads 搜索源、获取 Threads 上的热门帖子、查找有关某个主题的 Threads 讨论或按关键字获取最近或热门 Threads 帖子时使用。"
+description_zh: "按关键词或话题标签搜索 Threads 帖子，返回匹配的帖子及互动指标，数据从 SSR 内嵌 JSON 中提取。适用于用户要求搜索 Threads 帖子、按主题查找 Threads 内容、抓取 Threads 搜索结果、收集关于某关键词的 Threads 帖子、监控 Threads 话题标签动态、获取提及某词语的 Threads 帖子、按话题标签收集 Threads 内容、在 Threads 上搜索帖子、提取 Threads 搜索信息流、获取 Threads 热门帖子、查找关于某主题的 Threads 讨论，或按关键词获取最近或最热的 Threads 帖子。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

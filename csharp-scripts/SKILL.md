@@ -1,8 +1,8 @@
 ---
 name: "csharp-scripts"
-name_zh: "C# 脚本"
+name_zh: "基于文件的 C# 应用"
 description: "Run file-based C# apps with the .NET CLI when the user explicitly wants C#/.NET code without creating a project. Use for C# language/API experiments, one-file C# apps, small multi-file C# apps composed with `#:include`/`#:exclude`, or C# file-based apps linked with `#:ref`. Do not use for language-agnostic throwaway scripts, generic computations, Python/PowerShell-style automation, full projects, or existing app integration."
-description_zh: "当用户明确需要 C#/.NET 代码而不创建项目时，使用 .NET CLI 运行基于文件的 C# 应用程序。用于 C# 语言/API 实验、单文件 C# 应用程序、由 `#:include`/`#:exclude` 组成的小型多文件 C# 应用程序，或与 `#:ref` 链接的基于 C# 文件的应用程序。请勿用于与语言无关的一次性脚本、通用计算、Python/PowerShell 式自动化、完整项目或现有应用程序集成。"
+description_zh: "在用户明确想要 C#/.NET 代码而不创建项目时，用 .NET CLI 运行基于文件的 C# 应用。适用于 C# 语言/API 实验、单文件 C# 应用、用 `#:include`/`#:exclude` 组合的小型多文件 C# 应用，或用 `#:ref` 链接的基于文件的 C# 应用。不适用于与语言无关的一次性脚本、通用计算、Python/PowerShell 风格的自动化、完整项目或现有应用集成。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

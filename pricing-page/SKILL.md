@@ -1,8 +1,8 @@
 ---
 name: "pricing-page"
-name_zh: "定价页面"
+name_zh: "高转化定价页设计"
 description: "Use when designing or rewriting a high-converting SaaS pricing page (structure, plan design, copywriting, SEO/AEO, FAQs, layout patterns, experiments). Includes checklists, templates, and common pitfalls."
-description_zh: "在设计或重写高转化率 SaaS 定价页面（结构、计划设计、文案、SEO/AEO、常见问题解答、布局模式、实验）时使用。包括清单、模板和常见陷阱。"
+description_zh: "适用于设计或改写高转化 SaaS 定价页时（结构、套餐设计、文案、SEO/AEO、FAQ、布局模式和实验）。包含检查清单、模板和常见陷阱。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

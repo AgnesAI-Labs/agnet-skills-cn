@@ -1,8 +1,8 @@
 ---
 name: "maui-theming"
-name_zh: "MAUI 主题"
+name_zh: "《.NET MAUI》应用主题"
 description: "Guide for theming .NET MAUI apps — light/dark mode via AppThemeBinding, ResourceDictionary theme switching, DynamicResource bindings, system theme detection, and user theme preferences. Use when: \"dark mode\", \"light mode\", \"theming\", \"AppThemeBinding\", \"theme switching\", \"ResourceDictionary theme\", \"dynamic resources\", \"system theme detection\", \"color scheme\", \"app theme\", \"DynamicResource\". Do not use for: localization or language switching (see .NET MAUI localization documentation), accessibility visual adjustments (see .NET MAUI accessibility documentation), app icons or splash screens (see .NET MAUI app icons documentation), or Bootstrap-style class theming (see Plugin.Maui.BootstrapTheme NuGet package)."
-description_zh: ".NET MAUI 应用程序主题指南 - 通过 AppThemeBinding、ResourceDictionary 主题切换、DynamicResource 绑定、系统主题检测和用户主题首选项的亮/暗模式。使用时：“深色模式”、“浅色模式”、“主题”、“AppThemeBinding”、“主题切换”、“ResourceDictionary 主题”、“动态资源”、“系统主题检测”、“配色方案”、“应用主题”、“DynamicResource”。请勿用于：本地化或语言切换（请参阅 .NET MAUI 本地化文档）、可访问性视觉调整（请参阅 .NET MAUI 可访问性文档）、应用程序图标或启动屏幕（请参阅 .NET MAUI 应用程序图标文档）或 Bootstrap 样式类主题（请参阅 Plugin.Maui.BootstrapTheme NuGet 包）。"
+description_zh: "为 .NET MAUI 应用设置主题的指南——通过 AppThemeBinding 实现浅色/深色模式、ResourceDictionary 主题切换、DynamicResource 绑定、系统主题检测与用户主题偏好。适用：“dark mode”、“light mode”、“theming”、“AppThemeBinding”、“theme switching”、“ResourceDictionary theme”、“dynamic resources”、“system theme detection”、“color scheme”、“app theme”、“DynamicResource”。不适用于：本地化或语言切换（见 .NET MAUI 本地化文档）、无障碍视觉调整（见 .NET MAUI 无障碍文档）、应用图标或启动屏（见 .NET MAUI 应用图标文档），或 Bootstrap 风格的 class 主题（见 Plugin.Maui.BootstrapTheme NuGet 包）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

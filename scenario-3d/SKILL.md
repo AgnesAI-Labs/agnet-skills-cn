@@ -1,8 +1,8 @@
 ---
 name: "scenario-3d"
-name_zh: "Scenario 3D"
+name_zh: "《Scenario》3D 资产工作流"
 description: "Use when generating or handling 3D assets through the Scenario MCP server, including text-to-3D or image-to-3D meshes, editable meshes with named parts, GLB, FBX, OBJ, STL, or VOX files, PBR-textured or game-ready models, voxel models, multi-view reconstruction, editing a mesh by prompt, retexture, remesh, UV unwrap, auto-rigging a biped or quadruped, or retargeting an animation, previewing a mesh in the 3D viewer, or downloading a model for import into Unity, Unreal, Godot, or Blender."
-description_zh: "通过 Scenario MCP 服务器生成或处理 3D 资源时使用，包括文本转 3D 或图像转 3D 网格、具有命名零件的可编辑网格、GLB、FBX、OBJ、STL 或 VOX 文件、PBR 纹理或游戏就绪模型、体素模型、多视图重建、通过提示编辑网格、重新纹理、重新网格、UV 展开、自动装配两足动物或四足动物，或重新定位动画、在 3D 查看器中预览网格或下载模型以导入到 Unity、Unreal、Godot 或 Blender 中。"
+description_zh: "适用于通过 Scenario MCP 服务器生成或处理 3D 资产时，包括 text-to-3D 或 image-to-3D 网格、带命名部件的可编辑网格、GLB、FBX、OBJ、STL 或 VOX 文件、PBR 贴图或游戏就绪模型、体素模型、多视角重建、按提示词编辑网格、重贴图、重网格化、UV 展开、双足或四足自动绑定、动画重定向、在 3D 查看器中预览网格，或下载模型以导入 Unity、Unreal、Godot 或 Blender。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

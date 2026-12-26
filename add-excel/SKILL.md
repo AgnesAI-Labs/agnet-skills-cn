@@ -1,8 +1,8 @@
 ---
 name: "add-excel"
-name_zh: "添加 Excel"
+name_zh: "添加 Excel Online"
 description: "Adds Excel Online (Business) connector to a Power Apps code app. Use when reading or writing Excel workbook data from OneDrive or SharePoint."
-description_zh: "将 Excel Online（商业）连接器添加到 Power Apps 代码应用。从 OneDrive 或 SharePoint 读取或写入 Excel 工作簿数据时使用。"
+description_zh: "向 Power Apps code app 添加 Excel Online (Business) 连接器。用于读写来自 OneDrive 或 SharePoint 的 Excel 工作簿数据。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "add-onedrive"
-name_zh: "添加 Onedrive"
+name_zh: "添加 OneDrive for Business"
 description: "Adds OneDrive for Business connector to a Power Apps code app. Use when uploading, downloading, listing, or managing files in OneDrive."
-description_zh: "将 OneDrive for Business 连接器添加到 Power Apps 代码应用。在 OneDrive 中上传、下载、列出或管理文件时使用。"
+description_zh: "向 Power Apps code app 添加 OneDrive for Business 连接器。用于在 OneDrive 中上传、下载、列出或管理文件。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

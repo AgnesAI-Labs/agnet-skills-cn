@@ -1,8 +1,8 @@
 ---
 name: "thread-abort-migration"
-name_zh: "线程中止迁移"
+name_zh: "Thread.Abort 迁移"
 description: "Guides migration of .NET Framework Thread.Abort usage to cooperative cancellation in modern .NET. USE FOR: modernizing code that calls Thread.Abort, catching ThreadAbortException, replacing Thread.ResetAbort, replacing Thread.Interrupt for thread termination, resolving PlatformNotSupportedException or SYSLIB0006 after retargeting to .NET 6+, migrating ASP.NET Response.End or Response.Redirect(url, true) which internally call Thread.Abort. DO NOT USE FOR: code that only uses Thread.Join, Thread.Sleep, or Thread.Start without any abort, interrupt, or ThreadAbortException usage — these APIs work identically in modern .NET and need no migration. Also not for projects staying on .NET Framework, or Thread.Abort usage inside third-party libraries you do not control."
-description_zh: "指导 .NET Framework Thread.Abort 使用迁移到现代 .NET 中的协作取消。用途：现代化调用 Thread.Abort 的代码、捕获 ThreadAbortException、替换 Thread.ResetAbort、替换 Thread.Interrupt 以进行线程终止、重定向到 .NET 6+ 后解决 PlatformNotSupportedException 或 SYSLIB0006、迁移内部调用 Thread.Abort 的 ASP.NET Response.End 或 Response.Redirect(url, true)。请勿用于：仅使用 Thread.Join、Thread.Sleep 或 Thread.Start 而不使用任何中止、中断或 ThreadAbortException 的代码 — 这些 API 在现代 .…"
+description_zh: "指导把 .NET Framework 中的 Thread.Abort 用法迁移到现代 .NET 的协作式取消。适用场景：现代化调用 Thread.Abort 的代码、捕获 ThreadAbortException、替换 Thread.ResetAbort、替换用于终止线程的 Thread.Interrupt、在重定向到 .NET 6+ 后解决 PlatformNotSupportedException 或 SYSLIB0006、迁移内部调用 Thread.Abort 的 ASP.NET Response.End 或 Response.Redirect(url, true)。不适用：只使用 Thread.Join、Thread.Sleep 或 Thread.Start 而完全不涉及 abort、interrupt 或 ThreadAbortException 的代码——这些 API 在现代 .NET 中行为一致，无需迁移。也不适用于仍留在 .NET Framework 的项目，或不可控的第三方库中的 Thread.Abort 用法。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

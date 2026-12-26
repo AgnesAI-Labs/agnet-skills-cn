@@ -1,8 +1,8 @@
 ---
 name: "ideal-customer-profile"
-name_zh: "理想的客户配置"
+name_zh: "理想客户画像"
 description: "Identify the Ideal Customer Profile (ICP) from research data with demographics, behaviors, JTBD, and needs. Use when defining your ICP, analyzing PMF survey data, or understanding who your best customers are."
-description_zh: "从人口统计、行为、JTBD 和需求的研究数据中确定理想的客户档案 (ICP)。在定义 ICP、分析 PMF 调查数据或了解谁是您的最佳客户时使用。"
+description_zh: "从调研数据中识别理想客户画像（ICP），包括人口特征、行为、JTBD 和需求。适用于定义你的 ICP、分析 PMF 调研数据，或弄清楚谁是你最好的客户。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

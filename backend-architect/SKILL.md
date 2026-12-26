@@ -1,8 +1,8 @@
 ---
 name: "backend-architect"
-name_zh: "后端建筑师"
+name_zh: "后端架构设计"
 description: "Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems."
-description_zh: "专家后端架构师，专注于可扩展 API 设计、微服务架构和分布式系统。"
+description_zh: "资深后端架构师，专精可扩展的 API 设计、微服务架构和分布式系统。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

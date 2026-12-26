@@ -1,8 +1,8 @@
 ---
 name: "agents-autogpt"
-name_zh: "智能体 Autogpt"
+name_zh: "《AutoGPT》自主智能体平台"
 description: "Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or building complex multi-step AI automation systems."
-description_zh: "用于构建和部署连续代理的自主人工智能代理平台。在创建可视化工作流代理、部署持久自主代理或构建复杂的多步骤 AI 自动化系统时使用。"
+description_zh: "用于构建和部署持续运行智能体的自主 AI 智能体平台。适用于创建可视化工作流智能体、部署持久的自主智能体，或构建复杂的多步骤 AI 自动化系统。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

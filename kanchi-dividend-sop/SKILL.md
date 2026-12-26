@@ -1,8 +1,8 @@
 ---
 name: "kanchi-dividend-sop"
-name_zh: "Kanchi 股息索普"
+name_zh: "《Kanchi》股息投资流程"
 description: "Convert Kanchi-style dividend investing into a repeatable US-stock operating procedure. Use when users ask for かんち式配当投資, dividend screening, dividend growth quality checks, PERxPBR adaptation for US sectors, pullback limit-order planning, or one-page stock memo creation. Covers screening, deep dive, entry planning, and post-purchase monitoring cadence."
-description_zh: "将 Kanchi 式股息投资转变为可重复的美股操作程序。当用户要求かんち式配当投资、股息筛选、股息增长质量检查、针对美国行业的 PERxPBR 调整、回调限价单计划或一页股票备忘录创建时使用。涵盖筛选、深入研究、进入规划和购买后监控节奏。"
+description_zh: "把 Kanchi 式股息投资转化为可重复执行的美股操作流程。适用于用户需要 かんち式配当投資、股息筛选、股息增长质量检查、适配美股各行业的 PER×PBR 评估、回调限价单规划，或制作一页纸个股备忘录时。涵盖筛选、深入分析、入场规划和买入后的监控节奏。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

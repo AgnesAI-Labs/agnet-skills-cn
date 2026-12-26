@@ -1,8 +1,8 @@
 ---
 name: "game-jam"
-name_zh: "游戏果酱"
+name_zh: "Game Jam 制作"
 description: "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global Game Jam or any itch.io jam, a 48-hour game, or \"we're behind, what do we cut\". Not for untimed experiments (`prototype-fast`), a whole game without a jam (`game-loop`) or upload commands (`itch-publish`)."
-description_zh: "在固定期限内计划并交付游戏 Jam 参赛作品：阅读 Jam 规则、计时范围、保留剪辑列表并在提交前检查构建。用于 Ludum Dare、GMTK、Global Game Jam 或任何 itch.io jam、48 小时游戏或“我们落后了，我们该削减什么”。不适用于不定时的实验（“prototype-fast”）、没有卡顿的整个游戏（“game-loop”）或上传命令（“itch-publish”）。"
+description_zh: "围绕固定截止日期规划并交付 Game Jam 参赛作品：阅读赛事规则、按剩余时间控制范围、维护裁剪清单，并在提交前检查构建。适用于 Ludum Dare、GMTK、Global Game Jam 或任何 itch.io 的 jam、48 小时游戏，或「we're behind, what do we cut」。不适用于不限时实验（`prototype-fast`）、非 jam 的完整游戏（`game-loop`）或上传命令（`itch-publish`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

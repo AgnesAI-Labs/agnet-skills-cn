@@ -1,8 +1,8 @@
 ---
 name: "prioritization-frameworks"
-name_zh: "Prioritization Frameworks"
+name_zh: "优先级排序框架"
 description: "Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoSCoW, Opportunity Score, and more. Use when selecting a prioritization method, comparing frameworks like RICE vs ICE, or learning how different prioritization approaches work."
-description_zh: "9 个优先级框架的参考指南，包括公式、何时使用指南和模板 - RICE、ICE、Kano、MoSCoW、机会评分等。在选择优先级方法、比较 RICE 与 ICE 等框架或了解不同优先级方法的工作原理时使用。"
+description_zh: "9 种优先级排序框架的参考指南，含公式、适用时机和模板——RICE、ICE、Kano、MoSCoW、Opportunity Score 等。适用于挑选排序方法、比较 RICE 与 ICE 这类框架，或了解各种排序思路如何运作。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

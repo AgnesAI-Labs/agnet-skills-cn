@@ -1,8 +1,8 @@
 ---
 name: "falling-leaves"
-name_zh: "坠落叶子"
+name_zh: "落叶飘落效果"
 description: "Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge, and opens out again, and with its sideways slip driven by that same tumble. Covers the 2-D canvas build and the instanced-3-D variant, where leaves are recycled from, density-versus-count maths, depth layering, colour under a tone-mapped composite, reduced motion, and visibility pausing. Use for autumn maple, sakura petals, blossom, ash, snowfall shapes, or any drifting foliage where a generic particle field reads as confetti."
-description_zh: "构建读起来像叶子的落叶，每片叶子都在自己的轴上翻滚，因此它呈现出一张脸，变薄到边缘，然后再次张开，并由同一翻滚驱动其侧滑。涵盖 2-D 画布构建和实例 3-D 变体，其中树叶回收、密度与计数数学、深度分层、色调映射合成下的颜色、减少运动和可见性暂停。用于秋季枫树、樱花花瓣、花朵、灰烬、降雪形状或任何飘移的树叶，其中通用粒子场显示为五彩纸屑。"
+description_zh: "构建一眼就像树叶的落叶效果：每片叶子绕自身轴翻滚，因此会先露出叶面、再收成一条边、再重新展开，横向滑移也由同一翻滚驱动。涵盖 2D 画布实现和实例化 3D 变体，其中叶子循环复用——包括密度与数量换算、景深分层、色调映射合成下的颜色、减少动效和不可见时暂停。适用于秋日枫叶、樱花花瓣、花、灰烬、雪花造型，或任何通用粒子场会被看成彩纸的飘落植被。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

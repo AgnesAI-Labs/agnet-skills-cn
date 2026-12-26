@@ -1,8 +1,8 @@
 ---
 name: "api-documentation-generator"
-name_zh: "API 文档生成器"
+name_zh: "API 文档生成"
 description: "Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices"
-description_zh: "从代码生成全面的、开发人员友好的 API 文档，包括端点、参数、示例和最佳实践"
+description_zh: "从代码生成全面且对开发者友好的 API 文档，涵盖端点、参数、示例和最佳实践"
 author: "davila7"
 version: "1.0.0"
 license: MIT

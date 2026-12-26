@@ -1,8 +1,8 @@
 ---
 name: "mobile-native"
-name_zh: "移动本地人"
+name_zh: "移动端原生手感"
 description: "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo."
-description_zh: "让网络应用程序在手机上感觉原生 - 小型 CSS 和元标记修复将“浏览器中的网站”与感觉已安装的内容分开。涵盖粘性悬停状态、点击突出显示闪烁、100vh bug、缩放页面的输入、点击延迟、拉动刷新劫持滚动、凹口下的内容、长按选择按钮文本、滚动方式错误的轮播、不匹配的状态栏以及在真实硬件上测试的规则。当为移动设备构建或审查网络应用程序时，当某些内容“在 Chrome 中工作但在我的手机上感觉不对劲”时，当构建 PWA、底部工作表、轮播、全屏布局或任何触摸交互时使用。对于运动本身，使用 animate；对于 React Native，请使用 animate-expo。"
+description_zh: "让 Web 应用在手机上感觉像原生应用——那些把「浏览器里的网站」和「像装上去的应用」区分开的 CSS 与 meta 标签小修复。涵盖粘滞 hover 状态、点击高亮闪烁、100vh 问题、输入框缩放页面、点击迟滞、下拉刷新劫持滚动、内容被刘海遮挡、长按选中按钮文字、滚动方向错误的轮播、状态栏不匹配，以及必须在真机上测试的规则。适用于为移动端构建或审查 Web 应用、遇到「在 Chrome 里正常但在我手机上感觉不对」、构建 PWA、底部面板、轮播、全屏布局或任何触控交互时。动效本身请用 animate；React Native 请用 animate-expo。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

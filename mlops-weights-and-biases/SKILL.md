@@ -1,8 +1,8 @@
 ---
 name: "mlops-weights-and-biases"
-name_zh: "Mlops Weights Biases"
+name_zh: "Weights & Biases 实验追踪"
 description: "Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and manage model registry with W&B - collaborative MLOps platform"
-description_zh: "通过自动日志记录跟踪 ML 实验，实时可视化训练，通过扫描优化超参数，并使用 W&B（协作 MLOps 平台）管理模型注册表"
+description_zh: "使用 Weights & Biases（W&B）自动记录并跟踪 ML 实验、实时可视化训练、通过 sweeps 优化超参数并管理模型注册表——这是协作式的 MLOps 平台。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

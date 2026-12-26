@@ -1,8 +1,8 @@
 ---
 name: "improve-website"
-name_zh: "改善网站"
+name_zh: "网站改进"
 description: "Load before you find out why a live website underperforms or loads slowly, fix its message, layout, text or speed, or rank the fixes, even with all the facts given. Use for \"visitors leave\" or \"nobody understands what we do\". Clear page but weak offer or lead capture: grow-website."
-description_zh: "在找出实时网站性能不佳或加载缓慢的原因之前进行加载，修复其消息、布局、文本或速度，或者对修复进行排名，即使给出了所有事实。用于“访客离开”或“没有人理解我们在做什么”。页面清晰，但报价或潜在客户捕获薄弱：成长网站。"
+description_zh: "在查明已上线网站为何表现不佳或加载缓慢、修复其信息表达、布局、文案或速度，或给各项修复排优先级之前加载，即使已给出全部事实也应加载。适用于「访客都走了」「没人看懂我们是做什么的」。页面清晰但方案或线索获取偏弱请参考 grow-website。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

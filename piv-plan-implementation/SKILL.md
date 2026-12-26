@@ -1,8 +1,8 @@
 ---
 name: "piv-plan-implementation"
-name_zh: "Piv 计划实施"
+name_zh: "实施计划生成"
 description: "Creates a comprehensive, context-rich implementation plan through deep codebase analysis, a short clarifying interview, and external research. Accepts a tracker ticket (a Jira/Linear/GitHub key or URL, fetched from the tracker) or a free-form feature request. Use when you have a ticket or feature and need a one-pass-ready plan before writing any code."
-description_zh: "通过深入的代码库分析、简短的澄清访谈和外部研究，创建全面、上下文丰富的实施计划。接受跟踪器票证（从跟踪器获取的 Jira/Linear/GitHub 密钥或 URL）或自由格式的功能请求。当您有票证或功能并且在编写任何代码之前需要一个一次性准备好的计划时使用。"
+description_zh: "通过深入的代码库分析、简短的澄清访谈和外部调研，生成全面且上下文丰富的实施计划。可接受追踪工具中的一个工单（Jira/Linear/GitHub 的 key 或 URL，会从追踪工具获取），或自由格式的功能需求。适用于你手上有工单或功能想法、并需要在写任何代码之前得到一份可一次性执行的计划时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

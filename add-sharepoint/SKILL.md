@@ -1,8 +1,8 @@
 ---
 name: "add-sharepoint"
-name_zh: "添加 Sharepoint"
+name_zh: "添加 SharePoint"
 description: "Adds SharePoint Online connector to a Power Apps code app. Use when reading lists, managing documents, or integrating with SharePoint sites. Can also create new SharePoint lists."
-description_zh: "将 SharePoint Online 连接器添加到 Power Apps 代码应用。在阅读列表、管理文档或与 SharePoint 网站集成时使用。还可以创建新的 SharePoint 列表。"
+description_zh: "向 Power Apps code app 添加 SharePoint Online 连接器。用于读取列表、管理文档或与 SharePoint 站点集成。也可创建新的 SharePoint 列表。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

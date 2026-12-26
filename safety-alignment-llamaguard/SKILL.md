@@ -1,8 +1,8 @@
 ---
 name: "safety-alignment-llamaguard"
-name_zh: "安全对准 Llamaguard"
+name_zh: "《LlamaGuard》内容审核"
 description: "Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual content, weapons, substances, self-harm, criminal planning. 94-95% accuracy. Deploy with vLLM, HuggingFace, Sagemaker. Integrates with NeMo Guardrails."
-description_zh: "Meta 的 7-8B 专门用于 LLM 输入/输出过滤的调节模型。 6 个安全类别 - 暴力/仇恨、性内容、武器、物质、自残、犯罪计划。准确度为 94-95%。使用 vLLM、HuggingFace、Sagemaker 进行部署。与 NeMo 护栏集成。"
+description_zh: "Meta 的 7-8B 专用审核模型，用于过滤 LLM 输入/输出。它有 6 个安全类别：暴力/仇恨、色情内容、武器、药物、自残、犯罪策划。准确率 94-95%。可通过 vLLM、HuggingFace、Sagemaker 部署，并与 NeMo Guardrails 集成。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

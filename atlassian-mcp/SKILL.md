@@ -1,8 +1,8 @@
 ---
 name: "atlassian-mcp"
-name_zh: "Atlassian MCP"
+name_zh: "《Atlassian》MCP 集成"
 description: "Integrates with Atlassian products to manage project tracking and documentation via MCP protocol. Use when querying Jira issues with JQL filters, creating and updating tickets with custom fields, searching or editing Confluence pages with CQL, managing sprints and backlogs, setting up MCP server authentication, syncing documentation, or debugging Atlassian API integrations."
-description_zh: "与 Atlassian 产品集成，通过 MCP 协议管理项目跟踪和文档。在使用 JQL 过滤器查询 Jira 问题、使用自定义字段创建和更新票证、使用 CQL 搜索或编辑 Confluence 页面、管理冲刺和待办事项、设置 MCP 服务器身份验证、同步文档或调试 Atlassian API 集成时使用。"
+description_zh: "通过 MCP 协议与 Atlassian 产品集成，管理项目跟踪与文档。适用于用 JQL 过滤条件查询 Jira 议题、创建和更新带自定义字段的工单、用 CQL 搜索或编辑 Confluence 页面、管理冲刺和待办列表、配置 MCP server 认证、同步文档，或调试 Atlassian API 集成时。"
 author: "https://github.com/Jeffallan"
 version: "1.2.0"
 license: MIT

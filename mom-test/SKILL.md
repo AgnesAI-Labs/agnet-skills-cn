@@ -1,8 +1,8 @@
 ---
 name: "mom-test"
-name_zh: "Mom 测试"
+name_zh: "《The Mom Test》用户访谈框架"
 description: "Load before you write or review customer interview questions, tell real interest from politeness, or find people to ask, even with full notes. Use for \"validate my idea\", \"are these questions leading\", \"they said they'd buy but didn't\". Why people buy or leave: jobs-to-be-done."
-description_zh: "在编写或审查客户访谈问题之前加载，区分真正的兴趣和礼貌，或者找人询问，即使有完整的笔记。用于“验证我的想法”、“这些问题是否具有引导性”、“他们说他们会购买但没有”。人们为何购买或离开：待完成的工作。"
+description_zh: "在编写或评审客户访谈问题、分辨真心感兴趣还是客气敷衍、寻找该访谈的人之前加载，即使已有完整笔记也适用。适用于「帮我验证这个想法」「这些问题是不是有引导性」「他们说会买，结果没买」。人们为什么购买或离开请参考 jobs-to-be-done。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

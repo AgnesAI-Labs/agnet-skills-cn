@@ -1,8 +1,8 @@
 ---
 name: "add-shader-cursor-trail"
-name_zh: "添加着色器 Cursor 踪迹"
+name_zh: "着色器光标拖尾"
 description: "Add the Shaders WebGPU mouse effect used for the Tidal Commons hero: a white twinkling halftone cursor trail driven by ChromaFlow, masked through a DotGrid, finished with chromatic ripples and film grain, and protected by static, touch, accessibility, SSR, and performance fallbacks. Use when a user asks for this shader mouse effect, a halftone cursor trail, an interactive WebGPU hero/contact background, or a reusable cursor-following shader layer in React, Next.js, Vue, Svelte, Solid, or plain web projects."
-description_zh: "添加用于 Tidal Commons 英雄的 Shaders WebGPU 鼠标效果：由 ChromaFlow 驱动的白色闪烁半色调光标轨迹，通过 DotGrid 遮罩，以彩色波纹和胶片颗粒完成，并受到静态、触摸、可访问性、SSR 和性能回退的保护。当用户在 React、Next.js、Vue、Svelte、Solid 或普通 Web 项目中请求此着色器鼠标效果、半色调光标轨迹、交互式 WebGPU 英雄/联系人背景或可重复使用的光标跟随着色器层时使用。"
+description_zh: "添加 Tidal Commons 主视觉所用的 Shaders WebGPU 鼠标效果：由 ChromaFlow 驱动的白色闪烁半调光标拖尾，经 DotGrid 遮罩，再叠加色差波纹和胶片颗粒，并配有静态、触控、无障碍、SSR 和性能回退保护。适用于用户要求这种着色器鼠标效果、半调光标拖尾、可交互的 WebGPU 主视觉/联系板块背景，或在 React、Next.js、Vue、Svelte、Solid 或纯 Web 项目中可复用的跟随光标着色器图层时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "shade-glass-button-press"
-name_zh: "阴影玻璃按钮按"
+name_zh: "玻璃按钮按压着色"
 description: "Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim shimmer, and synchronized icon or text response."
-description_zh: "向玻璃按钮添加指尖局部按压变形和折射释放波。用于点击、按住、边缘闪烁以及同步图标或文本响应。"
+description_zh: "为玻璃按钮添加指尖局部的按压形变和折射释放波纹。适用于点按、长按、边缘微光，以及图标或文字的同步响应。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

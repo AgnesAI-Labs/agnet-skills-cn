@@ -1,8 +1,8 @@
 ---
 name: "doordash-allergy-shield"
-name_zh: "Doordash 过敏盾牌"
+name_zh: "《DoorDash》过敏防护"
 description: "Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (allergens with severity tiers, diets, dislikes) that every cart is vetted against before checkout, with a deterministic tripwire — the vetting step saves the full cart contents to a vetted-cart dump, and a PreToolUse hook re-greps that dump against the anaphylaxis-severity allergen list before any checkout URL is allowed. Use when the user mentions allergies or dietary restrictions, when ordering food for someone with restrictions, or on every dd-cli cart flow while this skill is installed. A tripwire, not medical-grade — the human checkout page is the final check."
-description_zh: "DoorDash CLI (dd-cli) 订购的持久饮食安全层。存储个人/家庭饮食概况（具有严重程度、饮食、不喜欢的过敏原），在结帐前使用确定性绊线对每个购物车进行审查 - 审查步骤将完整的购物车内容保存到经过审查的购物车转储中，并且在允许任何结帐 URL 之前，PreToolUse 钩子重新 grep 会根据过敏反应严重程度过敏原列表进行转储。当用户提到过敏或饮食限制时、为有限制的人订购食物时或在安装此技能时在每个 dd-cli 购物车流程中使用。绊线，不是医疗级的——人工结账页面是最终检查。"
+description_zh: "为 DoorDash CLI（dd-cli）点餐提供持久的饮食安全层。存储个人/家庭的饮食档案（含严重程度分级的过敏原、饮食偏好、忌口），结账前每份购物车都会经过核查，并设有确定性绊线——核查步骤会把完整购物车内容保存为 vetted-cart dump，PreToolUse hook 会在允许任何结账 URL 之前再次用致命严重级别的过敏原清单 grep 该 dump。当用户提到过敏或饮食限制、为有饮食限制的人点餐时使用，安装本 skill 后每次 dd-cli 购物车流程也都会启用。这是绊线机制，并非医疗级保障——最终检查仍以人工结账页面为准。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

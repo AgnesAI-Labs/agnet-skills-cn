@@ -1,8 +1,8 @@
 ---
 name: "gtm-strategy"
-name_zh: "GTM 策略"
+name_zh: "GTM 上市策略"
 description: "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when planning a product launch, creating a GTM plan from scratch, or defining a launch strategy for a new market."
-description_zh: "创建涵盖营销渠道、消息传递、成功指标和发布时间表的进入市场策略。在规划产品发布、从头开始创建 GTM 计划或为新市场定义发布策略时使用。"
+description_zh: "制定 go-to-market（GTM）策略，涵盖营销渠道、信息传递、成功指标和发布时间线。适用于规划产品发布、从零编写 GTM 计划，或为新市场确定上市策略。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "broken-authentication"
-name_zh: "坏了认证"
+name_zh: "认证失效测试"
 description: "This skill should be used when the user asks to \"test for broken authentication vulnerabilities\", \"assess session management security\", \"perform credential stuffing tests\", \"evaluate password policies\", \"test for session fixation\", or \"identify authentication bypass flaws\". It provides comprehensive techniques for identifying authentication and session management weaknesses in web applications."
-description_zh: "当用户要求“测试破坏的身份验证漏洞”、“评估会话管理安全性”、“执行撞库测试”、“评估密码策略”、“测试会话固定”或“识别身份验证绕过缺陷”时，应使用此技能。它提供了用于识别 Web 应用程序中的身份验证和会话管理弱点的综合技术。"
+description_zh: "当用户提出 “test for broken authentication vulnerabilities”、“assess session management security”、“perform credential stuffing tests”、“evaluate password policies”、“test for session fixation” 或 “identify authentication bypass flaws” 时使用。本技能提供识别 Web 应用中认证与会话管理薄弱环节的全面技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

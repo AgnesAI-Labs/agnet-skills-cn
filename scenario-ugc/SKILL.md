@@ -1,8 +1,8 @@
 ---
 name: "scenario-ugc"
-name_zh: "Scenario UGC"
+name_zh: "《Scenario》UGC 创作者视频"
 description: "Use when producing UGC-style creator video with Scenario: a talking-head ad or testimonial from a portrait and a script, a founder clip, a product demo or unboxing, a reaction or before-after cut, a faceless voiceover over b-roll, or vertical social video for TikTok, Reels, or Shorts that must feel filmed on a phone rather than produced. Keywords: UGC, creator ad, talking head, testimonial, avatar, lipsync, founder video, social proof, faceless voiceover, organic, vertical video."
-description_zh: "使用场景制作 UGC 风格的创作者视频时使用：头像广告或肖像和脚本的感言、创始人剪辑、产品演示或拆箱、反应或前后剪辑、b-roll 的无脸画外音，或者 TikTok、Reels 或 Shorts 的垂直社交视频，必须感觉是在手机上拍摄的，而不是制作的。关键词：UGC、创作者广告、说话的头像、推荐、头像、口型同步、创始人视频、社会证明、不露面的画外音、有机、垂直视频。"
+description_zh: "当要用 Scenario 制作 UGC 风格创作者视频时使用：用一张人像和一份脚本生成的口播广告或用户证言、创始人短片、产品演示或开箱、反应或前后对比剪辑、在 B-roll 之上配音的无露脸旁白，或面向 TikTok、Reels、Shorts 的竖屏社交视频，要求像手机实拍而非精制拍摄。关键词：UGC、创作者广告、口播、用户证言、虚拟形象、对口型、创始人短片、社交背书、无露脸旁白、自然流量、竖屏视频。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

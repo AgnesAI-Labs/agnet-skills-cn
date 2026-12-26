@@ -1,8 +1,8 @@
 ---
 name: "build-a-cyberpunk-room"
-name_zh: "构建 Cyberpunk 房间"
+name_zh: "赛博朋克房间搭建"
 description: "Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior and walk-up interactions."
-description_zh: "在 Three.js 中构建一个紧凑的、可探索的赛博朋克房间，配备实用的照明、可居住的工作台、可移动的外观和步行互动。"
+description_zh: "在 Three.js 中构建一个紧凑、可探索的赛博朋克房间，包含实用光源、有生活气息的工作台、变化的外部景致和走近交互。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

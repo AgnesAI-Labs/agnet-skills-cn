@@ -1,8 +1,8 @@
 ---
 name: "generate-pcf-companion"
-name_zh: "生成 PCF 同伴"
+name_zh: "生成 PCF 配套控件"
 description: "Generate the dispatcher PCF for a third-party `.ppmplugin` (wrap-runtime) control. Runs `pac pcf init` in the pcf/ subfolder, rewrites ControlManifest.Input.xml from ARCHITECTURE §6, and writes index.ts derived from ARCHITECTURE §4 (message contract), §8 (PCF surface), §9 (error UX) — no placeholders. The bridge dispatches the composite key `<name>/<receiver>` to `NativeModules.<nativeModule>.<method>` via the host-injected `window.PowerApps.NativeExtension.sendAsync` global (never `cordova.exec` — not in the PCF sandbox); also emits a `PowerAppsNativeExtension.d.ts` ambient declaration. Responses are peeled with `extractResponse`. Emits structured JSON debug/error logs. Validated by `npm run build`. **Local only** — does not deploy. Needs only `pac` CLI. Run after the native module exists. Uses npm (not pnpm)."
-description_zh: "为第三方“.ppmplugin”（包装运行时）控件生成调度程序 PCF。 Runs `pac pcf init` in the pcf/ subfolder, rewrites ControlManifest.Input.xml from ARCHITECTURE §6, and writes index.ts derived from ARCHITECTURE §4 (message contract), §8 (PCF surface), §9 (error UX) — no placeholders. The bridge dispatches the composite key `<name>/<receiver>` to `NativeModules.<nativeModule>.<method>` via the host-injected `window.PowerApps.…"
+description_zh: "为第三方 `.ppmplugin`（wrap-runtime）控件生成分发用 PCF。在 pcf/ 子目录中运行 `pac pcf init`，根据 ARCHITECTURE §6 重写 ControlManifest.Input.xml，并根据 ARCHITECTURE §4（消息契约）、§8（PCF 暴露面）、§9（错误 UX）编写 index.ts——不含占位符。桥接层通过宿主注入的 `window.PowerApps.NativeExtension.sendAsync` 全局对象，把复合键 `<name>/<receiver>` 分发到 `NativeModules.<nativeModule>.<method>`（绝不用 `cordova.exec`——PCF 沙箱中没有它）；同时生成 `PowerAppsNativeExtension.d.ts` 环境声明。响应由 `extractResponse` 剥离。输出结构化 JSON 调试/错误日志。通过 `npm run build` 校验。**仅限本地**——不部署。只需 `pac` CLI。在原生模块存在之后运行。使用 npm（不是 pnpm）。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

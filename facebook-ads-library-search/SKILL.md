@@ -1,8 +1,8 @@
 ---
 name: "facebook-ads-library-search"
-name_zh: "Facebook 广告图书馆搜索"
+name_zh: "《Meta Ad Library》广告搜索"
 description: "Searches Meta Ad Library (Facebook/Instagram/WhatsApp ads) by keyword or Facebook page ID and extracts ad details including creatives, copy, CTA, publisher platforms, spend, impressions, reach estimates, and page transparency info. Use when user mentions Meta Ad Library, Facebook ads scraper, Instagram ads data, FB ad library, search Facebook ads, get ads from a Facebook page, scrape Meta ads, Facebook advertising data, ad creative extraction, competitor ads analysis, brand ads monitoring, Meta advertising transparency, political ads Facebook, housing ads Facebook, view all ads from a page, facebook ads search, fb ads library api, facebook ad archive, instagram ad data, get ad creatives."
-description_zh: "按关键字或 Facebook 页面 ID 搜索元广告库（Facebook/Instagram/WhatsApp 广告），并提取广告详细信息，包括创意、文案、CTA、发布商平台、支出、展示次数、覆盖范围估算和页面透明度信息。当用户提及元广告库、Facebook 广告抓取、Instagram 广告数据、FB 广告库、搜索 Facebook 广告、从 Facebook 页面获取广告、抓取元广告、Facebook 广告数据、广告创意提取、竞争对手广告分析、品牌广告监控、元广告透明度、Facebook 政治广告、Facebook 住房广告、查看页面中的所有广告、Facebook 广告搜索、FB 广告库 api、Facebook 广告存档、Instagram 广告数据、获取广告创意时使用。"
+description_zh: "按关键词或 Facebook 主页 ID 搜索 Meta Ad Library（Facebook/Instagram/WhatsApp 广告），提取广告详情，包括创意素材、文案、CTA、投放平台、花费、展示量、覆盖人数估算和主页透明度信息。适用于用户提到 Meta Ad Library、Facebook ads scraper、Instagram ads data、FB ad library、search Facebook ads、get ads from a Facebook page、scrape Meta ads、Facebook advertising data、ad creative extraction、competitor ads analysis、brand ads monitoring、Meta advertising transparency、political ads Facebook、housing ads Facebook、view all ads from a page、facebook ads search、fb ads library api、facebook ad archive、instagram ad data、get ad creatives 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

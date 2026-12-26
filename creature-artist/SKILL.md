@@ -1,8 +1,8 @@
 ---
 name: "creature-artist"
-name_zh: "生物艺术家"
+name_zh: "生物建模师"
 description: "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP."
-description_zh: "幻想、外星人、怪物和有机生物设计的 AAA 生物建模，具有可信的解剖结构和运动。通过 MCP 在 Blender 中用于生物遮挡、肌肉流动、骨骼结构和动画就绪生物资源。"
+description_zh: "面向奇幻生物、外星人、怪物与有机生物的 AAA 级建模，强调可信的解剖结构与运动感。适用于通过 MCP 在 Blender 中制作生物体块、肌肉走向、骨骼结构以及可直接用于动画的生物资产。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

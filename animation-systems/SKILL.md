@@ -1,8 +1,8 @@
 ---
 name: "animation-systems"
-name_zh: "动画 Systems"
+name_zh: "产品级动效系统"
 description: "Use when designing or implementing product-grade web motion like Stripe, Linear, Apple, and Vercel. Covers motion principles, easing/duration defaults, choreography patterns, scroll/hover interactions, performance, accessibility (reduced motion), and implementation guidance."
-description_zh: "在设计或实现 Stripe、Linear、Apple 和 Vercel 等产品级 Web 运动时使用。涵盖运动原理、缓动/持续时间默认值、编排模式、滚动/悬停交互、性能、可访问性（减少运动）和实施指南。"
+description_zh: "适用于设计或实现 Stripe、Linear、Apple、Vercel 那样的产品级 Web 动效。涵盖动效原则、缓动/时长默认值、编排模式、滚动/悬停交互、性能、无障碍（减少动效）和实现指导。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

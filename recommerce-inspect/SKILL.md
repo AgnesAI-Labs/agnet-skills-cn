@@ -1,8 +1,8 @@
 ---
 name: "recommerce-inspect"
-name_zh: "Recommerce 检查"
+name_zh: "二手交易清单检查"
 description: "Assess a supplied new or pre-owned listing against the buyer's needs and prepare a concise inspection card before purchase or collection. Use for listing-specific suitability, missing essentials, cost, and inspection questions; does not perform marketplace-wide discovery or transact."
-description_zh: "根据买家的需求评估所提供的新的或二手的清单，并在购买或收集之前准备一份简明的检查卡。用于特定列表的适用性、缺少的要素、成本和检查问题；不执行市场范围内的发现或交易。"
+description_zh: "对照买家需求评估给定的新品或二手商品挂牌信息，并在购买或自提前准备一份简洁的检查卡。适用于针对具体挂牌评估适配性、缺失的必备项、成本和检查问题；不做全市场的发现与检索，也不进行交易。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

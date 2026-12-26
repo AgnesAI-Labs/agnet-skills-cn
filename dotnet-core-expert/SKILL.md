@@ -1,8 +1,8 @@
 ---
 name: "dotnet-core-expert"
-name_zh: ".NET 核心专家"
+name_zh: "《.NET Core》开发专家"
 description: "Use when building .NET 10+ applications with minimal APIs, clean architecture, or cloud-native microservices. Invoke for Entity Framework Core, CQRS with MediatR, JWT authentication, AOT compilation."
-description_zh: "在使用最少的 API、干净的架构或云原生微服务构建 .NET 10+ 应用程序时使用。调用 Entity Framework Core、带有 MediatR 的 CQRS、JWT 身份验证、AOT 编译。"
+description_zh: "适用于使用最小 API、整洁架构或云原生微服务构建 .NET 10+ 应用时。可用于 Entity Framework Core、基于 MediatR 的 CQRS、JWT 认证和 AOT 编译。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

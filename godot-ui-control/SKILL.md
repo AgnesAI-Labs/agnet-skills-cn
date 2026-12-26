@@ -1,8 +1,8 @@
 ---
 name: "godot-ui-control"
-name_zh: "Godot UI 控制"
+name_zh: "《Godot》UI 与 Control 节点"
 description: "Godot 4 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. Use when Godot UI overlaps or drifts on resize, buttons ignore the gamepad, or an invisible panel swallows clicks. Not for screen flow between menus (`game-ui-ux`) or rebinding (`input-systems`)."
-description_zh: "Godot 4 用于菜单和 HUD 的控制节点 API：锚点、容器、主题和样式框、焦点邻居和拉伸设置，以及无头布局检查。当 Godot UI 在调整大小时重叠或漂移、按钮忽略游戏手柄或隐形面板吞噬点击时使用。不适用于菜单（`game-ui-ux`）或重新绑定（`input-systems`）之间的屏幕流。"
+description_zh: "用于菜单与 HUD 的 Godot 4 Control 节点 API：锚点、Container、Theme 与 StyleBox、焦点邻居与拉伸设置，并附无头布局检查。适用于 Godot UI 在窗口缩放时重叠或漂移、按钮不响应手柄，或不可见面板吞掉点击。不适用于菜单之间的页面流（`game-ui-ux`）或按键重绑定（`input-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

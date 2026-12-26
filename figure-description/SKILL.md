@@ -1,8 +1,8 @@
 ---
 name: "figure-description"
-name_zh: "图描述"
+name_zh: "专利附图说明"
 description: "Process user-provided patent figures and generate formal drawing descriptions. Use when user says \"附图处理\", \"figure description\", \"附图说明\", \"drawings description\", or wants to describe patent figures with reference numerals."
-description_zh: "处理用户提供的专利图并生成正式的图纸描述。当用户说“附图处理”、“附图描述”、“附图说明”、“附图描述”或想要用附图标记描述专利附图时使用。"
+description_zh: "处理用户提供的专利附图并生成正式的附图说明文字。当用户说 \"附图处理\"、\"figure description\"、\"附图说明\"、\"drawings description\"，或想用附图标记描述专利附图时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

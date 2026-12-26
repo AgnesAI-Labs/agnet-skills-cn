@@ -1,8 +1,8 @@
 ---
 name: "scenario-game-assets"
-name_zh: "Scenario 游戏资产"
+name_zh: "《Scenario》游戏美术资产"
 description: "Use when creating game art through Scenario MCP: sprites, sprite sheets, icons, props, loot, tilesets and autotile terrain transitions, seamless tiles, isometric buildings, top-down maps, pixel art, UI buttons and panels, parallax background layers or depth planes for side-scrollers, and character or concept art; or when assets need transparent backgrounds, background removal, style-consistent variation batches, upscaling, pixel-grid cleanup, or PNG export for Unity, Godot, or Unreal."
-description_zh: "通过场景 MCP 创建游戏艺术时使用：精灵、精灵表、图标、道具、战利品、图块集和自动图块地形过渡、无缝图块、等距建筑、自上而下的地图、像素艺术、UI 按钮和面板、横向卷轴的视差背景层或深度平面以及角色或概念艺术；或者当资源需要透明背景、背景去除、风格一致的变化批次、升级、像素网格清理或 Unity、Godot 或 Unreal 的 PNG 导出时。"
+description_zh: "适用于通过 Scenario MCP 创建游戏美术：精灵图、精灵表、图标、道具、战利品、tileset 与自动拼接地形过渡、无缝瓦片、等距建筑、俯视地图、像素画、UI 按钮与面板、横版卷轴游戏的视差背景层或景深平面，以及角色或概念美术；也适用于资产需要透明背景、去背景、风格一致的批量变体、放大、像素网格清理，或导出 PNG 供 Unity、Godot、Unreal 使用时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

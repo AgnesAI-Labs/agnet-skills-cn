@@ -1,8 +1,8 @@
 ---
 name: "postgres-best-practices"
-name_zh: "PostgreSQL 最佳 Practices"
+name_zh: "《Postgres》最佳实践"
 description: "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations."
-description_zh: "Supabase 的 Postgres 性能优化和最佳实践。在编写、审查或优化 Postgres 查询、模式设计或数据库配置时使用此技能。"
+description_zh: "来自 Supabase 的 Postgres 性能优化与最佳实践。在编写、审查或优化 Postgres 查询、schema 设计或数据库配置时使用本技能。"
 author: "supabase"
 version: "1.0.0"
 license: MIT

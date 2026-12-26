@@ -1,8 +1,8 @@
 ---
 name: "prompt-for-others"
-name_zh: "提示词 Others"
+name_zh: "同事提示词编写"
 description: "Write a prompt teammates can give their AI agents to apply a fix, upgrade, or setup change. Use only when the user explicitly invokes /prompt-for-others."
-description_zh: "编写提示，队友可以让他们的 AI 代理应用修复、升级或设置更改。仅当用户显式调用 /prompt-for-others 时使用。"
+description_zh: "编写一段提示词，供同事交给他们的 AI 智能体来应用修复、升级或环境配置变更。仅在用户明确调用 /prompt-for-others 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

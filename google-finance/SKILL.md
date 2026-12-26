@@ -1,8 +1,8 @@
 ---
 name: "google-finance"
-name_zh: "Google 财务"
+name_zh: "《Google Finance》数据抓取"
 description: "Datos de Google Finance via batchexecute (API RPC interna sin auth ni API key). Quote, OHLC intraday 1-min y 5-min, OHLC daily, financials masivos (income/balance/cashflow), earnings, analyst recommendations + opinions, descripcion empresa, peers, news, indices globales (Dow/S&P/NASDAQ/VIX/DAX), sectors heatmap. Cobertura mercados US (NASDAQ/NYSE) y argentinos (BCBA). ⚠️ API NO oficial — leer LIMITATIONS_TROUBLESHOOTING.md antes de uso productivo."
-description_zh: "通过批处理执行 Google Finance 数据（API RPC 内部验证 API 密钥）。报价、OHLC 盘中 1 分钟和 5 分钟、OHLC 每日、金融大数据（收入/余额/现金流）、收益、分析师建议 + 意见、企业描述、同行、新闻、全球指数（道琼斯指数/标准普尔/纳斯达克/VIX/DAX）、行业热图。 Cobertura Mercados US（纳斯达克/纽约证券交易所）和阿根廷（BCBA）。 ⚠️ API 非官方 — 阅读 LIMITATIONS_TROUBLESHOOTING.md 之前的产品。"
+description_zh: "通过 batchexecute（内部 RPC API，无需认证和 API key）获取 Google Finance 数据。包含报价、1 分钟与 5 分钟盘中 OHLC、日线 OHLC、批量财务数据（利润表/资产负债表/现金流）、盈利、分析师评级与观点、公司简介、同业、新闻、全球指数（Dow/S&P/NASDAQ/VIX/DAX）、板块热力图。覆盖美股（NASDAQ/NYSE）与阿根廷市场（BCBA）。⚠️ 非官方 API——投产前请先阅读 LIMITATIONS_TROUBLESHOOTING.md。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

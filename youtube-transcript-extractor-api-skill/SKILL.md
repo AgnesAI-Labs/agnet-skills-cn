@@ -1,8 +1,8 @@
 ---
 name: "youtube-transcript-extractor-api-skill"
-name_zh: "YouTube 成绩单提取器 API 技能"
+name_zh: "《YouTube》字幕提取"
 description: "This skill helps users automatically extract YouTube video transcripts and metadata via the BrowserAct API. The Agent should proactively apply this skill when users express needs like extracting full transcript from a specific YouTube video, getting subtitles and metadata for video content analysis, gathering video titles and likes counts, summarizing YouTube videos without watching them, collecting channel details from a video URL, tracking transcript automation for specific videos, scraping YouTube subtitles for internal knowledge bases, fetching full video content for AI summarization pipelines, downloading structured transcripts from YouTube links, analyzing video text content for media research, monitoring video publisher information and channel links, or building datasets from YouTube video transcripts."
-description_zh: "此技能可帮助用户通过 BrowserAct API 自动提取 YouTube 视频脚本和元数据。当用户表达以下需求时，代理应主动应用此技能：从特定 YouTube 视频中提取完整脚本、获取用于视频内容分析的字幕和元数据、收集视频标题和点赞数、在不观看的情况下总结 YouTube 视频、从视频 URL 收集频道详细信息、跟踪特定视频的脚本自动化、抓取内部知识库的 YouTube 字幕、为 AI 摘要管道获取完整视频内容、从 YouTube 链接下载结构化脚本、分析用于媒体研究的视频文本内容、监控视频发布者信息和频道链接、或从 YouTube 视频脚本构建数据集。"
+description_zh: "该技能帮助用户通过 BrowserAct API 自动提取 YouTube 视频字幕与元数据。当用户提出以下需求时，Agent 应主动应用：提取特定 YouTube 视频的完整字幕、获取用于视频内容分析的字幕与元数据、收集视频标题与点赞数、无需观看即可总结 YouTube 视频、从视频 URL 收集频道详情、追踪特定视频的字幕自动化、抓取 YouTube 字幕用于内部知识库、为 AI 摘要流水线获取完整视频内容、从 YouTube 链接下载结构化字幕、分析视频文本内容用于媒体研究、监控视频发布者信息与频道链接，或基于 YouTube 视频字幕构建数据集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

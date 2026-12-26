@@ -1,8 +1,8 @@
 ---
 name: "safety-alignment-nemo-guardrails"
-name_zh: "安全对准 Nemo Guardrails"
+name_zh: "NeMo Guardrails 安全护栏"
 description: "NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-checking, hallucination detection, PII filtering, toxicity detection. Uses Colang 2.0 DSL for programmable rails. Production-ready, runs on T4 GPU."
-description_zh: "NVIDIA 针对 LLM 应用程序的运行时安全框架。具有越狱检测、输入/输出验证、事实检查、幻觉检测、PII 过滤、毒性检测等功能。使用 Colang 2.0 DSL 实现可编程轨。生产就绪，在 T4 GPU 上运行。"
+description_zh: "NVIDIA 面向 LLM 应用的运行时安全框架。具备越狱检测、输入/输出校验、事实核查、幻觉检测、PII 过滤和毒性检测。使用 Colang 2.0 DSL 编写可编程护栏。已可用于生产，在 T4 GPU 上运行。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "instagram-place-posts"
-name_zh: "Instagram 地方帖子"
+name_zh: "《Instagram》地点帖子抓取"
 description: "Scrapes Instagram posts tagged at a specific location or place, returning media items with captions, like/comment counts, media URLs and user info. Use when user mentions Instagram location posts, posts from a place on Instagram, Instagram geotag scraping, posts tagged at location, Instagram place feed, get posts from a venue on Instagram, Instagram location data, posts near me Instagram, place-based Instagram content, tagged location posts."
-description_zh: "抓取在特定位置或地点标记的 Instagram 帖子，返回带有标题的媒体项目、点赞/评论计数、媒体 URL 和用户信息。当用户提及 Instagram 位置帖子、来自 Instagram 上某个地点的帖子、Instagram 地理标签抓取、在位置标记的帖子、Instagram 地点提要、从 Instagram 上某个地点获取帖子、Instagram 位置数据、我附近的 Instagram 帖子、基于地点的 Instagram 内容、标记位置帖子时使用。"
+description_zh: "抓取在指定地点或场所打卡的 Instagram 帖子，返回媒体条目，包括文案、点赞/评论数、媒体 URL 和用户信息。适用于用户提到 Instagram location posts、posts from a place on Instagram、Instagram geotag scraping、posts tagged at location、Instagram place feed、get posts from a venue on Instagram、Instagram location data、posts near me Instagram、place-based Instagram content、tagged location posts 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

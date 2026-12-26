@@ -1,8 +1,8 @@
 ---
 name: "genre-rpg"
-name_zh: "流派 RPG"
+name_zh: "RPG 品类"
 description: "Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity."
-description_zh: "Blender 中 RPG、JRPG、CRPG、ARPG 和 MMORPG 世界的艺术指导，包括战利品稀有度读取和区域标识。"
+description_zh: "为 RPG、JRPG、CRPG、ARPG 与 MMORPG 的游戏世界提供 Blender 美术指导，包含战利品稀有度的视觉区分与区域辨识度。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

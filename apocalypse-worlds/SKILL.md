@@ -1,8 +1,8 @@
 ---
 name: "apocalypse-worlds"
-name_zh: "启示录世界"
+name_zh: "末日废土世界观"
 description: "Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets."
-description_zh: "Blender 的世界末日和反乌托邦世界艺术指导，包括后末日、僵尸、外星人入侵、后人类、反乌托邦和乌托邦对比集。"
+description_zh: "用于 Blender 的末日与反乌托邦世界观美术指导，包括后末日、僵尸、外星入侵、后人类、反乌托邦和乌托邦对比套组。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

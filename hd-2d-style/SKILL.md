@@ -1,8 +1,8 @@
 ---
 name: "hd-2d-style"
-name_zh: "HD 2D 风格"
+name_zh: "HD-2D 风格"
 description: "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting."
-description_zh: "HD-2D 艺术指导将像素角色/精灵与 3D 环境、景深和剧院照明相结合。"
+description_zh: "HD-2D 美术指导，将像素角色/精灵与 3D 环境、景深和戏剧化布光结合。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

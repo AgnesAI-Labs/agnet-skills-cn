@@ -1,8 +1,8 @@
 ---
 name: "scenario-3dsmax-scripting"
-name_zh: "Scenario 3ds Max Scripting"
+name_zh: "《Scenario》3ds Max 脚本与管线"
 description: "Use when writing, fixing or shipping pymxs or MAXScript code for 3ds Max: a script fails with \"runtime object has no attribute\", an index is off by one, a name value or by-reference argument will not translate, a tool freezes 3ds Max or crashes from a thread, a PySide6 or qtmax dock panel, callbacks that fire twice, 3dsmaxbatch jobs over many .max files and their exit codes, import or export by script (FBX, OBJ, glTF, GLB, USD, PLY) without dialogs, viewport capture or render to file, pre-render callbacks, bitmaps that eat memory, PackageContents.xml plug-in packages, startup scripts and macroScripts, pip in the 3ds Max Python, or porting old MaxPlus, PySide2 or Python 2 tools to 3ds Max 2027."
-description_zh: "在为 3ds Max 编写、修复或传送 pymxs 或 MAXScript 代码时使用：脚本失败并显示“运行时对象没有属性”、索引关闭 1、名称值或按引用参数无法转换、工具冻结 3ds Max 或从线程崩溃、PySide6 或 qtmax 停靠面板、触发两次的回调、针对多个 .max 文件及其退出代码的 3dsmaxbatch 作业、通过脚本导入或导出（FBX、OBJ、glTF、GLB、USD、PLY）无对话框、视口捕获或渲染到文件、预渲染回调、占用内存的位图、PackageContents.xml 插件包、启动脚本和宏脚本、3ds Max Python 中的 pip，或将旧的 MaxPlus、PySide2 或 Python 2 工具移植到 3ds Max 2027。"
+description_zh: "当要为 3ds Max 编写、修复或交付 pymxs 或 MAXScript 代码时使用：脚本报错「runtime object has no attribute」、索引差一位、名称值或按引用传递的参数无法翻译、工具让 3ds Max 卡死或从线程崩溃、PySide6 或 qtmax 停靠面板、回调触发两次、对多个 .max 文件跑 3dsmaxbatch 任务及其退出码、无对话框地通过脚本导入导出（FBX、OBJ、glTF、GLB、USD、PLY）、视口截图或渲染到文件、渲染前回调、吃内存的位图、PackageContents.xml 插件包、启动脚本与 macroScripts、在 3ds Max 的 Python 中用 pip，或把旧的 MaxPlus、PySide2 或 Python 2 工具迁移到 3ds Max 2027。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

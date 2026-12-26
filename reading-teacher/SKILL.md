@@ -1,8 +1,8 @@
 ---
 name: "reading-teacher"
-name_zh: "阅读教师"
+name_zh: "儿童阅读教学"
 description: "Interactive reading teacher that instantly generates playful, engaging learning experiences for children ages 1-10. Creates visual playgrounds, phonics games, and interactive stories to build reading skills from letter recognition to comprehension."
-description_zh: "互动阅读老师可以立即为 1-10 岁的儿童带来有趣、引人入胜的学习体验。创建视觉游乐场、语音游戏和互动故事，以培养从字母识别到理解的阅读技能。"
+description_zh: "互动式阅读老师，为 1-10 岁儿童即时生成有趣、吸引人的学习体验。创建可视化演练场、自然拼读游戏和互动故事，培养从字母识别到阅读理解的阅读能力。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

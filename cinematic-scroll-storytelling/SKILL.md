@@ -1,8 +1,8 @@
 ---
 name: "cinematic-scroll-storytelling"
-name_zh: "电影感滚动讲故事"
+name_zh: "电影感滚动叙事"
 description: "Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression, staggered text reveals, sticky card stacks, parallax backgrounds, scroll-scrubbed transitions, footer reveals, and immersive preloaders. Use when analyzing or building premium editorial scroll experiences, sticky project stacks, kinetic typography, or section-by-section storytelling."
-description_zh: "使用 Lenis 平滑滚动、GSAP ScrollTrigger、滚动链接进度、交错文本显示、粘性卡堆栈、视差背景、滚动擦除过渡、页脚显示和沉浸式预加载器创建电影滚动驱动的登陆页面。在分析或构建优质编辑滚动体验、粘性项目堆栈、动态排版或逐节讲故事时使用。"
+description_zh: "用 Lenis 平滑滚动、GSAP ScrollTrigger、与滚动联动的进度、错落文字显现、粘性卡片堆叠、视差背景、随滚动推进的转场、页脚揭示和沉浸式预加载器，创建电影感滚动驱动落地页。适用于分析或构建高端编辑风滚动体验、粘性项目堆叠、动态排版或逐节叙事时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

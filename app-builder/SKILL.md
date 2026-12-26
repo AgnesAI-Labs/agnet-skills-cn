@@ -1,8 +1,8 @@
 ---
 name: "app-builder"
-name_zh: "应用构建器"
+name_zh: "模型驱动应用构建器"
 description: "Builds and edits a model-driven Power Apps app from a natural-language intent — tables, columns, relationships, adaptive forms with sub-grids, views, Choice-column charts, business rules, business process flows, generative page intents for overview/dashboard surfaces, and an app module + sitemap. Runs an interactive authoring flow with plan approval and can download a deployed app back into an editable spec to change it. Use when the user says \"build an app for X\", \"create a model-driven app\", \"make me an app to manage Y\", \"add a business process flow\", or \"edit/add to my app\". Do not use it for a generic web or React app or website, Power Pages, canvas apps, or Power Automate, or when the user rules out Power Platform, Dataverse, or model-driven apps (for example \"no Power Platform\"). This skill stands alone and does not require /genpage — but for a standalone generative page added to an app that already exists, use /genpage instead."
-description_zh: "根据自然语言意图构建和编辑模型驱动的 Power Apps 应用程序 - 表、列、关系、具有子网格的自适应表单、视图、选择列图表、业务规则、业务流程、概述/仪表板表面的生成页面意图以及应用程序模块 + 站点地图。运行经过计划批准的交互式创作流程，并可以将已部署的应用程序下载回可编辑的规范中以进行更改。当用户说“为 X 构建应用程序”、“创建模型驱动应用程序”、“为我创建一个应用程序来管理 Y”、“添加业务流程”或“编辑/添加到我的应用程序”时使用。请勿将其用于通用 Web 或 React 应用程序或网站、Power Pages、画布应用程序或 Power Automate，或者当用户排除 Power Platform、Dataverse 或模型驱动应用程序（例如“无 Power Platform”）时。…"
+description_zh: "根据自然语言意图构建和编辑模型驱动 Power Apps 应用——包括表、列、关系、带子网格的自适应表单、视图、Choice 列图表、业务规则、业务流程流、用于概览/仪表板界面的生成式页面意图，以及应用模块和站点地图。提供带方案审批的交互式创作流程，并可将已部署的应用下载回可编辑的规格以便修改。当用户说 \"build an app for X\"、\"create a model-driven app\"、\"make me an app to manage Y\"、\"add a business process flow\" 或 \"edit/add to my app\" 时使用。不适用于通用 Web/React 应用或网站、Power Pages、canvas app、Power Automate，或用户排除 Power Platform、Dataverse 或模型驱动应用的情况（例如 \"no Power Platform\"）。本技能独立使用，不依赖 /genpage——但如果要为已有应用单独新增生成式页面，请改用 /genpage。"
 author: "Microsoft Corporation"
 version: "1.0.0"
 license: MIT

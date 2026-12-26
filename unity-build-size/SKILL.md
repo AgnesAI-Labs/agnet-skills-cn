@@ -1,8 +1,8 @@
 ---
 name: "unity-build-size"
-name_zh: "Unity 构建尺寸"
+name_zh: "《Unity》包体瘦身"
 description: "Finds and shrinks what makes a Unity 6.7 or 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers. Use when an APK, AAB, WebGL build or Steam depot is over a size limit or the download is too big. Not for frame rate (`performance-optimization`), build scripts or stripping (`unity-build-pipeline`) or store uploads (`steam-publish`)."
-description_zh: "查找并缩小 Unity 6.7 或 6.3 LTS 构建过大的原因：构建报告读取、未压缩纹理、glTFast 模型、PCM 音频和每个平台的杠杆。当 APK、AAB、WebGL 构建或 Steam 仓库超过大小限制或下载太大时使用。不适用于帧速率（“性能优化”）、构建脚本或剥离（“unity-build-pipeline”）或存储上传（“steam-publish”）。"
+description_zh: "找出并缩小导致 Unity 6.7 或 6.3 LTS 构建过大的因素：读取 Build Report、未压缩贴图、glTFast 模型、PCM 音频以及各平台可调项。适用于 APK、AAB、WebGL 构建或 Steam depot 超出体积限制，或下载包过大的情况。不适用于帧率（`performance-optimization`）、构建脚本或裁剪（`unity-build-pipeline`）或商店上传（`steam-publish`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

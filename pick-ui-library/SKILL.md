@@ -1,8 +1,8 @@
 ---
 name: "pick-ui-library"
-name_zh: "挑选 UI 图书馆"
+name_zh: "前端库选型"
 description: "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling."
-description_zh: "从精选列表中选择前端任务的库 - 基元、toast、抽屉、命令菜单、OTP、数字、图表、虚拟化、拖放、状态、样式。"
+description_zh: "从精选清单中为前端任务挑选库——基础组件、toast、抽屉、命令菜单、OTP、数字、图表、虚拟化、拖拽、状态、样式。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

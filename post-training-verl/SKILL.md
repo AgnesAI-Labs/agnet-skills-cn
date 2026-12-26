@@ -1,8 +1,8 @@
 ---
 name: "post-training-verl"
-name_zh: "帖子训练 Verl"
+name_zh: "《verl》强化学习框架"
 description: "Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or other RL algorithms for LLM post-training at scale with flexible infrastructure backends."
-description_zh: "为使用 verl (Volcano Engine RL) 进行强化学习培训法学硕士提供指导。在通过灵活的基础设施后端大规模实施 RLHF、GRPO、PPO 或其他 RL 算法以进行 LLM 后期培训时使用。"
+description_zh: "指导使用 verl（Volcano Engine RL）以强化学习训练 LLM。适用于以灵活的基础设施后端大规模实现 RLHF、GRPO、PPO 等 LLM 后训练 RL 算法时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

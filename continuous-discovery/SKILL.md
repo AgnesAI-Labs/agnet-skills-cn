@@ -1,8 +1,8 @@
 ---
 name: "continuous-discovery"
-name_zh: "连续的发现"
+name_zh: "《Continuous Discovery Habits》需求发现框架"
 description: "Load before you set up regular customer research, choose which problem to tackle, test a risky assumption, or judge a research plan, even with all the facts given. Use for \"we keep building things nobody uses\" or \"how do we talk to customers weekly\". Interview wording: mom-test."
-description_zh: "在建立定期客户研究、选择要解决的问题、测试有风险的假设或判断研究计划之前加载，即使给出了所有事实。用于“我们不断构建没人使用的东西”或“我们每周如何与客户交谈”。面试用语：妈妈测试。"
+description_zh: "在建立常态化的客户调研、挑选要解决的问题、验证高风险假设，或评估调研计划之前加载，即使已给出全部事实也应加载。适用于「我们总在做没人用的东西」「怎么才能每周和客户对话」。访谈问题措辞请参考 mom-test。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

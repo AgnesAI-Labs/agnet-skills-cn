@@ -1,8 +1,8 @@
 ---
 name: "pudu-task-telemetry"
-name_zh: "富都任务遥测"
+name_zh: "《Pudu》任务遥测"
 description: "Measure local AI task latency, token usage, errors and verified outcomes using Pudu AI hardware evidence and installed Ollama models. Use when comparing local task runs, choosing a local model for a bounded subtask, or recording reproducible task telemetry."
-description_zh: "使用 Pudu AI 硬件证据和安装的 Ollama 模型测量本地 AI 任务延迟、令牌使用、错误和验证结果。在比较本地任务运行、为有界子任务选择本地模型或记录可重现的任务遥测时使用。"
+description_zh: "利用 Pudu AI 硬件证据和已安装的 Ollama 模型，测量本地 AI 任务的延迟、token 用量、错误和经核实的成果。适用于比较本地任务运行、为有边界的子任务挑选本地模型，或记录可复现的任务遥测数据。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

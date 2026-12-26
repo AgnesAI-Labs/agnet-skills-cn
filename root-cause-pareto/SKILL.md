@@ -1,8 +1,8 @@
 ---
 name: "root-cause-pareto"
-name_zh: "根原因 Pareto"
+name_zh: "根因帕累托分析"
 description: "Build a decision-grade Pareto for downtime, defects, complaints or delays - with unit-of-measure discipline, category hygiene, exposure normalization and a follow-up metric. Use when the user mentions pareto analysis, kök neden, duruş analizi, downtime, arıza analizi, defect ranking, şikayet analizi, 80/20 analysis. Differentiator - treats the Pareto as the start of a causal investigation, not a bar chart deliverable."
-description_zh: "针对停机、缺陷、投诉或延误建立决策级帕累托图 - 包括计量单位规则、类别卫生、暴露标准化和后续指标。当用户提及帕累托分析、kökneden、duruşanalizi、停机时间、arızaanalizi、缺陷排名、şikayetanalizi、80/20 分析时使用。微分器 - 将帕累托视为因果调查的开始，而不是可交付的条形图。"
+description_zh: "为停机、缺陷、投诉或延误构建可用于决策的帕累托图——包含度量单位纪律、类别规范、暴露量归一化与后续跟踪指标。当用户提到 pareto 分析、根因、停机分析、缺陷排序、投诉分析或 80/20 分析时使用。差异点——把帕累托视为因果调查的起点，而不是一张柱状图交付物。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

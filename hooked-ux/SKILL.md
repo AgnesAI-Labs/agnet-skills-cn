@@ -1,8 +1,8 @@
 ---
 name: "hooked-ux"
-name_zh: "着迷的 UX"
+name_zh: "《Hook Model》习惯循环设计"
 description: "Load before you design a habit loop, plan notifications, streaks, feeds or rewards, or judge if they are manipulative, even with all the facts given. Use for \"they only come back if reminded\" or \"is this manipulative\". Users quit in signup or first days: improve-retention."
-description_zh: "在设计习惯循环、计划通知、连胜、提要或奖励之前加载，或者判断它们是否具有操纵性，即使给出了所有事实。用于“他们只有在提醒时才回来”或“这是操纵性的”。用户在注册或第一天就退出：提高保留率。"
+description_zh: "在设计习惯循环、规划通知、连续打卡、信息流或奖励机制，或判断这些设计是否有操纵性之前加载，即使已给出全部事实也应加载。适用于「他们只有被提醒才会回来」「这样算不算操控用户」。用户在注册或最初几天就流失请参考 improve-retention。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

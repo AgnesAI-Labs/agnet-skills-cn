@@ -1,8 +1,8 @@
 ---
 name: "find-repeated-work-within-one-build"
-name_zh: "查找重复工作之内一构建"
+name_zh: "单次构建内重复工作排查"
 description: "Use ONLY for auditing executed-task counts or batching/hoisting costs within ONE MSBuild invocation: per-project Exec, duplicate dependency builds, per-item generators, run-once races. NEVER load for evaluation-only global-property variants with once-only target/task execution, idle-node/serial-chain investigations, second/unchanged builds, restores across commands, required-variant bin/obj collisions or unranked slowness. Do not load to check scope or replace an unavailable specialist; answer directly."
-description_zh: "仅用于审核一次 MSBuild 调用中执行的任务计数或批处理/提升成本：每个项目 Exec、重复依赖项构建、每个项目生成器、运行一次竞赛。切勿加载仅评估全局属性变体，仅执行一次目标/任务执行、空闲节点/串行链调查、第二次/未更改的构建、跨命令恢复、所需变体 bin/obj 冲突或未排序的缓慢。请勿加载以检查范围或更换不可用的专家；直接回答。"
+description_zh: "仅用于审计同一次 MSBuild 调用内的已执行任务计数或批处理/提升开销：按项目的 Exec、重复依赖构建、逐项生成器、只运行一次的竞态。绝不用于：仅求值的全局属性变体（target/task 只执行一次）、空闲节点/串行链调查、第二次/无变更构建、跨命令的还原、必需变体的 bin/obj 冲突或未排序的构建缓慢。不要为了检查范围或替代不可用的专家技能而加载本技能，直接回答即可。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

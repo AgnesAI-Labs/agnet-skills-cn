@@ -1,8 +1,8 @@
 ---
 name: "skill-over-mcp"
-name_zh: "技能结束 MCP"
+name_zh: "MCP 技能服务"
 description: "Build an MCP server that serves skills (Skills over MCP, extension io.modelcontextprotocol/skills) with the official TypeScript SDK. Use when the user wants their MCP server to ship skills to Claude Code."
-description_zh: "使用官方 TypeScript SDK 构建一个提供技能服务的 MCP 服务器（Skills over MCP，扩展 io.modelcontextprotocol/skills）。当用户希望其 MCP 服务器将技能传送给 Claude Code 时使用。"
+description_zh: "使用官方 TypeScript SDK 构建通过 MCP 提供技能（Skills over MCP，扩展 io.modelcontextprotocol/skills）的 MCP 服务器。适用于用户希望自己的 MCP server 向 Claude Code 分发技能时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "regulatory-threat-model"
-name_zh: "监管威胁模型"
+name_zh: "合规威胁建模（STRIDE + LINDDUN）"
 description: "Use when an application or system — including one built quickly with AI coding agents — needs a security review with regulatory grounding: a STRIDE threat model, a LINDDUN privacy threat model, a dependency exposure screen against live CVE / CISA-KEV / EPSS data, or a selected, non-exhaustive screen of which EU security obligations (GDPR, NIS2, Cyber Resilience Act, AI Act) may apply and which need determination. Orchestrates the server-enforced threat-modeling workflows of the Ansvar Gateway MCP connector and grounds every regulatory statement in officially published text fetched at answer time — scope, role, and application-date limits stated, never a compliance verdict. Never simulates a workflow and never answers legal questions from model memory."
-description_zh: "当应用程序或系统（包括使用 AI 编码代理快速构建的应用程序或系统）需要进行具有监管基础的安全审查时使用：STRIDE 威胁模型、LINDDUN 隐私威胁模型、针对实时 CVE / CISA-KEV / EPSS 数据的依赖性暴露屏幕，或欧盟安全义务（GDPR、NIS2、网络弹性法案、人工智能法案）可能适用且需要确定的选定的非详尽屏幕。编排 Ansvar Gateway MCP 连接器的服务器强制威胁建模工作流程，并以在答复时获取的正式发布文本中的每项监管声明为基础 - 规定范围、角色和应用程序日期限制，而不是合规性裁决。从不模拟工作流程，也从不从模型内存中回答法律问题。"
+description_zh: "当应用或系统——包括用 AI 编码智能体快速搭建的那种——需要带法规依据的安全审查时使用：STRIDE 威胁建模、LINDDUN 隐私威胁建模、对照实时 CVE / CISA-KEV / EPSS 数据的依赖暴露筛查，或对可能适用的 EU 安全义务（GDPR、NIS2、Cyber Resilience Act、AI Act）做一份筛选而不穷尽的初筛，并标出哪些需要进一步判定。本技能编排 Ansvar Gateway MCP 连接器由服务端强制执行的威胁建模工作流，并让每条法规陈述都立足于回答时获取的官方发布文本——说明适用范围、角色和适用日期的限制，绝不给出合规结论。绝不模拟工作流，也绝不依据模型记忆回答法律问题。"
 author: "Ansvar Systems AB"
 version: "1.2"
 license: MIT

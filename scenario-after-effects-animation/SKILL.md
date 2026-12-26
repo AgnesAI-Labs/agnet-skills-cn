@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-animation"
-name_zh: "Scenario After Effects 动画"
+name_zh: "《Scenario》After Effects 关键帧动画"
 description: "Use when keyframing in After Effects: slide-ins, pops, product and UI moves, overshoot, bounce, anticipation, overlap, stagger, parenting to nulls, motion blur, retiming, graph checks. Also for 'stiff', 'floaty', 'linear', 'everything moves at once', 'default ease', 'drift between keys', 'the overshoot wobbles', 'no motion blur', 'CSS cubic-bezier to After Effects', 'is it finished'."
-description_zh: "在 After Effects 中设置关键帧时使用：滑入、弹出、产品和 UI 移动、超调、弹跳、预期、重叠、交错、父子关系为空、运动模糊、重定时、图形检查。还适用于“僵硬”、“浮动”、“线性”、“所有内容同时移动”、“默认缓动”、“键之间的漂移”、“过冲摆动”、“无运动模糊”、“After Effects 的 CSS 三次贝塞尔曲线”、“完成了吗”。"
+description_zh: "当要在 After Effects 中打关键帧时使用：滑入、弹出、产品与 UI 位移、过冲、弹跳、预备动作、跟随重叠、错峰、父级链接到空对象、运动模糊、变速、曲线检查。也适用于「stiff」、「floaty」、「linear」、「everything moves at once」、「default ease」、「drift between keys」、「the overshoot wobbles」、「no motion blur」、「CSS cubic-bezier to After Effects」、「is it finished」等情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

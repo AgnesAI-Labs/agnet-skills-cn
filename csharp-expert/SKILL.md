@@ -1,8 +1,8 @@
 ---
 name: "csharp-expert"
-name_zh: "C# 专家"
+name_zh: "《C#》专家"
 description: "Route C# and .NET requests to the exact installed specialist or smallest dotnet/skills marketplace plugin. USE FOR: \"which specialist should own this\" or \"how do I add the skill\" requests involving ASP.NET Core endpoints, Blazor, MAUI binding, Windows Forms specialist selection or installation, EF Core queries, test framework migration (NUnit, xUnit, MSTest), framework migration, runtime CPU/allocation evidence, file-based C#, editor/compiler defects, a surviving MSBuild `.binlog`, or a plugin missing from `/skills`; also use for C# semantics when no narrower specialist exists, including \"do I need another specialist?\" questions. DO NOT USE FOR: requests that already name the exact installed specialist to invoke, or work unrelated to C# or .NET."
-description_zh: "将 C# 和 .NET 请求路由到确切安装的专家或最小的 dotnet/skills 市场插件。用于：“哪个专家应该拥有这个”或“我如何添加技能”请求，涉及 ASP.NET Core 端点、Blazor、MAUI 绑定、Windows Forms 专家选择或安装、EF Core 查询、测试框架迁移（NUnit、xUnit、MSTest）、框架迁移、运行时 CPU/分配证据、基于文件的 C#、编辑器/编译器缺陷、幸存的 MSBuild `.binlog` 或 `/skills` 中缺少的插件；当不存在更窄的专家时，也可用于 C# 语义，包括“我需要另一位专家吗？”问题。请勿用于：已指定要调用的确切已安装专家的请求，或与 C# 或 .NET 无关的工作。"
+description_zh: "把 C# 和 .NET 请求路由到确切对应的已安装专家，或最小的 dotnet/skills 市场插件。适用场景：涉及 ASP.NET Core 端点、Blazor、MAUI 绑定、Windows Forms 专家的选择或安装、EF Core 查询、测试框架迁移（NUnit、xUnit、MSTest）、框架迁移、运行时 CPU/分配证据、file-based C#、编辑器/编译器缺陷、残留的 MSBuild `.binlog`，或 `/skills` 中缺失插件时的 \"which specialist should own this\" 或 \"how do I add the skill\" 请求；在没有更细分专家时也用于 C# 语义问题，包括 \"do I need another specialist?\"。不适用：已经点名要调用哪个已安装专家的请求，或与 C#、.NET 无关的工作。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

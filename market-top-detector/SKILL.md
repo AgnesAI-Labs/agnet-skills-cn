@@ -1,8 +1,8 @@
 ---
 name: "market-top-detector"
-name_zh: "市场精选检测器"
+name_zh: "市场顶部检测器"
 description: "Assesses heuristic market top risk using O'Neil Distribution Days, Minervini Leading Stock Deterioration, and Monty Defensive Sector Rotation. Generates a 0-100 composite score with risk zone classification. Use when user asks about market top risk, distribution days, defensive rotation, leadership breakdown, or whether to reduce equity exposure. Focuses on 2-8 week tactical timing signals for 10-20% corrections."
-description_zh: "使用奥尼尔分配日、米纳维尼领先股票恶化和蒙蒂防御性板块轮换来评估启发式市场最高风险。生成 0-100 的综合评分以及风险区域分类。当用户询问市场最高风险、分配天数、防守轮换、领导力崩溃或是否减少股票敞口时使用。重点关注 2-8 周的战术时机信号，进行 10-20% 的修正。"
+description_zh: "使用 O'Neil 派发日、Minervini 领涨股走弱和 Monty 防御性板块轮动来评估启发式的市场顶部风险。生成 0–100 综合评分并划分风险区间。适用于用户询问市场顶部风险、派发日、防御性轮动、领涨股走弱，或是否应降低股票敞口时。侧重用于 10–20% 回调的 2–8 周战术性择时信号。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

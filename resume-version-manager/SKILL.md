@@ -1,8 +1,8 @@
 ---
 name: "resume-version-manager"
-name_zh: "简历版本管理器"
+name_zh: "简历版本管理"
 description: "Track different resume versions, maintain a master resume, and manage tailored variants. Use when the user mentions managing multiple resume versions, master resume, or organizing tailored copies."
-description_zh: "跟踪不同的简历版本，维护主简历并管理定制变体。当用户提到管理多个简历版本、主简历或组织定制副本时使用。"
+description_zh: "追踪不同的简历版本，维护一份主简历，并管理针对岗位定制的版本。适用于用户提到管理多个简历版本、主简历或整理定制副本时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

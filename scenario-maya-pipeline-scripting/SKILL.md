@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-pipeline-scripting"
-name_zh: "Scenario Maya 流水线 Scripting"
+name_zh: "《Scenario》Maya 管线脚本"
 description: "Use when writing or fixing Maya pipeline code in Python: mayapy batch jobs over many scenes, validating and auto-fixing scenes, FBX export for Unreal or Unity (static, skeletal, animation clips, Game Exporter), Alembic or GPU caches, USD export, stages and layers, references and namespaces, PySide6 tool windows, OpenMaya 2.0 plug-ins, or slow playback. Also when an FBX lands with wrong scale, normals, tangents or extra takes, a USD export has one frame or smoothed meshes, or one bad file kills a batch."
-description_zh: "在 Python 中编写或修复 Maya 管道代码时使用：多个场景的 mayapy 批处理作业、验证和自动修复场景、Unreal 或 Unity 的 FBX 导出（静态、骨骼、动画剪辑、游戏导出器）、Alembic 或 GPU 缓存、USD 导出、阶段和图层、引用和命名空间、PySide6 工具窗口、OpenMaya 2.0 插件或慢速播放。此外，当 FBX 以错误的比例、法线、切线或额外镜头着陆时，美元导出会出现一帧或平滑的网格，或者一个错误文件会杀死一批文件。"
+description_zh: "用 Python 编写或修复 Maya 管线代码时使用：对大量场景运行 mayapy 批处理、校验并自动修复场景、导出 FBX 给 Unreal 或 Unity（静态、骨骼、动画片段、Game Exporter）、Alembic 或 GPU 缓存、USD 导出、stage 与 layer、引用与命名空间、PySide6 工具窗口、OpenMaya 2.0 插件，或解决播放变慢。也适用于 FBX 尺寸、法线、切线异常或多余 take，USD 导出只有一帧或网格被平滑，以及单个坏文件导致整批失败的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

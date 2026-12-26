@@ -1,8 +1,8 @@
 ---
 name: "swot-analysis"
-name_zh: "Swot 分析"
+name_zh: "SWOT 分析"
 description: "Perform a detailed SWOT analysis — strengths, weaknesses, opportunities, and threats with actionable recommendations. Use when doing strategic assessment, competitive analysis, or evaluating a product or business position."
-description_zh: "执行详细的 SWOT 分析 — 优势、劣势、机会和威胁，并提出可行的建议。在进行战略评估、竞争分析或评估产品或业务地位时使用。"
+description_zh: "开展详细的 SWOT 分析——优势、劣势、机会与威胁，并给出可执行的建议。适用于战略评估、竞争分析，或评估产品或业务定位。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

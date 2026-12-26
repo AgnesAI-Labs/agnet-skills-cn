@@ -1,8 +1,8 @@
 ---
 name: "second-brain-fix"
-name_zh: "第二大脑修复"
+name_zh: "第二大脑批量修复"
 description: "Work through the findings from a second-brain audit in batches, correcting stale facts and converting locations onto the state/event schema, driven by the markdown file of findings the audit left behind. Use after running second-brain-audit, when someone wants to fix the rest of their notes rather than one page, when they ask how to take the audit forward, when they have a list of contradicted or unsupported claims to work through, or when a notes folder needs converting in bulk rather than one page at a time."
-description_zh: "批量处理第二大脑审计的结果，纠正过时的事实并将位置转换为状态/事件模式，由审计留下的结果的降价文件驱动。在运行第二脑审核后，当有人想要修复其余笔记而不是一页时，当他们询问如何推进审核时，当他们有一系列相互矛盾或不受支持的声明需要处理时，或者当笔记文件夹需要批量转换而不是一次一页转换时，请使用。"
+description_zh: "按批次处理第二大脑审计的发现，纠正过时事实，并把相应位置改写成状态/事件模式（state/event schema），由审计留下的 Markdown 发现文件驱动。适用于运行 second-brain-audit 之后，有人想修完剩下的笔记而不只是一页，询问如何推进这次审计，手上待处理一份矛盾或缺乏支撑的说法清单，或需要批量转换笔记文件夹而非逐页处理时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

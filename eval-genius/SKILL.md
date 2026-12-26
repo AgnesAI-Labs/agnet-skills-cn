@@ -1,8 +1,8 @@
 ---
 name: "eval-genius"
-name_zh: "Eval 天才"
+name_zh: "评测体系设计"
 description: "Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, and how to read the result; then design, gate, judge, and defend it. Not ordinary unit tests."
-description_zh: "决定 AI/LLM/agent/retrieval 系统是否需要评估、它在开发流程中的位置、运行哪个系统以及如何读取结果；然后设计、控制、判断和捍卫它。不是普通的单元测试。"
+description_zh: "判断 AI/LLM/智能体/检索系统是否需要评测、评测适合放在开发流程的哪个位置、该运行哪一种，以及如何解读结果；随后设计、设门槛、评判并为其辩护。不是普通的单元测试。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

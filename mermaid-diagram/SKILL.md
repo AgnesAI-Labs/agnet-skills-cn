@@ -1,8 +1,8 @@
 ---
 name: "mermaid-diagram"
-name_zh: "美人鱼图表"
+name_zh: "《Mermaid》图表生成"
 description: "Generate Mermaid diagrams from user requirements. Supports flowcharts, sequence diagrams, class diagrams, ER diagrams, Gantt charts, and 18 more diagram types."
-description_zh: "根据用户需求生成美人鱼图。支持流程图、序列图、类图、ER 图、甘特图和另外 18 种图表类型。"
+description_zh: "根据用户需求生成 Mermaid 图表。支持流程图、时序图、类图、ER 图、甘特图，以及另外 18 种图表类型。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

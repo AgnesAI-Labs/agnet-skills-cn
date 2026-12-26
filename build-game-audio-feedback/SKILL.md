@@ -1,8 +1,8 @@
 ---
 name: "build-game-audio-feedback"
-name_zh: "构建游戏音频反馈"
+name_zh: "游戏音频反馈"
 description: "Design or implement responsive audio feedback for a Three.js or web game. Use for action sounds, combat layers, music states, spatial audio, mix priorities, mute controls, accessibility, mobile audio unlock, and audio performance."
-description_zh: "为 Three.js 或网页游戏设计或实现响应式音频反馈。用于动作声音、战斗层、音乐状态、空间音频、混合优先级、静音控制、可访问性、移动音频解锁和音频性能。"
+description_zh: "为 Three.js 或 Web 游戏设计或实现响应式音频反馈。适用于动作音效、战斗分层音轨、音乐状态、空间音频、混音优先级、静音控制、无障碍、移动端音频解锁以及音频性能。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

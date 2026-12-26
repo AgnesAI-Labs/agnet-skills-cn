@@ -1,8 +1,8 @@
 ---
 name: "migrate-dotnet8-to-dotnet9"
-name_zh: "迁移 Dotnet8 Dotnet9"
+name_zh: ".NET 8 升级到 .NET 9"
 description: "Migrate a .NET 8 project to .NET 9 and resolve all breaking changes. USE FOR: upgrading TargetFramework from net8.0 to net9.0, fixing build errors after updating the .NET 9 SDK, resolving behavioral changes in .NET 9 / C# 13 / ASP.NET Core 9 / EF Core 9, replacing BinaryFormatter (now always throws), resolving SYSLIB0054-SYSLIB0057, adapting to params span overload resolution, fixing C# 13 compiler changes, updating HttpClientFactory for SocketsHttpHandler, and resolving EF Core 9 migration/Cosmos DB changes. DO NOT USE FOR: .NET Framework migrations, upgrading from .NET 7 or earlier, greenfield .NET 9 projects, or cosmetic modernization unrelated to the upgrade."
-description_zh: "将 .NET 8 项目迁移到 .NET 9 并解决所有重大更改。用于：将 TargetFramework 从 net8.0 升级到 net9.0、修复更新 .NET 9 SDK 后的构建错误、解决 .NET 9 / C# 13 / ASP.NET Core 9 / EF Core 9 中的行为更改、替换 BinaryFormatter（现在总是抛出）、解决 SYSLIB0054-SYSLIB0057、适应参数跨度重载解析、修复 C# 13 编译器更改、更新用于 SocketsHttpHandler 的 HttpClientFactory，并解决 EF Core 9 迁移/Cosmos DB 更改。请勿用于：.NET Framework 迁移、从 .NET 7 或更早版本升级、新建 .NET 9 项目或与升级无关的外观现代化。"
+description_zh: "把 .NET 8 项目迁移到 .NET 9，并解决所有破坏性变更。适用场景：将 TargetFramework 从 net8.0 升级到 net9.0；更新 .NET 9 SDK 后修复编译错误；解决 .NET 9 / C# 13 / ASP.NET Core 9 / EF Core 9 的行为变更；替换 BinaryFormatter（现已总是抛异常）；解决 SYSLIB0054-SYSLIB0057；适配 params span 重载解析；修复 C# 13 编译器变更；为 SocketsHttpHandler 更新 HttpClientFactory；解决 EF Core 9 迁移/Cosmos DB 变更。不适用：.NET Framework 迁移、从 .NET 7 或更早版本升级、全新的 .NET 9 项目，或与升级无关的外观现代化改造。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

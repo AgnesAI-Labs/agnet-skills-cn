@@ -1,8 +1,8 @@
 ---
 name: "biorxiv-database"
-name_zh: "Biorxiv 数据库"
+name_zh: "《bioRxiv》预印本数据库"
 description: "Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints by keywords, authors, date ranges, or categories, retrieving paper metadata, downloading PDFs, or conducting literature reviews."
-description_zh: "bioRxiv 预印本服务器的高效数据库搜索工具。在按关键字、作者、日期范围或类别搜索生命科学预印本、检索论文元数据、下载 PDF 或进行文献综述时，请使用此技能。"
+description_zh: "用于 bioRxiv 预印本服务器的数据库检索工具。当按关键词、作者、日期范围或分类检索生命科学预印本、获取论文元数据、下载 PDF 或进行文献综述时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "reverse-engineer-devices-and-apps"
-name_zh: "逆向工程师 Devices 应用"
+name_zh: "设备与应用逆向工程"
 description: "Find out how a real device or app talks before writing an integration for it, the way Andon wired a HomePod mini over AirPlay (pyatv in a small helper process) and a Philips Hue bridge (mDNS discovery, link-button pairing, a pinned certificate checked against Philips' root certificates, which were found with REA). Covers observing first, preferring documented and open-source paths, a tiny probe before any app code, a helper-process boundary, simulated devices behind the same interface, recorded replies for tests, confirming every command, what to verify on real hardware, and the legal and ethical line. Use when someone wants to control a smart-home device, speaker, light or appliance from their own app, asks \"how does this device's app talk to it\", wants to reverse engineer a protocol or integrate a device with no public API, or wants to read how a desktop app talks to its hardware."
-description_zh: "在为其编写集成之前，先了解真实设备或应用程序如何通信，Andon 通过 AirPlay（小型帮助进程中的 pyatv）和 Philips Hue 桥接 HomePod mini 的方式（mDNS 发现、链接按钮配对、根据 REA 找到的飞利浦根证书检查固定证书）。涵盖首先观察、首选记录和开源路径、任何应用程序代码之前的微小探针、辅助进程边界、同一接口后面的模拟设备、记录测试回复、确认每个命令、在真实硬件上验证什么以及法律和道德界限。当有人想要从自己的应用程序控制智能家居设备、扬声器、灯光或电器，询问“该设备的应用程序如何与其通信”，想要对协议进行逆向工程或集成没有公共 API 的设备，或者想要了解桌面应用程序如何与其硬件通信时使用。"
+description_zh: "在为真实设备或应用编写集成之前，先弄清它如何通信，就像 Andon 接入 HomePod mini（借助 AirPlay，在一个小助手进程中运行 pyatv）和 Philips Hue 桥（mDNS 发现、link 按键配对、用 Philips 根证书校验固定的证书，这些根证书通过 REA 找到）那样。涵盖先观察、优先选择有文档的开源路径、在写任何应用代码前先做小探测、助手进程边界、同一接口后的模拟设备、用于测试的录制响应、对每条命令进行确认、需要在真实硬件上验证的内容，以及法律和伦理边界。适用于用户想从自己的应用控制智能家居设备、音箱、灯或家电，询问“how does this device's app talk to it”，想逆向工程某个协议，想集成没有公开 API 的设备，或想读懂桌面应用如何与其硬件通信时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

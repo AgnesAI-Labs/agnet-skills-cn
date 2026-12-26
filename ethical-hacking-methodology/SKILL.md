@@ -1,8 +1,8 @@
 ---
 name: "ethical-hacking-methodology"
-name_zh: "道德的黑客攻击方法论"
+name_zh: "道德黑客方法论"
 description: "This skill should be used when the user asks to \"learn ethical hacking\", \"understand penetration testing lifecycle\", \"perform reconnaissance\", \"conduct security scanning\", \"exploit vulnerabilities\", or \"write penetration test reports\". It provides comprehensive ethical hacking methodology and techniques."
-description_zh: "当用户要求“学习道德黑客攻击”、“了解渗透测试生命周期”、“执行侦察”、“进行安全扫描”、“利用漏洞”或“编写渗透测试报告”时，应使用此技能。它提供了全面的道德黑客方法和技术。"
+description_zh: "当用户提出 “learn ethical hacking”、“understand penetration testing lifecycle”、“perform reconnaissance”、“conduct security scanning”、“exploit vulnerabilities” 或 “write penetration test reports” 时使用。本技能提供全面的道德黑客方法论与技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

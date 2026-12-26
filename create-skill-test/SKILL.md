@@ -1,8 +1,8 @@
 ---
 name: "create-skill-test"
-name_zh: "创建技能测试"
+name_zh: "创建技能评测"
 description: "Scaffolds eval.yaml evaluation specs for skills, custom agents, and redistributable gh-aw workflow packages in the dotnet/skills repository. Use when creating skill or workflow-package tests, writing evaluation stimuli, defining graders and rubrics, sizing an eval for statistical power, or setting up test fixture files. Handles the Vally eval.yaml schema, fixture organization, and overfitting avoidance. Do not use for running or debugging existing evals (use improve-skill-quality) nor for skills authoring (use create-skill)."
-description_zh: "dotnet/skills 存储库中技能、自定义代理和可再发行 gh-aw 工作流包的 Scaffold eval.yaml 评估规范。在创建技能或工作流程包测试、编写评估刺激、定义评分者和评分标准、调整统计功效的评估大小或设置测试夹具文件时使用。处理 Vally eval.yaml 架构、夹具组织和过度拟合避免。请勿用于运行或调试现有评估（使用 Improve-skill-quality）或用于技能创作（使用 create-skill）。"
+description_zh: "为 dotnet/skills 仓库中的技能、自定义智能体与可分发的 gh-aw 工作流包搭建 eval.yaml 评测规格。适用于创建技能或工作流包测试、编写评测激励（stimuli）、定义 grader 与评分标准、为统计功效确定评测规模，或建立测试 fixture 文件。处理 Vally eval.yaml schema、fixture 组织方式以及过拟合规避。不适用于运行或调试已有评测（改用 improve-skill-quality），也不适用于技能编写（改用 create-skill）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-modeling"
-name_zh: "Scenario Maya 建模"
+name_zh: "《Scenario》Maya 建模"
 description: "Use when modeling in Autodesk Maya, such as hard-surface props, weapons, vehicles, a sci-fi crate, a game-ready or SubD film model, or a character or creature base mesh, or when asked to \"clean up this model\" or a scene before rigging or UVs. Also for support loops vs bevels vs creases, Smart Bevel, weighted normals, hard edges, pinching or wobbly highlights, a faceted cage, flipped faces, a triangle budget, n-gons, non-manifold geometry, mirroring a half, a low poly from a high poly, or deformation-ready topology."
-description_zh: "在 Autodesk Maya 中建模时使用，例如硬表面道具、武器、车辆、科幻箱子、游戏就绪或 SubD 电影模型、角色或生物基础网格，或者当要求在装备或 UV 之前“清理此模型”或场景时使用。还适用于支撑环、斜角、折痕、智能斜角、加权法线、硬边缘、收缩或摆动高光、多面笼、翻转面、三角形预算、多边形、非流形几何体、镜像一半、高多边形的低多边形或变形就绪拓扑。"
+description_zh: "在 Autodesk Maya 中建模时使用，例如硬表面道具、武器、载具、科幻箱子、可用于游戏的模型或 SubD 影视模型，或角色/生物基础网格；也适用于在绑定或展 UV 前被要求「clean up this model」或整理场景。还涵盖支撑环、倒角与折痕的取舍，Smart Bevel、加权法线、硬边、高光夹点或抖动、面片状笼体、翻转面、三角面预算、n-gon、非流形几何、镜像半边、由高模生成低模，以及可变形布线。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

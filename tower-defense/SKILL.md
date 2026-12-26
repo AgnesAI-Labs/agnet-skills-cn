@@ -1,8 +1,8 @@
 ---
 name: "tower-defense"
-name_zh: "塔防御"
+name_zh: "塔防游戏设计"
 description: "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`)."
-description_zh: "在任何引擎中设计塔防游戏：车道和迷宫路径、波浪节奏、目标优先级、装甲和飞行计数器以及带有波浪曲线检查器的黄金经济。用于类似气球或王国保卫战，或不可能或微不足道的后期波浪或占主导地位的塔。不适用于寻路（“game-ai”）或生存基地建设（“survival-crafting”）。"
+description_zh: "在任意引擎中设计塔防游戏：路线与迷宫寻路、波次节奏、攻击目标优先级、装甲与飞行单位克制、金币经济，并附波次曲线检查器。适用于类《Bloons》或类《Kingdom Rush》的游戏，或后期波次不可能通过、过于简单，以及存在单一强势防御塔的情况。不适用于寻路（`game-ai`）或生存基地建造（`survival-crafting`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

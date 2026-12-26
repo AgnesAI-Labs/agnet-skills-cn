@@ -1,8 +1,8 @@
 ---
 name: "scenario-elevenlabs"
-name_zh: "Scenario ElevenLabs"
+name_zh: "《Scenario》ElevenLabs 音频"
 description: "Use when generating or transforming audio with ElevenLabs models on Scenario via MCP: text-to-speech with inline emotion tags, music from a prompt or sectioned songs, sound effects and loops, dubbing audio or video into another language, re-voicing a recording with a preset or cloned voice, or isolating speech from noise. Keywords: ElevenLabs, Eleven v3, Multilingual v2, Turbo 2.5, Music v2, Sound Effects 2, Dubbing, Voice Changer, Speech to Speech, Voice Isolator, TTS, SFX, localization."
-description_zh: "通过 MCP 在场景上使用 ElevenLabs 模型生成或转换音频时使用：带有内嵌情感标签的文本到语音、来自提示或分段歌曲的音乐、音效和循环、将音频或视频配音为另一种语言、使用预设或克隆的声音重新配音录音，或者将语音与噪音隔离。关键词：ElevenLabs、十一 v3、多语言 v2、Turbo 2.5、音乐 v2、音效 2、配音、变声器、语音到语音、语音隔离器、TTS、SFX、本地化。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 ElevenLabs 模型生成或转换音频：带行内情绪标签的 text-to-speech、由提示词或分段歌曲生成的音乐、音效与循环音频、把音频或视频配音到其他语言、用预设或克隆声音为录音重新配音，或从噪声中分离人声。关键词：ElevenLabs、Eleven v3、Multilingual v2、Turbo 2.5、Music v2、Sound Effects 2、Dubbing、Voice Changer、Speech to Speech、Voice Isolator、TTS、SFX、localization。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

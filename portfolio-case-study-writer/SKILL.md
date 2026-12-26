@@ -1,8 +1,8 @@
 ---
 name: "portfolio-case-study-writer"
-name_zh: "投资组合案例学习写作"
+name_zh: "作品集案例撰写"
 description: "Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user mentions portfolio, case study, project write-up, or expanding a resume bullet into a longer narrative."
-description_zh: "将简历要点转化为包含背景、行动和结果的详细投资组合案例研究。当用户提到作品集、案例研究、项目文章或将简历项目符号扩展为更长的叙述时使用。"
+description_zh: "把简历条目扩写成详实的作品集案例，包含背景、行动和结果。适用于用户提到作品集、案例研究、项目说明，或想把一条简历要点展开成长篇叙述时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

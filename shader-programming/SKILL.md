@@ -1,8 +1,8 @@
 ---
 name: "shader-programming"
-name_zh: "着色器 Programming"
+name_zh: "着色器编程"
 description: "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`)."
-description_zh: "GLSL 中与 HLSL 等效的引擎中立着色器技术：溶解、轮廓、菲涅尔边缘和后期效果如何工作，以及将 GLSL 移植到 HLSL。当效果的数学是问题时使用，或者用于斑点或移动闪光。要在一个引擎中编写着色器，仅靠它的技能就足够了（“godot-shaders”、“twojs-materials-lighting”、“pixijs-rendering”）。不适用于粒子（`unreal-niagara`）。"
+description_zh: "与引擎无关的着色器技术，以 GLSL 为主并给出 HLSL 等价写法：溶解、描边、fresnel 边缘光与后期特效的原理，以及 GLSL 到 HLSL 的移植。适用于问题在于特效数学原理时，或处理杂点、移动端闪烁。若要在某一引擎中编写着色器，仅用该引擎的技能即可（`godot-shaders`、`threejs-materials-lighting`、`pixijs-rendering`）。不适用于粒子（`unreal-niagara`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

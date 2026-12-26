@@ -1,8 +1,8 @@
 ---
 name: "grow-business"
-name_zh: "成长商业"
+name_zh: "业务增长"
 description: "Load before you plan steady sales and marketing for a business with customers, set up outreach, sharpen the offer or start a referral program, even with all the facts given. Use for \"revenue is lumpy\" or \"we depend on referrals\". Sales stalled, cause unknown: improve-business."
-description_zh: "在您为企业与客户计划稳定的销售和营销、建立外展、提高报价或启动推荐计划之前，即使已提供所有事实，也请先进行加载。用于“收入不稳定”或“我们依赖推荐”。销售停滞，原因不明：改善业务。"
+description_zh: "在为一门已有客户的业务规划稳定的销售与营销、搭建外呼触达、打磨产品/服务方案或启动推荐计划之前加载，即使已给出全部事实也应加载。适用于「收入忽高忽低」「我们靠转介绍吃饭」。销售停滞且原因不明请参考 improve-business。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

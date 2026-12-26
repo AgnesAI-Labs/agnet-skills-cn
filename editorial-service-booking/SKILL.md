@@ -1,8 +1,8 @@
 ---
 name: "editorial-service-booking"
-name_zh: "编辑服务预订"
+name_zh: "编辑风服务预约站"
 description: "Create or redesign appointment-based service websites for salons, barbers, spas, wellness studios, clinics, and hospitality brands. Use for warm editorial layouts, serif-led identity, documentary portrait crops, calm treatment selectors, location-aware booking, and operational states that remain elegant and trustworthy."
-description_zh: "为沙龙、理发店、水疗中心、健康工作室、诊所和酒店品牌创建或重新设计预约服务网站。用于温暖的编辑布局、衬线主导的标识、纪实肖像裁剪、平静的处理选择器、位置感知预订以及保持优雅和值得信赖的操作状态。"
+description_zh: "创建或重新设计面向沙龙、理发店、水疗馆、康养工作室、诊所和酒店品牌的预约制服务网站。适用于温暖编辑风布局、以衬线字体为主导的品牌形象、纪实人像裁切、沉静的项目选择器、结合位置的预约，以及在各种运营状态中仍保持优雅可信。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

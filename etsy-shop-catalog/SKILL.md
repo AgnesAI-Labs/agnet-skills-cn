@@ -1,8 +1,8 @@
 ---
 name: "etsy-shop-catalog"
-name_zh: "Etsy 商店 Catalog"
+name_zh: "《Etsy》店铺商品目录"
 description: "Etsy shop catalog scraper: given an Etsy shop URL (e.g. https://www.etsy.com/shop/{shop-name}) and optional page number, returns paginated product listings from that shop's own storefront with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName, isAd, freeShipping, badge. Use when user mentions Etsy shop, Etsy seller, Etsy store, etsy.com/shop, scrape Etsy shop, extract all products from Etsy shop, Etsy shop catalog, Etsy seller catalog, list all Etsy shop items, Etsy storefront scraper, Etsy vendor products, Etsy competitor shop, Etsy shop monitoring, get inventory of an Etsy shop, dump Etsy shop products, Etsy seller product export, seller product benchmarking, Etsy shop bulk export. Also applies to competitor shop tracking, supplier catalog collection, price monitoring for a specific shop, new-item detection on a shop, and any paginated bulk collection driven by a single Etsy shop URL."
-description_zh: "Etsy 商店目录抓取工具：给定 Etsy 商店 URL（例如 https://www.etsy.com/shop/{shop-name}）和可选页码，从该商店自己的店面返回分页产品列表，其中包含listingId、shopId、标题、url、图像、salePrice、originalPrice、货币、评级、reviewCount、shopName、isAd、freeShipping、徽章。当用户提及 Etsy 商店、Etsy 卖家、Etsy 商店、etsy.…"
+description_zh: "Etsy 店铺目录抓取：给定 Etsy 店铺 URL（例如 https://www.etsy.com/shop/{shop-name}）与可选页码，从该店铺页面返回分页商品列表，含 listingId、shopId、title、url、image、salePrice、originalPrice、currency、rating、reviewCount、shopName、isAd、freeShipping、badge。当用户提到 Etsy shop、Etsy seller、Etsy store、etsy.com/shop、scrape Etsy shop、extract all products from Etsy shop、Etsy shop catalog、Etsy seller catalog、list all Etsy shop items、Etsy storefront scraper、Etsy vendor products、Etsy competitor shop、Etsy shop monitoring、get inventory of an Etsy shop、dump Etsy shop products、Etsy seller product export、seller product benchmarking、Etsy shop bulk export 时使用。也适用于：竞品店铺跟踪、供应商目录采集、特定店铺的价格监控、新上架商品发现，以及由单个 Etsy 店铺 URL 驱动的分页批量采集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

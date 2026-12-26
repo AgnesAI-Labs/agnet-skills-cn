@@ -1,8 +1,8 @@
 ---
 name: "value-dividend-screener"
-name_zh: "值股息筛选器"
+name_zh: "价值股息筛选器"
 description: "Screen US stocks for high-quality dividend opportunities combining value characteristics (P/E ratio under 20, P/B ratio under 2), attractive yields (3% or higher), and consistent growth (dividend/revenue/EPS trending up over 3 years). Supports two-stage screening using FINVIZ Elite API for efficient pre-filtering followed by FMP API for detailed analysis. Use when user requests dividend stock screening, income portfolio ideas, or quality value stocks with strong fundamentals."
-description_zh: "结合价值特征（市盈率低于 20，市净率低于 2）、有吸引力的收益率（3% 或更高）和持续增长（股息/收入/每股收益在 3 年内呈上升趋势）来筛选美国股票，寻找高质量的股息机会。支持两阶段筛选，使用 FINVIZ Elite API 进行高效预过滤，然后使用 FMP API 进行详细分析。当用户要求筛选股息股票、收益投资组合想法或基本面强劲的优质价值股票时使用。"
+description_zh: "筛选美股中兼具价值特征（市盈率低于 20、市净率低于 2）、有吸引力股息率（3% 或更高）和持续增长（股息/营收/EPS 连续 3 年上升）的高质量股息机会。支持两阶段筛选：先用 FINVIZ Elite API 高效预筛，再用 FMP API 做详细分析。适用于用户要求股息股筛选、收益型组合思路，或基本面强劲的优质价值股时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

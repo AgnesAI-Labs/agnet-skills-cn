@@ -1,8 +1,8 @@
 ---
 name: "model-architecture-rwkv"
-name_zh: "模型建筑学 RWKV"
+name_zh: "《RWKV》混合架构"
 description: "RNN+Transformer hybrid with O(n) inference. Linear time, infinite context, no KV cache. Train like GPT (parallel), infer like RNN (sequential). Linux Foundation AI project. Production at Windows, Office, NeMo. RWKV-7 (March 2025). Models up to 14B parameters."
-description_zh: "RNN+Transformer 混合，具有 O(n) 推理能力。线性时间，无限上下文，无KV缓存。像 GPT 一样训练（并行），像 RNN 一样推理（顺序）。 Linux 基金会人工智能项目。在 Windows、Office、NeMo 上进行生产。 RWKV-7（2025 年 3 月）。模型多达 14B 参数。"
+description_zh: "RNN + Transformer 混合架构，推理复杂度 O(n)。线性时间、无限上下文、无需 KV 缓存。训练像 GPT（并行），推理像 RNN（顺序）。Linux Foundation AI 项目，已在 Windows、Office、NeMo 中投入生产。RWKV-7（2025 年 3 月），模型最高 14B 参数。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

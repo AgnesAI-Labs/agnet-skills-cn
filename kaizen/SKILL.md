@@ -1,8 +1,8 @@
 ---
 name: "kaizen"
-name_zh: "Kaizen"
+name_zh: "《Kaizen》持续改进"
 description: "Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements."
-description_zh: "持续改进、防错和标准化指南。当用户想要提高代码质量、重构或讨论流程改进时，请使用此技能。"
+description_zh: "持续改进、防错与标准化的指南。当用户想提升代码质量、重构或讨论流程改进时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

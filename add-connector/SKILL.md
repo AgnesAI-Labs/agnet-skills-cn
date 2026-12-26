@@ -1,8 +1,8 @@
 ---
 name: "add-connector"
-name_zh: "添加连接器"
+name_zh: "添加通用连接器"
 description: "Adds any Power Platform connector to a Power Apps code app. Generic fallback for connectors not covered by a specific skill."
-description_zh: "将任何 Power Platform 连接器添加到 Power Apps 代码应用。特定技能未涵盖的连接器的通用后备。"
+description_zh: "向 Power Apps code app 添加任意 Power Platform 连接器。针对没有专属技能的连接器的通用兜底。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

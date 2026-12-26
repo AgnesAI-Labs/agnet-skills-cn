@@ -1,8 +1,8 @@
 ---
 name: "migrate-bootstrap"
-name_zh: "迁移引导程序"
+name_zh: "《Power Pages》Bootstrap 3 升级到 5"
 description: "Migrates a non-SPA (classic) Power Pages site from Bootstrap 3 to Bootstrap 5. Downloads the site, runs the pac pages bootstrap-migrate engine, reviews the change report, applies AI-assisted fixes for the residual hierarchy/CSS changes the engine only flags, uploads the migrated site (which auto-enables the Bootstrap 5 runtime flag), verifies the flag, and validates. Use when the user wants to upgrade an older Bootstrap-3 portal to Bootstrap 5. NOT for SPA sites (React/Vue/Angular/Astro) — those are never Bootstrap-3."
-description_zh: "将非 SPA（经典）Power Pages 站点从 Bootstrap 3 迁移到 Bootstrap 5。下载站点，运行 pac 页面 bootstrap-migrate 引擎，查看更改报告，对残余层次结构/CSS 应用 AI 辅助修复，仅更改引擎标记，上传迁移的站点（自动启用 Bootstrap 5 运行时标记），验证标记并进行验证。当用户想要将较旧的 Bootstrap-3 门户升级到 Bootstrap 5 时使用。不适用于 SPA 站点（React/Vue/Angular/Astro）——这些站点绝不是 Bootstrap-3。"
+description_zh: "将非 SPA（经典）Power Pages 站点从 Bootstrap 3 迁移到 Bootstrap 5。下载站点，运行 pac pages bootstrap-migrate 引擎，审阅变更报告，对引擎仅做标记的残留层级/CSS 改动应用 AI 辅助修复，上传迁移后的站点（会自动启用 Bootstrap 5 运行时标志），验证该标志并做校验。适用于用户想将较旧的 Bootstrap 3 门户升级到 Bootstrap 5 时。不适用于 SPA 站点（React/Vue/Angular/Astro）——它们从不使用 Bootstrap 3。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

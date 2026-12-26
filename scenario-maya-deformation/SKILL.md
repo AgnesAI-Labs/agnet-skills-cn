@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-deformation"
-name_zh: "Scenario Maya 变形"
+name_zh: "《Scenario》Maya 角色变形"
 description: "Use when skinning a character in Maya (\"bind skin\", \"fix the weights\", weight painting, Skin Tools or ngSkinTools layers), when deformation looks wrong (pinching, candy-wrapper wrist, collapsing elbow or shoulder, volume loss, clothes poking through), when mirroring, copying or capping skin weights for Unreal or Unity, building blend shapes, corrective shapes or pose space deformation (Pose Editor on IK-driven joints), a face rig with shapes or joints, multiple skinClusters, Delta Mush or the ML Deformer, or running a range-of-motion deformation test."
-description_zh: "在 Maya 中为角色蒙皮（“绑定蒙皮”、“固定权重”、权重绘制、蒙皮工具或 ngSkinTools 层）、变形看起来错误（捏捏、糖果包装手腕、折叠肘部或肩部、体积损失、衣服戳穿）时、为 Unreal 或 Unity 镜像、复制或覆盖蒙皮权重时、构建混合形状、校正形状或姿势空间变形（IK 驱动关节上的姿势编辑器）、面部装备时使用形状或关节、多个 SkinClusters、Delta Mush 或 ML Deformer，或者运行运动范围变形测试。"
+description_zh: "当要在 Maya 中为角色蒙皮（「bind skin」、「fix the weights」、权重绘制、Skin Tools 或 ngSkinTools 图层）、变形效果不对（夹紧、糖纸手腕、手肘或肩膀塌陷、体积损失、衣物穿模）、为 Unreal 或 Unity 镜像/复制/封顶权重、制作 blend shapes、修正形态或 pose space deformation（在 IK 驱动的关节上用 Pose Editor）、用形态或关节做面部绑定、多个 skinCluster、Delta Mush 或 ML Deformer，或做关节活动范围变形测试时使用。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

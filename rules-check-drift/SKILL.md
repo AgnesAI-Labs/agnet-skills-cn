@@ -1,8 +1,8 @@
 ---
 name: "rules-check-drift"
-name_zh: "Rules 检查漂移"
+name_zh: "规则文件漂移检查"
 description: "Check whether your rules file (CLAUDE.md or AGENTS.md) still matches the codebase after recent changes — run before a merge, or fold into your code-review pass. Reports stale/now-false rules, drifted architecture-map entries, and any new invariant worth adding, each with the minimal edit. Advisory and anti-bloat: it keeps the rules file true, never longer than it needs to be."
-description_zh: "检查您的规则文件（CLAUDE.md 或 AGENTS.md）在最近更改后是否仍然与代码库匹配 - 在合并之前运行，或折叠到代码审查阶段。报告过时/现在错误的规则、漂移的架构映射条目以及任何值得添加的新不变量，每个规则都进行了最少的编辑。咨询和防膨胀：它使规则文件保持真实，永远不会超过它需要的时间。"
+description_zh: "检查你的规则文件（CLAUDE.md 或 AGENTS.md）在最近改动之后是否仍与代码库一致——可在合并前运行，或并入代码审查流程。报告已过期或不再成立的规则、发生漂移的架构图条目，以及值得新增的不变式，每项都给出最小改动。偏建议式且反膨胀：让规则文件保持真实，而不会不必要地变长。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "gtm-motions"
-name_zh: "GTM Motions"
+name_zh: "GTM 增长打法"
 description: "Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM, and PLG. Use when selecting marketing channels, choosing between inbound and outbound strategy, or planning cross-channel campaigns."
-description_zh: "确定 7 种动议类型中的最佳 GTM 动议和工具：入站、出站、付费数字、社区、合作伙伴、ABM 和 PLG。在选择营销渠道、选择入站和出站策略或规划跨渠道营销活动时使用。"
+description_zh: "在 7 类打法中找出最合适的 GTM 打法与工具：Inbound、Outbound、Paid Digital、Community、Partners、ABM 和 PLG。适用于挑选营销渠道、在 inbound 与 outbound 策略之间做选择，或规划跨渠道营销活动。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

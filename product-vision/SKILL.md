@@ -1,8 +1,8 @@
 ---
 name: "product-vision"
-name_zh: "产品愿景"
+name_zh: "产品愿景构思"
 description: "Brainstorm an inspiring, achievable, and emotional product vision that motivates teams and aligns stakeholders. Use when defining or refining a product vision, creating a vision statement, or aligning the team around a shared direction."
-description_zh: "集思广益，提出一个鼓舞人心、可实现且充满情感的产品愿景，以激励团队并协调利益相关者。在定义或完善产品愿景、创建愿景声明或围绕共同方向调整团队时使用。"
+description_zh: "构思一个鼓舞人心、可实现且有感染力的产品愿景，以激励团队并让利益相关方保持一致。适用于定义或打磨产品愿景、撰写愿景陈述，或让团队围绕共同方向对齐。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

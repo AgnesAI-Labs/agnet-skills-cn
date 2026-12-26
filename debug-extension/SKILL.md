@@ -1,8 +1,8 @@
 ---
 name: "debug-extension"
-name_zh: "调试扩展"
+name_zh: "诊断原生扩展故障"
 description: "Diagnose and fix failures in a built third-party `.ppmplugin` control: crashes, silent no-ops, PCF error outputs, or incorrect behavior. Uses the reported symptom, `shared/error-codes.md`, and file-level evidence to trace the manifest, Android/iOS modules, PCF dispatch, and build configuration. Produces a ranked diagnosis, asks for approval, then applies a surgical fix while keeping the committed manifest and affected contracts synchronized. Re-validates manifest changes through /generate-ppmplugin-manifest."
-description_zh: "诊断并修复内置第三方“.ppmplugin”控件中的故障：崩溃、静默无操作、PCF 错误输出或不正确的行为。使用报告的症状“shared/error-codes.md”和文件级证据来跟踪清单、Android/iOS 模块、PCF 调度和构建配置。产生分级诊断，请求批准，然后应用手术修复，同时保持承诺的清单和受影响的合同同步。通过 /generate-ppmplugin-manifest 重新验证清单更改。"
+description_zh: "诊断并修复已构建的第三方 `.ppmplugin` 控件中的故障：崩溃、静默无操作、PCF 错误输出或行为不正确。依据用户报告的症状、`shared/error-codes.md` 和文件级证据，追踪清单、Android/iOS 模块、PCF 分发逻辑和构建配置。给出按优先级排序的诊断，经用户批准后实施精准修复，同时保持已提交的清单与受影响的契约同步。清单变更需通过 /generate-ppmplugin-manifest 重新校验。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

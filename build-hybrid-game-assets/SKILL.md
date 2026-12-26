@@ -1,8 +1,8 @@
 ---
 name: "build-hybrid-game-assets"
-name_zh: "构建混合动力游戏资产"
+name_zh: "混合游戏资产管线"
 description: "Plan, create, integrate, or audit a hybrid asset pipeline for a Three.js or web game. Use when choosing among imported meshes, procedural 3D geometry, AI-generated reference art, 2D UI media, sprites, VFX, and performance-ready runtime asset delivery."
-description_zh: "规划、创建、集成或审核 Three.js 或网页游戏的混合资产管道。在导入的网格、程序 3D 几何体、AI 生成的参考艺术、2D UI 媒体、精灵、VFX 和性能就绪的运行时资源交付之间进行选择时使用。"
+description_zh: "为 Three.js 或 Web 游戏规划、制作、集成或审查混合资产管线。适用于在导入网格、程序化 3D 几何、AI 生成的参考美术、2D UI 媒体、精灵图、VFX 和面向性能的运行时资产交付之间做选择。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

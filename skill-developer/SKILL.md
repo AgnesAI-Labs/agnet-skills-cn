@@ -1,8 +1,8 @@
 ---
 name: "skill-developer"
-name_zh: "技能开发者"
+name_zh: "技能开发指南"
 description: "Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill activation, or implementing progressive disclosure. Covers skill structure, YAML frontmatter, trigger types (keywords, intent patterns, file paths, content patterns), enforcement levels (block, suggest, warn), hook mechanisms (UserPromptSubmit, PreToolUse), session tracking, and the 500-line rule."
-description_zh: "遵循 Anthropic 最佳实践创建和管理 Claude Code 技能。在创建新技能、修改技能规则.json、了解触发模式、使用挂钩、调试技能激活或实施渐进式披露时使用。涵盖技能结构、YAML frontmatter、触发器类型（关键字、意图模式、文件路径、内容模式）、执行级别（阻止、建议、警告）、挂钩机制（UserPromptSubmit、PreToolUse）、会话跟踪和 500 行规则。"
+description_zh: "遵循 Anthropic 最佳实践创建和管理 Claude Code skill。适用于创建新 skill、修改 skill-rules.json、理解触发模式、使用 hooks、调试 skill 激活，或实现渐进式披露时。涵盖 skill 结构、YAML frontmatter、触发类型（关键词、意图模式、文件路径、内容模式）、强制级别（block、suggest、warn）、hook 机制（UserPromptSubmit、PreToolUse）、会话追踪以及 500 行规则。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

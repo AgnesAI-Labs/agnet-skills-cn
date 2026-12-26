@@ -1,8 +1,8 @@
 ---
 name: "nextjs-supabase-auth"
-name_zh: "Next.js Supabase 认证"
+name_zh: "《Next.js》Supabase 认证"
 description: "Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authentication next.js, login supabase, auth middleware, protected route."
-description_zh: "Supabase Auth 与 Next.js App Router 的专家集成 使用时机：supabase auth next、身份验证 next.js、登录 supabase、auth 中间件、受保护的路由。"
+description_zh: "将 Supabase Auth 与 Next.js App Router 集成的专家方案。适用场景：supabase auth next、authentication next.js、login supabase、auth middleware、protected route。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

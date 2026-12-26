@@ -1,8 +1,8 @@
 ---
 name: "mac-storage-cleaner"
-name_zh: "麦克存储清洁工"
+name_zh: "《Mac》存储清理"
 description: "Safely reclaim disk space on a Mac — the trustworthy, transparent, reversible alternative to CleanMyMac and similar tools. Use whenever the user says their Mac disk or storage is full or nearly full, gets a \"startup disk almost full\" / low-storage warning, asks to free up space, clean/clear caches, remove junk, delete leftover files from apps they uninstalled, or find what's eating their disk — in any language (e.g. English \"my mac is out of space\", \"free up disk\", \"clear caches\", \"what's taking up my storage\"; Georgian \"ქეში გაასუფთავე\", \"მეხსიერება გადამევსო\", \"ადგილი აღარ მაქვს\"). Surveys usage first, auto-clears only pure caches, moves anything riskier to the Trash (restorable), asks before anything expensive, logs every deletion, and reports what was freed. Do NOT use for cloud storage, RAM/memory-pressure, or a single named app's own in-app cache button."
-description_zh: "安全地回收 Mac 上的磁盘空间 — CleanMyMac 和类似工具的值得信赖、透明、可逆的替代方案。每当用户说他们的 Mac 磁盘或存储已满或接近满时，收到“启动磁盘几乎已满”/存储空间不足的警告，要求释放空间、清理/清除缓存、删除垃圾、从卸载的应用程序中删除剩余文件或查找正在占用磁盘的内容时，请使用任何语言（例如英语“我的 mac 空间不足”、“释放磁盘”、“清除缓存”、“什么占用了我的存储空间”；格鲁吉亚语） \"ქეში გაასუფთავე\", \"მეხსიერება გადამევსო\", “ადგილიაღარმაქვს”）。首先调查使用情况，仅自动清除纯缓存，将任何有风险的内容移至垃圾箱（可恢复），在任何昂贵的内容之前进行询问，记录每次删除，并报告释放的内容。请勿用于云存储、RAM/内存压力或单个指定应用程序自己的应用程序内缓存按钮。"
+description_zh: "安全地回收 Mac 磁盘空间——是 CleanMyMac 及类似工具的可靠、透明、可逆替代方案。当用户说 Mac 磁盘或存储已满/快满、收到 \"startup disk almost full\" / 低存储警告、要求释放空间、清理缓存、移除垃圾、删除已卸载应用的残留文件，或想找出是什么占用磁盘时使用——任何语言均可（例如英文 \"my mac is out of space\"、\"free up disk\"、\"clear caches\"、\"what's taking up my storage\"；格鲁吉亚语 \"ქეში გაასუფთავე\"、\"მეხსიერება გადამევსო\"、\"ადგილი აღარ მაქვს\"）。先调研使用情况，只自动清理纯缓存，把风险更高的内容移入废纸篓（可恢复），任何代价较高的操作前先询问，记录每次删除，并报告释放了多少空间。不要用于云存储、RAM/内存压力，或单个指定应用内置的缓存按钮。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "pb-migrations"
-name_zh: "PB Migrations"
+name_zh: "《PocketBase》迁移与版本"
 description: "Schema migrations and versioning for PocketBase. Use when creating migrations, managing schema versions, syncing collections between environments, using automigrate, or creating collections programmatically. Covers migrate commands, migration file format, snapshot imports, and the _migrations tracking table."
-description_zh: "PocketBase 的架构迁移和版本控制。在创建迁移、管理架构版本、在环境之间同步集合、使用自动迁移或以编程方式创建集合时使用。涵盖迁移命令、迁移文件格式、快照导入和 _migrations 跟踪表。"
+description_zh: "PocketBase 的 schema 迁移与版本管理。适用于创建迁移、管理 schema 版本、在环境间同步集合、使用 automigrate，或以编程方式创建集合时。涵盖 migrate 命令、迁移文件格式、快照导入与 _migrations 追踪表。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

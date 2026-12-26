@@ -1,8 +1,8 @@
 ---
 name: "add-mouse-driven-orbit"
-name_zh: "添加鼠标驱动的轨道"
+name_zh: "鼠标驱动轨道视差"
 description: "Add restrained mouse-driven orbit and parallax depth to a Three.js hero by damping one pointer target and splitting it across camera translation, look-at, and small object rotations. Use for passive cinematic 3D heroes, pointer-responsive scenes, organic model parallax, and interactive depth where OrbitControls would feel like a product viewer."
-description_zh: "通过阻尼一个指针目标并将其分割到相机平移、观察和小对象旋转上，为 Three.js 英雄添加受约束的鼠标驱动轨道和视差深度。用于被动电影 3D 英雄、指针响应场景、有机模型视差和交互深度，其中 OrbitControls 感觉就像一个产品查看器。"
+description_zh: "为 Three.js 主视觉添加克制的鼠标驱动轨道和视差景深：对一个指针目标做阻尼，再把它拆分到镜头位移、注视点和物体的小幅旋转上。适用于被动电影感的 3D 主视觉、指针响应式场景、有机模型视差，以及用 OrbitControls 会显得像产品查看器的交互景深。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

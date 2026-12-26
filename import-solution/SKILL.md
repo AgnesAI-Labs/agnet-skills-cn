@@ -1,8 +1,8 @@
 ---
 name: "import-solution"
-name_zh: "进口解决方案"
+name_zh: "《Power Pages》解决方案导入"
 description: "Imports a Dataverse solution zip into a target environment, with optional staged import for dependency checking before committing. Use when asked to: \"import solution\", \"install solution\", \"deploy solution zip\", \"push solution to environment\", \"deploy to staging\", \"deploy to production\", or \"install site in new environment\"."
-description_zh: "将 Dataverse 解决方案 zip 导入到目标环境中，并可选择分阶段导入以在提交前进行依赖性检查。当要求执行以下操作时使用：“导入解决方案”、“安装解决方案”、“部署解决方案 zip”、“将解决方案推送到环境”、“部署到暂存”、“部署到生产”或“在新环境中安装站点”。"
+description_zh: "将 Dataverse 解决方案 zip 导入目标环境，可选暂存式导入以便在提交前检查依赖。适用于用户要求：\"import solution\"、\"install solution\"、\"deploy solution zip\"、\"push solution to environment\"、\"deploy to staging\"、\"deploy to production\" 或 \"install site in new environment\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

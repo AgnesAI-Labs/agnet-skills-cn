@@ -1,8 +1,8 @@
 ---
 name: "scenario-side-view-game-kit"
-name_zh: "Scenario 侧面查看游戏套件"
+name_zh: "《Scenario》横版游戏美术套件"
 description: "Use when making the art for a side-scroller or 2D platformer: side-view pixel-art sprite sheets for a hero and ground enemies (run, walk, idle, attack, hurt cycles, air spin, jump and fall poses) and per-level layers (parallax background and midground, seamless wall texture, platform strip, props). Also use when a magenta key eats part of a sprite, a walk loop will not close, a slash trail keys into a solid block, generated textures do not tile, or poses on one sheet will not split."
-description_zh: "在制作横向卷轴游戏或 2D 平台游戏的艺术时使用：英雄和地面敌人的侧视像素艺术精灵表（奔跑、行走、闲置、攻击、伤害循环、空中旋转、跳跃和坠落姿势）和每层图层（视差背景和中景、无缝墙壁纹理、平台条、道具）。当洋红色键吃掉精灵的一部分、行走循环不会关闭、斜线轨迹键进入实心块、生成的纹理不平铺或一张纸上的姿势不会分裂时也可使用。"
+description_zh: "当要为横版卷轴或 2D 平台游戏制作美术时使用：主角和地面敌人的侧视像素精灵图（跑、走、待机、攻击、受击循环，空中旋转，跳跃与下落姿势）以及每关的图层（视差背景与中景、无缝墙体纹理、平台条带、道具）。也适用于洋红键色吃掉部分精灵、行走循环接不上、挥砍拖尾被键成实心块、生成的纹理不能平铺，或同一张图上的姿势无法拆分的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

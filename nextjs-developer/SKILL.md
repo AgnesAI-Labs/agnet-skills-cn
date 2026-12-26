@@ -1,8 +1,8 @@
 ---
 name: "nextjs-developer"
-name_zh: "Next.js 开发者"
+name_zh: "《Next.js》应用开发"
 description: "Use when building Next.js 16+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement proxy, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on: Next.js, Next.js 16, App Router, RSC, use server, Server Components, Server Actions, React Server Components, generateMetadata, loading.tsx, Next.js deployment, Vercel, Next.js performance."
-description_zh: "使用 App Router、服务器组件或服务器操作构建 Next.js 16+ 应用程序时使用。调用以配置路由处理程序、实现代理、设置 API 路由、添加流式 SSR、为 SEO 编写生成元数据、脚手架 load.tsx/error.tsx 边界或部署到 Vercel。触发条件：Next.js、Next.js 16、App Router、RSC、使用服务器、服务器组件、服务器操作、React 服务器组件、generateMetadata、loading.tsx、Next.js 部署、Vercel、Next.js 性能。"
+description_zh: "在构建 Next.js 16+ 应用时使用，适用于 App Router、Server Components 或 Server Actions。调用后可配置 route handler、实现 proxy、设置 API 路由、接入流式 SSR、编写 generateMetadata 做 SEO、搭建 loading.tsx/error.tsx 边界，或部署到 Vercel。触发词：Next.js、Next.js 16、App Router、RSC、use server、Server Components、Server Actions、React Server Components、generateMetadata、loading.tsx、Next.js deployment、Vercel、Next.js performance。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

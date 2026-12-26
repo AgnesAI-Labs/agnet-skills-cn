@@ -2,7 +2,7 @@
 name: "backtest-expert"
 name_zh: "回测专家"
 description: "Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or validating quantitative trading strategies. Covers \"beating ideas to death\" methodology, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest results. Applicable when user asks about backtesting, strategy validation, robustness testing, avoiding overfitting, or systematic trading development."
-description_zh: "交易策略系统回测的专家指导。在开发、测试、压力测试或验证量化交易策略时使用。涵盖“击败想法”方法、参数稳健性测试、滑点建模、偏差预防和解释回测结果。当用户询问回溯测试、策略验证、稳健性测试、避免过度拟合或系统交易开发时适用。"
+description_zh: "对交易策略进行系统化回测的专业指导。在开发、测试、压力测试或验证量化交易策略时使用。涵盖 \"beating ideas to death\"（把想法反复打磨到极致）方法论、参数稳健性测试、滑点建模、偏差防范以及回测结果解读。适用于用户询问回测、策略验证、稳健性测试、避免过拟合或系统化交易开发的场景。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

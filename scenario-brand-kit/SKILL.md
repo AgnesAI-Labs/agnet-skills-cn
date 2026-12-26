@@ -1,8 +1,8 @@
 ---
 name: "scenario-brand-kit"
-name_zh: "Scenario 品牌套件"
+name_zh: "《Scenario》品牌视觉套件"
 description: "Use when building a visual identity or brand kit with Scenario: a logo, wordmark, or icon as editable SVG, a color palette and typography spec, logo variants (mono, reversed, favicon), and brand applications like social templates, avatars, banners, or merchandise mockups. Also for a rebrand or refreshing an existing mark. Keywords: brandkit, brand kit, visual identity, logo, monogram, wordmark, SVG, vectorize, color palette, typography, brand guidelines, brand board, launch kit."
-description_zh: "使用场景构建视觉标识或品牌套件时使用：徽标、文字标记或图标作为可编辑的 SVG、调色板和排版规范、徽标变体（单色、反转、图标）以及社交模板、头像、横幅或商品模型等品牌应用程序。也可用于品牌重塑或刷新现有标志。关键词：品牌套件、品牌套件、视觉识别、徽标、字母组合、文字标记、SVG、矢量化、调色板、版式、品牌指南、品牌板、启动套件。"
+description_zh: "适用于用 Scenario 构建视觉识别或品牌套件：可编辑 SVG 的 logo、文字标识或图标，配色方案与字体规范，logo 变体（单色、反白、favicon），以及社交模板、头像、横幅或周边样机等品牌应用。也适用于品牌重塑或刷新现有标志。关键词：brandkit、brand kit、visual identity、logo、monogram、wordmark、SVG、vectorize、color palette、typography、brand guidelines、brand board、launch kit。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

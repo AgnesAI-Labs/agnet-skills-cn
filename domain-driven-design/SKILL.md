@@ -1,8 +1,8 @@
 ---
 name: "domain-driven-design"
-name_zh: "领域驱动的设计"
+name_zh: "领域驱动设计"
 description: "Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns."
-description_zh: "规划和路由领域驱动设计工作，从战略建模到战术实施和事件架构模式。"
+description_zh: "为领域驱动设计工作规划路线，覆盖从战略建模到战术实现和事件驱动架构模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

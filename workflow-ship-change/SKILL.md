@@ -1,8 +1,8 @@
 ---
 name: "workflow-ship-change"
-name_zh: "工作流船变更"
+name_zh: "变更交付工作流"
 description: "Ship every change the way the user requires, with the guardrails. Take screenshots of the start, the key moment and the result; give the change its own changelog version with pictures; verify with tests; commit only your own files; merge with the latest main and push as a fast-forward; publish that exact main live; confirm each step; and report measured sizes, asking before any upload over 50 MB. Use at the end of every change (feature, fix, tweak, art, balance, polish) and whenever the user says \"ship it\", \"commit\", \"push\", \"merge\", \"publish\", \"deploy\", \"go live\" or \"update the changelog\". Project specifics (hosting, the changelog pipeline, merge conflicts) go in an optional local references/<project>.md next to this skill."
-description_zh: "通过护栏，按照用户要求的方式发送每项更改。开始、关键时刻、结果的截图；为更改提供自己的带有图片的更改日志版本；通过测试验证；仅提交您自己的文件；与最新的 main 合并并作为快进推送；发布确切的主要直播；确认每一步；并报告测量的大小，在上传超过 50 MB 之前询问。在每次更改（功能、修复、调整、艺术、平衡、抛光）结束时以及每当用户说“发布”、“提交”、“推送”、“合并”、“发布”、“部署”、“上线”或“更新更改日志”时使用。项目细节（托管、变更日志管道、合并冲突）位于此技能旁边的可选本地引用/<project>.md 中。"
+description_zh: "按用户要求并遵守守则地交付每一次变更。采集开始、关键时刻和结果的截图；为变更建立带图片的独立更新日志版本；用测试验证；只提交自己的文件；与最新 main 合并并以快进方式推送；把该 main 原样发布上线；确认每一步；汇报实测大小，超过 50 MB 的任何上传都先询问。适用于每次变更结束时（功能、修复、微调、美术、平衡、打磨），以及用户说“ship it”、“commit”、“push”、“merge”、“publish”、“deploy”、“go live”或“update the changelog”时。项目相关内容（托管、更新日志流水线、合并冲突）写在本技能旁可选的本地 references/<project>.md 中。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

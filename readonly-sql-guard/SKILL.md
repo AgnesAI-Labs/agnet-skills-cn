@@ -1,8 +1,8 @@
 ---
 name: "readonly-sql-guard"
-name_zh: "Readonly SQL 守卫"
+name_zh: "只读 SQL 防护"
 description: "Make an agent's database access provably read-only. Use when an agent runs caller-supplied SQL against a production/ERP/analytics database (a \"query\" MCP tool, text-to-SQL, an admin console), or when reviewing DB-access code for write/DDL/side-effect/transaction-escape risks. Checks what a statement CALLS, not just its shape."
-description_zh: "使代理的数据库访问可证明为只读。当代理针对生产/ERP/分析数据库（“查询”MCP 工具、文本到 SQL、管理控制台）运行调用者提供的 SQL 时，或者在检查数据库访问代码是否存在写入/DDL/副作用/事务转义风险时使用。检查语句的名称，而不仅仅是其形状。"
+description_zh: "让智能体的数据库访问在可证明意义上为只读。适用于智能体对生产/ERP/分析型数据库执行调用方提供的 SQL（“query” MCP 工具、text-to-SQL、管理控制台），或审查数据库访问代码中的写入/DDL/副作用/事务逃逸风险时。检查的是语句实际调用了什么，而不仅是其表面形式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

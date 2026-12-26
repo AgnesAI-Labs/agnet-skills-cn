@@ -1,8 +1,8 @@
 ---
 name: "opus-review"
-name_zh: "作品审查"
+name_zh: "《Opus》代码审查"
 description: "Launch an independent Opus code review and return it verbatim. Use for /opus-review, or when the user or another agent asks for an Opus review."
-description_zh: "启动独立的 Opus 代码审查并逐字返回。用于 /opus-review，或者当用户或其他代理请求 Opus 审核时。"
+description_zh: "启动一次独立的 Opus 代码审查，并原样返回结果。适用于 /opus-review，或用户/其他智能体要求进行 Opus 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-model-merging"
-name_zh: "Emerging Techniques 模型 Merging"
+name_zh: "模型合并"
 description: "Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + coding + chat), improving performance beyond single models, or experimenting rapidly with model variants. Covers SLERP, TIES-Merging, DARE, Task Arithmetic, linear merging, and production deployment strategies."
-description_zh: "使用 mergekit 合并多个微调模型，以组合功能而无需重新训练。通过混合特定领域的专业知识（数学 + 编码 + 聊天）、提高单一模型的性能或快速试验模型变体来创建专用模型时使用。涵盖 SLERP、TIES-Merging、DARE、任务算术、线性合并和生产部署策略。"
+description_zh: "使用 mergekit 合并多个微调模型，无需重新训练即可组合能力。适用于通过融合领域专长（数学 + 编码 + 对话）创建专用模型、超越单一模型性能，或快速试验不同模型变体。涵盖 SLERP、TIES-Merging、DARE、Task Arithmetic、线性合并和生产部署策略。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

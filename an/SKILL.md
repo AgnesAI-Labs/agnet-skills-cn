@@ -1,8 +1,8 @@
 ---
 name: "an"
-name_zh: "an"
+name_zh: "《Agent-Native》应用操作"
 description: "Show and work with the user's email, calendar, decks, docs, designs, forms, dashboards and screen recordings in Agent-Native apps. Use when the user asks what is in their inbox or on their calendar, asks to see, create or change any of these, names an Agent-Native app, types /an or /agent-native, or needs to sign in or reconnect."
-description_zh: "在 Agent-Native 应用程序中显示和使用用户的电子邮件、日历、幻灯片、文档、设计、表单、仪表板和屏幕录制。当用户询问收件箱或日历中的内容、要求查看、创建或更改其中任何内容、命名 Agent-Native 应用程序、键入 /an 或 /agent-native，或者需要登录或重新连接时使用。"
+description_zh: "在 Agent-Native 应用中查看并操作邮件、日历、幻灯片、文档、设计、表单、看板和屏幕录制。适用于用户询问其收件箱或日历里有什么、要求查看/创建/修改这些内容、提到某个 Agent-Native 应用、输入 /an 或 /agent-native，或需要登录或重新连接时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

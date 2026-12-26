@@ -1,8 +1,8 @@
 ---
 name: "lean-startup"
-name_zh: "精益 Startup"
+name_zh: "《Lean Startup》精益创业方法"
 description: "Load before you scope a first version, test a business idea cheaply, judge if early growth is real, or decide whether to change direction, even with all facts given. Use for \"what should the MVP include\", \"is this traction real\", \"should we pivot\". 5-day prototype test: design-sprint."
-description_zh: "在确定第一个版本之前加载，以低廉的成本测试商业想法，判断早期增长是否真实，或者决定是否改变方向，即使给出了所有事实。用于“MVP 应该包括什么”、“这种吸引力是否真实”、“我们应该转向”。为期 5 天的原型测试：设计冲刺。"
+description_zh: "在划定首个版本的范围、低成本验证商业想法、判断早期增长是否真实，或决定是否调整方向之前加载，即使已给出全部事实也应加载。适用于「MVP 该包含哪些东西」「这些增长信号是真的吗」「我们该不该转型（pivot）」。5 天原型验证请参考 design-sprint。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

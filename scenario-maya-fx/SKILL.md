@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-fx"
-name_zh: "Scenario Maya FX"
+name_zh: "《Scenario》Maya 特效模拟"
 description: "Use when a Maya task involves simulation or procedural effects: nCloth or Nucleus (a cape, skirt, flag or garment on an animated character, cloth through the body, jittery or stretchy cloth), nParticles, Bifrost graphs (Aero smoke, dust puff, mist, fire, liquids, MPM cloth, snow, sand, \"Bifrost smoke\"), MASH scattering or motion graphics, sim caches (nCache, Alembic, OpenVDB, file_cache, USD) or FX delivered to lighting or a game engine (flipbook sprites)."
-description_zh: "当 Maya 任务涉及模拟或程序效果时使用：nCloth 或 Nucleus（动画角色上的斗篷、裙子、旗帜或衣服、穿过身体的布料、抖动或弹力布料）、nParticle、Bifrost 图形（航空烟雾、尘埃、薄雾、火焰、液体、MPM 布料、雪、沙子、“Bifrost 烟雾”）、MASH 散射或运动图形、SIM 缓存（nCache、Alembic、OpenVDB、 file_cache, USD) 或 FX 传送到照明或游戏引擎（动画书精灵）。"
+description_zh: "当 Maya 任务涉及模拟或程序化特效时使用：nCloth 或 Nucleus（动画角色上的披风、裙子、旗帜或服装，布料穿身、布料抖动或拉伸）、nParticles、Bifrost 图（Aero 烟雾、尘埃团、薄雾、火焰、液体、MPM 布料、雪、沙、「Bifrost smoke」）、MASH 散布或动态图形、模拟缓存（nCache、Alembic、OpenVDB、file_cache、USD），或交给灯光或游戏引擎的 FX（flipbook 精灵）。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

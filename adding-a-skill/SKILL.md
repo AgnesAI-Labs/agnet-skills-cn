@@ -1,8 +1,8 @@
 ---
 name: "adding-a-skill"
-name_zh: "Adding 技能"
+name_zh: "新增技能流程"
 description: "Use in the BuilderIO/skills repo whenever adding, updating, publishing, documenting, validating, or wiring a public skill. Covers the repo-local skill files, root catalog docs, plugin metadata, @agent-native/skills dynamic install path, optional managed AGENTS/CLAUDE instruction blocks in ../agent-native/framework, and generated/synced Plan skill gotchas."
-description_zh: "每当添加、更新、发布、记录、验证或连接公共技能时，请在 BuilderIO/技能存储库中使用。涵盖存储库本地技能文件、根目录文档、插件元数据、@agent-native/skills 动态安装路径、../agent-native/framework 中的可选托管 AGENTS/CLAUDE 指令块以及生成/同步的 Plan 技能陷阱。"
+description_zh: "在 BuilderIO/skills 仓库中添加、更新、发布、编写文档、校验或接入一个公开技能时使用。涵盖仓库本地的技能文件、根目录的目录文档、插件元数据、@agent-native/skills 的动态安装路径、../agent-native/framework 中可选的受管 AGENTS/CLAUDE 指令块，以及生成/同步的 Plan 技能注意事项。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

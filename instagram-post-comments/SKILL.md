@@ -1,8 +1,8 @@
 ---
 name: "instagram-post-comments"
-name_zh: "Instagram 帖子 Comments"
+name_zh: "《Instagram》帖子评论获取"
 description: "Fetches comments from an Instagram post including comment text, username, timestamp, like count and reply count. Use when user mentions Instagram comments scraping, get comments from Instagram post, Instagram comment list, pull Instagram comments, read Instagram comments, Instagram post discussion, extract Instagram comments, comment data from Instagram, IG post replies, who commented on Instagram."
-description_zh: "从 Instagram 帖子中获取评论，包括评论文本、用户名、时间戳、点赞数和回复数。当用户提到 Instagram 评论抓取时使用，从 Instagram 帖子获取评论，Instagram 评论列表，拉取 Instagram 评论，阅读 Instagram 评论，Instagram 帖子讨论，提取 Instagram 评论，来自 Instagram 的评论数据，IG 帖子回复，谁在 Instagram 上发表了评论。"
+description_zh: "获取 Instagram 帖子的评论，包括评论文本、用户名、时间戳、点赞数和回复数。适用于用户提到 Instagram comments scraping、get comments from Instagram post、Instagram comment list、pull Instagram comments、read Instagram comments、Instagram post discussion、extract Instagram comments、comment data from Instagram、IG post replies、who commented on Instagram 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

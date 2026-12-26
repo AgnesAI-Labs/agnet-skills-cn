@@ -1,8 +1,8 @@
 ---
 name: "illustration-two-colour-brush"
-name_zh: "插画两个 Colour 刷子"
+name_zh: "双色马克笔插画"
 description: "Draws original design and coding scenes as hand-authored SVG cards (480x360) in a two-colour brush-marker style. Identifying traits: thick wobbly black marker lines with blobby ends, built as filled ribbons; one second ink, mint green, in flat blocks that slip 2-10 px off the line like a misregistered print; solid black hair, trousers and shoes with mint highlight dashes; and a crinkly squiggle camo on cream areas, all on warm cream paper. Characters are chunky, with profile heads, big noses, dot eyes, big hands and feet. It covers people coding, thinking, carrying and resting with laptops, mugs, chairs and rubber ducks. Use when someone asks for brush, marker, felt-tip, two-colour, duotone, riso-print, zine, mint-and-black or doodle illustrations, or for empty states, onboarding, 404 pages, blog headers, feature spots or marketing cards with a bold hand-made look."
-description_zh: "以两色笔刷标记样式将原始设计和编码场景绘制为手工创作的 SVG 卡 (480x360)。识别特征：粗而不稳定的黑色标记线，末端呈斑点状，呈填充丝带状；第二次墨水，薄荷绿，扁平块状，从线条上滑落 2-10 像素，就像套准错误的印刷品一样；纯黑头发、裤子和鞋子，带有薄荷色高光破折号；奶油色区域有褶皱的曲线迷彩，全部在温暖的奶油色纸上。人物身材矮胖，侧脸、大鼻子、圆点眼睛、大手大脚。它涵盖了人们使用笔记本电脑、杯子、椅子和橡皮鸭编码、思考、携带和休息的情况。当有人需要画笔、记号笔、毡尖、双色、双色调、Riso 印刷、杂志、薄荷黑或涂鸦插图，或需要空白状态、入门、404 页面、博客标题、特色点或具有大胆手工制作外观的营销卡时使用。"
+description_zh: "以双色画笔马克笔风格，把设计与编程场景绘制为手工创作的 SVG 卡片（480x360）。识别特征：粗而抖动的黑色马克笔线条，末端呈水滴状，由填充色带构成；第二种墨色为薄荷绿，以平涂色块出现并相对线条偏移 2-10 px，如同套印错位；纯黑色的头发、裤子和鞋子配薄荷绿高光短划；奶油色区域上有皱褶涂鸦式迷彩纹理，整体置于暖奶油色纸面上。人物敦实，侧脸头型、大鼻子、点状眼睛、大手大脚。涵盖人物使用笔记本、马克杯、椅子和橡皮鸭进行编程、思考、搬运和休息的场景。适用于用户要求画笔、马克笔、毡尖笔、双色、双色调、riso 印刷、zine、薄荷绿与黑或涂鸦风格插画，或需要大胆手工质感的空状态、引导页、404 页面、博客头图、功能插画或营销卡片时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

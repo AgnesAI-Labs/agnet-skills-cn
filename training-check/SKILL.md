@@ -1,8 +1,8 @@
 ---
 name: "training-check"
-name_zh: "训练检查"
+name_zh: "训练健康检查"
 description: "Periodically check WandB metrics during training to catch problems early (NaN, loss divergence, idle GPUs). Avoids wasting GPU hours on broken runs. Use when training is running and you want automated health checks."
-description_zh: "在训练期间定期检查 WandB 指标，以便及早发现问题（NaN、损失发散、空闲 GPU）。避免在运行中断时浪费 GPU 时间。当训练正在运行并且您需要自动运行状况检查时使用。"
+description_zh: "在训练期间定期检查 WandB 指标，及早发现问题（NaN、loss 发散、GPU 空转），避免在已坏掉的运行上浪费 GPU 时数。当训练正在运行且你想要自动化健康检查时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

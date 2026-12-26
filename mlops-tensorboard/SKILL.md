@@ -1,8 +1,8 @@
 ---
 name: "mlops-tensorboard"
-name_zh: "Mlops Tensorboard"
+name_zh: "《TensorBoard》可视化"
 description: "Visualize training metrics, debug models with histograms, compare experiments, visualize model graphs, and profile performance with TensorBoard - Google's ML visualization toolkit"
-description_zh: "使用 TensorBoard（Google 的 ML 可视化工具包）可视化训练指标、使用直方图调试模型、比较实验、可视化模型图并分析性能"
+description_zh: "使用 TensorBoard 可视化训练指标、用直方图调试模型、对比实验、可视化模型图并分析性能——这是 Google 的 ML 可视化工具包。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

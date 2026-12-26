@@ -1,8 +1,8 @@
 ---
 name: "etsy-product-detail"
-name_zh: "Etsy 产品细节"
+name_zh: "《Etsy》商品详情"
 description: "Etsy product detail scraper: given an Etsy listing URL, returns full product detail including listingId, title, priceCurrent, priceOriginal, currency, images (all), description, shopName, shopUrl, rating, reviewCount, favorites, inCartCount, variations (with per-option price ranges), highlights, listedDate, relatedTags. Use when user mentions Etsy product, Etsy listing detail, Etsy item info, Etsy product page, scrape Etsy listing, extract Etsy product data, Etsy price and variations, Etsy product images, Etsy product description, Etsy shop from listing, Etsy favorites count, Etsy sale count, Etsy variations extraction, Etsy listing metadata, single Etsy product scrape, bulk enrich Etsy listing URLs, Etsy product details export. Also applies to competitor product monitoring, price and variation tracking on a specific listing, favorites/wishlist popularity tracking, description mining for SEO analysis, and any per-listing enrichment task."
-description_zh: "Etsy 产品详细信息抓取工具：给定 Etsy 列表 URL，返回完整的产品详细信息，包括列表 ID、标题、当前价格、原始价格、货币、图像（全部）、描述、商店名称、商店 URL、评级、评论计数、收藏夹、购物车计数、变体（包含每个选项的价格范围）、突出显示、列出日期、相关标签。当用户提及 Etsy 产品、Etsy 列表详细信息、Etsy 项目信息、Etsy 产品页面、抓取 Etsy 列表、提取 Etsy 产品数据、Etsy 价格和变体、Etsy 产品图像、Etsy 产品描述、列表中的 Etsy 商店、Etsy 收藏夹计数、Etsy 销售计数、Etsy 变体提取、Etsy 列表元数据、单个 Etsy 产品抓取、批量丰富 Etsy 列表 URL、Etsy 产品详细信息导出时使用。…"
+description_zh: "Etsy 商品详情抓取：给定 Etsy Listing URL，返回完整商品详情，包括 listingId、title、priceCurrent、priceOriginal、currency、images（全部）、description、shopName、shopUrl、rating、reviewCount、favorites、inCartCount、variations（含各选项价格区间）、highlights、listedDate、relatedTags。当用户提到 Etsy product、Etsy listing detail、Etsy item info、Etsy product page、scrape Etsy listing、extract Etsy product data、Etsy price and variations、Etsy product images、Etsy product description、Etsy shop from listing、Etsy favorites count、Etsy sale count、Etsy variations extraction、Etsy listing metadata、single Etsy product scrape、bulk enrich Etsy listing URLs、Etsy product details export 时使用。也适用于：竞品商品监控、跟踪特定 Listing 的价格与变体、收藏/心愿单热度跟踪、为 SEO 分析挖掘商品描述，以及任何按 Listing 补充数据的任务。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

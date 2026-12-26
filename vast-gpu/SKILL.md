@@ -1,8 +1,8 @@
 ---
 name: "vast-gpu"
-name_zh: "Vast Gpu"
+name_zh: "《Vast.ai》GPU 管理"
 description: "Rent, manage, and destroy GPU instances on vast.ai. Use when user says \"rent gpu\", \"vast.ai\", \"rent a server\", \"cloud gpu\", or needs on-demand GPU without owning hardware."
-description_zh: "在vast.ai 上租用、管理和销毁GPU 实例。当用户说“租用 GPU”、“vast.ai”、“租用服务器”、“云 GPU”或需要按需 GPU 而无需拥有硬件时使用。"
+description_zh: "在 vast.ai 上租用、管理和销毁 GPU 实例。当用户说 \"rent gpu\"、\"vast.ai\"、\"rent a server\"、\"cloud gpu\"，或需要按需 GPU 而无需自购硬件时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

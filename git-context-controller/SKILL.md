@@ -1,8 +1,8 @@
 ---
 name: "git-context-controller"
-name_zh: "Git 上下文控制器"
+name_zh: "《Git Context Controller》记忆管理"
 description: "Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/. This skill should be used when working on multi-step projects that benefit from structured memory persistence, milestone tracking, branching for alternative approaches, and cross-session context recovery. Triggers on /gcc commands or natural language like 'commit this progress', 'branch to try an alternative', 'merge results', 'recover context'."
-description_zh: "Git 上下文控制器 (GCC) - 将代理内存作为 .GCC/ 下的版本化文件系统进行管理。在处理受益于结构化内存持久性、里程碑跟踪、替代方法分支和跨会话上下文恢复的多步骤项目时，应该使用此技能。在 /gcc 命令或自然语言上触发，例如“提交此进度”、“分支尝试替代方案”、“合并结果”、“恢复上下文”。"
+description_zh: "Git Context Controller（GCC）——将智能体记忆作为版本化文件系统管理于 .GCC/ 下。适用于受益于结构化记忆持久化、里程碑追踪、为替代方案创建分支以及跨会话上下文恢复的多步骤项目。触发方式包括 /gcc 命令，或 'commit this progress'、'branch to try an alternative'、'merge results'、'recover context' 等自然语言。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

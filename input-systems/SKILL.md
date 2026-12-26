@@ -1,8 +1,8 @@
 ---
 name: "input-systems"
-name_zh: "输入 Systems"
+name_zh: "输入系统"
 description: "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`)."
-description_zh: "具有 Godot InputMap 代码的引擎中立输入架构：命名操作、粘贴死区、缓冲按下以及通过冲突检查重新绑定。用于控制器支持或重新绑定菜单，或漂移杆，AZERTY 上的 WASD，或下降的按键。不适用于土狼时间（“platformer”）或 Unity 和 Unreal 输入资源（“unity-input-system”、“unreal-enhanced-input”）。"
+description_zh: "与引擎无关的输入架构，附 Godot InputMap 代码：具名动作、摇杆死区、按键缓冲与带冲突检查的重绑定。适用于手柄支持或重绑定菜单，或摇杆漂移、AZERTY 键盘上的 WASD、按键丢失。不适用于 coyote time（`platformer`）或 Unity 与 Unreal 的输入资产（`unity-input-system`、`unreal-enhanced-input`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

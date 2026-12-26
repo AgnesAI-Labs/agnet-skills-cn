@@ -1,8 +1,8 @@
 ---
 name: "refactoring-patterns"
-name_zh: "重构 Patterns"
+name_zh: "《Refactoring Patterns》重构手法"
 description: "Load before you restructure, merge or split working code, or approve somebody's cleanup, even when the user pastes all of it. Use for \"refactor this\", \"remove this duplication\" or \"is this tidy-up safe to merge\". Needs tests; if the code has none, see working-with-legacy-code."
-description_zh: "在重组、合并或拆分工作代码或批准某人的清理之前加载，即使用户粘贴了所有代码。用于“重构此”、“删除此重​​复项”或“此整理是否可以安全地合并”。需要测试；如果代码没有，请参阅使用遗留代码。"
+description_zh: "在重构、合并或拆分能正常运行的代码，或批准别人的代码整理之前加载，即使用户把代码整段贴出来也适用。适用于「帮我重构一下」「去掉这个重复」「这次整理能不能安全合并」。前提是有测试；代码没有测试请参考 working-with-legacy-code。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

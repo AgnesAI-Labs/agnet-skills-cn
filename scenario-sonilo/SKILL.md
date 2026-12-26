@@ -1,8 +1,8 @@
 ---
 name: "scenario-sonilo"
-name_zh: "Scenario Sonilo"
+name_zh: "《Scenario》Sonilo 音频生成"
 description: "Use when adding sound to a video or generating standalone audio with Sonilo models on Scenario via MCP: text-to-sound-effects, text-to-music, video-to-sound-effects or video-to-music from a clip, scoring silent AI video, foley, ambience, muxed video-to-video variants returning the clip with the new track mixed in, keeping speech while replacing music, or per-segment sound control. Keywords: Sonilo V1.1, SFX, soundtrack, score, keepSpeechVocal, segments, royalty-free."
-description_zh: "在通过 MCP 在场景上使用 Sonilo 模型向视频添加声音或生成独立音频时使用：剪辑中的文本转音效、文本转音乐、视频转音效或视频转音乐、对无声 AI 视频、拟音、氛围、混合视频到视频变体返回混有新曲目的剪辑、在替换音乐时保留语音或每段声音控制。关键词：Sonilo V1.1、SFX、配乐、乐谱、keepSpeechVocal、片段、免版税。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Sonilo 模型为视频配音或生成独立音频时使用：文生音效、文生音乐、从片段生成视频到音效或视频到音乐、为无声 AI 视频配乐、拟音、环境音、返回混入新音轨的混流版本视频到视频、保留人声而替换音乐，或按片段控制声音。关键词：Sonilo V1.1、SFX、原声带、配乐、keepSpeechVocal、片段、免版税。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "msbuild-modernization"
-name_zh: "MSBuild 现代化"
+name_zh: "《MSBuild》项目现代化迁移"
 description: "Guide for modernizing and migrating MSBuild project files to SDK-style format. USE FOR: converting legacy .csproj/.vbproj with verbose XML to SDK-style, migrating packages.config to PackageReference, removing Properties/AssemblyInfo.cs in favor of auto-generation, eliminating explicit Compile Include lists via implicit globbing, consolidating shared settings into Directory.Build.props. Indicators of legacy projects: ToolsVersion attribute, an Import of Microsoft.CSharp.targets via $(MSBuildToolsPath), .csproj files over 50 lines for simple projects. DO NOT USE FOR: projects already in SDK-style format, non-.NET build systems (npm, Maven, CMake), .NET Framework projects that cannot move to SDK-style."
-description_zh: "将 MSBuild 项目文件现代化并迁移为 SDK 样式格式的指南。用途：将带有详细 XML 的旧版 .csproj/.vbproj 转换为 SDK 样式、将 packages.config 迁移到 PackageReference、删除 Properties/AssemblyInfo.cs 以支持自动生成、通过隐式通配消除显式 Compile Include 列表、将共享设置合并到 Directory.Build.props 中。旧项目的指标：ToolsVersion 属性、通过 $(MSBuildToolsPath) 导入 Microsoft.CSharp.targets、对于简单项目超过 50 行的 .csproj 文件。请勿用于：已经采用 SDK 样式格式的项目、非 .NET 构建系统（npm、Maven、CMake）、无法迁移到 SDK 样式的 .…"
+description_zh: "指导把 MSBuild 项目文件现代化并迁移到 SDK 风格格式。适用：把冗长 XML 的旧式 .csproj/.vbproj 转换为 SDK 风格、把 packages.config 迁移到 PackageReference、移除 Properties/AssemblyInfo.cs 改用自动生成、用隐式 globbing 去掉显式 Compile Include 列表、把共享设置合并到 Directory.Build.props。旧式项目的标志：ToolsVersion 属性、通过 $(MSBuildToolsPath) 导入 Microsoft.CSharp.targets、简单项目却有超过 50 行的 .csproj 文件。不适用于：已经是 SDK 风格的项目、非 .NET 构建系统（npm、Maven、CMake）、无法迁移到 SDK 风格的 .NET Framework 项目。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

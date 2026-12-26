@@ -1,8 +1,8 @@
 ---
 name: "pr-handle-comments"
-name_zh: "PR 处理 Comments"
+name_zh: "处理 PR 评论"
 description: "Handle review comments received on GitHub for the current branch's PR or a given PR number or URL, by triaging each unresolved thread, fixing what is warranted, pushing, and replying in each thread, when asked to address, fix or answer PR comments. Works in any Scenario repository."
-description_zh: "处理在 GitHub 上收到的针对当前分支的 PR 或给定 PR 编号或 URL 的审核评论，方法是对每个未解决的线程进行分类，修复有必要的内容，在被要求解决、修复或回答 PR 评论时在每个线程中推送和回复。适用于任何场景存储库。"
+description_zh: "当被要求处理、修复或回复 PR 评论时，处理 GitHub 上当前分支的 PR 或指定 PR 编号/URL 收到的评审评论：逐条梳理未解决的讨论、修复确需改动的地方、推送代码，并在各讨论中回复。适用于任何 Scenario 仓库。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

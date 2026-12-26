@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-clickhouse-io"
-name_zh: "CC 技能 ClickHouse Io"
+name_zh: "《ClickHouse》分析模式"
 description: "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads."
-description_zh: "ClickHouse 数据库模式、查询优化、分析和数据工程最佳实践，适用于高性能分析工作负载。"
+description_zh: "ClickHouse 数据库模式、查询优化、分析，以及面向高性能分析工作负载的数据工程最佳实践。"
 author: "affaan-m"
 version: "1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "image-prompt"
-name_zh: "图像提示词"
+name_zh: "图像提示词生成"
 description: "Write four distinct prompts for AI image models. Use for image, thumbnail, banner, logo, or illustration prompts. Produces prompt text only."
-description_zh: "为 AI 图像模型编写四个不同的提示。用于图像、缩略图、横幅、徽标或插图提示。仅生成提示文本。"
+description_zh: "为 AI 图像模型编写四条彼此不同的提示词。适用于图片、缩略图、横幅、Logo 或插画提示词。只产出提示词文本。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

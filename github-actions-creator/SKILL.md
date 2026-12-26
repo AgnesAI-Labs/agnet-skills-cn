@@ -1,8 +1,8 @@
 ---
 name: "github-actions-creator"
-name_zh: "GitHub Actions 创建器"
+name_zh: "《GitHub Actions》创建"
 description: "Use when the user wants to create, generate, or set up a GitHub Actions workflow. Handles CI/CD pipelines, testing, deployment, linting, security scanning, release automation, Docker builds, scheduled tasks, and any custom workflow for any language or framework."
-description_zh: "当用户想要创建、生成或设置 GitHub Actions 工作流程时使用。处理 CI/CD 管道、测试、部署、linting、安全扫描、发布自动化、Docker 构建、计划任务以及任何语言或框架的任何自定义工作流程。"
+description_zh: "当用户想创建、生成或设置 GitHub Actions 工作流时使用。处理 CI/CD 流水线、测试、部署、代码检查、安全扫描、发布自动化、Docker 构建、定时任务，以及任何语言或框架的自定义工作流。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

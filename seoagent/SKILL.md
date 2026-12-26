@@ -1,8 +1,8 @@
 ---
 name: "seoagent"
-name_zh: "Seoagent"
+name_zh: "《SEOAgent》工作流"
 description: "Persistent SEO workflow for Claude Code — run a technical SEO audit, build a hub-and-spoke keyword strategy, write page-type-aware content briefs, and draft SEO-optimized articles, persisting every artifact to a .seoagent/ workspace so the work compounds across sessions. Use when auditing a site's technical SEO, planning a keyword/content strategy, writing content briefs, drafting SEO articles with structured data, or resuming SEO work started in a previous session."
-description_zh: "Claude Code 的持久 SEO 工作流程 — 运行技术 SEO 审核，构建中心辐射型关键字策略，编写页面类型感知的内容摘要，并起草 SEO 优化的文章，将每个工件保存到 .seoagent/ 工作区，以便跨会话工作复合。在审核网站的技术 SEO、规划关键字/内容策略、撰写内容摘要、使用结构化数据起草 SEO 文章或恢复上一会话中开始的 SEO 工作时使用。"
+description_zh: "面向 Claude Code 的持久化 SEO 工作流——执行技术 SEO 审计、构建中心辐射式关键词策略、撰写区分页面类型的内容简报，并起草 SEO 优化文章；每个产物都持久化到 .seoagent/ 工作区，让工作跨会话累积。适用于审计网站技术 SEO、规划关键词/内容策略、撰写内容简报、起草带结构化数据的 SEO 文章，或继续上一会话中开始的 SEO 工作。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

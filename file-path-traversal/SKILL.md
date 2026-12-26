@@ -1,8 +1,8 @@
 ---
 name: "file-path-traversal"
-name_zh: "文件路径遍历"
+name_zh: "文件路径遍历测试"
 description: "This skill should be used when the user asks to \"test for directory traversal\", \"exploit path traversal vulnerabilities\", \"read arbitrary files through web applications\", \"find LFI vulnerabilities\", or \"access files outside web root\". It provides comprehensive file path traversal attack and testing methodologies."
-description_zh: "当用户要求“测试目录遍历”、“利用路径遍历漏洞”、“通过Web应用程序读取任意文件”、“查找LFI漏洞”或“访问Web根目录之外的文件”时，应该使用此技能。它提供了全面的文件路径遍历攻击和测试方法。"
+description_zh: "当用户提出 “test for directory traversal”、“exploit path traversal vulnerabilities”、“read arbitrary files through web applications”、“find LFI vulnerabilities” 或 “access files outside web root” 时使用。本技能提供全面的文件路径遍历攻击与测试方法。"
 author: "zebbern"
 version: "1.1"
 license: MIT

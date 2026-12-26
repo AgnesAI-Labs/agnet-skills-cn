@@ -1,8 +1,8 @@
 ---
 name: "vector-style"
-name_zh: "向量风格"
+name_zh: "矢量风格"
 description: "Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity."
-description_zh: "Blender 的矢量干净艺术指导，具有平坦的填充、清晰的轮廓和类似 UI 的图形清晰度。"
+description_zh: "为 Blender 提供矢量般干净利落的美术指导，包含平涂填充、锐利轮廓与类 UI 的图形清晰感。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

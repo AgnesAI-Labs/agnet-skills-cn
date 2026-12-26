@@ -1,8 +1,8 @@
 ---
 name: "us-stock-analysis"
-name_zh: "Us 股票分析"
+name_zh: "美股分析"
 description: "Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technical analysis (indicators, chart patterns, support/resistance), stock comparisons, and investment report generation. Use when user requests analysis of US stock tickers (e.g., \"analyze AAPL\", \"compare TSLA vs NVDA\", \"give me a report on Microsoft\"), evaluation of financial metrics, technical chart analysis, or investment recommendations for American stocks."
-description_zh: "全面的美股分析，包括基本面分析（财务指标、业务质量、估值）、技术分析（指标、图表模式、支撑/阻力）、股票比较和投资报告生成。当用户请求分析美国股票代码（例如，“分析 AAPL”、“比较 TSLA 与 NVDA”、“给我一份有关 Microsoft 的报告”）、财务指标评估、技术图表分析或美国股票的投资建议时使用。"
+description_zh: "全面的美股分析，包括基本面分析（财务指标、业务质量、估值）、技术分析（指标、图表形态、支撑/压力位）、股票对比和投资报告生成。适用于用户请求分析美股代码（如 \"analyze AAPL\"、\"compare TSLA vs NVDA\"、\"give me a report on Microsoft\"）、评估财务指标、技术图表分析，或获取美股投资建议时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "reddit-competitor-analysis-api-skill"
-name_zh: "Reddit 竞争对手分析 API 技能"
+name_zh: "《Reddit》竞品分析数据提取"
 description: "This skill helps users extract structured data from Reddit posts and comments via BrowserAct API. Agent should proactively apply this skill when users express needs like analyzing competitor mentions on Reddit, tracking brand sentiment in Reddit comments, extracting Reddit discussions for market research, finding popular Reddit posts by keywords, monitoring community feedback on specific topics, gathering user reviews from Reddit threads, searching for Reddit posts within a specific date range, sorting Reddit discussions by relevance or hotness, compiling nested Reddit comments for deep analysis, building a structured dataset of Reddit conversations, discovering trending topics in specific subreddits, or monitoring social media activity for specific brands on Reddit."
-description_zh: "此技能可帮助用户通过 BrowserAct API 从 Reddit 帖子和评论中提取结构化数据。当用户表达需求时，代理应主动应用此技能，例如分析 Reddit 上的竞争对手提及、跟踪 Reddit 评论中的品牌情绪、提取 Reddit 讨论进行市场研究、按关键字查找热门 Reddit 帖子、监控特定主题的社区反馈、从 Reddit 线程收集用户评论、搜索特定日期范围内的 Reddit 帖子、按相关性或热度对 Reddit 讨论进行排序、编译嵌套 Reddit 评论进行深度分析、构建 Reddit 对话的结构化数据集、发现趋势主题在特定的 Reddit 子版块中，或者监控 Reddit 上特定品牌的社交媒体活动。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户从 Reddit 帖子和评论中提取结构化数据。当用户有以下需求时，Agent 应主动应用本 skill：分析 Reddit 上对竞争对手的提及、追踪 Reddit 评论中的品牌情感、为市场调研提取 Reddit 讨论、按关键词查找 Reddit 热门帖子、监控社区对特定主题的反馈、从 Reddit 讨论串中收集用户评价、搜索特定日期范围内的 Reddit 帖子、按相关性或热度排序 Reddit 讨论、整理嵌套的 Reddit 评论用于深度分析、构建 Reddit 对话的结构化数据集、发现特定 subreddit 中的热门话题，或监控特定品牌在 Reddit 上的社交媒体动态。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

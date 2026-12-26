@@ -1,8 +1,8 @@
 ---
 name: "plan-ui-change"
-name_zh: "计划 UI 变更"
+name_zh: "《Blazor》UI 变更规划"
 description: "Plan complex Blazor UI features by decomposing them into focused components. USE FOR: building a complex Blazor page with multiple sections, planning component decomposition, designing a multi-section dashboard or layout, breaking down a large UI feature into composable components, pages with sidebars and content panels, any page with 3+ distinct visual sections or multiple interacting sub-features, identifying parent-child relationships and data flow. DO NOT USE FOR: creating new Blazor projects or apps from scratch (use create-blazor-project), implementing a single individual component (use author-component), writing component code with parameters and EventCallback (use author-component), or simple single-component pages."
-description_zh: "通过将复杂的 Blazor UI 功能分解为重点组件来规划它们。用途：构建具有多个部分的复杂 Blazor 页面、规划组件分解、设计多部分仪表板或布局、将大型 UI 功能分解为可组合组件、带有侧边栏和内容面板的页面、具有 3 个以上不同视觉部分或多个交互子功能的任何页面、识别父子关系和数据流。请勿用于：从头开始创建新的 Blazor 项目或应用程序（使用 create-blazor-project）、实现单个组件（使用作者组件）、使用参数和 EventCallback 编写组件代码（使用作者组件）或简单的单组件页面。"
+description_zh: "把复杂的 Blazor UI 功能拆解为聚焦的组件来规划。适用：构建包含多个区块的复杂 Blazor 页面、规划组件拆解、设计多区块仪表盘或布局、把大型 UI 功能拆成可组合的组件、带侧边栏与内容面板的页面、具有 3 个以上不同视觉区块或多个相互作用的子功能的页面、识别父子关系与数据流。不适用于：从零创建新的 Blazor 项目或应用（改用 create-blazor-project）、实现单个组件（改用 author-component）、编写带参数与 EventCallback 的组件代码（改用 author-component），或简单的单组件页面。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

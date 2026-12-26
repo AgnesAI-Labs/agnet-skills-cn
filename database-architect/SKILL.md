@@ -1,8 +1,8 @@
 ---
 name: "database-architect"
-name_zh: "数据库建筑师"
+name_zh: "数据库架构设计"
 description: "Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures."
-description_zh: "专家数据库架构师，专门从事从头开始的数据层设计、技术选择、模式建模和可扩展数据库架构。"
+description_zh: "资深数据库架构师，专精从零开始的数据层设计、技术选型、模式建模和可扩展的数据库架构。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

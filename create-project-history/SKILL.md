@@ -1,8 +1,8 @@
 ---
 name: "create-project-history"
-name_zh: "创建项目历史"
+name_zh: "项目历史记录创建"
 description: "Create or update a project’s HISTORY.md from the original prompts, decisions, commits, tools, models, plugins, skills, music, voices, assets, open-source projects and URLs studied. Use to recover how a project was built, audit credits or prepare a sourced handoff for a tutorial."
-description_zh: "根据原始提示、决策、提交、工具、模型、插件、技能、音乐、声音、资产、开源项目和研究的 URL 创建或更新项目的 HISTORY.md。用于恢复项目的构建方式、审核学分或准备教程的源交接。"
+description_zh: "依据原始提示词、决策、提交、工具、模型、插件、技能、音乐、配音、素材、研究过的开源项目和 URL，创建或更新项目的 HISTORY.md。适用于还原项目是如何构建的、审计致谢信息，或为教程准备有出处的交接材料。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

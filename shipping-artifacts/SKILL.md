@@ -1,8 +1,8 @@
 ---
 name: "shipping-artifacts"
-name_zh: "运输 Artifacts"
+name_zh: "上线交付物准备"
 description: "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to document an AI-built app so it can be reviewed before it ships."
-description_zh: "移至 phuryn/product-engineering，在 ai-shipping 插件中维护；该副本说明了它的去向以及如何安装它。当被要求记录人工智能构建的应用程序时使用，以便可以在发布之前对其进行审查。"
+description_zh: "已迁移到 phuryn/product-engineering，由其中的 ai-shipping 插件维护；本副本只说明迁到哪里以及如何安装。当你需要为 AI 构建的应用补充文档，以便在上线前接受评审时使用。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

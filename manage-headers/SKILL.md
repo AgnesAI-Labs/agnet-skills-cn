@@ -1,8 +1,8 @@
 ---
 name: "manage-headers"
-name_zh: "管理 Headers"
+name_zh: "《Power Pages》安全响应头管理"
 description: "Inspects and configures the security headers a Power Pages site sends to browsers — Content Security Policy, frame and clickjacking protection, cross-origin sharing, cookie behavior, and related site settings. Identifies gaps and walks the user through fixes. Use when the user wants to review headers, fix CSP errors, allow embedding in another site, control cross-origin access, harden cookie settings, or asks \"are my browser settings safe?\", \"fix my CSP\", \"set up CORS\" — even if they only mention a specific header name without saying \"security headers\"."
-description_zh: "检查和配置 Power Pages 站点发送到浏览器的安全标头 — 内容安全策略、框架和点击劫持保护、跨源共享、cookie 行为以及相关站点设置。识别差距并引导用户完成修复。当用户想要检查标头、修复 CSP 错误、允许嵌入另一个站点、控制跨源访问、强化 Cookie 设置或询问“我的浏览器设置安全吗？”、“修复我的 CSP”、“设置 CORS”时使用 - 即使他们只提到特定标头名称而不说“安全标头”。"
+description_zh: "检查并配置 Power Pages 站点发送给浏览器的安全响应头——Content Security Policy、框架与点击劫持防护、跨源共享、Cookie 行为及相关站点设置。识别缺口并引导用户修复。适用于用户想审查响应头、修复 CSP 错误、允许嵌入其他站点、控制跨源访问、加固 Cookie 设置，或询问 \"are my browser settings safe?\"、\"fix my CSP\"、\"set up CORS\"——即使只提到某个具体响应头名称而未说 \"security headers\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "etsy-keyword-search"
-name_zh: "Etsy Keyword 搜索"
+name_zh: "《Etsy》关键词搜索"
 description: "Etsy keyword search scraper: given a search keyword and optional page number, returns paginated product listings with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName, isAd, freeShipping, badge from etsy.com search results. Use when user mentions Etsy, etsy.com, Etsy search, search Etsy by keyword, scrape Etsy listings, extract Etsy products, Etsy product search, Etsy marketplace search, find products on Etsy, Etsy handmade search, Etsy vintage search, Etsy craft search, bulk Etsy product export, Etsy price monitoring, Etsy competitor research, Etsy top listings, Etsy bestseller extraction, Etsy sales data, Etsy shop discovery via keyword. Also applies to trend research on handmade or craft niches, competitor keyword ranking on Etsy, sourcing Etsy suppliers by product type, and any paginated bulk product collection driven by a search keyword."
-description_zh: "Etsy 关键字搜索抓取工具：给定搜索关键字和可选页码，从 etsy.com 搜索结果返回带有listingId、shopId、标题、url、图像、salePrice、originalPrice、货币、评级、reviewCount、shopName、isAd、freeShipping、徽章的分页产品列表。当用户提及 Etsy、etsy.com、Etsy 搜索、按关键字搜索 Etsy、抓取 Etsy 列表、提取 Etsy 产品、Etsy 产品搜索、Etsy 市场搜索、在 Etsy 上查找产品、Etsy 手工搜索、Etsy 复古搜索、Etsy 工艺搜索、批量 Etsy 产品导出、Etsy 价格监控、Etsy 竞争对手研究、Etsy 热门列表、Etsy 畅销书提取、Etsy 销售时使用数据，通过关键字发现 Etsy 商店。…"
+description_zh: "Etsy 关键词搜索抓取：给定搜索关键词与可选页码，从 etsy.com 搜索结果返回分页商品列表，含 listingId、shopId、title、url、image、salePrice、originalPrice、currency、rating、reviewCount、shopName、isAd、freeShipping、badge。当用户提到 Etsy、etsy.com、Etsy search、search Etsy by keyword、scrape Etsy listings、extract Etsy products、Etsy product search、Etsy marketplace search、find products on Etsy、Etsy handmade search、Etsy vintage search、Etsy craft search、bulk Etsy product export、Etsy price monitoring、Etsy competitor research、Etsy top listings、Etsy bestseller extraction、Etsy sales data、Etsy shop discovery via keyword 时使用。也适用于：手工艺品与手工类细分市场的趋势调研、Etsy 上的竞品关键词排名、按商品类型寻找 Etsy 供应商，以及由搜索关键词驱动的分页批量商品采集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

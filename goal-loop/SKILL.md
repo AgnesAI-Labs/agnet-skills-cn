@@ -1,8 +1,8 @@
 ---
 name: "goal-loop"
-name_zh: "目标循环"
+name_zh: "目标持久循环"
 description: "Draft /goal prompts and explain persistent agent loops. Use for goal or Ralph loops, autonomous run setup, monitoring, and troubleshooting."
-description_zh: "起草/目标提示并解释持久代理循环。用于目标循环或拉尔夫循环、自主运行设置、监控和故障排除。"
+description_zh: "起草 /goal 提示词，并解释持久化的智能体循环。适用于 goal 或 Ralph 循环、自主运行配置、监控与故障排查。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

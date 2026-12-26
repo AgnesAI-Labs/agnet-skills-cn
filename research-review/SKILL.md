@@ -1,8 +1,8 @@
 ---
 name: "research-review"
-name_zh: "研究审查"
+name_zh: "研究外部评审"
 description: "Get a deep critical review of research from a selected reviewer (Codex by default, Gemini, Grok, Claude Code, or manual). Use when user says \"review my research\", \"help me review\", \"get external review\", or wants critical feedback on research ideas, papers, or experimental results."
-description_zh: "从选定的审稿人那里获得对研究的深入批判性审查（默认为 Codex、Gemini、Grok、Claude Code 或手册）。当用户说“审查我的研究”、“帮助我审查”、“获得外部审查”或想要对研究想法、论文或实验结果提出批评性反馈时使用。"
+description_zh: "从选定的评审者（默认 Codex，也可选 Gemini、Grok、Claude Code 或人工）获取对研究的深度批评性评审。当用户说 \"review my research\"、\"help me review\"、\"get external review\"，或想要对研究 idea、论文或实验结果获得批评性反馈时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

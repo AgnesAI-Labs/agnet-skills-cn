@@ -1,8 +1,8 @@
 ---
 name: "meeting-insights-analyzer"
-name_zh: "会议 Insights 分析器"
+name_zh: "会议洞察分析"
 description: "Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, use filler words, dominate conversations, or miss opportunities to listen. Perfect for professionals seeking to improve their communication and leadership skills."
-description_zh: "分析会议记录和录音，以揭示行为模式、沟通见解和可行的反馈。识别您何时避免冲突、使用填充词、主导对话或错过倾听的机会。非常适合寻求提高沟通和领导技能的专业人士。"
+description_zh: "分析会议转录文本和录音，揭示行为模式、沟通洞察与可执行的反馈。识别你何时回避冲突、使用填充词、主导对话，或错失倾听机会。非常适合希望提升沟通与领导力的专业人士。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

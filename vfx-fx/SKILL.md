@@ -1,8 +1,8 @@
 ---
 name: "vfx-fx"
-name_zh: "VFX FX"
+name_zh: "视觉特效"
 description: "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP."
-description_zh: "Blender 中的电影和游戏 VFX，包括烟雾、火焰、粒子、轨迹和通过 MCP 进行的几何节点 FX 设置。"
+description_zh: "通过 MCP 在 Blender 中制作影视级与游戏视觉特效，包括烟雾、火焰、粒子、拖尾与 Geometry Nodes 特效设置。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

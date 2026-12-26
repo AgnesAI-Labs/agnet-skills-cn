@@ -1,8 +1,8 @@
 ---
 name: "build-game-changelog"
-name_zh: "构建游戏变更日志"
+name_zh: "游戏更新日志"
 description: "Design, implement, backfill, audit, and release in-game changelogs with contiguous versioning, deployment provenance, menu-state navigation, accessible toggle, close, and Escape behavior, and responsive release-ledger UI. Use when Codex needs to add or revise a changelog or version screen in a game, reconstruct release history from deployments and Git, define version-bump rules, keep displayed versions synchronized with live builds, or test changelog mechanics across desktop and mobile."
-description_zh: "设计、实施、回填、审核和发布游戏内变更日志，包括连续版本控制、部署来源、菜单状态导航、可访问的切换、关闭和退出行为以及响应式发布分类帐 UI。当 Codex 需要添加或修改游戏中的变更日志或版本屏幕、从部署和 Git 重建发布历史记录、定义版本更新规则、使显示的版本与实时版本保持同步或跨桌面和移动设备测试变更日志机制时使用。"
+description_zh: "设计、实现、回填、审查并发布游戏内更新日志，包含连续版本号、部署来源、菜单状态导航、可访问的开关、关闭与 Escape 行为，以及响应式的发布记录 UI。适用于 Codex 需要在游戏中添加或修订更新日志/版本界面、根据部署与 Git 重建发布历史、定义版本号递增规则、让显示的版本与线上构建保持同步，或在桌面与移动端测试更新日志机制。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

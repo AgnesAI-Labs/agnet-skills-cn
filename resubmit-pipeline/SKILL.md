@@ -1,8 +1,8 @@
 ---
 name: "resubmit-pipeline"
-name_zh: "重新提交流水线"
+name_zh: "论文重投流程"
 description: "Workflow 5: orchestrate a text-only resubmit of a polished paper to a different venue under hard constraints (no new experiments, no bib edits, no framework changes, never overwrite prior submissions). Use when user says \"resubmit pipeline\", \"重投流程\", \"port paper to <new venue>\", \"resubmit to <venue>\", \"tighten paper for resubmission\", or has a rejected/withdrawn paper to move to a different top venue under tight time budget."
-description_zh: "工作流程 5：在硬约束下（没有新实验、没有围兜编辑、没有框架更改、从不覆盖以前的提交），精心安排仅文本的精美论文重新提交到不同的地点。当用户说“重新提交管道”、“重投流程”、“将论文转移到<新场地>”、“重新提交到<场地>”、“收紧论文以重新提交”时使用，或者在紧张的时间预算下将拒绝/撤回的论文转移到不同的顶级场地。"
+description_zh: "Workflow 5：在硬性约束下（不做新实验、不改 bib、不改框架、绝不覆盖此前的投稿版本）把打磨过的论文以纯文本微调方式重投到另一个会场。当用户说 \"resubmit pipeline\"、\"重投流程\"、\"port paper to <new venue>\"、\"resubmit to <venue>\"、\"tighten paper for resubmission\"，或在时间紧张的情况下需要把被拒/撤稿的论文转到另一个顶会时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

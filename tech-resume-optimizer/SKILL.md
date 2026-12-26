@@ -1,8 +1,8 @@
 ---
 name: "tech-resume-optimizer"
-name_zh: "科技简历优化器"
+name_zh: "技术简历优化"
 description: "Optimize resumes for software engineering, product management, and technical roles. Use when the user mentions software engineer, developer, PM, data scientist, ML, DevOps, or other technical role resumes."
-description_zh: "优化软件工程、产品管理和技术职位的简历。当用户提到软件工程师、开发人员、PM、数据科学家、ML、DevOps 或其他技术角色简历时使用。"
+description_zh: "针对软件工程、产品管理和技术岗位优化简历。适用于用户提到软件工程师、开发者、PM、数据科学家、ML、DevOps 等技术岗位简历时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

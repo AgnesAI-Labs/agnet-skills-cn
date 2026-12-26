@@ -1,8 +1,8 @@
 ---
 name: "debugging-wizard"
-name_zh: "调试向导"
+name_zh: "调试排错向导"
 description: "Parses error messages, traces execution flow through stack traces, correlates log entries to identify failure points, and applies systematic hypothesis-driven methodology to isolate and resolve bugs. Use when investigating errors, analyzing stack traces, finding root causes of unexpected behavior, troubleshooting crashes, or performing log analysis, error investigation, or root cause analysis."
-description_zh: "解析错误消息，通过堆栈跟踪跟踪执行流，关联日志条目以识别故障点，并应用系统的假设驱动方法来隔离和解决错误。在调查错误、分析堆栈跟踪、查找意外行为的根本原因、故障排除崩溃或执行日志分析、错误调查或根本原因分析时使用。"
+description_zh: "解析错误信息，沿调用栈追踪执行流程，关联日志条目以定位故障点，并运用系统的假设驱动方法来隔离和修复缺陷。适用于调查报错、分析调用栈、查找异常行为的根因、排查崩溃，或进行日志分析、错误排查与根因分析时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

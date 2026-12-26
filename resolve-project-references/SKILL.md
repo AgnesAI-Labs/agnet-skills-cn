@@ -1,8 +1,8 @@
 ---
 name: "resolve-project-references"
-name_zh: "解决项目参考"
+name_zh: "ResolveProjectReferences 耗时误区"
 description: "Guide for interpreting ResolveProjectReferences time in MSBuild performance summaries. Activate when ResolveProjectReferences appears as the most expensive target and developers are trying to optimize it directly. Explains that the reported time includes wait time for dependent project builds and is misleading. Guides users to focus on task self-time instead. Do not activate for general build performance -- use build-perf-diagnostics instead."
-description_zh: "用于解释 MSBuild 性能摘要中的 ResolveProjectReferences 时间的指南。当 ResolveProjectReferences 显示为最昂贵的目标并且开发人员尝试直接优化它时激活。解释报告的时间包括依赖项目构建的等待时间，并且具有误导性。引导用户将注意力集中在任务上。不要激活一般构建性能——而是使用 build-perf-diagnostics。"
+description_zh: "指导如何理解 MSBuild 性能摘要中的 ResolveProjectReferences 耗时。当 ResolveProjectReferences 显示为最昂贵的 target、开发者试图直接优化它时激活。说明该报告的耗时包含等待依赖项目构建的时间，因此具有误导性，并引导用户转而关注 task 自身的 self-time。通用构建性能问题不要激活，请改用 build-perf-diagnostics。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

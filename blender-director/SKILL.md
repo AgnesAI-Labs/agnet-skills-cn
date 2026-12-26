@@ -1,8 +1,8 @@
 ---
 name: "blender-director"
-name_zh: "Blender 导演"
+name_zh: "《Blender》资产总监"
 description: "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, environment, character, creature, export, or any multi-skill Blender workflow."
-description_zh: "在启动任何 Blender 资产任务、规划生产流程、协调多个学科或匹配参考照片/概念艺术时使用。调用游戏就绪资产、硬表面、环境、角色、生物、导出或任何多技能 Blender 工作流程。"
+description_zh: "适用于启动任何 Blender 资产任务、规划制作流程、协调多个专业方向，或匹配参考照片/概念图时。在涉及游戏就绪资产、硬表面、环境、角色、生物、导出，或任何多技能 Blender 工作流时调用。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

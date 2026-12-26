@@ -1,8 +1,8 @@
 ---
 name: "ship-learn-next"
-name_zh: "船学习 Next"
+name_zh: "Ship-Learn-Next 行动规划"
 description: "Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using the Ship-Learn-Next framework. Use when user wants to turn advice, lessons, or educational content into concrete action steps, reps, or a learning quest."
-description_zh: "使用 Ship-Learn-Next 框架将学习内容（例如 YouTube 成绩单、文章、教程）转化为可操作的实施计划。当用户想要将建议、课程或教育内容转化为具体的行动步骤、代表或学习任务时使用。"
+description_zh: "使用 Ship-Learn-Next 框架把学习内容（如 YouTube 转录稿、文章、教程）转化为可执行的实施计划。当用户想将建议、经验教训或教学内容变成具体行动步骤、练习或学习挑战时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

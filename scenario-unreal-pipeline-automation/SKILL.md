@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-pipeline-automation"
-name_zh: "Scenario Unreal 流水线自动化"
+name_zh: "《Scenario》Unreal 管线自动化"
 description: "Use when importing FBX, USD, OBJ or glTF from Maya, ZBrush or Blender into Unreal Engine 5.8 in bulk or reimporting changed files, writing Editor Python tools, Interchange pipelines or import presets, enforcing naming conventions, assigning material instances by script, setting Nanite, collision and LODs per asset class, writing data validators or automation tests, fixing redirectors, or cooking and packaging from the command line (BuildCookRun, RunUAT, CI, Perforce). Also when a scripted import ignores its settings or names, a Python validator never runs, or a Mac build will not package."
-description_zh: "将 FBX、USD、OBJ 或 glTF 从 Maya、ZBrush 或 Blender 批量导入虚幻引擎 5.8 或重新导入更改的文件、编写编辑器 Python 工具、交换管道或导入预设、强制命名约定、通过脚本分配材质实例、设置每个资源类的 Nanite、碰撞和 LOD、编写数据验证器或自动化测试、修复重定向器或从命令行进行烹饪和打包（BuildCookRun、RunUAT、CI、必然）。此外，当脚本化导入忽略其设置或名称时，Python 验证器将永远不会运行，或者 Mac 构建将不会打包。"
+description_zh: "把 Maya、ZBrush 或 Blender 的 FBX、USD、OBJ 或 glTF 批量导入 Unreal Engine 5.8，或重新导入有改动的文件时使用；也用于编写 Editor Python 工具、Interchange 管线或导入预设、强制命名规范、用脚本指定材质实例、按资产类别设置 Nanite、碰撞与 LOD、编写数据校验器或自动化测试、修复 redirector，或从命令行烘焙与打包（BuildCookRun、RunUAT、CI、Perforce）。也适用于脚本导入忽略设置或名称、Python 校验器从不运行，或 Mac 构建无法打包的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

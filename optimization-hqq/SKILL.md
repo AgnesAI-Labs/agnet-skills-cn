@@ -1,8 +1,8 @@
 ---
 name: "optimization-hqq"
-name_zh: "优化 HQQ"
+name_zh: "《HQQ》无校准量化"
 description: "Half-Quadratic Quantization for LLMs without calibration data. Use when quantizing models to 4/3/2-bit precision without needing calibration datasets, for fast quantization workflows, or when deploying with vLLM or HuggingFace Transformers."
-description_zh: "无需校准数据的法学硕士的半二次量化。在无需校准数据集的情况下将模型量化为 4/3/2 位精度、快速量化工作流程或使用 vLLM 或 HuggingFace Transformer 进行部署时使用。"
+description_zh: "无需校准数据的 LLM 半二次量化（Half-Quadratic Quantization）。适用于在没有校准数据集的情况下将模型量化为 4/3/2-bit、需要快速量化流程，或用 vLLM / HuggingFace Transformers 部署时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

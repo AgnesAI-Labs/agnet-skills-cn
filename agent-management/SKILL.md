@@ -1,8 +1,8 @@
 ---
 name: "agent-management"
-name_zh: "智能体管理"
+name_zh: "《AI Maestro》智能体管理"
 description: "Create, manage, and orchestrate AI agents using the AI Maestro CLI. Use when the user asks to \"create agent\", \"list agents\", \"delete agent\", \"hibernate agent\", \"wake agent\", \"install plugin\", \"show agent\", \"restart agent\", or any agent lifecycle management task."
-description_zh: "使用 AI Maestro CLI 创建、管理和编排 AI 代理。当用户要求“创建代理”、“列出代理”、“删除代理”、“休眠代理”、“唤醒代理”、“安装插件”、“显示代理”、“重新启动代理”或任何代理生命周期管理任务时使用。"
+description_zh: "使用 AI Maestro CLI 创建、管理和编排 AI 智能体。适用于用户说 “create agent”、“list agents”、“delete agent”、“hibernate agent”、“wake agent”、“install plugin”、“show agent”、“restart agent”，或任何智能体生命周期管理任务时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

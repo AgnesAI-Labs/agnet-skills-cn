@@ -1,8 +1,8 @@
 ---
 name: "weekly-performance-digest"
-name_zh: "每周性能摘要"
+name_zh: "每周表现摘要"
 description: "Generate a weekly performance summary from closed trader-memory-core theses — win rate, expectancy, profit factor, R-multiple, MAE/MFE, and win/loss pattern analysis by source skill, exit reason, thesis type, sector, and mechanism. No API required; pure local calculation."
-description_zh: "从封闭的交易者记忆核心论文中生成每周绩效摘要——赢率、预期、利润因子、R-倍数、MAE/MFE，以及按来源技能、退出原因、论文类型、部门和机制进行的赢/输模式分析。无需API；纯本地计算。"
+description_zh: "根据 trader-memory-core 中已平仓的论点生成每周表现摘要——胜率、期望值、盈利因子、R 倍数、MAE/MFE，以及按来源技能、离场原因、论点类型、行业和机制划分的盈亏模式分析。无需 API，纯本地计算。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "code-review-checklist"
-name_zh: "代码审查 清单"
+name_zh: "代码审查清单"
 description: "Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability"
-description_zh: "用于进行全面代码审查的综合清单，涵盖功能、安全性、性能和可维护性"
+description_zh: "进行彻底代码审查的综合清单，涵盖功能、安全、性能和可维护性"
 author: "davila7"
 version: "1.0.0"
 license: MIT

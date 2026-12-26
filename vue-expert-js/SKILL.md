@@ -1,8 +1,8 @@
 ---
 name: "vue-expert-js"
-name_zh: "Vue 专家 JS"
+name_zh: "《Vue》纯 JavaScript 开发"
 description: "Creates Vue 3 components, builds vanilla JS composables, configures Vite projects, and sets up routing and state management using JavaScript only — no TypeScript. Generates JSDoc-typed code with @typedef, @param, and @returns annotations for full type coverage without a TS compiler. Use when building Vue 3 applications with JavaScript only (no TypeScript), when projects require JSDoc-based type hints, when migrating from Vue 2 Options API to Composition API in JS, or when teams prefer vanilla JavaScript, .mjs modules, or need quick prototypes without TypeScript setup."
-description_zh: "仅使用 JavaScript（不使用 TypeScript）创建 Vue 3 组件、构建普通 JS 可组合项、配置 Vite 项目以及设置路由和状态管理。使用 @typedef、@param 和 @returns 注释生成 JSDoc 类型代码，以实现完整类型覆盖，无需 TS 编译器。仅使用 JavaScript（无 TypeScript）构建 Vue 3 应用程序时、项目需要基于 JSDoc 的类型提示时、从 Vue 2 Options API 迁移到 JS 中的 Composition API 时、或者团队更喜欢普通 JavaScript、.mjs 模块或需要无需 TypeScript 设置的快速原型时使用。"
+description_zh: "用纯 JavaScript（不用 TypeScript）创建 Vue 3 组件、编写原生 JS composable、配置 Vite 项目，并搭建路由与状态管理。通过 @typedef、@param、@returns 注释生成带 JSDoc 类型的代码，在没有 TS 编译器的情况下实现完整的类型覆盖。适用于只用 JavaScript 构建 Vue 3 应用、项目需要基于 JSDoc 的类型提示、要把 JS 项目从 Vue 2 Options API 迁移到 Composition API，或团队偏好原生 JavaScript、.mjs 模块，或需要不做 TypeScript 配置的快速原型。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

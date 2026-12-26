@@ -1,8 +1,8 @@
 ---
 name: "bash-pro"
-name_zh: "Bash 亲"
+name_zh: "Bash 防御式脚本"
 description: "'Master of defensive Bash scripting for production automation, CI/CD"
-description_zh: "'用于生产自动化、CI/CD 的防御性 Bash 脚本大师"
+description_zh: "精通防御式 Bash 脚本，用于生产自动化和 CI/CD"
 author: "davila7"
 version: "1.0.0"
 license: MIT

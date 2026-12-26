@@ -1,8 +1,8 @@
 ---
 name: "raffle-winner-picker"
-name_zh: "抽奖获胜者拾取器"
+name_zh: "抽奖随机选人"
 description: "Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency."
-description_zh: "从列表、电子表格或 Google 表格中随机选出获奖者，以进行赠品、抽奖和竞赛。确保公平、公正、透明的选择。"
+description_zh: "从列表、电子表格或 Google Sheets 中随机抽取获胜者，用于赠送、抽奖和比赛。确保公平、无偏的选择并保持透明。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

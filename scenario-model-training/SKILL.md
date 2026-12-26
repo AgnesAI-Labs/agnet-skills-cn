@@ -1,8 +1,8 @@
 ---
 name: "scenario-model-training"
-name_zh: "Scenario 模型训练"
+name_zh: "《Scenario》模型训练"
 description: "Use when generated assets must keep a consistent style, character, or product look and references stop scaling, or when a user asks to train a custom model through the Scenario MCP, fine-tune an image or video LoRA (MiniMax H3), clone a voice, curate a training dataset, choose a base model, set epochs and sample prompts, estimate training cost, diagnose a trained model that lost its identity or has one epoch, or generate with a trained model. Keywords: custom model, video clips, epoch previews."
-description_zh: "当生成的资产必须保持一致的风格、字符或产品外观并且参考停止缩放时，或者当用户要求通过场景 MCP 训练自定义模型、微调图像或视频 LoRA (MiniMax H3)、克隆语音、策划训练数据集、选择基本模型、设置历元和样本提示、估计训练成本、诊断丢失其身份或只有一个历元的训练模型或使用经过训练的模型进行生成时使用。关键词：自定义模型、视频剪辑、时代预览。"
+description_zh: "当生成资产必须保持一致的风格、角色或产品外观而参考图已经不够用，或用户要求通过 Scenario MCP 训练自定义模型时使用：微调图像或视频 LoRA（MiniMax H3）、克隆音色、整理训练数据集、选择基础模型、设置 epoch 和采样提示词、估算训练成本、诊断训练后失去身份特征或只有一个 epoch 的模型，以及用训练好的模型生成。关键词：自定义模型、视频片段、epoch 预览。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

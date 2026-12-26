@@ -1,8 +1,8 @@
 ---
 name: "dream-surreal-mood"
-name_zh: "梦想 Surreal 心情"
+name_zh: "梦境超现实氛围"
 description: "Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes."
-description_zh: "Blender 场景的梦幻、超现实、神秘、神秘、充满希望和混乱的情绪方向。"
+description_zh: "为 Blender 场景提供梦幻、超现实、神秘、奇幻、充满希望与混乱感的氛围指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

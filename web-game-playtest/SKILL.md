@@ -1,8 +1,8 @@
 ---
 name: "web-game-playtest"
-name_zh: "网页游戏 Playtest"
+name_zh: "浏览器游戏试玩测试"
 description: "Playtests a browser game through real inputs and verifies the result with screenshots, game state and browser errors. Use for a playable web build, a canvas smoke test, an automated game replay or checking a mobile tap, score or restart in Playwright. Not for building a whole game (game-loop), ordinary website QA or fixing Phaser physics (phaser-arcade-physics)."
-description_zh: "Play 通过真实输入测试浏览器游戏，并通过屏幕截图、游戏状态和浏览器错误验证结果。用于可玩的 Web 构建、画布冒烟测试、自动游戏重播或在 Playwright 中检查移动点击、评分或重新启动。不适用于构建整个游戏（游戏循环）、普通网站 QA 或修复 Phaser 物理（phaser-arcade-physicals）。"
+description_zh: "通过真实输入试玩浏览器游戏，并用截图、游戏状态与浏览器报错验证结果。适用于可玩的 Web 构建、canvas 冒烟测试、自动化游戏回放，或在 Playwright 中检查移动端点击、得分或重新开始。不适用于构建整款游戏（game-loop）、普通网站 QA 或修复 Phaser 物理（phaser-arcade-physics）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

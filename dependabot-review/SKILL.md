@@ -1,8 +1,8 @@
 ---
 name: "dependabot-review"
-name_zh: "Dependabot 审查"
+name_zh: "《Dependabot》PR 审查"
 description: "Review and manage Dependabot PRs. Categorizes by risk, checks CI status, auto-merges safe updates, and reports issues. Use when the user says \"review dependabot\", \"merge dependabot\", \"dependabot PRs\", or \"update dependencies\"."
-description_zh: "审查和管理 Dependabot PR。按风险分类、检查 CI 状态、自动合并安全更新并报告问题。当用户说“查看dependabot”、“合并dependabot”、“dependabot PR”或“更新依赖项”时使用。"
+description_zh: "审查并管理 Dependabot PR：按风险分类、检查 CI 状态、自动合并安全的更新并汇报问题。当用户说 “review dependabot”、“merge dependabot”、“dependabot PRs” 或 “update dependencies” 时使用。"
 author: "claude-code-templates"
 version: "1.0.0"
 license: MIT

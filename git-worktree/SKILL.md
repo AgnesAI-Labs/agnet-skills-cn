@@ -1,8 +1,8 @@
 ---
 name: "git-worktree"
-name_zh: "Git Worktree"
+name_zh: "Git 工作树并行隔离"
 description: "Use Git worktrees to isolate parallel coding tasks. Use when setting up a task checkout, working in a shared repo, or managing existing worktrees."
-description_zh: "使用 Git 工作树来隔离并行编码任务。在设置任务签出、在共享存储库中工作或管理现有工作树时使用。"
+description_zh: "用 Git worktree 隔离并行的编码任务。适用于建立任务工作副本、在共享仓库中工作，或管理已有的 worktree。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

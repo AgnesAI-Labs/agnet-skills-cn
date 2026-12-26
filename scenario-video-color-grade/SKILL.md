@@ -1,8 +1,8 @@
 ---
 name: "scenario-video-color-grade"
-name_zh: "Scenario 视频颜色等级"
+name_zh: "《Scenario》视频调色"
 description: "Use when color grading, color correcting, or relighting an existing video or still with deterministic code instead of a generative model: cinematic looks (teal and orange, film stock, bleach bypass, noir, duotone, faded 70s), golden hour, blue hour or day-for-night, log footage (S-Log3) to Rec.709, matching a reference image's colors, black and white with one kept or swapped color, .cube LUT export, a look comparison grid, or a grading showreel."
-description_zh: "在对现有视频或静态图像进行颜色分级、颜色校正或使用确定性代码（而不是生成模型）重新照明时使用：电影外观（蓝绿色和橙色、电影胶片、漂白旁路、黑色、双色调、褪色 70 年代）、黄金时段、蓝色时段或昼夜、将素材 (S-Log3) 记录到 Rec.709、将参考图像的颜色、黑白与一种保留或交换的颜色匹配、.cube LUT导出、外观比较网格或分级展示。"
+description_zh: "当要用确定性代码（而非生成式模型）对现有视频或静帧做调色、色彩校正或重新打光时使用：电影感风格（青橙、胶片、漂白旁路、黑色电影、双色调、褪色 70 年代）、黄金时刻、蓝调时刻、日转夜，log 素材（S-Log3）转 Rec.709、匹配参考图的色彩、只保留或替换一种颜色做黑白、导出 .cube LUT、风格对比网格，或调色演示片。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

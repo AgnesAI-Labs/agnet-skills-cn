@@ -1,8 +1,8 @@
 ---
 name: "scroll-mesh-survey"
-name_zh: "滚动网格调查"
+name_zh: "滚动网格测绘"
 description: "Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture should disclose surface structure in both directions."
-description_zh: "在可见的 3D 对象及其配套编辑人物上进行狭窄的拓扑扫描。当滚动手势应在两个方向上显示表面结构时使用。"
+description_zh: "在可见的 3D 物体及其配套编辑图示上回放一条窄幅拓扑扫描。适用于希望通过滚动手势在正反两个方向都揭示表面结构时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

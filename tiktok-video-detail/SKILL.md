@@ -1,8 +1,8 @@
 ---
 name: "tiktok-video-detail"
-name_zh: "TikTok 视频细节"
+name_zh: "《TikTok》视频详情"
 description: "TikTok single video detail scraper: input a TikTok video URL → output full video metadata (author profile, engagement stats, music, video meta, hashtags, mentions, slideshow images). Use when user mentions TikTok video detail, get TikTok video data, extract TikTok video metadata, scrape single TikTok video, TikTok video info, extract single TikTok video info, TikTok single video collection, tiktok video scraper, tiktok video url scraper. Also applies to batch URL processing (given a list of TikTok video URLs, extract metadata for each), verifying specific video stats, or archiving individual TikTok posts with full metadata."
-description_zh: "TikTok 单个视频细节抓取工具：输入 TikTok 视频 URL → 输出完整的视频元数据（作者简介、参与度统计、音乐、视频元、主题标签、提及、幻灯片图像）。当用户提及 TikTok 视频详细信息时使用，获取 TikTok 视频数据，提取 TikTok 视频元数据，抓取单个 TikTok 视频，TikTok 视频信息，提取单个 TikTok 视频信息，TikTok 单个视频集合，tiktok 视频抓取，tiktok 视频 URL 抓取。也适用于批量 URL 处理（给定 TikTok 视频 URL 列表，为每个 URL 提取元数据）、验证特定视频统计数据或使用完整元数据归档单个 TikTok 帖子。"
+description_zh: "TikTok 单条视频详情抓取：输入一个 TikTok 视频 URL，输出完整视频元数据（作者资料、互动数据、音乐、视频元信息、话题标签、@提及、幻灯片图片）。当用户提到 TikTok 视频详情、获取 TikTok 视频数据、提取 TikTok 视频元数据、抓取单条 TikTok 视频、TikTok 视频信息、提取单条 TikTok 视频信息、TikTok 单视频采集、tiktok 视频抓取器、tiktok 视频 URL 抓取时使用。也适用于批量 URL 处理（给定一组 TikTok 视频 URL，逐条提取元数据）、核对特定视频数据，或归档带完整元数据的单条 TikTok 帖子。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

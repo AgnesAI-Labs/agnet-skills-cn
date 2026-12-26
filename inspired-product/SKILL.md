@@ -1,8 +1,8 @@
 ---
 name: "inspired-product"
-name_zh: "受到启发产品"
+name_zh: "《Inspired》产品团队框架"
 description: "Load before you judge a product idea, plan a roadmap, staff product teams or write a product vision, even when the user supplies all the facts. Use for \"our roadmap is just a feature list\" or \"should we build this\". For a weekly customer research habit, see continuous-discovery."
-description_zh: "在判断产品创意、规划路线图、为产品团队配备人员或编写产品愿景之前加载，即使用户提供了所有事实。用于“我们的路线图只是一个功能列表”或“我们应该构建这个”。有关每周客户研究习惯，请参阅持续发现。"
+description_zh: "在评估产品想法、规划路线图、组建产品团队或撰写产品愿景之前加载，即使用户已给出全部事实也应加载。适用于「我们的路线图就是一张功能清单」「这个到底该不该做」。想养成每周做客户调研的习惯请参考 continuous-discovery。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

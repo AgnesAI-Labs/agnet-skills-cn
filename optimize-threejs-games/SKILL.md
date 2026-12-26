@@ -1,8 +1,8 @@
 ---
 name: "optimize-threejs-games"
-name_zh: "优化 Three.js 游戏"
+name_zh: "《Three.js》游戏优化"
 description: "Profile, diagnose, and improve Three.js or WebGL game performance without regressing gameplay. Use for frame-time drops, CPU/GPU pressure, draw calls, texture and geometry budgets, animation loops, adaptive quality, mobile performance, and browser performance verification."
-description_zh: "分析、诊断和改进 Three.js 或 WebGL 游戏性能，而不会降低游戏玩法。用于帧时间下降、CPU/GPU 压力、绘制调用、纹理和几何预算、动画循环、自适应质量、移动性能和浏览器性能验证。"
+description_zh: "在不影响玩法的前提下剖析、诊断并改进 Three.js 或 WebGL 游戏性能。适用于帧时间下降、CPU/GPU 压力、绘制调用、贴图与几何体预算、动画循环、自适应画质、移动端性能以及浏览器性能验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

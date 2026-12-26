@@ -1,8 +1,8 @@
 ---
 name: "draw-io"
-name_zh: "绘制 Io"
+name_zh: "《draw.io》图表编辑"
 description: "draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage."
-description_zh: "draw.io 图表创建、编辑和审查。用于 .drawio XML 编辑、PNG 转换、布局调整和 AWS 图标使用。"
+description_zh: "draw.io 图表的创建、编辑与审查。用于编辑 .drawio XML、转换为 PNG、调整布局以及使用 AWS 图标。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

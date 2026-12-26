@@ -1,8 +1,8 @@
 ---
 name: "scenario"
-name_zh: "Scenario"
+name_zh: "《Scenario》创意资产生成"
 description: "Use when connecting an AI agent to Scenario (scenario.com) through MCP, or when a task involves generating images, video, 3D, audio, sprites, textures, or game assets. Also when picking a Scenario model, running a LoRA, refining a generation prompt, uploading reference images, waiting on generation jobs, checking credits or quota, hitting Scenario auth, scope, Forbidden, or retired-model errors, or setting up mcp.scenario.com in Claude Code, Cursor, VSCode, or another agent."
-description_zh: "当通过 MCP 将 AI 代理连接到 Scenario (scenario.com) 时，或者当任务涉及生成图像、视频、3D、音频、精灵、纹理或游戏资产时使用。此外，在选择场景模型、运行 LoRA、优化生成提示、上传参考图像、等待生成作业、检查积分或配额、遇到场景身份验证、范围、禁止或退休模型错误，或在 Claude Code、Cursor、VSCode 或其他代理中设置 mcp.scenario.com 时。"
+description_zh: "适用于通过 MCP 将 AI 智能体连接到 Scenario（scenario.com），或任务涉及生成图像、视频、3D、音频、精灵图、纹理或游戏资产时。也适用于挑选 Scenario 模型、运行 LoRA、优化生成提示词、上传参考图像、等待生成任务、检查额度或配额，处理 Scenario 认证、scope、Forbidden 或已退役模型错误，以及在 Claude Code、Cursor、VSCode 或其他智能体中配置 mcp.scenario.com 时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

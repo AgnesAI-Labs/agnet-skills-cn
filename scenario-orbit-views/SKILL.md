@@ -1,8 +1,8 @@
 ---
 name: "scenario-orbit-views"
-name_zh: "Scenario 轨道 Views"
+name_zh: "《Scenario》环绕视角"
 description: "Use when a single image of a character, creature, prop, vehicle, or building must be seen from new camera angles through the Scenario MCP server: turnarounds, a 360 orbit, views from behind, above, below, or straight down, consistent multi-angle renders on the same grounded background or on transparency, or novel views that go through a 3D intermediary instead of guessing."
-description_zh: "当必须通过场景 MCP 服务器从新的摄像机角度查看角色、生物、道具、车辆或建筑物的单个图像时使用：周转、360 度轨道、从后面、上面、下面或垂直向下的视图、在相同接地背景或透明度上一致的多角度渲染，或者通过 3D 中介而不是猜测的新颖视图。"
+description_zh: "当需要通过 Scenario MCP 服务器从新的机位查看角色、生物、道具、车辆或建筑的单张图片时使用：转台视图、360 度环绕、背面/上方/下方/正俯视视角、在同一贴地背景或透明背景上保持一致的多角度渲染，或先经过 3D 中间体生成新视角而不是靠猜测。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

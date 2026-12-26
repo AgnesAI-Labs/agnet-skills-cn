@@ -1,8 +1,8 @@
 ---
 name: "build-parallelism"
-name_zh: "构建并行性"
+name_zh: "《MSBuild》构建并行度分析"
 description: "Analyze MSBuild scheduling across at least two distinct projects in a solution/filter/Build.proj. USE FOR: measured idle workers, -m not scaling, serial ProjectReference critical paths, graph builds, MSBuild Projects-list scheduling. DO NOT USE FOR: duplicate executions or invariant-generation races (find-repeated-work-within-one-build), non-MSBuild systems."
-description_zh: "分析解决方案/过滤器/Build.proj 中至少两个不同项目的 MSBuild 调度。用于：测量空闲工作人员、-m 不扩展、串行 ProjectReference 关键路径、图形构建、MSBuild 项目列表调度。请勿用于：重复执行或不变生成竞赛（在一个构建中查找重复工作）、非 MSBuild 系统。"
+description_zh: "分析解决方案/filter/Build.proj 中至少两个不同项目之间的 MSBuild 调度。适用：实测有 worker 空闲、-m 未随内核数扩展、串行的 ProjectReference 关键路径、图构建（graph builds）、MSBuild Projects 列表调度。不适用于：重复执行或不变量生成竞态（find-repeated-work-within-one-build）、非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

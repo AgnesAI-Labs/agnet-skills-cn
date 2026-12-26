@@ -1,8 +1,8 @@
 ---
 name: "market-news-analyst"
-name_zh: "市场新闻分析师"
+name_zh: "市场新闻分析"
 description: "This skill should be used when analyzing recent market-moving news events and their impact on equity markets and commodities. Use this skill when the user requests analysis of major financial news from the past 10 days, wants to understand market reactions to monetary policy decisions (FOMC, ECB, BOJ), needs assessment of geopolitical events' impact on commodities, or requires comprehensive review of earnings announcements from mega-cap stocks. The skill automatically collects news using WebSearch/WebFetch tools and produces impact-ranked analysis reports. All analysis thinking and output are conducted in English."
-description_zh: "在分析最近影响市场的新闻事件及其对股票市场和大宗商品的影响时，应该使用这项技能。当用户请求分析过去 10 天的主要财经新闻、想要了解市场对货币政策决策（FOMC、欧洲央行、日本央行）的反应、需要评估地缘政治事件对大宗商品的影响或需要全面审查大型股票的盈利公告时，请使用此技能。该技能使用 WebSearch/WebFetch 工具自动收集新闻并生成影响排名的分析报告。所有的分析思维和输出都是用英语进行的。"
+description_zh: "本技能适用于分析近期影响市场的新闻事件及其对股票市场和大宗商品的影响。当用户请求分析过去 10 天的重大财经新闻、想了解市场对货币政策决议（FOMC、ECB、BOJ）的反应、需要评估地缘政治事件对大宗商品的影响，或需要全面回顾超大型市值公司的财报发布时使用。该技能通过 WebSearch/WebFetch 工具自动收集新闻，并生成按影响程度排序的分析报告。全部分析思考与输出均使用英文。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

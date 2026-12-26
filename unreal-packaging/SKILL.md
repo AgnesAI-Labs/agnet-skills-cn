@@ -1,8 +1,8 @@
 ---
 name: "unreal-packaging"
-name_zh: "Unreal Packaging"
+name_zh: "《Unreal》打包与烘焙"
 description: "Packages and ships Unreal Engine 5 projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. Use for a packaged game with a black screen, a map missing in the build, \"BUILD FAILED\" or an AutomationTool exit code. Not for store uploads (`steam-publish`, `itch-publish`) or gameplay compile errors (`unreal-cpp-gameplay`)."
-description_zh: "打包并发布虚幻引擎 5 项目：发布构建、cooking、pak/IoStore 和 RunUAT BuildCookRun，带 UAT 和 Cook 日志读取功能。用于黑屏、构建中缺少地图、“构建失败”或 AutomationTool 退出代码的打包游戏。不适用于商店上传（`steam-publish`、`itch-publish`）或游戏编译错误（`unreal-cpp-gameplay`）。"
+description_zh: "打包并发布 Unreal Engine 5 项目：Shipping 构建、cooking、pak/IoStore 以及 RunUAT BuildCookRun，并解读 UAT 与 cook 日志。适用于打包后游戏黑屏、构建中缺少地图、「BUILD FAILED」或 AutomationTool 退出码的问题。不适用于商店上传（`steam-publish`、`itch-publish`）或玩法代码编译错误（`unreal-cpp-gameplay`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "isometric-style"
-name_zh: "等距风格"
+name_zh: "等距视角风格"
 description: "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules."
-description_zh: "Blender 的等距和策略游戏艺术指导，包括立体模型框架、真实 ISO 相机设置、可读轮廓和图块资源规则。"
+description_zh: "为 Blender 提供等距视角与策略游戏美术指导，包含微缩场景（diorama）构图、正交等距相机设置、清晰可读的轮廓与地砖资产规则。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

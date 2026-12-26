@@ -1,8 +1,8 @@
 ---
 name: "prisma-expert"
-name_zh: "Prisma 专家"
+name_zh: "《Prisma》ORM 专家"
 description: "Prisma ORM expert for schema design, migrations, query optimization, relations modeling, and database operations. Use PROACTIVELY for Prisma schema issues, migration problems, query performance, relation design, or database connection issues."
-description_zh: "Prisma ORM 专家，负责模式设计、迁移、查询优化、关系建模和数据库操作。主动使用 Prisma 架构问题、迁移问题、查询性能、关系设计或数据库连接问题。"
+description_zh: "Prisma ORM 专家，擅长 schema 设计、迁移、查询优化、关系建模与数据库操作。遇到 Prisma schema 问题、迁移故障、查询性能、关系设计或数据库连接问题时主动使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

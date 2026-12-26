@@ -1,8 +1,8 @@
 ---
 name: "alloydb-basics"
-name_zh: "Alloydb Basics"
+name_zh: "《AlloyDB》基础"
 description: "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector capabilities."
-description_zh: "管理 AlloyDB for PostgreSQL 的集群、实例和备份，并与 AlloyDB MCP 工具集成以实现自动化数据库操作，包括人工智能驱动的搜索和矢量功能。"
+description_zh: "管理 AlloyDB for PostgreSQL 的集群、实例和备份，并与 AlloyDB MCP 工具集成，实现自动化数据库操作，包括 AI 搜索和向量能力。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

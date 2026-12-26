@@ -1,8 +1,8 @@
 ---
 name: "add-seo"
-name_zh: "添加 SEO"
+name_zh: "《Power Pages》SEO 优化"
 description: "Adds SEO essentials to a Power Pages SPA site, including robots.txt, sitemap.xml, meta tags, Open Graph tags, and favicon configuration. Use when the user wants to improve search engine optimization or make their site more searchable."
-description_zh: "向 Power Pages SPA 网站添加 SEO 要素，包括 robots.txt、sitemap.xml、元标记、Open Graph 标记和 favicon 配置。当用户想要改进搜索引擎优化或使其网站更易于搜索时使用。"
+description_zh: "为 Power Pages SPA 站点添加 SEO 基础配置，包括 robots.txt、sitemap.xml、meta 标签、Open Graph 标签和 favicon 配置。适用于用户想提升搜索引擎优化或让站点更易被搜索时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

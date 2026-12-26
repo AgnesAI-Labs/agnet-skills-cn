@@ -1,8 +1,8 @@
 ---
 name: "ensembl-database"
-name_zh: "Ensembl 数据库"
+name_zh: "《Ensembl》基因组数据库"
 description: "Query Ensembl genome database REST API for 250+ species. Gene lookups, sequence retrieval, variant analysis, comparative genomics, orthologs, VEP predictions, for genomic research."
-description_zh: "查询 250 多个物种的 Ensembl 基因组数据库 REST API。用于基因组研究的基因查找、序列检索、变异分析、比较基因组学、直系同源物、VEP 预测。"
+description_zh: "查询 Ensembl 基因组数据库的 REST API，覆盖 250 多个物种。支持基因查找、序列获取、变异分析、比较基因组学、直系同源基因、VEP 预测，用于基因组研究。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

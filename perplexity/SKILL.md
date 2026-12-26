@@ -1,8 +1,8 @@
 ---
 name: "perplexity"
-name_zh: "困惑"
+name_zh: "《Perplexity》网络搜索"
 description: "Web search and research using Perplexity AI. Use when user says \"search\", \"find\", \"look up\", \"ask\", \"research\", or \"what's the latest\" for generic queries. NOT for library/framework docs (use Context7) or workspace questions."
-description_zh: "使用 Perplexity AI 进行网络搜索和研究。当用户对一般查询说“搜索”、“查找”、“查找”、“询问”、“研究”或“最新内容”时使用。不适用于库/框架文档（使用 Context7）或工作区问题。"
+description_zh: "使用 Perplexity AI 进行网络搜索与研究。适用于用户发出 “search”、“find”、“look up”、“ask”、“research”、“what's the latest” 等通用查询时。不适用于库/框架文档（改用 Context7）或工作区问题。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

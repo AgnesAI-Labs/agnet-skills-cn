@@ -1,8 +1,8 @@
 ---
 name: "autonomous-agent-patterns"
-name_zh: "自治的智能体 Patterns"
+name_zh: "自主智能体设计模式"
 description: "Design patterns for building autonomous coding agents. Covers tool integration, permission systems, browser automation, and human-in-the-loop workflows. Use when building AI agents, designing tool APIs, implementing permission systems, or creating autonomous coding assistants."
-description_zh: "用于构建自主编码代理的设计模式。涵盖工具集成、权限系统、浏览器自动化和人机交互工作流程。在构建 AI 代理、设计工具 API、实施权限系统或创建自主编码助手时使用。"
+description_zh: "构建自主编码智能体的设计模式。涵盖工具集成、权限系统、浏览器自动化和人在回路（human-in-the-loop）工作流。适用于构建 AI 智能体、设计工具 API、实现权限系统或创建自主编码助手时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

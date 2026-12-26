@@ -1,8 +1,8 @@
 ---
 name: "3d-sky-rays"
-name_zh: "3D 天空 Rays"
+name_zh: "3D 天空光束"
 description: "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes."
-description_zh: "使用场景遮挡、投影的太阳位置、受控的前景溢出和可扩展的后处理，将太阳轴和黄昏光线添加到 Three.js 或等效的 3D 场景中。用于来自天空的光线、透过树木或屋顶的阳光以及黄金时段的建筑场景。"
+description_zh: "为 Three.js 或同类 3D 场景添加太阳光柱和曙暮光射线，利用场景遮挡、投影太阳位置、受控的前景溢光和可扩展的后处理。适用于天空射下的光束、阳光穿过树木或屋顶，以及黄金时段的建筑场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

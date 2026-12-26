@@ -1,8 +1,8 @@
 ---
 name: "ruby-pro"
-name_zh: "Ruby 亲"
+name_zh: "《Ruby》开发专家"
 description: "Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks."
-description_zh: "使用元编程、Rails 模式和性能优化编写惯用的 Ruby 代码。专注于 Ruby on Rails、gem 开发和测试框架。"
+description_zh: "编写符合惯用法的 Ruby 代码，涵盖元编程、Rails 模式与性能优化。专精于 Ruby on Rails、gem 开发与测试框架。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

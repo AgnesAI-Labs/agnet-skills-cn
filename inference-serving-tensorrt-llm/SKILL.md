@@ -1,8 +1,8 @@
 ---
 name: "inference-serving-tensorrt-llm"
-name_zh: "推理服务 TensorRT LLM"
+name_zh: "《TensorRT-LLM》推理优化"
 description: "Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. Use for production deployment on NVIDIA GPUs (A100/H100), when you need 10-100x faster inference than PyTorch, or for serving models with quantization (FP8/INT4), in-flight batching, and multi-GPU scaling."
-description_zh: "使用 NVIDIA TensorRT 优化 LLM 推理，以实现最大吞吐量和最低延迟。当您需要比 PyTorch 快 10-100 倍的推理速度时，可用于 NVIDIA GPU (A100/H100) 上的生产部署，或者用于通过量化 (FP8/INT4)、动态批处理和多 GPU 扩展来服务模型。"
+description_zh: "使用 NVIDIA TensorRT 优化 LLM 推理，实现最大吞吐与最低延迟。适用于在 NVIDIA GPU（A100/H100）上生产部署、需要比 PyTorch 快 10-100 倍的推理，或需要量化（FP8/INT4）、in-flight batching 和多 GPU 扩展来服务模型时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

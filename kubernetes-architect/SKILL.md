@@ -1,8 +1,8 @@
 ---
 name: "kubernetes-architect"
-name_zh: "Kubernetes 建筑师"
+name_zh: "《Kubernetes》架构师"
 description: "Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration."
-description_zh: "专家 Kubernetes 架构师，专注于云原生基础设施、高级 GitOps 工作流程 (ArgoCD/Flux) 和企业容器编排。"
+description_zh: "资深 Kubernetes 架构师，专精云原生基础设施、高级 GitOps 工作流（ArgoCD/Flux）和企业级容器编排。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

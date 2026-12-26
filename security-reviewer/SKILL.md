@@ -2,7 +2,7 @@
 name: "security-reviewer"
 name_zh: "安全审查"
 description: "Identifies security vulnerabilities, generates structured audit reports with severity ratings, and provides actionable remediation guidance. Use when conducting security audits, reviewing code for vulnerabilities, or analyzing infrastructure security. Invoke for SAST scans, penetration testing, DevSecOps practices, cloud security reviews, dependency audits, secrets scanning, or compliance checks. Produces vulnerability reports, prioritized recommendations, and compliance checklists."
-description_zh: "识别安全漏洞，生成具有严重性评级的结构化审计报告，并提供可行的补救指导。在进行安全审计、检查代码漏洞或分析基础设施安全时使用。调用 SAST 扫描、渗透测试、DevSecOps 实践、云安全审查、依赖性审计、机密扫描或合规性检查。生成漏洞报告、优先级建议和合规性检查表。"
+description_zh: "识别安全漏洞，生成带严重程度评级的结构化审计报告，并给出可执行的修复指引。适用于开展安全审计、审查代码漏洞，或分析基础设施安全。调用场景：SAST 扫描、渗透测试、DevSecOps 实践、云安全审查、依赖审计、密钥扫描和合规检查。产出漏洞报告、按优先级排序的建议以及合规检查清单。"
 author: "https://github.com/Jeffallan"
 version: "1.1.1"
 license: MIT

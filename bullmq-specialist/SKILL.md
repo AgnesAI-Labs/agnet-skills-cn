@@ -1,8 +1,8 @@
 ---
 name: "bullmq-specialist"
-name_zh: "Bullmq 专家"
+name_zh: "《BullMQ》任务队列"
 description: "BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript applications. Use when: bullmq, bull queue, redis queue, background job, job queue."
-description_zh: "BullMQ 专家，负责 Node.js/TypeScript 应用程序中 Redis 支持的作业队列、后台处理和可靠的异步执行。使用时：bulmq、bull队列、redis队列、后台作业、作业队列。"
+description_zh: "BullMQ 专家，擅长 Node.js/TypeScript 应用中基于 Redis 的任务队列、后台处理和可靠的异步执行。适用场景：bullmq、bull queue、redis queue、background job、job queue。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

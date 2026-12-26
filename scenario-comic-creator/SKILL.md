@@ -1,8 +1,8 @@
 ---
 name: "scenario-comic-creator"
-name_zh: "Scenario 漫画创建器"
+name_zh: "《Scenario》漫画创作"
 description: "Use when a user wants to make their own comic, manga, BD, graphic novel or illustrated book with Scenario, from an idea, a script, photos or a video clip: a personalized gift, a branded or training comic, an album, a book adapted from a text, or changes to a finished one (reletter, recast, restyle). Keywords: comic book, manga, webtoon, graphic novel, video to comic, image to comic, photo to manga, comic pages, speech balloons, CBZ."
-description_zh: "当用户想要使用 Scenario 制作自己的漫画、漫画、BD、图画小说或图画书时，可以使用创意、脚本、照片或视频剪辑：个性化礼物、品牌或培训漫画、专辑、改编自文本的书籍或对成品的更改（重新字母、重铸、重新设计）。关键词：漫画书、漫画、网络漫画、图画小说、视频转漫画、图像转漫画、照片转漫画、漫画页面、语音气球、CBZ。"
+description_zh: "适用于用户想用 Scenario 制作自己的漫画、manga、BD、图像小说或绘本时，素材可来自创意、剧本、照片或视频片段：个性化礼物、品牌或培训用漫画、画集、由文本改编的书，或对已完成作品做改动（重排文字、重换角色、换风格）。关键词：comic book、manga、webtoon、graphic novel、video to comic、image to comic、photo to manga、comic pages、speech balloons、CBZ。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-vfx"
-name_zh: "Scenario Unreal VFX"
+name_zh: "《Scenario》Unreal 特效"
 description: "Use when a UE5 task involves Niagara or Chaos destruction: a Niagara fireball, projectile trail, impact explosion, muzzle flash, spell, smoke, sparks, debris, Niagara fluids or flipbooks; \"Niagara is too expensive\", stat NiagaraOverview, Effect Types, pooling, Data Channels, lightweight emitters, VFX scalability; judging an effect's readability, value, color, timing, white blowout or strobing; or a wall that shatters, geometry collection fracture, Dataflow, damage thresholds, floating chunks, debris cost, Chaos Visual Debugger."
-description_zh: "当 UE5 任务涉及 Niagara 或混沌破坏时使用：Niagara 火球、射弹轨迹、冲击爆炸、枪口闪光、咒语、烟雾、火花、碎片、Niagara 液体或翻页书； “Niagara 太贵了”，统计 Niagara 概述、效果类型、池化、数据通道、轻量级发射器、VFX 可扩展性；判断效果的可读性、数值、颜色、时间、白色溢出或频闪；或者破碎的墙、几何集合断裂、数据流、损坏阈值、浮动块、碎片成本、混沌可视化调试器。"
+description_zh: "UE5 任务涉及 Niagara 或 Chaos 破坏时使用：Niagara 火球、弹道拖尾、命中爆炸、枪口闪光、法术、烟雾、火花、碎屑、Niagara 流体或 flipbook；「Niagara is too expensive」、stat NiagaraOverview、Effect Type、对象池、Data Channel、轻量级发射器、VFX 可扩展性；评判特效的可读性、明度、颜色、时机、高光过曝或频闪；或墙体破碎、geometry collection 断裂、Dataflow、伤害阈值、碎块悬空、碎屑开销、Chaos Visual Debugger。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "indeed-job-search"
-name_zh: "确实工作搜索"
+name_zh: "《Indeed》职位搜索"
 description: "Scrape job listings from Indeed.com by keyword, location, and country. Returns job title, company, salary, rating, description, benefits, and apply links. Use when user mentions Indeed, Indeed scraper, Indeed jobs, scrape Indeed, job search Indeed, Indeed job listings, extract Indeed data, Indeed job data, get jobs from Indeed, Indeed employment data, job market research Indeed, Indeed salary data, bulk job extraction Indeed, Indeed job scraper, monitor Indeed listings, Indeed hiring data, job postings Indeed, Indeed career search. Also applies to: job market analysis, salary benchmarking from Indeed, competitor hiring monitoring, recruitment data collection, building job databases from Indeed search results."
-description_zh: "按关键字、位置和国家/地区从 Indeed.com 抓取职位列表。返回职位名称、公司、薪资、评级、描述、福利和申请链接。当用户提及 Indeed、Indeed scraper、Indeed 职位、抓取 Indeed、职位搜索 Indeed、Indeed 职位列表、提取 Indeed 数据、Indeed 职位数据、从 Indeed 获取职位、Indeed 就业数据、就业市场研究 Indeed、Indeed 薪资数据、批量职位提取 Indeed、Indeed 职位爬虫、监控 Indeed 列表、Indeed 招聘数据、Indeed 职位发布、Indeed 职业搜索。还适用于：就业市场分析、Indeed 的薪资基准、竞争对手招聘监控、招聘数据收集、从 Indeed 搜索结果构建职位数据库。"
+description_zh: "按关键词、地点和国家抓取 Indeed.com 上的职位列表。返回职位名称、公司、薪资、评分、职位描述、福利和申请链接。适用于用户提到 Indeed、Indeed scraper、Indeed jobs、scrape Indeed、job search Indeed、Indeed job listings、extract Indeed data、Indeed job data、get jobs from Indeed、Indeed employment data、job market research Indeed、Indeed salary data、bulk job extraction Indeed、Indeed job scraper、monitor Indeed listings、Indeed hiring data、job postings Indeed、Indeed career search 等场景。也适用于职位市场分析、基于 Indeed 的薪资对标、竞争对手招聘监控、招聘数据收集，以及从 Indeed 搜索结果构建职位数据库。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

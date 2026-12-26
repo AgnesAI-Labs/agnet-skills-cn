@@ -1,8 +1,8 @@
 ---
 name: "blender-camera-framing"
-name_zh: "Blender 相机框架"
+name_zh: "《Blender》镜头构图"
 description: "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, product coverage, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
-description_zh: "安装新的 Blender 相机或检查动画帧中的镜头取景。用于裁剪主体、安全区域、产品覆盖、复制空间、纵向或正交布局、镜头移位和近/远剪裁。"
+description_zh: "在 Blender 中为动画帧调整新摄像机或检查镜头构图。适用于主体被裁切、安全区域、产品覆盖、文案留白、竖屏或正交布局、镜头偏移以及近/远裁剪。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

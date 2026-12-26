@@ -1,8 +1,8 @@
 ---
 name: "book-illustrator"
-name_zh: "书插画"
+name_zh: "童书插画师"
 description: "Expert children's book illustrator guide with 2024-2025 best practices, focusing on age-appropriate styles, color theory, character design, and visual storytelling for kids books that captivate young readers."
-description_zh: "专家儿童图书插画指南，提供 2024-2025 年最佳实践，重点关注适合年龄的风格、色彩理论、角色设计和视觉故事讲述，以吸引年轻读者的儿童图书。"
+description_zh: "面向儿童书籍的资深插画师指南，包含 2024-2025 最佳实践，重点关注适合年龄的风格、色彩理论、角色设计与视觉叙事，帮助创作能吸引小读者的童书。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "lean-formalize"
-name_zh: "精益形式化"
+name_zh: "《Lean》形式化证明"
 description: "Develop and verify a mathematical proof in Lean, continue an incomplete Lean project, or audit whether it proves the original statement. Connect actual inputs to intermediate lemmas, assemble the target theorem, check its transitive axioms, and provide a reproducible handoff. Use when Lean is requested or a specific proof obligation benefits from formal verification; use proof-writer for ordinary mathematical drafting."
-description_zh: "开发并验证精益中的数学证明，继续不完整的精益项目，或审核它是否证明了原始陈述。将实际输入连接到中间引理，组装目标定理，检查其传递公理，并提供可重现的切换。当需要精益或特定的证明义务受益于形式验证时使用；使用校对作者进行普通的数学起草。"
+description_zh: "在 Lean 中开发并验证数学证明，继续未完成的 Lean 项目，或审计它是否证明了原始命题。把真实输入与中间引理连接起来，拼装目标定理，检查其传递公理，并给出可复现的交接。当用户要求使用 Lean，或某个具体证明义务受益于形式化验证时使用；普通数学证明起草请用 proof-writer。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

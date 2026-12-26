@@ -1,8 +1,8 @@
 ---
 name: "ecommerce-seller-info"
-name_zh: "电商卖家 Info"
+name_zh: "电商卖家信息提取"
 description: "Extract seller or merchant profile data from marketplace platform seller pages. Returns seller name, rating, review count, positive feedback percentage, joined date, and return policy. Works on Amazon seller pages, eBay seller pages, and any e-commerce site with seller profiles. Use when: seller information, merchant profile, seller rating, marketplace seller data, seller details, vendor profile, store information, seller feedback, merchant rating, seller review count, get seller info, ebay seller page, amazon seller profile, marketplace vendor analysis, seller research."
-description_zh: "从市场平台卖家页面提取卖家或商家资料数据。返回卖家名称、评级、评论计数、正面反馈百分比、加入日期和退货政策。适用于亚马逊卖家页面、eBay 卖家页面以及任何具有卖家资料的电子商务网站。使用场合：卖家信息、商家资料、卖家评级、市场卖家数据、卖家详细信息、供应商资料、商店信息、卖家反馈、商家评级、卖家评论计数、获取卖家信息、eBay 卖家页面、亚马逊卖家资料、市场供应商分析、卖家研究。"
+description_zh: "从各平台卖家页面提取卖家或商户资料。返回卖家名称、评分、评价数、好评率、入驻日期与退货政策。适用于 Amazon 卖家页、eBay 卖家页以及任何提供卖家资料的电商站点。适用场景：卖家信息、商户资料、卖家评分、平台卖家数据、卖家详情、供应商资料、店铺信息、卖家反馈、商户评分、卖家评价数、获取卖家信息、eBay 卖家页、Amazon 卖家资料、平台供应商分析、卖家调研。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

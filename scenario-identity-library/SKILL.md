@@ -1,8 +1,8 @@
 ---
 name: "scenario-identity-library"
-name_zh: "Scenario 身份图书馆"
+name_zh: "《Scenario》身份库管理"
 description: "Use when a named character or prop must become a reusable identity in Scenario: creating a character or prop from a brief or interview, building its approved image collection (character: <name> or props: <name>), assembling a character sheet or turnaround, or generating new images of an established one. Triggers include create a new character, design a prop, character sheet, turnaround, more images of this character. Keywords: character design, identity, library, collection, grid."
-description_zh: "当命名角色或道具必须成为场景中可重复使用的身份时使用：根据简介或采访创建角色或道具，构建其批准的图像集（角色：<名称>或道具：<名称>），组装角色表或周转，或生成已建立的新图像。触发器包括创建一个新角色、设计一个道具、角色表、周转、该角色的更多图像。关键词：角色设计、身份、图书馆、馆藏、网格。"
+description_zh: "适用于需要让具名角色或道具成为 Scenario 中可复用身份时：根据 brief 或访谈创建角色或道具，建立其已批准的图像集合（character: <name> 或 props: <name>），拼装角色表或三视图，或为已建好的角色生成新图像。触发包括 create a new character、design a prop、character sheet、turnaround、more images of this character。关键词：character design、identity、library、collection、grid。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

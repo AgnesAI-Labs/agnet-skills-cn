@@ -1,8 +1,8 @@
 ---
 name: "publish-pcf-companion"
-name_zh: "发布 PCF 同伴"
+name_zh: "发布 PCF 配套控件"
 description: "Deploy the dispatcher PCF for a third-party `.ppmplugin` control to a Power Platform environment via `pac pcf push`. The dispatcher PCF is the Studio-side control that dispatches the composite key `<name>/<receiver>` over the wrap shell's `SendMessagePlugin` bridge to the control's native module. Verifies deploy prereqs (Node.js 20+ with npm, .NET SDK, and active `pac auth`), then three confirmation gates — publisher prefix (2–8 chars; defaults to `pamext` or the last-used value from `.extension-state.md`), version bump (patch / minor / major / no-bump), target environment URL (from `pac org who`). Builds the PCF if needed, then pushes. Decoupled from /generate-pcf-companion so the engineer can scaffold and customize locally, then deploy when ready. Updates `.extension-state.md` with deployment history (timestamp, env URL, version, prefix used)."
-description_zh: "通过“pac pcf push”将第三方“.ppmplugin”控件的调度程序 PCF 部署到 Power Platform 环境。 The dispatcher PCF is the Studio-side control that dispatches the composite key `<name>/<receiver>` over the wrap shell's `SendMessagePlugin` bridge to the control's native module. Verifies deploy prereqs (Node.js 20+ with npm, .NET SDK, and active `pac auth`), then three confirmation gates — publisher prefix (2–8 chars;…"
+description_zh: "通过 `pac pcf push` 把第三方 `.ppmplugin` 控件的分发用 PCF 部署到 Power Platform 环境。分发用 PCF 是 Studio 侧控件，通过 wrap shell 的 `SendMessagePlugin` 桥把复合键 `<name>/<receiver>` 分发到控件的原生模块。先校验部署前置条件（Node.js 20+ 及 npm、.NET SDK、有效的 `pac auth`），然后经过三道确认关卡——发布者前缀（2–8 字符；默认为 `pamext` 或 `.extension-state.md` 中上次使用的值）、版本递增（patch / minor / major / no-bump）、目标环境 URL（来自 `pac org who`）。如有需要先构建 PCF，再推送。与 /generate-pcf-companion 解耦，工程师可以在本地搭建并自定义，准备好后再部署。会更新 `.extension-state.md` 记录部署历史（时间戳、环境 URL、版本、使用的前缀）。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

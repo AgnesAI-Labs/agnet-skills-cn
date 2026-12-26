@@ -1,8 +1,8 @@
 ---
 name: "animate-expo"
-name_zh: "动画 Expo"
+name_zh: "《Expo》动画构建"
 description: "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
-description_zh: "在 React Native 和 Expo 中构建动画，按照感觉是否正确的顺序做出决定 - 是否应该动画、在哪个线程上运行、哪些属性、弹簧或计时、手势如何移交、如何降级。使用 Reanimated、手势处理程序、Expo Router 和 expo-haptics 编写实现。在为 Expo 应用程序中的任何内容设置动画、添加手势、工作表、屏幕转换、按压反馈或触觉，或者修复设备上卡顿的动作时使用。对于网页动画，请使用“animate”。"
+description_zh: "在 React Native 和 Expo 中构建动画，按决定动画手感是否正确的顺序做决策——是否该动、跑在哪个线程、动哪些属性、用弹簧还是时长、手势如何交接、如何降级。使用 Reanimated、Gesture Handler、Expo Router 与 expo-haptics 编写实现。适用于在 Expo 应用中制作任何动画、添加手势、抽屉与浮层、屏幕转场、按压反馈或触感反馈，或修复设备上卡顿的动效。Web 动画请用 `animate`。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "resume-quantifier"
-name_zh: "简历量词"
+name_zh: "简历数据量化"
 description: "Find opportunities to add metrics and estimate numbers when exact data is unavailable. Use when the user wants to quantify achievements, add numbers, percentages, or impact metrics to a resume."
-description_zh: "当无法获得确切数据时，寻找机会添加指标并估算数字。当用户想要量化成就、在简历中添加数字、百分比或影响指标时使用。"
+description_zh: "寻找可补充量化指标的机会，并在没有准确数据时估算数字。适用于用户想量化成就，或在简历中加入数字、百分比或影响力指标时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

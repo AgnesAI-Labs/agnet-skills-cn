@@ -1,8 +1,8 @@
 ---
 name: "conversion-optimization"
-name_zh: "转换优化"
+name_zh: "转化率优化"
 description: "Load before you find where people quit a signup, checkout, onboarding or landing page, fix that step, or plan or judge the test, even when the user supplies all the facts. Use for \"people start but never finish\" or \"carts are abandoned\". To grow a site with traffic: grow-website."
-description_zh: "在找到人们退出注册、结帐、入职或登陆页面的位置之前加载，修复该步骤，或者计划或判断测试，即使用户提供了所有事实。用于“人们开始但从未完成”或“手推车被遗弃”。要增加网站流量：grow-website。"
+description_zh: "在找出用户在注册、结账、新手引导还是落地页的哪一步流失，修复该步骤，或规划与评估相关测试之前加载，即使用户已给出全部事实也应加载。适用于「用户开始了却从不完成」「购物车总被放弃」。要为已有流量的网站做增长，请参考 grow-website。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

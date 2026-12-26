@@ -1,8 +1,8 @@
 ---
 name: "paper-write"
-name_zh: "论文写作"
+name_zh: "论文逐节 LaTeX 撰写"
 description: "Draft LaTeX paper section by section from an outline. Use when user says \"写论文\", \"write paper\", \"draft LaTeX\", \"开始写\", or wants to generate LaTeX content from a paper plan."
-description_zh: "从大纲中逐节起草 LaTeX 纸。当用户说“写论文”、“写论文”、“草稿 LaTeX”、“开始写”或想要从论文计划生成 LaTeX 内容时使用。"
+description_zh: "按大纲逐节起草 LaTeX 论文。当用户说 \"写论文\"、\"write paper\"、\"draft LaTeX\"、\"开始写\"，或想根据论文规划生成 LaTeX 内容时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

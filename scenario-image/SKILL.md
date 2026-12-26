@@ -1,8 +1,8 @@
 ---
 name: "scenario-image"
-name_zh: "Scenario 图像"
+name_zh: "《Scenario》图像生成与编辑"
 description: "Use when generating or editing images with Scenario through MCP: text-to-image, image-to-image, instruction editing, inpainting or outpainting with a mask, background control, aspect ratio or resolution sizing, several outputs per run, or choosing between Scenario image models. Also when a run fails on prompt length, a plan-restricted model, or a reference image that was silently ignored. Keywords: txt2img, img2img, image edit, inpaint, mask, reference image, aspect ratio."
-description_zh: "通过 MCP 使用场景生成或编辑图像时使用：文本到图像、图像到图像、指令编辑、使用蒙版进行修复或修复、背景控制、长宽比或分辨率大小、每次运行的多个输出或在场景图像模型之间进行选择。此外，当运行在提示长度、计划限制模型或参考图像被默默忽略时失败时。关键词：txt2img、img2img、图像编辑、修复、蒙版、参考图像、纵横比。"
+description_zh: "适用于通过 MCP 用 Scenario 生成或编辑图像：text-to-image、image-to-image、指令编辑、用蒙版做 inpainting 或 outpainting、背景控制、宽高比或分辨率设置、每次运行多份输出，或在 Scenario 图像模型之间选择。也适用于运行因提示词过长、模型受套餐限制，或参考图像被静默忽略而失败时。关键词：txt2img、img2img、image edit、inpaint、mask、reference image、aspect ratio。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "threejs-materials-lighting"
-name_zh: "Three.js Materials 照明"
+name_zh: "《three.js》材质与光照"
 description: "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders (`shader-programming`)."
-description_zh: "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping.当网格呈现黑色或褪色、阴影缺失或充满粉刺或 EffectComposer 使图像变暗时使用。不适用于渲染器设置（`twojs-scene-setup`）、模型加载（` Threejs-gltf-loading`）或自定义着色器（`shader-programming`）。"
+description_zh: "为 three.js r187 场景布光与着色：standard、physical 与 unlit 材质、灯光、阴影、HDR 环境光照与色调映射。适用于网格渲染成黑色或发白、阴影缺失或满是阴影痤疮，或 EffectComposer 使画面变暗的情况。不适用于渲染器配置（`threejs-scene-setup`）、模型加载（`threejs-gltf-loading`）或自定义着色器（`shader-programming`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

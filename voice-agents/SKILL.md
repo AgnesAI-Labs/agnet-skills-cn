@@ -1,8 +1,8 @@
 ---
 name: "voice-agents"
-name_zh: "声音智能体"
+name_zh: "语音智能体"
 description: "Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems. The challenge isn't just speech recognition and synthesis, it's achieving natural conversation flow with sub-800ms latency while handling interruptions, background noise, and emotional nuance. This skill covers two architectures: speech-to-speech (OpenAI Realtime API, lowest latency, most natural) and pipeline (STT→LLM→TTS, more control, easier to debug). Key insight: latency is the constraint. Hu"
-description_zh: "语音代理代表了人工智能交互的前沿——人类与人工智能系统自然地对话。挑战不仅仅在于语音识别和合成，还在于以低于 800 毫秒的延迟实现自然的对话流程，同时处理中断、背景噪音和情感细微差别。该技能涵盖两种架构：语音到语音（OpenAI Realtime API，最低延迟，最自然）和管道（STT→LLM→TTS，更多控制，更易于调试）。关键见解：延迟是限制。胡"
+description_zh: "语音智能体代表 AI 交互的前沿——人类以自然的方式与 AI 系统对话。难点不只是语音识别与合成，还要在 800ms 以内延迟下实现自然的对话流，同时应对打断、背景噪声和情感细微差别。本技能覆盖两种架构：语音到语音（OpenAI Realtime API，延迟最低、最自然）和流水线（STT→LLM→TTS，控制力更强、更易调试）。核心观点：延迟是约束条件。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

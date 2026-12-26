@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-networking-observability"
-name_zh: "Google 云 Networking 可观测性"
+name_zh: "《Google Cloud》网络可观测性"
 description: "Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics. Use when investigating VPC Flow Logs, NAT, firewall, or threat logs, querying latency and throughput metrics, or running Connectivity Tests for path diagnostics."
-description_zh: "通过分析日志、指标和诊断来调查 Google Cloud 网络问题。在调查 VPC 流日志、NAT、防火墙或威胁日志、查询延迟和吞吐量指标或运行连接测试以进行路径诊断时使用。"
+description_zh: "通过分析日志、指标和诊断信息排查 Google Cloud 网络问题。适用于调查 VPC Flow Logs、NAT、防火墙或威胁日志，查询延迟和吞吐量指标，或运行 Connectivity Tests 进行路径诊断时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

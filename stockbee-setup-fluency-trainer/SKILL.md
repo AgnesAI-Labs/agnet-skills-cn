@@ -1,8 +1,8 @@
 ---
 name: "stockbee-setup-fluency-trainer"
-name_zh: "Stockbee 配置流畅度教练员"
+name_zh: "《Stockbee》形态熟练度训练"
 description: "Build a Stockbee-style setup model book from momentum-burst screener candidates, then update 3-day and 5-day forward outcomes with MFE/MAE, stop-hit status, outcome tags, and cohort statistics. Use when the user wants to study Stockbee Momentum Burst examples, track failed candidates, build setup fluency, review A/B setup quality, or convert screener outputs into a learning loop rather than immediate trade signals. Also supports blind replay of the user's own enter/wait/pass decisions on vcp-screener candidates, scoring rule adherence separately from outcome."
-description_zh: "从动量爆发筛选候选者中构建 Stockbee 风格的设置模型书，然后使用 MFE/MAE、停止命中状态、结果标签和群组统计数据更新 3 天和 5 天的远期结果。当用户想要研究 Stockbee Momentum Burst 示例、跟踪失败的候选者、建立设置流畅性、审查 A/B 设置质量或将筛选器输出转换为学习循环而不是即时交易信号时使用。还支持盲重播用户自己对 vcp-screener 候选者的输入/等待/通过决策，将规则遵守情况与结果分开评分。"
+description_zh: "基于 momentum-burst 筛选器候选构建 Stockbee 风格的形态模型手册，随后更新 3 日和 5 日后续结果，包含 MFE/MAE、止损触发状态、结果标签和同类样本统计。适用于用户想研究 Stockbee Momentum Burst 实例、跟踪失败候选、提升形态熟练度、复查 A/B 类形态质量，或把筛选器输出转化为学习循环而非即时交易信号时。还支持对用户在 vcp-screener 候选上的 enter/wait/pass 决策做盲测回放，把规则遵守情况与结果分开评分。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

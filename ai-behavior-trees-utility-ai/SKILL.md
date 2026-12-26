@@ -1,8 +1,8 @@
 ---
 name: "ai-behavior-trees-utility-ai"
-name_zh: "AI 行为 Trees 效用 AI"
+name_zh: "行为树与 Utility AI"
 description: "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`)."
-description_zh: "适用于任何语言的 NPC 的引擎中立行为树和实用 AI 代码：黑板、反应复合材料、装饰器和响应曲线评分。当敌人在失去视线后继续追击、每帧重新开始行动或在选择之间翻转时使用。不适用于 FSM、转向或寻路（“game-ai”）或 Unreal BT、EQS 和 StateTree（“unreal-behavior-trees”）。"
+description_zh: "与引擎无关的行为树与 Utility AI 代码，可用于任何语言的 NPC：Blackboard、响应式组合节点、装饰器与响应曲线评分。适用于敌人丢失目标后仍继续追击、每帧重置动作或在选项间反复摇摆的情况。不适用于 FSM、转向或寻路（`game-ai`），也不适用于 Unreal BT、EQS 与 StateTree（`unreal-behavior-trees`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

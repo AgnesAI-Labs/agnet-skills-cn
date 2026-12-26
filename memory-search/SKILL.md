@@ -1,8 +1,8 @@
 ---
 name: "memory-search"
-name_zh: "记忆搜索"
+name_zh: "《AI Maestro》记忆搜索"
 description: "Search conversation history and semantic memory to recall previous discussions, decisions, and context. Use when the user asks to \"search memory\", \"what did we discuss\", \"remember when\", \"find previous conversation\", \"check history\", or before starting work to recall prior decisions."
-description_zh: "搜索对话历史和语义记忆以回忆以前的讨论、决定和上下文。当用户要求“搜索记忆”、“我们讨论了什么”、“记住何时”、“查找以前的对话”、“检查历史记录”或在开始工作之前回忆之前的决定时使用。"
+description_zh: "搜索对话历史和语义记忆，回忆此前的讨论、决策和上下文。适用于用户说 “search memory”、“what did we discuss”、“remember when”、“find previous conversation”、“check history”，或在开始工作前回忆先前决策时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

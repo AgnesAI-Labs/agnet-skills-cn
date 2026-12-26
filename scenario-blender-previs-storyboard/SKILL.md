@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-previs-storyboard"
-name_zh: "Scenario Blender Previs 分镜"
+name_zh: "《Scenario》Blender 预演分镜"
 description: "Use when turning a script or story into previs, layout, storyboards or an animatic in Blender: beats to shot list, camera and lens per shot, staging, camera height, 180-degree rule, screen direction, shot sizes, when to cut, camera moves, timing stills in the Video Sequencer, markers bound to cameras, Story Tools, Grease Pencil or 2D/3D hybrid boards. Also when an animatic shows the wrong frame, blocking keys are not stepped, Rigify operators are missing, or viewport render fails headless."
-description_zh: "在 Blender 中将脚本或故事转换为预览、布局、故事板或动画时使用：镜头列表节拍、每次镜头的摄像机和镜头、舞台、摄像机高度、180 度规则、屏幕方向、镜头大小、何时剪切、摄像机移动、视频序列器中的定时静止图像、绑定到摄像机的标记、故事工具、蜡笔或 2D/3D 混合板。此外，当动画显示错误的帧时，阻塞关键点不会步进，Rigify 操作符丢失，或者视口渲染失败。"
+description_zh: "当要把剧本或故事变成 Blender 中的预演、layout、分镜或动态分镜时使用：把情节节拍转成镜头清单、每镜头的摄像机与焦距、场面调度、摄像机高度、180 度轴线规则、屏幕方向、景别、何时剪辑、运镜、在 Video Sequencer 中给静帧定时间、绑定到摄像机的标记、Story Tools、Grease Pencil 或 2D/3D 混合分镜。也适用于动态分镜显示错误帧、blocking 关键帧不是阶梯的、Rigify 算子缺失，或视口渲染在无头模式下失败的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "list-connections"
-name_zh: "列表 Connections"
+name_zh: "列出连接"
 description: "Lists Power Platform connections in the current environment. Use when you need a connection ID before adding a connector to a code app (required on Power Apps CLI versions before 1.3.0), to choose between several connections, or to troubleshoot a connection."
-description_zh: "列出当前环境中的 Power Platform 连接。当您在将连接器添加到代码应用之前需要连接 ID（1.3.0 之前的 Power Apps CLI 版本需要）、在多个连接之间进行选择或对连接进行故障排除时使用。"
+description_zh: "列出当前环境中的 Power Platform 连接。适用于：向 code app 添加连接器之前需要 connection ID 时（Power Apps CLI 1.3.0 之前版本必需）、在多个连接之间做选择时，或排查连接问题时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

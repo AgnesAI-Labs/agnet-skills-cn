@@ -1,8 +1,8 @@
 ---
 name: "earnings-calendar"
-name_zh: "收益日历"
+name_zh: "财报日历"
 description: "This skill retrieves upcoming earnings announcements for US stocks using the Financial Modeling Prep (FMP) API. Use this when the user requests earnings calendar data, wants to know which companies are reporting earnings in the upcoming week, or needs a weekly earnings review. The skill focuses on mid-cap and above companies (over $2B market cap) that have significant market impact, organizing the data by date and timing in a clean markdown table format. Supports multiple environments (CLI, Desktop, Web) with flexible API key management."
-description_zh: "此技能使用 Financial Modeling Prep (FMP) API 检索即将发布的美国股票收益公告。当用户请求收益日历数据、想要了解哪些公司将在下周报告收益或需要每周收益审核时，请使用此选项。该技能侧重于具有重大市场影响的中型及以上公司（市值超过 20 亿美元），以干净的降价表格式按日期和时间组织数据。通过灵活的 API 密钥管理支持多种环境（CLI、桌面、Web）。"
+description_zh: "本技能使用 Financial Modeling Prep（FMP）API 获取美股即将发布的财报公告。当用户请求财报日历数据、想知道下周有哪些公司发布财报，或需要每周财报回顾时使用。技能聚焦市值 20 亿美元以上、具有显著市场影响的中大型公司，按日期和时间段以整洁的 Markdown 表格组织数据。支持多种环境（CLI、Desktop、Web），并提供灵活的 API key 管理。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

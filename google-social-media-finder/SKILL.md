@@ -1,8 +1,8 @@
 ---
 name: "google-social-media-finder"
-name_zh: "Google 社交媒体 查找器"
+name_zh: "《Google》社交媒体账号查找"
 description: "Searches Google to discover social media profiles associated with a person, brand, or username; returns platform name, profile URL, username, bio snippet, and follower count across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit, Snapchat, Threads, and more. Use when user wants to find someone's social media accounts, look up social profiles, discover where a person is active online, find brand social media pages, search social accounts by name, track digital footprint, find influencer profiles, check a company's social presence, locate a public figure's profiles, social media lookup, social media finder, find accounts across platforms, social profile search, online presence discovery, who is this person on social media, what social media does X use, find username across platforms."
-description_zh: "搜索 Google 以发现与个人、品牌或用户名相关的社交媒体资料；返回 X、Instagram、Facebook、LinkedIn、TikTok、YouTube、Pinterest、Reddit、Snapchat、Threads 等平台名称、个人资料 URL、用户名、个人简介和关注者数量。当用户想要查找某人的社交媒体帐户、查找社交资料、发现某人在网上活跃的位置、查找品牌社交媒体页面、按姓名搜索社交帐户、跟踪数字足迹、查找影响者资料、检查公司的社交形象、定位公众人物的资料、社交媒体查找、社交媒体查找器、跨平台查找帐户、社交资料搜索、在线状态发现、这个人在社交媒体上是谁、X 使用什么社交媒体、跨平台查找用户名时使用。"
+description_zh: "通过 Google 搜索发现与某个人、品牌或用户名相关的社交媒体主页；返回平台名称、主页 URL、用户名、简介片段和粉丝数，覆盖 X、Instagram、Facebook、LinkedIn、TikTok、YouTube、Pinterest、Reddit、Snapchat、Threads 等平台。适用于用户想要查找某人的社交媒体账号、查询社交资料、发现某人在网络上活跃的阵地、查找品牌社交媒体主页、按姓名搜索社交账号、追踪数字足迹、查找网红资料、检查公司的社交存在、定位公众人物的主页，以及 social media lookup、social media finder、find accounts across platforms、social profile search、online presence discovery、who is this person on social media、what social media does X use、find username across platforms 等需求。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

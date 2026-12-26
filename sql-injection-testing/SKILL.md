@@ -2,7 +2,7 @@
 name: "sql-injection-testing"
 name_zh: "SQL 注入测试"
 description: "This skill should be used when the user asks to \"test for SQL injection vulnerabilities\", \"perform SQLi attacks\", \"bypass authentication using SQL injection\", \"extract database information through injection\", \"detect SQL injection flaws\", or \"exploit database query vulnerabilities\". It provides comprehensive techniques for identifying, exploiting, and understanding SQL injection attack vectors across different database systems."
-description_zh: "当用户要求“测试SQL注入漏洞”、“执行SQLi攻击”、“使用SQL注入绕过身份验证”、“通过注入提取数据库信息”、“检测SQL注入缺陷”或“利用数据库查询漏洞”时，应该使用此技能。它提供了用于识别、利用和理解跨不同数据库系统的 SQL 注入攻击向量的全面技术。"
+description_zh: "当用户提出 “test for SQL injection vulnerabilities”、“perform SQLi attacks”、“bypass authentication using SQL injection”、“extract database information through injection”、“detect SQL injection flaws” 或 “exploit database query vulnerabilities” 时使用。本技能提供识别、利用和理解跨不同数据库系统的 SQL 注入攻击向量的全面技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

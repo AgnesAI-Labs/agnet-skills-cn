@@ -1,8 +1,8 @@
 ---
 name: "character-rig"
-name_zh: "性格钻机"
+name_zh: "角色绑定"
 description: "Assemble, repair and validate multipart Tripo3D, glTF or GLB game characters in three.js. Use for skin weights, retargeting, feet that skate, drifting armor, two-hand weapons, cloth, animal gait, spider feet, boss attacks and animation events in playable combat."
-description_zh: "在 Three.js 中组装、修复和验证多部分 Tripo3D、glTF 或 GLB 游戏角色。用于皮肤权重、重定向、滑冰脚、漂移盔甲、双手武器、布料、动物步态、蜘蛛脚、Boss 攻击和可玩战斗中的动画事件。"
+description_zh: "在 three.js 中组装、修复并验证多部件 Tripo3D、glTF 或 GLB 游戏角色。适用于蒙皮权重、重定向、脚底打滑、盔甲漂移、双手武器、布料、动物步态、蜘蛛足、Boss 攻击，以及可玩战斗中的动画事件。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

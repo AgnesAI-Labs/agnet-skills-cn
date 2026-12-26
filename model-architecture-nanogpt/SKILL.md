@@ -1,8 +1,8 @@
 ---
 name: "model-architecture-nanogpt"
-name_zh: "模型建筑学 Nanogpt"
+name_zh: "《nanoGPT》极简训练"
 description: "Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on OpenWebText. Clean, hackable code for learning transformers. By Andrej Karpathy. Perfect for understanding GPT architecture from scratch. Train on Shakespeare (CPU) or OpenWebText (multi-GPU)."
-description_zh: "教育 GPT 实现约 300 行。在 OpenWebText 上复制 GPT-2 (124M)。用于学习 Transformer 的干净、可破解的代码。安德烈·卡帕蒂着。非常适合从头开始理解 GPT 架构。在 Shakespeare (CPU) 或 OpenWebText (多 GPU) 上进行训练。"
+description_zh: "约 300 行的教学式 GPT 实现，在 OpenWebText 上复现 GPT-2（124M）。代码简洁、易于改造，适合学习 transformer。作者 Andrej Karpathy。非常适合从零理解 GPT 架构。可在 Shakespeare（CPU）或 OpenWebText（多 GPU）上训练。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

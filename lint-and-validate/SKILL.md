@@ -1,8 +1,8 @@
 ---
 name: "lint-and-validate"
-name_zh: "Lint 校验"
+name_zh: "代码检查与校验"
 description: "Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Triggers onKeywords: lint, format, check, validate, types, static analysis."
-description_zh: "自动质量控制、检查和静态分析程序。每次代码修改后使用，以确保语法正确性和项目标准。触发关键字：lint、格式、检查、验证、类型、静态分析。"
+description_zh: "自动化的质量控制、代码检查和静态分析流程。用于每次代码修改之后，确保语法正确并符合项目规范。关键词触发：lint、format、check、validate、types、static analysis。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

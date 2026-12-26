@@ -1,8 +1,8 @@
 ---
 name: "top-web-vulnerabilities"
-name_zh: "精选网页漏洞"
+name_zh: "Web 漏洞百强参考"
 description: "This skill should be used when the user asks to \"identify web application vulnerabilities\", \"explain common security flaws\", \"understand vulnerability categories\", \"learn about injection attacks\", \"review access control weaknesses\", \"analyze API security issues\", \"assess security misconfigurations\", \"understand client-side vulnerabilities\", \"examine mobile and IoT security flaws\", or \"reference the OWASP-aligned vulnerability taxonomy\". Use this skill to provide comprehensive vulnerability definitions, root causes, impacts, and mitigation strategies across all major web security categories."
-description_zh: "当用户要求“识别 Web 应用程序漏洞”、“解释常见安全缺陷”、“了解漏洞类别”、“了解注入攻击”、“查看访问控制弱点”、“分析 API 安全问题”、“评估安全错误配置”、“了解客户端漏洞”、“检查移动和 IoT 安全缺陷”或“参考与 OWASP 一致的漏洞分类法”时，应使用此技能。使用此技能提供所有主要 Web 安全类别的全面漏洞定义、根本原因、影响和缓解策略。"
+description_zh: "当用户提出 “identify web application vulnerabilities”、“explain common security flaws”、“understand vulnerability categories”、“learn about injection attacks”、“review access control weaknesses”、“analyze API security issues”、“assess security misconfigurations”、“understand client-side vulnerabilities”、“examine mobile and IoT security flaws” 或 “reference the OWASP-aligned vulnerability taxonomy” 时使用。本技能提供所有主要 Web 安全类别下全面的漏洞定义、根因、影响和缓解策略。"
 author: "zebbern"
 version: "1.1"
 license: MIT

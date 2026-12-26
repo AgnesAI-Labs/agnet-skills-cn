@@ -1,8 +1,8 @@
 ---
 name: "animate-human-and-robot-hands"
-name_zh: "动画人类的机器人 Hands"
+name_zh: "人类与机械手动画"
 description: "Rig and repair believable first-person human, gloved and mechanical hand performances. Use for grip contact, thumb opposition, excess finger length and wrist-to-cuff continuity."
-description_zh: "装配和修复可信的第一人称人类、戴手套和机械手表演。用于握持接触、拇指相对、手指过长以及手腕到袖口的连续性。"
+description_zh: "绑定并修复可信的第一人称人手、手套手和机械手的表演。适用于处理握持接触、拇指对掌、手指过长，以及手腕与袖口的衔接。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

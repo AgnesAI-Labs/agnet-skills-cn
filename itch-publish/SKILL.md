@@ -1,8 +1,8 @@
 ---
 name: "itch-publish"
-name_zh: "痒发布"
+name_zh: "《itch.io》发布"
 description: "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. Use for \"upload to itch\", an HTML5 game that downloads instead of playing, a blank or 403 web build, or \"invalid target\". Not for Steam (`steam-publish`) or jam scope (`game-jam`)."
-description_zh: "使用管家 CLI 在 itch.io 上发布和更新游戏：管家推送到用户/游戏：频道、频道平台标签、HTML5 构建、--userversion 和 CI 上传。用于“上传到 itch”、下载而不是玩的 HTML5 游戏、空白或 403 Web 构建或“无效目标”。不适用于 Steam (`steam-publish`) 或 jam 范围 (`game-jam`)。"
+description_zh: "用 butler CLI 在 itch.io 上发布和更新游戏：用 butler push 推送到 user/game:channel、channel 平台标签、HTML5 构建、--userversion 以及 CI 上传。适用于「upload to itch」、HTML5 游戏变成下载而不是直接游玩、Web 构建空白或 403，或「invalid target」。不适用于 Steam（`steam-publish`）或 jam 范围控制（`game-jam`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

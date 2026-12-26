@@ -1,8 +1,8 @@
 ---
 name: "prototype-fast"
-name_zh: "原型快速"
+name_zh: "快速原型"
 description: "Builds a quick throwaway prototype to answer one question, usually \"is this mechanic fun?\", or scopes a vertical slice for a pitch. Use for \"prototype this\", a quick playable test of one idea, a greybox or whether to keep prototype code. Not for \"make me a game\" or a whole game (game-loop), jam deadlines (game-jam) or level blockouts (level-design)."
-description_zh: "构建一个快速的一次性原型来回答一个问题，通常是“这个机制有趣吗？”，或者确定一个垂直切片的范围。用于“原型化”，对一个想法、灰盒或是否保留原型代码进行快速可玩测试。不适用于“让我成为一个游戏”或整个游戏（游戏循环）、果酱截止日期（游戏果酱）或关卡封锁（关卡设计）。"
+description_zh: "快速搭建可丢弃的原型来回答一个问题，通常是「is this mechanic fun?」，或为提案划定垂直切片范围。适用于「prototype this」、针对单一想法的快速可玩测试、greybox，或判断是否保留原型代码。不适用于「make me a game」或完整游戏（game-loop）、jam 截止日期任务（game-jam）或关卡白盒（level-design）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

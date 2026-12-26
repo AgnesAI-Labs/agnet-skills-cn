@@ -1,8 +1,8 @@
 ---
 name: "meta-optimize"
-name_zh: "Meta 优化"
+name_zh: "《ARIS》元优化"
 description: "Analyze ARIS usage logs and propose optimizations to SKILL.md files, reviewer prompts, and workflow defaults. Outer-loop harness optimization inspired by Meta-Harness (Lee et al., 2026). Use when user says \"优化技能\", \"meta optimize\", \"improve skills\", \"分析使用记录\", or wants to optimize ARIS's own harness components based on accumulated experience."
-description_zh: "分析 ARIS 使用日志并对 SKILL.md 文件、审阅者提示和工作流程默认值提出优化建议。受 Meta-Harness 启发的外环线束优化（Lee 等人，2026）。当用户说“优化技能”、“元优化”、“提高技能”、“分析使用记录”或想要根据积累的经验优化 ARIS 自己的线束组件时使用。"
+description_zh: "分析 ARIS 使用日志，并对 SKILL.md 文件、评审提示词和工作流默认值提出优化建议。受 Meta-Harness（Lee et al., 2026）启发的 outer-loop harness 优化。当用户说 \"优化技能\"、\"meta optimize\"、\"improve skills\"、\"分析使用记录\"，或想基于积累的经验优化 ARIS 自身的 harness 组件时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "news-reaction-failure-analyzer"
-name_zh: "新闻反应失败分析器"
+name_zh: "新闻反应失灵分析器"
 description: "Judge whether a market FAILED to react to news favorable to a crowded speculative position — step 2 of Jason Shapiro's COT contrarian process. Consumes a cot-contrarian-detector report (or an explicit direction) plus a Claude-curated events JSON, fetches the underlying price series with a documented fallback chain, and produces a fail-closed CONFIRMED / NOT_CONFIRMED / INSUFFICIENT_EVIDENCE verdict using a statistically validated drift-significance test (not a naive failure-ratio, which false-confirms on pure noise). Generic beyond COT — reusable for PEAD and macro-crowding news-failure checks. Use when the user asks to check news-failure confirmation, whether a crowded market \"shrugged off\" good/bad news, or wants to run Shapiro step 2 on a CROWDED_LONG/CROWDED_SHORT market."
-description_zh: "判断市场是否未能对有利于拥挤的投机头寸的消息做出反应——Jason Shapiro 的 COT 逆势流程的第二步。使用 cot-contrarian- detector 报告（或明确的方向）加上 Claude 策划的事件 JSON，使用记录的后备链获取基础价格序列，并使用统计验证的漂移显着性测试（不是简单的失败率，它会在纯噪声上进行错误确认）生成失败关闭的 CONFIRMED / NOT_CONFIRMED / INSUFFICIENT_EVIDENCE 判决。 COT 之外的通用 — 可重复用于 PEAD 和宏拥挤新闻失败检查。当用户要求检查新闻失败确认时使用，无论是拥挤的市场“摆脱”好/坏消息，还是想要在 CROWDED_LONG/CROWDED_SHORT 市场上运行 Shapiro 步骤 2。"
+description_zh: "判断市场是否未能对有利于拥挤投机仓位的新闻作出反应——这是 Jason Shapiro 的 COT 逆向流程中的第 2 步。读取 cot-contrarian-detector 报告（或明确的方向）以及由 Claude 整理的事件 JSON，按有文档说明的回退链获取标的价格序列，并使用经过统计验证的漂移显著性检验（而非在纯噪声上会误判确认的朴素失败比率）给出 fail-closed 的 CONFIRMED / NOT_CONFIRMED / INSUFFICIENT_EVIDENCE 结论。不限于 COT，也可复用于 PEAD 和宏观拥挤度场景的新闻失效检查。适用于用户要求检查新闻失效确认、判断拥挤市场是否「无视」了利好或利空消息，或想在 CROWDED_LONG/CROWDED_SHORT 市场上运行 Shapiro 第 2 步时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

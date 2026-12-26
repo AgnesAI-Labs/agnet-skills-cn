@@ -1,8 +1,8 @@
 ---
 name: "scenario-motion-loops"
-name_zh: "Scenario 动效 Loops"
+name_zh: "《Scenario》循环动效"
 description: "Use when someone wants seamless looping motion graphics for video in their own brand colors: animated backgrounds behind titles, filler for the dead seconds between AI shots, bumpers, transitions or shape animations, built as code and rendered to MP4, optionally with their mascot, product or character from Scenario composited over the loop. Keywords: seamless loop, motion background, canvas animation, motion graphics, loop seam, motion blur, H.264 export, alpha composite."
-description_zh: "当有人想要以自己的品牌颜色为视频提供无缝循环动态图形时使用：标题后面的动画背景、AI 镜头之间的死角填充、保险杠、过渡或形状动画，构建为代码并渲染为 MP4，可选择在循环上合成场景中的吉祥物、产品或角色。关键词：无缝循环、运动背景、画布动画、运动图形、循环接缝、运动模糊、H.264 导出、Alpha 合成。"
+description_zh: "当用户需要可无缝循环且使用自有品牌色的视频动态图形时使用：标题背后的动态背景、AI 镜头之间空白秒数的填充、片花、转场或形状动画，用代码构建并渲染成 MP4，也可以把 Scenario 里的吉祥物、产品或角色合成到循环画面之上。关键词：无缝循环、动态背景、Canvas 动画、动态图形、循环接缝、运动模糊、H.264 导出、alpha 合成。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

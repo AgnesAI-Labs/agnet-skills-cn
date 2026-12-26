@@ -1,8 +1,8 @@
 ---
 name: "interview-prep-generator"
-name_zh: "面试准备生成器"
+name_zh: "面试准备生成"
 description: "Generate STAR stories, practice questions, and talking points from a resume. Use when the user mentions interview prep, behavioral questions, STAR method, mock interview, or preparing for an upcoming interview."
-description_zh: "从简历中生成 STAR 故事、练习问题和谈话要点。当用户提到面试准备、行为问题、STAR 方法、模拟面试或为即将到来的面试做准备时使用。"
+description_zh: "根据简历生成 STAR 故事、练习题和谈话要点。适用于用户提到面试准备、行为问题、STAR 方法、模拟面试，或为即将到来的面试做准备时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

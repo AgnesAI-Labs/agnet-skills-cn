@@ -1,8 +1,8 @@
 ---
 name: "no-ai-design-slop"
-name_zh: "No AI 设计斜坡"
+name_zh: "AI 设计反套路"
 description: "Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising, or reviewing websites, apps, screenshots, mockups, and design code. Use as a passive quality gate during UI work or for an explicit anti-slop cleanup; preserve the chosen art direction instead of forcing a neutral redesign."
-description_zh: "在创建、修改或审查网站、应用程序、屏幕截图、模型和设计代码时，防止和消除人工智能生成的通用设计默认值、不连贯的视觉选择以及既定的 UI 缺陷。在 UI 工作期间用作被动质量门或用于明确的防溢出清理；保留所选的艺术方向，而不是强制进行中性的重新设计。"
+description_zh: "在创建、修订或审查网站、应用、截图、模型稿和设计代码时，防止并清除通用的 AI 生成设计默认样式、不协调的视觉选择和公认的 UI 缺陷。可作为 UI 工作中的被动质量关卡，或用于明确的反套路清理；保留既定的艺术方向，而不是强行改成中性重设计。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "3d-floorplan-intro"
-name_zh: "3D Floorplan 介绍"
+name_zh: "3D 平面图开场动画"
 description: "Turn any Three.js 3D architectural or spatial scene into a floorplan-first loading intro that begins as a 1:1 drafted archival plan with animated ink/watercolor reveal and tactile 3D relief props, folds upward into shaded clay-and-ink geometry, sweeps into photoreal materials, and organically grows flora or details. Use when the user asks to start a 3D site as a floorplan/blueprint/parchment drawing, animate a 3D room folding up from a plan, or build a cinematic architectural 3D loader."
-description_zh: "将任何 Three.js 3D 建筑或空间场景转变为平面图优先的加载介绍，该介绍从 1:1 起草的档案平面图开始，带有动画墨水/水彩显示和触觉 3D 浮雕道具，向上折叠成阴影粘土和墨水几何形状，扫描到照片级真实材料，并有机地生长植物或细节。当用户要求启动 3D 站点作为平面图/蓝图/羊皮纸图、根据平面图折叠 3D 房间的动画或构建电影建筑 3D 加载程序时使用。"
+description_zh: "把任意 Three.js 三维建筑或空间场景变成以平面图开场的加载动画：从 1:1 制图档案蓝图起步，带动态墨水/水彩显影和立体浮雕道具，向上折起为带明暗的黏土加点墨几何体，再过渡到写实材质，并自然生长出植被或细节。当用户要求把 3D 站点以平面图/蓝图/羊皮纸绘图开场、让 3D 房间从平面图折起动画，或制作电影感建筑 3D 加载动画时使用。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

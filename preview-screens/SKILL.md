@@ -1,8 +1,8 @@
 ---
 name: "preview-screens"
-name_zh: "预览屏幕"
+name_zh: "预览界面"
 description: "Use when the user wants to preview generated screens in a browser without starting Metro / a simulator — for example after /create-mobile-app finishes or after /edit-app regenerates a screen."
-description_zh: "当用户想要在浏览器中预览生成的屏幕而不启动 Metro / 模拟器时使用 - 例如在 /create-mobile-app 完成后或 /edit-app 重新生成屏幕后。"
+description_zh: "当用户想在浏览器中预览生成的界面，而无需启动 Metro 或模拟器时使用——例如 /create-mobile-app 完成后，或 /edit-app 重新生成界面后。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-materials"
-name_zh: "Scenario Unreal Materials"
+name_zh: "《Scenario》Unreal 材质"
 description: "Use when a UE5 task involves materials or textures: a master material and instances for a kit, Substrate or legacy, Blendable vs Adaptive GBuffer, glass, emissive screens, decals, edge wear and dirt, landscape layers and RVT, toon or cel shading, \"too many shaders\" or shader permutations, static switches, usage flags, texture compression (BC7, normal maps, ORM packing, sRGB), texture memory, or \"is this material expensive\"."
-description_zh: "当 UE5 任务涉及材质或纹理时使用：套件的主材质和实例、Substrate 或传统、可混合与自适应 GBuffer、玻璃、发射屏幕、贴花、边缘磨损和污垢、景观图层和 RVT、卡通或 cel 着色、“着色器太多”或着色器排列、静态开关、使用标志、纹理压缩（BC7、法线贴图、ORM 包装、sRGB）、纹理内存或“此材质是否昂贵”。"
+description_zh: "UE5 任务涉及材质或贴图时使用：kit 的母材质与材质实例、Substrate 或旧版管线、Blendable 与 Adaptive GBuffer、玻璃、自发光屏幕、贴花、边缘磨损与污渍、地形层与 RVT、卡通或赛璐璐着色、「too many shaders」或着色器排列、static switch、usage flag、贴图压缩（BC7、法线贴图、ORM 打包、sRGB）、贴图显存占用，或「is this material expensive」。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

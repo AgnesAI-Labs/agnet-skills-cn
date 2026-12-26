@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-expert"
-name_zh: "Scenario Unreal 专家"
+name_zh: "《Scenario》Unreal 专家"
 description: "Use when an agent drives Unreal Engine 5.8 on a Mac for any task: Editor Python (the unreal module), headless UnrealEditor-Cmd -run=pythonscript jobs, Epic's Unreal MCP server, the Remote Control API, console commands and cvars; when a script breaks on 5.8 (EditorLevelLibrary, Remote Control calls refused, Substrate materials black, MRQ presets); when a level, material, shot or build must be judged by numbers and a screenshot before it is called done; or when a brief must go to the right scenario-unreal-* specialist."
-description_zh: "当代理在 Mac 上驱动 Unreal Engine 5.8 执行任何任务时使用：Python 编辑器（unreal 模块）、无头 UnrealEditor-Cmd -run=pythonscript 作业、Epic 的 Unreal MCP 服务器、远程控制 API、控制台命令和 cvar；当脚本在 5.8 上中断时（EditorLevelLibrary、远程控制调用被拒绝、Substrate 材料黑色、MRQ 预设）；当关卡、材料、镜头或构建必须通过数字和屏幕截图来判断时，才能称为完成；或者当简报必须提交给正确的场景-虚幻-*专家时。"
+description_zh: "智能体在 Mac 上用 Unreal Engine 5.8 执行任何任务时使用：Editor Python（unreal 模块）、无头 UnrealEditor-Cmd -run=pythonscript 作业、Epic 的 Unreal MCP 服务器、Remote Control API、控制台命令与 cvar；脚本在 5.8 上失效（EditorLevelLibrary、Remote Control 调用被拒、Substrate 材质变黑、MRQ 预设）；关卡、材质、镜头或构建需要靠数值与截图判定才算完成；或需要把需求分派给合适的 scenario-unreal-* 专家技能时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

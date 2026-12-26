@@ -1,8 +1,8 @@
 ---
 name: "process-api-net11"
-name_zh: "处理 API Net11"
+name_zh: ".NET 11 进程启动与管理"
 description: "Launch and supervise executable child processes (not URLs or documents opened through the shell) on .NET 11 or later with System.Diagnostics.Process or SafeProcessHandle. DO NOT USE FOR: opening a help URL in the default browser or opening URLs/documents through operating-system shell associations, including `Process.Start` with `UseShellExecute = true`. This applies even when the request names .NET 11. DO NOT USE FOR: projects that must remain on .NET 10 or earlier. USE FOR: launching executables; preventing redirected stdout/stderr pipe deadlocks; capturing text, bytes, or interleaved lines; waiting for exit status; cancellation and timeouts; redirecting standard handles to files, pipes, or the null device; restricting handle inheritance; custom native process creation; fire-and-forget starts; parent-exit termination; terminal detachment; SafeProcessHandle and trimmer-friendly process management for NativeAOT applications; reviewing, modernizing, or fixing bugs in existing process code."
-description_zh: "使用 System.Diagnostics.Process 或 SafeProcessHandle 在 .NET 11 或更高版本上启动并监督可执行子进程（不是通过 shell 打开的 URL 或文档）。请勿用于：在默认浏览器中打开帮助 URL 或通过操作系统 shell 关联打开 URL/文档，包括带有“UseShellExecute = true”的“Process.Start”。即使请求名称为 .NET 11，这也适用。请勿用于：必须保留在 .NET 10 或更早版本上的项目。用途：启动可执行文件；防止重定向的 stdout/stderr 管道死锁；捕获文本、字节或交错行；等待退出状态；取消和超时；将标准句柄重定向到文件、管道或空设备；限制句柄继承；自定义本机流程创建；一劳永逸的开始；父母退出终止；终端脱离；…"
+description_zh: "在 .NET 11 或更高版本上，使用 System.Diagnostics.Process 或 SafeProcessHandle 启动并监管可执行子进程（不适用于通过 shell 打开的 URL 或文档）。不适用：在默认浏览器中打开帮助 URL，或通过操作系统 shell 关联打开 URL/文档，包括 `Process.Start` 搭配 `UseShellExecute = true`；即使请求中提及 .NET 11 也一样。也不适用于必须停留在 .NET 10 或更早版本的项目。适用场景：启动可执行文件；防止重定向 stdout/stderr 管道死锁；捕获文本、字节或交错行；等待退出状态；取消与超时；把标准句柄重定向到文件、管道或 null 设备；限制句柄继承；自定义原生进程创建；fire-and-forget 启动；父进程退出时终止；脱离终端；为 NativeAOT 应用使用 SafeProcessHandle 及对裁剪器友好的进程管理；审查、现代化或修复现有进程代码中的 Bug。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

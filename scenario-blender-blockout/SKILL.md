@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-blockout"
-name_zh: "Scenario Blender Blockout"
+name_zh: "《Scenario》Blender 粗模预演"
 description: "Use when a text brief or a reference image must become a Blender blockout whose playblast guides a render-to-real video pass (a video model that takes a reference clip, such as Seedance, or the Render Video lane of the Scenario Blender Plugin): graybox or previs built for a video model, color-coded proxies at metric scale from rough to detailed, density levels from a simple shot to an expert scene with crowds, traffic and many cuts, character stand-ins chosen per video model (colored capsules, capsules with signature features, rigged gray mannequins), a camera locked to the timeline, rail or tracking camera rigs, lens per shot, framing and occlusion checks, a playblast, a hand-off sheet for the video prompt. Also when a render-to-real pass renders the proxies as boxes, reads one figure as two people, gives runners a stiff, lockstep or sliding gait, swaps a car's front and rear, drifts at the end, or the guide camera pops on a cut."
-description_zh: "当文本摘要或参考图像必须成为 Blender 块时使用，其播放预览引导渲染到真实的视频通道（采用参考剪辑的视频模型，例如 Seedance 或场景 Blender 插件的渲染视频通道）：为视频模型构建的灰盒或预览、按公制比例从粗略到详细的颜色编码代理、从简单镜头到具有人群、交通和许多剪辑的专家场景的密度级别、每个视频模型选择的角色替身（彩色胶囊、具有标志性特征的胶囊、装配好的灰色人体模型）、锁定到时间线的摄像机、导轨或跟踪摄像机装置、每次拍摄的镜头、取景和遮挡检查、播放预览、视频提示的交接表。此外，当渲染到真实通道将代理渲染为盒子、将一个人物读取为两个人、为跑步者提供僵硬、步调一致或滑动的步态、交换汽车的前部和后部、在最后漂移或引导相机突然弹出时。"
+description_zh: "当文字简报或参考图必须变成 Blender 粗模、且其 playblast 用来引导 render-to-real 视频环节时使用（即接受参考片段的视频模型，例如 Seedance，或 Scenario Blender Plugin 的 Render Video 通道）：为视频模型搭建的灰盒或预演、按米制尺度从粗略到精细的彩色代理模型、从简单镜头到含人群/车流/多剪辑的专家级场景的密度分级、按视频模型选择的角色替身（彩色胶囊、带识别特征的胶囊、绑好骨骼的灰色人偶）、锁定时间线的摄像机、轨道或跟拍摄像机装置、每镜头的焦距、构图与遮挡检查、playblast、给视频提示词用的交接单。也适用于 render-to-real 环节把代理渲染成方块、把一个人识别成两个人、让奔跑者步态僵硬/同频/打滑、把车头车尾搞反、结尾漂移，或引导摄像机在剪辑点跳变的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

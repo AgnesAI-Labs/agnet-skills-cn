@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-retopology"
-name_zh: "Scenario Blender Retopology"
+name_zh: "《Scenario》Blender 重拓扑"
 description: "Use when turning a dense sculpt, scan or AI-generated mesh into clean topology in Blender, for animation, subdivision or a game low poly with a triangle budget. Also when choosing between QuadriFlow or voxel remesh and manual retopo, placing loops around eyes, mouth and joints, deciding pole placement, setting up a Shrinkwrap cage, fixing volume loss after subdivision, preparing a low poly for baking, or auditing topology for spirals, 6-poles and triangles. Keywords: retopo, retopology, quad remesh, clean up an AI mesh, edge flow, low poly, bake prep."
-description_zh: "在 Blender 中将密集雕刻、扫描或 AI 生成的网格转换为干净的拓扑时使用，用于动画、细分或具有三角形预算的游戏低多边形。此外，在 QuadriFlow 或体素重新网格化和手动重新拓扑之间进行选择时，在眼睛、嘴巴和关节周围放置循环，决定极的放置，设置收缩包裹笼，修复细分后的体积损失，准备用于烘焙的低多边形，或审核螺旋、6 极和三角形的拓扑。关键词：重新拓扑、重新拓扑、四重网格、清理 AI 网格、边缘流、低多边形、烘焙准备。"
+description_zh: "当要在 Blender 中把密集雕刻、扫描或 AI 生成的网格变成干净拓扑时使用，用于动画、细分或带三角面预算的游戏低模。也适用于在 QuadriFlow 或体素重网格与手动重拓扑之间选择、在眼睛、嘴和关节周围布置循环边、决定极点位置、设置 Shrinkwrap 笼、修复细分后的体积损失、为烘焙准备低模，或审查拓扑中的螺旋、6 极点与三角面。关键词：retopo、重拓扑、四边面重网格、清理 AI 网格、循环边走向、低模、烘焙准备。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

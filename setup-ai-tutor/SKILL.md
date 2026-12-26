@@ -1,8 +1,8 @@
 ---
 name: "setup-ai-tutor"
-name_zh: "配置 AI 导师"
+name_zh: "AI Tutor 本地配置"
 description: "Sets up and starts the AI Tutor project locally (environment file, dependencies, database, migrations, and dev server). Use when standing up the AI Tutor for the first time on a new machine or after a fresh clone. This is sample-project specific; adapt it when you install the AI Layer into your own project."
-description_zh: "在本地设置并启动 AI Tutor 项目（环境文件、依赖项、数据库、迁移和开发服务器）。当第一次在新机器上或在新克隆后使用 AI Tutor 时使用。这是特定于示例项目的；当您将 AI Layer 安装到自己的项目中时进行调整。"
+description_zh: "在本地配置并启动 AI Tutor 项目（环境文件、依赖、数据库、迁移和开发服务器）。适用于首次在新机器上或全新 clone 之后搭建 AI Tutor 时。这是示例项目专用的；当你把 AI 层安装到自己的项目时请相应调整。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

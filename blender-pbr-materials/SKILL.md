@@ -1,8 +1,8 @@
 ---
 name: "blender-pbr-materials"
-name_zh: "Blender PBR Materials"
+name_zh: "《Blender》PBR 材质"
 description: "Build and texture Blender PBR materials. Wire Principled BSDF texture maps, ORM, normal, roughness, transparency and displacement with correct color spaces. Add edge wear, grime, rust or dust. Place a decal or sticker, paint with vertex colors or build trim sheets and tileable surfaces."
-description_zh: "构建和纹理 Blender PBR 材质。连线原理 BSDF 纹理贴图、ORM、法线、粗糙度、透明度和位移以及正确的色彩空间。添加边缘磨损、污垢、铁锈或灰尘。放置贴花或贴纸，使用顶点颜色进行绘制或构建装饰板和可平铺的表面。"
+description_zh: "构建并贴图 Blender PBR 材质。为 Principled BSDF 连接纹理贴图、ORM、法线、粗糙度、透明度和置换，并使用正确的色彩空间。添加边缘磨损、污渍、锈迹或灰尘。放置贴花或贴纸，用顶点色绘制，或制作 trim sheet 与可平铺表面。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

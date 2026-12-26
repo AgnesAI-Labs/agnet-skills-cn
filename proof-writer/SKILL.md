@@ -1,8 +1,8 @@
 ---
 name: "proof-writer"
-name_zh: "证明写作"
+name_zh: "定理证明撰写"
 description: "Writes rigorous mathematical proofs for ML/AI theory. Use when asked to prove a theorem, lemma, proposition, or corollary, fill in missing proof steps, formalize a proof sketch, 补全证明, 写证明, 证明某个命题, or determine whether a claimed proof can actually be completed under the stated assumptions."
-description_zh: "为 ML/AI 理论编写严格的数学证明。当被要求证明定理、引理、命题或推论、填写缺少的证明步骤、形式化证明草图、补全证明、写论证、证明某命题时使用，或确定所声明的证明是否可以在规定的假设下实际完成。"
+description_zh: "为 ML/AI 理论撰写严格的数学证明。当被要求证明定理、引理、命题或推论，补全缺失的证明步骤，形式化证明梗概，\"补全证明\"、\"写证明\"、\"证明某个命题\"，或判断某个声称的证明在给定假设下是否真的能够完成时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

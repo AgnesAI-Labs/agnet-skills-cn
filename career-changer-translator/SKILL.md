@@ -1,8 +1,8 @@
 ---
 name: "career-changer-translator"
-name_zh: "职业生涯改变者翻译器"
+name_zh: "转行技能迁移"
 description: "Translate skills from one industry to another and identify transferable skills for career pivots. Use when the user mentions changing careers, switching industries, career pivot, transferable skills, or moving from one field to another."
-description_zh: "将技能从一个行业转移到另一个行业，并确定职业转型的可转移技能。当用户提到改变职业、转换行业、职业转向、可转移技能或从一个领域转向另一个领域时使用。"
+description_zh: "把技能从一个行业迁移到另一个行业，并为职业转型识别可迁移技能。适用于用户提到转行、跨行业、职业转型、可迁移技能，或从一个领域转到另一个领域时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

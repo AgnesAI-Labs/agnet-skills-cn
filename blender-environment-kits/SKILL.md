@@ -1,8 +1,8 @@
 ---
 name: "blender-environment-kits"
-name_zh: "Blender 环境 Kits"
+name_zh: "《Blender》地形与模块化场景"
 description: "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid."
-description_zh: "根据噪声或高度图构建 Blender 地形，按坡度和高度散布树木和岩石，导出生物群落遮罩，或对照捕捉网格检查模块化墙壁和地板套件。"
+description_zh: "从噪声或高度图构建 Blender 地形，按坡度和高度散布树木与岩石，导出生物群系遮罩，或对照吸附网格检查模块化墙体与地板套件。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

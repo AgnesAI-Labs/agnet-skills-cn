@@ -1,8 +1,8 @@
 ---
 name: "skills-validate"
-name_zh: "技能校验"
+name_zh: "《Scenario》技能实测验证"
 description: "Use when explicitly asked to run a live or plan-only application test for a published Scenario skill."
-description_zh: "当明确要求为已发布的场景技能运行实时或仅计划的应用程序测试时使用。"
+description_zh: "当被明确要求对已发布的 Scenario 技能运行实际应用测试或仅规划测试时使用。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

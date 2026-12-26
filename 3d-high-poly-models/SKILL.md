@@ -1,8 +1,8 @@
 ---
 name: "3d-high-poly-models"
-name_zh: "3D 高聚模型"
+name_zh: "3D 高模制作"
 description: "Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, then prepare suitable runtime LODs and loading. Use when a user requests high polygon counts, ultra-realistic models, detailed architectural assets, or removal of visibly faceted geometry."
-description_zh: "创建或集成具有平滑轮廓、成形表面、可信斜角和特写几何形状的高度详细的 3D 模型，然后准备合适的运行时 LOD 和加载。当用户请求高多边形数、超现实模型、详细的建筑资产或删除可见的多面几何体时使用。"
+description_zh: "创建或集成细节丰富的 3D 模型，具备平滑的轮廓、有形的曲面、可信的倒角和近景几何体，并准备合适的运行时 LOD 与加载方案。当用户要求高多边形数量、超写实模型、精细建筑资产，或去除明显棱面的几何体时使用。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

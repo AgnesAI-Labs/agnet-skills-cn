@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-typography"
-name_zh: "Scenario After Effects 排版"
+name_zh: "《Scenario》After Effects 动态字体"
 description: "Use when animating text in After Effects: kinetic type, captions or lyrics synced to a voiceover, text animators and range or expression selectors, per-letter overshoot, 3D flips, tracking-in, variable fonts, titles reflowed across 16:9, 9:16 and 1:1, localized versions. Also for 'text overflows', 'words appear too early', 'looks cheap', 'font missing', 'make it readable'."
-description_zh: "在 After Effects 中对文本进行动画处理时使用：动态类型、与画外音同步的字幕或歌词、文本动画师和范围或表达式选择器、每个字母超调、3D 翻转、追踪、可变字体、跨 16:9、9:16 和 1:1 重排的标题、本地化版本。还有“文本溢出”、“单词出现得太早”、“看起来很便宜”、“字体缺失”、“使其可读”。"
+description_zh: "当要在 After Effects 中给文字做动画时使用：动态文字排版、与旁白同步的字幕或歌词、文字动画器与范围或表达式选择器、逐字过冲、3D 翻转、字距收拢进入、可变字体、在 16:9、9:16 和 1:1 之间重排的标题、本地化版本。也适用于「text overflows」、「words appear too early」、「looks cheap」、「font missing」、「make it readable」。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

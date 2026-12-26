@@ -2,7 +2,7 @@
 name: "plugin-structure"
 name_zh: "插件结构"
 description: "This skill should be used when the user asks to \"create a plugin\", \"scaffold a plugin\", \"understand plugin structure\", \"organize plugin components\", \"set up plugin.json\", \"use ${CLAUDE_PLUGIN_ROOT}\", \"add commands/agents/skills/hooks\", \"configure auto-discovery\", or needs guidance on plugin directory layout, manifest configuration, component organization, file naming conventions, or Claude Code plugin architecture best practices."
-description_zh: "当用户要求“创建插件”、“搭建插件”、“理解插件结构”、“组织插件组件”、“设置plugin.json”、“使用 ${CLAUDE_PLUGIN_ROOT}”、“添加命令/代理/技能/钩子”、“配置自动发现”时，或者需要插件目录布局、清单配置、组件组织、文件命名约定或 Claude Code 插件架构最佳指导时，应使用此技能做法。"
+description_zh: "当用户要求“create a plugin”“scaffold a plugin”“understand plugin structure”“organize plugin components”“set up plugin.json”“use ${CLAUDE_PLUGIN_ROOT}”“add commands/agents/skills/hooks”“configure auto-discovery”，或需要关于插件目录布局、清单配置、组件组织、文件命名规范或 Claude Code 插件架构最佳实践的指导时使用本技能。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

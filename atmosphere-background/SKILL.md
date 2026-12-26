@@ -1,8 +1,8 @@
 ---
 name: "atmosphere-background"
-name_zh: "气氛背景"
+name_zh: "氛围光背景"
 description: "Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom."
-description_zh: "使用漂移的垂直光褶皱、屏幕混合的发光以及集中的发光角或下边缘绽放来创建黑暗的大气背景。"
+description_zh: "创建深色氛围背景，带漂移的垂直光褶、滤色混合的辉光，以及集中在角落或下缘的亮光。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

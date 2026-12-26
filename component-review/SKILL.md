@@ -1,8 +1,8 @@
 ---
 name: "component-review"
-name_zh: "组件审查"
+name_zh: "《Claude Code》组件审查"
 description: "Review a Claude Code component (agent, command, skill, hook, MCP server config or setting) before sharing it or sending it to aitmpl.com. Use when the user asks to check, review or validate a component file or folder."
-description_zh: "在共享或将其发送到 aitmpl.com 之前，请查看 Claude 代码组件（代理、命令、技能、挂钩、MCP 服务器配置或设置）。当用户要求检查、审阅或验证组件文件或文件夹时使用。"
+description_zh: "在分享或提交到 aitmpl.com 之前，审查 Claude Code 组件（agent、command、skill、hook、MCP server 配置或 setting）。适用于用户要求检查、审查或校验组件文件或文件夹时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

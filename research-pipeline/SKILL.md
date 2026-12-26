@@ -1,8 +1,8 @@
 ---
 name: "research-pipeline"
-name_zh: "研究流水线"
+name_zh: "研究全流程流水线"
 description: "Full end-to-end research pipeline: from a broad research direction through idea discovery, experiments, and review all the way to a polished paper PDF. Use when user says \"全流程\", \"full pipeline\", \"从找idea到投稿\", \"end-to-end research\", or wants the complete autonomous research lifecycle."
-description_zh: "完整的端到端研究流程：从广泛的研究方向到想法发现、实验和评论，一直到精美的 PDF 论文。当用户说“全流程”、“完整流程”、“从寻找想法到投稿”、“端到端研究”或想要完整的自主研究生命周期时使用。"
+description_zh: "端到端完整研究流水线：从宽泛研究方向出发，经过 idea 发现、实验与评审，一路做到打磨完成的论文 PDF。当用户说 \"全流程\"、\"full pipeline\"、\"从找idea到投稿\"、\"end-to-end research\"，或想要完整的自主研究生命周期时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

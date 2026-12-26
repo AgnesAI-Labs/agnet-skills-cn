@@ -1,8 +1,8 @@
 ---
 name: "godot-export"
-name_zh: "Godot 出口"
+name_zh: "《Godot》导出与构建"
 description: "Exports Godot 4 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. Use on \"No export template found\", a blank web build, a SharedArrayBuffer error or files missing after export. Not for tests in CI (`godot-gdscript-headless-testing`), store uploads (`steam-publish`, `itch-publish`) or netcode (`godot-multiplayer`)."
-description_zh: "导出 Godot 4 项目：模板、适用于桌面、Web 和 Android 的 export_presets.cfg、命令行导出和 Web COOP/COEP 标头。用于“未找到导出模板”、空白 Web 构建、SharedArrayBuffer 错误或导出后文件丢失。不适用于 CI（`godot-gdscript-headless-testing`）、商店上传（`steam-publish`、`itch-publish`）或网络代码（`godot-multiplayer`）中的测试。"
+description_zh: "导出 Godot 4 项目：导出模板、面向桌面、Web 与 Android 的 export_presets.cfg、命令行导出以及 Web 的 COOP/COEP 响应头。适用于「No export template found」、Web 构建空白、SharedArrayBuffer 报错，或导出后文件缺失。不适用于 CI 中的测试（`godot-gdscript-headless-testing`）、商店上传（`steam-publish`、`itch-publish`）或网络同步代码（`godot-multiplayer`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

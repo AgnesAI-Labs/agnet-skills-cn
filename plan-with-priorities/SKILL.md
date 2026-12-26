@@ -1,8 +1,8 @@
 ---
 name: "plan-with-priorities"
-name_zh: "计划 Priorities"
+name_zh: "按优先级规划"
 description: "Plan a product or technical decision by eliciting the user's priorities before recommending options. Use when the user wants help deciding what to build or which approach to take, especially when the goals or tradeoffs are unclear. Supports small spikes when the user needs to try alternatives before choosing."
-description_zh: "在推荐选项之前，通过引出用户的优先级来规划产品或技术决策。当用户需要帮助决定构建什么或采取哪种方法时使用，特别是当目标或权衡不清楚时。当用户在选择之前需要尝试替代方案时，支持小峰值。"
+description_zh: "在推荐选项之前，先引出用户的优先级，再规划产品或技术决策。适用于用户需要帮助决定做什么或采用哪种方案时，尤其是目标或取舍不清晰的情况。当用户在选择前需要试几种替代方案时，支持小型 spike。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

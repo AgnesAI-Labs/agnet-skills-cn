@@ -1,8 +1,8 @@
 ---
 name: "google-maps-api-skill"
-name_zh: "Google Maps API 技能"
+name_zh: "《Google Maps》商家数据采集"
 description: "This skill helps users automatically scrape business data from Google Maps using the BrowserAct Google Maps API. Agent should proactively trigger this skill for needs like finding restaurants in a specific city, extracting contact info of dental clinics, researching local competitors, collecting addresses of coffee shops, generating lead lists for specific industries, monitoring business ratings and reviews, getting opening hours of local services, finding specialized stores (e.g., Turkish-style restaurants), analyzing business categories in a region, extracting website links from local businesses, gathering phone numbers for sales outreach, mapping out service providers in a specific country."
-description_zh: "此技能可帮助用户使用 BrowserAct Google Maps API 自动从 Google Maps 中抓取业务数据。代理应根据需求主动触发此技能，例如在特定城市查找餐馆、提取牙科诊所的联系信息、研究当地竞争对手、收集咖啡店地址、生成特定行业的潜在客户列表、监控企业评级和评论、获取本地服务的营业时间、查找专门商店（例如土耳其风味餐厅）、分析某个地区的业务类别、从本地企业提取网站链接、收集用于销售推广的电话号码、绘制特定国家/地区的服务提供商。"
+description_zh: "本 skill 借助 BrowserAct Google Maps API，帮助用户自动抓取 Google Maps 的商家数据。当用户有以下需求时，Agent 应主动触发本 skill：查找某城市的餐厅、提取牙科诊所的联系方式、调研本地竞争对手、收集咖啡店地址、按行业生成线索列表、监控商家评分与评论、获取本地服务的营业时间、查找特色店铺（例如土耳其风味餐厅）、分析某区域的商家类别、提取本地商家的网站链接、收集用于销售外联的电话号码，或梳理某个国家的服务商分布。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

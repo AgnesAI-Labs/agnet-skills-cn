@@ -1,8 +1,8 @@
 ---
 name: "dual-axis-skill-reviewer"
-name_zh: "双轴技能审查"
+name_zh: "技能双轴评审"
 description: "Review skills in any project using a dual-axis method: (1) deterministic code-based checks (structure, scripts, tests, execution safety) and (2) LLM deep review findings. Use when you need reproducible quality scoring for `skills/*/SKILL.md`, want to gate merges with a score threshold (for example 90+), or need concrete improvement items for low-scoring skills. Works across projects via --project-root."
-description_zh: "使用双轴方法审查任何项目中的技能：(1) 基于确定性代码的检查（结构、脚本、测试、执行安全）和 (2) LLM 深入审查结果。当您需要对“skills/*/SKILL.md”进行可重复的质量评分、想要使用分数阈值（例如 90+）来控制合并，或者需要低分技能的具体改进项目时，请使用。通过 --project-root 跨项目工作。"
+description_zh: "使用双轴方法评审任意项目中的技能：(1) 基于代码的确定性检查（结构、脚本、测试、执行安全性）以及 (2) LLM 深度评审发现。当你需要为 `skills/*/SKILL.md` 给出可复现的质量评分、用分数阈值（例如 90+）作为合并门禁，或需要为低分技能列出具体改进项时使用。通过 --project-root 可跨项目工作。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

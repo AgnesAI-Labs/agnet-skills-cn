@@ -1,8 +1,8 @@
 ---
 name: "breakout-breadth-analyzer"
-name_zh: "突破广度分析器"
+name_zh: "突破广度分析"
 description: "Measure how often recent US-stock 63-session high-update breakouts kept a gain five sessions later (the breakout success rate, series s5_20), pooled over a 20-session window and compared with the previous 20 sessions. Use when the user asks \"how often have breakouts followed through lately\", \"is the market friendly to buying new highs\", \"ブレイクアウト成功率\", \"高値更新の成功率\", \"今朝は何件中何件が成功\", \"2022年6月15日の寄り前に分かっていた成功率\", or wants a market-wide breakout regime reading before sizing new VCP, RS, CAN SLIM or similar entries. Support a research-events CSV, local daily bars plus point-in-time universe snapshots, and a daily FMP update. Do not use for MA-based participation (market-breadth-analyzer), single-stock breakout detection (vcp-screener, breakout-trade-planner) or buy/sell advice."
-description_zh: "衡量近期美国股票 63 个交易日高更新突破在 5 个交易日后保持上涨的频率（突破成功率，系列 s5_20），汇总 20 个交易日窗口并与之前 20 个交易日进行比较。当用户询问“最近突破的频率有多高”、“市场是否适合买入新高”、“ブreikuauto成功率”、“高値更新の成功率”、“今朝朝は何件中何件が成功”、“2022年6月15日の寄り前に分かっていた成功率”或想要在确定新的 VCP、RS、CAN SLIM 或类似条目的规模之前，先阅读市场范围内的突破机制。支持研究事件 CSV、本地每日柱形图以及时间点宇宙快照以及每日 FMP 更新。请勿用于基于 MA 的参与（市场广度分析器）、单一股票突破检测（vcp 筛选器、突破交易规划器）或买入/卖出建议。"
+description_zh: "统计近期美股中 63 个交易日内创新高的突破在五个交易日之后仍保持涨幅的比例（即突破成功率，序列 s5_20），按 20 个交易日窗口汇总并与前 20 个交易日对比。当用户问 \"how often have breakouts followed through lately\"、\"is the market friendly to buying new highs\"、\"ブレイクアウト成功率\"、\"高値更新の成功率\"、\"今朝は何件中何件が成功\"、\"2022年6月15日の寄り前に分かっていた成功率\"，或在建立新的 VCP、RS、CAN SLIM 等入场之前想要一个全市场层面的突破环境判断时使用。支持 research-events CSV、本地日线加时点化股票池快照，以及每日 FMP 更新。不用于基于均线的参与度分析（market-breadth-analyzer）、单只股票的突破检测（vcp-screener、breakout-trade-planner）或买卖建议。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

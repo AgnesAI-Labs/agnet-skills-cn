@@ -1,8 +1,8 @@
 ---
 name: "angular-architect"
-name_zh: "Angular 建筑师"
+name_zh: "《Angular》架构设计"
 description: "Generates Angular 21+ standalone components, configures advanced routing with lazy loading and guards, implements NgRx state management, applies RxJS patterns, and optimizes bundle performance. Use when building Angular 21+ applications with standalone components or signals, setting up NgRx stores, establishing RxJS reactive patterns, performance tuning, or writing Angular tests for enterprise apps."
-description_zh: "生成 Angular 21+ 独立组件，使用延迟加载和防护配置高级路由，实现 NgRx 状态管理，应用 RxJS 模式并优化捆绑包性能。在使用独立组件或信号构建 Angular 21+ 应用程序、设置 NgRx 存储、建立 RxJS 反应模式、性能调整或为企业应用程序编写 Angular 测试时使用。"
+description_zh: "生成 Angular 21+ 独立组件，配置带懒加载和守卫的高级路由，实现 NgRx 状态管理，运用 RxJS 模式，并优化打包性能。适用于构建使用独立组件或 signals 的 Angular 21+ 应用、搭建 NgRx store、建立 RxJS 响应式模式、性能调优，或为企业应用编写 Angular 测试时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

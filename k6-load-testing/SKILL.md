@@ -1,8 +1,8 @@
 ---
 name: "k6-load-testing"
-name_zh: "K6 负载测试"
+name_zh: "《k6》负载测试"
 description: "Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze results, and integrate with CI/CD."
-description_zh: "用于 API、浏览器和可扩展性测试的全面 k6 负载测试技能。编写真实的负载场景、分析结果并与 CI/CD 集成。"
+description_zh: "全面的 k6 负载测试技能，适用于 API、浏览器和可扩展性测试。编写贴近真实的负载场景、分析结果并与 CI/CD 集成。"
 author: "Kairo Official"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "design-motion-for-shot-transitions"
-name_zh: "设计动效射击过渡"
+name_zh: "镜头转场动态设计"
 description: "Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, directional blur and chromatic aberration in an edited film."
-description_zh: "设计由道具、倒影、剪影或手势驱动的动态图形和镜头过渡。用于剪辑影片中的匹配剪辑、方向模糊和色差。"
+description_zh: "设计由道具、反光、剪影或手势驱动的动态图形和镜头转场。适用于剪辑影片中的匹配剪辑、方向模糊和色差效果。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

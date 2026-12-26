@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-project"
-name_zh: "Scenario After Effects 项目"
+name_zh: "《Scenario》After Effects 项目整理"
 description: "Use when an After Effects project must be set up, inherited, cleaned or handed over: comps named Comp 1, missing footage, fonts or effects, mixed frame rates, banding or wrong working space, slow previews, proxies, precompose versus collapse, Reduce Project, relink everything, Collect Files, versioned saves, or Essential Properties for variants from one precomp."
-description_zh: "当必须设置、继承、清理或移交 After Effects 项目时使用：名为 Comp 1 的合成、缺少素材、字体或效果、混合帧速率、条带或错误的工作空间、预览速度慢、代理、预合成与折叠、减少项目、重新链接所有内容、收集文件、版本化保存或来自一个预合成的变体的基本属性。"
+description_zh: "当 After Effects 项目需要搭建、接手、清理或交接时使用：合成命名为 Comp 1、素材/字体/特效丢失、混合帧率、色带或工作色彩空间错误、预览卡顿、代理、precompose 与 collapse 的取舍、Reduce Project、重新链接所有素材、Collect Files、带版本的保存，或用 Essential Properties 从一个预合成生成变体。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

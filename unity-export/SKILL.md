@@ -1,8 +1,8 @@
 ---
 name: "unity-export"
-name_zh: "Unity 出口"
+name_zh: "《Unity》导出"
 description: "Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP."
-description_zh: "Unity 特定的 Blender 导出，用于缩放、轴、材质、人形/通用装备、LOD 以及通过 MCP 导入碰撞。"
+description_zh: "通过 MCP 执行面向 Unity 的 Blender 导出，处理缩放、轴向、材质、人形/通用骨架、LOD 与碰撞体导入。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "linux-shell-scripting"
-name_zh: "Linux Shell Scripting"
+name_zh: "《Linux》Shell 脚本编写"
 description: "This skill should be used when the user asks to \"create bash scripts\", \"automate Linux tasks\", \"monitor system resources\", \"backup files\", \"manage users\", or \"write production shell scripts\". It provides ready-to-use shell script templates for system administration."
-description_zh: "当用户要求“创建 bash 脚本”、“自动化 Linux 任务”、“监视系统资源”、“备份文件”、“管理用户”或“编写生产 shell 脚本”时，应该使用此技能。它为系统管理提供现成的 shell 脚本模板。"
+description_zh: "当用户要求“create bash scripts”“automate Linux tasks”“monitor system resources”“backup files”“manage users”或“write production shell scripts”时使用本技能。提供可直接使用的系统管理 shell 脚本模板。"
 author: "zebbern"
 version: "1.1"
 license: MIT

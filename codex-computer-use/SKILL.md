@@ -1,8 +1,8 @@
 ---
 name: "codex-computer-use"
-name_zh: "Codex 电脑使用"
+name_zh: "《Codex》图形界面操作"
 description: "Use only when the user explicitly invokes this skill for human-style UI QA or click-heavy setup, such as testing components and user flows or configuring Google Cloud Console. Delegate the manual clicking and back-and-forth to Codex Computer Use."
-description_zh: "仅当用户明确调用此技能进行人性化 UI QA 或点击量大的设置（例如测试组件和用户流或配置 Google Cloud Console）时才使用。将手动点击和来回委托给 Codex Computer Use。"
+description_zh: "仅在用户明确调用本技能、进行类人 UI 质量验证或点击密集的配置时使用，例如测试组件与用户流程，或配置 Google Cloud Console。把手工点击和反复交互交给 Codex Computer Use 完成。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

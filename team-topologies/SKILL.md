@@ -1,8 +1,8 @@
 ---
 name: "team-topologies"
-name_zh: "团队 Topologies"
+name_zh: "《Team Topologies》团队组织设计"
 description: "Load before you split engineering teams, decide who owns a service, set up a platform team or review a reorg, even when the user supplies all the facts. Use for \"every feature waits on another team\" or \"a team owns too much\". To split a domain model in code: domain-driven-design."
-description_zh: "在拆分工程团队、决定谁拥有服务、建立平台团队或审查重组之前加载，即使用户提供了所有事实。用于“每个功能都等待另一个团队”或“一个团队拥有太多”。在代码中拆分域模型：域驱动设计。"
+description_zh: "在拆分工程团队、确定某个服务归谁负责、组建平台团队，或评审组织调整之前加载，即使用户已给出全部事实也应加载。适用于「每个需求都在等另一个团队」「某个团队管的范围太大」。要在代码里切分领域模型请参考 domain-driven-design。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

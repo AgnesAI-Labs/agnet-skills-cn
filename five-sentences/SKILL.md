@@ -1,8 +1,8 @@
 ---
 name: "five-sentences"
-name_zh: "五 Sentences"
+name_zh: "五句话精简复述"
 description: "Rephrase a long answer as five short, conversational, plain-English sentences, reasoned like a great staff engineer. Use for \"five-sentences\", or when the user asks for five sentences or a much shorter plain-English rephrase of the last message."
-description_zh: "将一个长答案改写为五个简短的、对话式的、简单的英语句子，像一位优秀的工程师一样进行推理。用于“五个句子”，或者当用户要求五个句子或更短的简单英语改写最后一条消息时。"
+description_zh: "用五句简短、口语化的平实英文重述一个冗长的回答，并像优秀的高级工程师那样讲清逻辑。适用于 “five-sentences”，或用户要求用五句话、或更短的平实英文复述上一条消息时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

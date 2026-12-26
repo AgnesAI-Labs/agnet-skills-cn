@@ -1,8 +1,8 @@
 ---
 name: "publish-project-to-github"
-name_zh: "发布项目 GitHub"
+name_zh: "项目发布到 GitHub"
 description: "Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push it safely, configure a public GitHub Pages URL when the project is compatible, and verify the deployed result. Use when a user asks to upload, publish, open-source, share, or turn a local HTML/CSS/JavaScript experiment or small web project into a documented GitHub repository with a live demo."
-description_zh: "将完成的本地项目打包到有意的 GitHub 存储库中，创建强大的 README 和可视化预览，安全地推送它，在项目兼容时配置公共 GitHub Pages URL，并验证部署结果。当用户要求上传、发布、开源、共享或将本地 HTML/CSS/JavaScript 实验或小型 Web 项目转换为带有现场演示的记录的 GitHub 存储库时使用。"
+description_zh: "把完成的本地项目打包成有完整规划的 GitHub 仓库，撰写有力的 README 和视觉预览，安全地推送，在项目兼容时配置公开的 GitHub Pages URL，并验证部署结果。适用于用户要求上传、发布、开源、分享，或把本地 HTML/CSS/JavaScript 实验或小型 Web 项目变成带在线演示的、有文档的 GitHub 仓库。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

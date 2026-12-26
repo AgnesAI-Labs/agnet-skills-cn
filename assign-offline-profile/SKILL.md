@@ -1,8 +1,8 @@
 ---
 name: "assign-offline-profile"
-name_zh: "分配离线配置"
+name_zh: "分配离线配置文件"
 description: "Use when the user needs to bind users or teams to a Mobile Offline Profile so they actually receive offline sync on their devices. Without this, the profile exists in Dataverse but no one's app uses it."
-description_zh: "当用户需要将用户或团队绑定到移动离线配置文件以便他们实际上在其设备上接收离线同步时使用。如果没有这个，配置文件存在于 Dataverse 中，但没有人的应用程序使用它。"
+description_zh: "当用户需要把用户或团队绑定到 Mobile Offline Profile，使其设备真正获得离线同步时使用。不做这一步，配置文件虽存在于 Dataverse，但没有任何人的应用会用到它。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

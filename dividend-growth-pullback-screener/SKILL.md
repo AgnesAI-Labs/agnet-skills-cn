@@ -1,8 +1,8 @@
 ---
 name: "dividend-growth-pullback-screener"
-name_zh: "股息增长回调筛选器"
+name_zh: "股息成长股回调筛选"
 description: "Use this skill to find high-quality dividend growth stocks (12%+ annual dividend growth, 1.5%+ yield) that are experiencing temporary pullbacks, identified by RSI oversold conditions (RSI ≤40). This skill combines fundamental dividend analysis with technical timing indicators to identify buying opportunities in strong dividend growers during short-term weakness."
-description_zh: "使用此技能可以找到正在经历暂时回调的高质量股息增长股票（12%+ 年度股息增长，1.5%+ 收益率），由 RSI 超卖条件（RSI ≤ 40）识别。该技能将基本股息分析与技术时机指标相结合，以识别短期疲软期间强劲股息增长者的买入机会。"
+description_zh: "用此技能找出正在经历暂时性回调的高质量股息成长股（年化股息增长 12%+、股息率 1.5%+），以 RSI 超卖（RSI ≤40）来识别。本技能把基本面股息分析与技术择时指标结合，在强势股息成长股短期走弱时找出买入机会。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

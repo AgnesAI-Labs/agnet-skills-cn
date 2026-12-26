@@ -1,8 +1,8 @@
 ---
 name: "ask-then-build"
-name_zh: "问然后构建"
+name_zh: "先问后建"
 description: "Clarify a feature, change, or refactor through questions, then write a build prompt for another agent. Use for /ask-then-build or requests to ask questions before producing an implementation prompt."
-description_zh: "通过问题阐明功能、更改或重构，然后为另一个代理编写构建提示。使用 /ask-then-build 或请求在生成实施提示之前提出问题。"
+description_zh: "通过提问澄清一个功能、改动或重构，然后为另一个智能体编写构建提示词。适用于 /ask-then-build，或在产出实施提示词前先提问的请求。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

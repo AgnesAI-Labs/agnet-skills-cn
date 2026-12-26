@@ -1,8 +1,8 @@
 ---
 name: "douyin-video-search"
-name_zh: "抖音视频搜索"
+name_zh: "《Douyin》视频搜索"
 description: "Searches Douyin (douyin.com) for videos by keyword and returns structured video data including author info, stats, cover, description, hashtags, and download URL. Supports date range filtering and sorting by relevance, likes, or recency. Use when user mentions Douyin search, scrape Douyin videos, collect TikTok China videos, extract douyin video data, grab douyin results, fetch douyin keyword videos, douyin video list, douyin content mining, search douyin by keyword, douyin likes filter, douyin date filter, douyin video download links, douyin creator info, douyin hashtag extraction, douyin video scraper, douyin KOL research, douyin content analysis."
-description_zh: "按关键字搜索抖音 (douyin.com) 视频并返回结构化视频数据，包括作者信息、统计信息、封面、描述、主题标签和下载 URL。支持日期范围过滤和按相关性、喜欢或新近度排序。用户提及抖音搜索时使用，抓取抖音视频，收集抖音中国视频，提取抖音视频数据，抓取抖音结果，获取抖音关键词视频，抖音视频列表，抖音内容挖掘，按关键词搜索抖音，抖音点赞过滤器，抖音日期过滤器，抖音视频下载链接，抖音创作者信息，抖音主题标签提取，抖音视频抓取，抖音KOL研究，抖音内容分析。"
+description_zh: "按关键词在抖音（douyin.com）搜索视频，返回结构化视频数据，包括作者信息、统计指标、封面、描述、话题标签和下载 URL。支持日期范围筛选，以及按相关性、点赞数或时间排序。适用于用户提到 Douyin search、scrape Douyin videos、collect TikTok China videos、extract douyin video data、grab douyin results、fetch douyin keyword videos、douyin video list、douyin content mining、search douyin by keyword、douyin likes filter、douyin date filter、douyin video download links、douyin creator info、douyin hashtag extraction、douyin video scraper、douyin KOL research、douyin content analysis 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

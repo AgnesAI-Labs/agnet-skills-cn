@@ -1,8 +1,8 @@
 ---
 name: "evaluation-bigcode-evaluation-harness"
-name_zh: "评价 Bigcode 评价马具"
+name_zh: "《BigCode》评测框架"
 description: "Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when benchmarking code models, comparing coding abilities, testing multi-language support, or measuring code generation quality. Industry standard from BigCode Project used by HuggingFace leaderboards."
-description_zh: "使用 pass@k 指标跨 HumanEval、MBPP、MultiPL-E 和 15+ 基准评估代码生成模型。在对代码模型进行基准测试、比较编码能力、测试多语言支持或测量代码生成质量时使用。 HuggingFace 排行榜使用的 BigCode 项目的行业标准。"
+description_zh: "在 HumanEval、MBPP、MultiPL-E 及 15+ 基准上评估代码生成模型，使用 pass@k 指标。适用于基准测试代码模型、比较编码能力、测试多语言支持或衡量代码生成质量。这是 BigCode Project 的行业标准，被 HuggingFace 排行榜采用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

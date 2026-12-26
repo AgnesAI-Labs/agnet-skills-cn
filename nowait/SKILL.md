@@ -1,8 +1,8 @@
 ---
 name: "nowait"
-name_zh: "Nowait"
+name_zh: "NOWAIT 推理优化"
 description: "Implements the NOWAIT technique for efficient reasoning in R1-style LLMs. Use when optimizing inference of reasoning models (QwQ, DeepSeek-R1, Phi4-Reasoning, Qwen3, Kimi-VL, QvQ), reducing chain-of-thought token usage by 27-51% while preserving accuracy. Triggers on \"optimize reasoning\", \"reduce thinking tokens\", \"efficient inference\", \"suppress reflection tokens\", or when working with verbose CoT outputs."
-description_zh: "实现 NOWAIT 技术，以便在 R1 型 LLM 中进行高效推理。在优化推理模型（QwQ、DeepSeek-R1、Phi4-Reasoning、Qwen3、Kimi-VL、QvQ）的推理时使用，可在保持准确性的同时减少 27-51% 的思想链标记使用量。在“优化推理”、“减少思考标记”、“高效推理”、“抑制反射标记”或使用详细的 CoT 输出时触发。"
+description_zh: "为 R1 类 LLM 实现 NOWAIT 技术以实现高效推理。适用于优化推理模型的推理过程（QwQ、DeepSeek-R1、Phi4-Reasoning、Qwen3、Kimi-VL、QvQ），在保持准确率的同时把思维链 token 用量降低 27-51%。触发词：\"optimize reasoning\"、\"reduce thinking tokens\"、\"efficient inference\"、\"suppress reflection tokens\"，或处理冗长的 CoT 输出时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

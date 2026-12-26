@@ -1,8 +1,8 @@
 ---
 name: "git-pushing"
-name_zh: "Git 推"
+name_zh: "Git 提交流程"
 description: "Stage, commit, and push git changes with conventional commit messages. Use when user wants to commit and push changes, mentions pushing to remote, or asks to save and push their work. Also activates when user says \"push changes\", \"commit and push\", \"push this\", \"push to github\", or similar git workflow requests."
-description_zh: "使用传统的提交消息暂存、提交和推送 git 更改。当用户想要提交并推送更改、提到推送到远程或要求保存并推送其工作时使用。当用户说“推送更改”、“提交并推送”、“推送此”、“推送到 github”或类似的 git 工作流程请求时也会激活。"
+description_zh: "按约定式提交信息暂存、提交并推送 git 变更。当用户想提交并推送变更、提到推送到远端，或要求保存并推送其工作时使用。用户说“push changes”“commit and push”“push this”“push to github”或类似 git 工作流请求时也会激活。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

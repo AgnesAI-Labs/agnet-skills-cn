@@ -1,8 +1,8 @@
 ---
 name: "set-app-registration-native"
-name_zh: "设置应用登记本地人"
+name_zh: "设置原生应用注册"
 description: "Use when the user wants to discover and verify available Entra ID app registrations, wire one to a Power Apps Wrap mobile app, or create one through the Wrap page and update auth.config.json."
-description_zh: "当用户想要发现和验证可用的 Entra ID 应用注册、将其连接到 Power Apps Wrap 移动应用或通过 Wrap 页面创建一个并更新 auth.config.json 时使用。"
+description_zh: "当用户想发现并校验可用的 Entra ID 应用注册、把它接入 Power Apps Wrap 移动应用，或通过 Wrap 页面创建应用注册并更新 auth.config.json 时使用。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

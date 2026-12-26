@@ -1,8 +1,8 @@
 ---
 name: "setup-auth"
-name_zh: "配置认证"
+name_zh: "《Power Pages》认证与授权配置"
 description: "Use when the user asks to \"set up authentication\", \"add login\", \"add logout\", \"add sign in\", \"enable auth\", \"add role-based access\", \"add authorization\", \"protect routes\", \"configure identity provider\", \"configure Entra ID\", \"configure Entra External ID\", \"configure OpenID Connect\", \"add OIDC\", \"set up SAML\", \"set up WS-Federation\", \"set up local login\", \"add Facebook login\", \"add Google sign in\", \"add Microsoft Account\", or otherwise wants to set up authentication (login/logout) and role-based authorization for their Power Pages SPA site using any supported identity provider. Also sets up the IdP app registration for OIDC providers (Okta, Auth0, Entra External ID, and other OIDC) -- reads the provider's docs first, then either guides the user through the provider's console or, when the provider supports it, configures it for the user -- and wires the client ID, authority, and claims mapping into Power Pages."
-description_zh: "当用户要求“设置身份验证”、“添加登录”、“添加注销”、“添加登录”、“启用身份验证”、“添加基于角色的访问”、“添加授权”、“保护路由”、“配置身份提供程序”、“配置 Entra ID”、“配置 Entra 外部 ID”、“配置 OpenID Connect”、“添加 OIDC”、“设置 SAML”、“设置 WS-Federation”、“设置本地”时使用登录”、“添加 Facebook 登录”、“添加 Google 登录”、“添加 Microsoft 帐户”，或者希望使用任何受支持的身份提供商为其 Power Pages SPA 站点设置身份验证（登录/注销）和基于角色的授权。…"
+description_zh: "适用于用户要求 \"set up authentication\"、\"add login\"、\"add logout\"、\"add sign in\"、\"enable auth\"、\"add role-based access\"、\"add authorization\"、\"protect routes\"、\"configure identity provider\"、\"configure Entra ID\"、\"configure Entra External ID\"、\"configure OpenID Connect\"、\"add OIDC\"、\"set up SAML\"、\"set up WS-Federation\"、\"set up local login\"、\"add Facebook login\"、\"add Google sign in\"、\"add Microsoft Account\"，或希望用任意受支持的身份提供方为其 Power Pages SPA 站点配置身份认证（登录/登出）和基于角色的授权时。同时为 OIDC 提供方（Okta、Auth0、Entra External ID 及其他 OIDC）设置 IdP 应用注册——先读取提供方文档，再引导用户通过提供方控制台完成，或在提供方支持时直接替用户配置——并把客户端 ID、authority 和声明映射接入 Power Pages。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

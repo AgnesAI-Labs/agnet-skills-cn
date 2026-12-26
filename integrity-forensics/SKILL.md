@@ -1,8 +1,8 @@
 ---
 name: "integrity-forensics"
-name_zh: "诚信取证"
+name_zh: "论文诚信取证"
 description: "Run the Anti-Autoresearch integrity-forensics sweep (span-anchored evidence ledger → GPT auditors propose findings → a rules-only reporter that lists every proposal with what the auditor said about it) against a paper via a SHA-pinned thin launcher — then convert the verdict into a typed policy gate (BLOCK/WARN/NO_NEW_BLOCKER) and an append-only obligations ledger. Use when user says \"integrity forensics\", \"forensic audit this paper\", \"投稿前自查诚信\", \"审这篇论文的诚信\", or says \"anti-autoresearch\" when the upstream repo's own skills are not installed. Also invoked by /paper-writing (submission self-forensics, default ON), /peer-review (forensic appendix), /resubmit-pipeline."
-description_zh: "通过 SHA 固定的瘦启动器对论文运行反自动研究完整性取证扫描（跨度锚定证据分类账→GPT 审计员提出调查结果→仅规则报告器，列出每项提案以及审计员对此的看法），然后将判决转换为类型化策略门（BLOCK/WARN/NO_NEW_BLOCKER）和仅附加义务分类账。当用户说“integrity forensics”、“forensicaudit this paper”、“投稿前自查诚信”、“审这篇论文的诚信”时使用，或者在上游仓库未安装自己的技能时说“anti-autoresearch”。也由 /paper-writing （提交自我取证，默认开启）、/peer-review （取证附录）、/resubmit-pipeline 调用。"
+description_zh: "通过 SHA 固定的薄启动器对论文运行 Anti-Autoresearch 诚信取证扫描（span 锚定的证据台账 → GPT 审计员提出发现 → 一个纯规则报告器列出每条提案及审计员的评价），然后把判定转成类型化的策略门（BLOCK/WARN/NO_NEW_BLOCKER）和只追加的义务台账。当用户说 \"integrity forensics\"、\"forensic audit this paper\"、\"投稿前自查诚信\"、\"审这篇论文的诚信\"，或在未安装上游仓库自有技能时说 \"anti-autoresearch\" 时使用。也会被 /paper-writing（投稿自检取证，默认开启）、/peer-review（取证附录）、/resubmit-pipeline 调用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

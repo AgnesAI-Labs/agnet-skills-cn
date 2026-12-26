@@ -1,8 +1,8 @@
 ---
 name: "game-changing-features"
-name_zh: "游戏 Changing Features"
+name_zh: "10 倍产品机会"
 description: "Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions '10x', wants to find high-impact features, or says 'what would make this 10x better', 'product strategy', or 'what should we build next'."
-description_zh: "寻找 10 倍的产品机会和高杠杆改进。当用户想要战略性产品思考、提到“10x”、想要找到高影响力的功能或说“什么会让这个 10x 更好”、“产品策略”或“我们下一步应该构建什么”时使用。"
+description_zh: "寻找 10 倍产品机会与高杠杆改进。适用于用户想要战略级产品思考、提到 '10x'、想找出高影响力功能，或说 'what would make this 10x better'、'product strategy'、'what should we build next' 时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

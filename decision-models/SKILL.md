@@ -1,8 +1,8 @@
 ---
 name: "decision-models"
-name_zh: "决定模型"
+name_zh: "决策模型选型"
 description: "Choose and compare System One decision models, gateways, and rerankers. Use when designing or changing classification, routing, scoring, ranking, security-review, or abuse-screening features, or deciding whether to use TypeSafe Jev or another decision model. For TypeSafe Jev's request syntax only, use the jev skill."
-description_zh: "选择并比较 System One 决策模型、网关和重新排序器。在设计或更改分类、路由、评分、排名、安全审查或滥用筛选功能时使用，或者在决定是否使用 TypeSafe Jev 或其他决策模型时使用。仅对于 TypeSafe Jev 的请求语法，请使用 jev 技能。"
+description_zh: "选择并比较 System One 的决策模型、网关和重排器。适用于设计或改动分类、路由、打分、排序、安全审查或滥用筛查功能，或决定使用 TypeSafe Jev 还是其他决策模型。仅需 TypeSafe Jev 的请求语法时，请使用 jev 技能。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

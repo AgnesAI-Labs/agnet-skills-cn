@@ -1,8 +1,8 @@
 ---
 name: "matterjs"
-name_zh: "Matterjs"
+name_zh: "《Matter.js》2D 物理"
 description: "Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bodies and constraints, and scroll/interaction-friendly canvas scenes."
-description_zh: "在与 Matter.js 实现 2D 物理交互时使用，包括引擎/世界设置、渲染/运行器配置、添加主体和约束以及滚动/交互友好的画布场景。"
+description_zh: "适用于用 Matter.js 实现 2D 物理交互时，包括 Engine/World 设置、Render/Runner 配置、添加刚体与约束，以及适合滚动/交互的画布场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

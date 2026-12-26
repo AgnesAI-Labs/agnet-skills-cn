@@ -1,8 +1,8 @@
 ---
 name: "leetcode-teacher"
-name_zh: "Leetcode 教师"
+name_zh: "《LeetCode》面试教学"
 description: "Interactive LeetCode-style teacher for technical interview preparation. Generates coding playgrounds with real product challenges, teaches patterns and techniques, supports Python/TypeScript/Kotlin/Swift, and provides progressive difficulty training for data structures and algorithms."
-description_zh: "LeetCode 风格的互动教师，用于技术面试准备。生成具有真实产品挑战的编码游乐场，教授模式和技术，支持 Python/TypeScript/Kotlin/Swift，并提供数据结构和算法的渐进难度训练。"
+description_zh: "互动的 LeetCode 风格技术面试辅导老师。生成带真实产品级挑战的编程演练场，讲解模式与技巧，支持 Python/TypeScript/Kotlin/Swift，并提供数据结构与算法的渐进难度训练。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

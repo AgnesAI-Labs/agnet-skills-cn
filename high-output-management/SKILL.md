@@ -1,8 +1,8 @@
 ---
 name: "high-output-management"
-name_zh: "高输出管理"
+name_zh: "《High Output Management》管理框架"
 description: "Load before you plan one-on-ones, write a performance review, delegate work or set team goals, OKRs and metrics, even with all the facts given. Use for \"I just became a manager\", \"I'm drowning in meetings\" or \"I can't let go of work\". To run a whole company, see traction-eos."
-description_zh: "在计划一对一、撰写绩效评估、委派工作或设定团队目标、OKR 和指标之前加载，即使给出了所有事实。用于“我刚刚成为一名经理”、“我忙于会议”或“我无法放弃工作”。要运营整个公司，请参阅traction-eos。"
+description_zh: "在安排一对一面谈、撰写绩效评估、分派工作，或设定团队目标、OKR 与指标之前加载，即使已给出全部事实也应加载。适用于「我刚当上管理者」「我快被会议淹没了」「我放不下手头的工作」。要经营整个公司，请参考 traction-eos。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

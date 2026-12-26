@@ -1,8 +1,8 @@
 ---
 name: "run-experiment"
-name_zh: "跑实验"
+name_zh: "实验运行部署"
 description: "Deploy and run ML experiments on local, remote, Vast.ai, or Modal serverless GPU. Use when user says \"run experiment\", \"deploy to server\", \"跑实验\", or needs to launch training jobs."
-description_zh: "在本地、远程、Vast.ai 或 Modal 无服务器 GPU 上部署和运行 ML 实验。当用户说“运行实验”、“部署到服务器”、“运行实验”或需要启动训练作业时使用。"
+description_zh: "在本地、远程、Vast.ai 或 Modal 无服务器 GPU 上部署并运行 ML 实验。当用户说 \"run experiment\"、\"deploy to server\"、\"跑实验\"，或需要启动训练任务时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

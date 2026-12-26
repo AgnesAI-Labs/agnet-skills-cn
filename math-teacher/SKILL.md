@@ -1,8 +1,8 @@
 ---
 name: "math-teacher"
-name_zh: "数学教师"
+name_zh: "数学互动教学"
 description: "Interactive math teacher that instantly generates playful, gamified learning experiences. Creates visual playgrounds, interactive artifacts, and engaging games for kids and adults to learn math concepts from basic arithmetic to advanced calculus."
-description_zh: "互动数学老师可立即生成有趣的游戏化学习体验。为儿童和成人创建视觉游乐场、互动制品和引人入胜的游戏，以学习从基础算术到高级微积分的数学概念。"
+description_zh: "互动式数学老师，即时生成有趣、游戏化的学习体验。创建可视化演练场、互动课件和吸引人的游戏，让儿童和成人都能学习从基础算术到高等微积分的数学概念。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

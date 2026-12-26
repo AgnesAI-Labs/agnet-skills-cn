@@ -1,8 +1,8 @@
 ---
 name: "agents-crewai"
-name_zh: "智能体 Crewai"
+name_zh: "《CrewAI》多智能体编排"
 description: "Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on complex tasks, when you need role-based agent collaboration with memory, or for production workflows requiring sequential/hierarchical execution. Built without LangChain dependencies for lean, fast execution."
-description_zh: "用于自主人工智能协作的多代理编排框架。当构建专门代理团队共同处理复杂任务时，当您需要基于角色的代理与内存协作时，或者需要顺序/分层执行的生产工作流时，请使用。构建时不依赖 LangChain，以实现精简、快速的执行。"
+description_zh: "面向自主 AI 协作的多智能体编排框架。适用于构建由专业智能体组成、协作完成复杂任务的团队，需要带记忆的角色式智能体协作，或需要顺序/层级执行的生产工作流。不依赖 LangChain，执行更轻量、更快速。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

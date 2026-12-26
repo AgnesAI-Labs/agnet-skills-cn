@@ -1,8 +1,8 @@
 ---
 name: "infrastructure-skypilot"
-name_zh: "基础设施 Skypilot"
+name_zh: "《SkyPilot》多云编排"
 description: "Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or batch jobs across multiple clouds, leverage spot instances with auto-recovery, or optimize GPU costs across providers."
-description_zh: "具有自动成本优化功能的 ML 工作负载多云编排。当您需要跨多个云运行训练或批处理作业、利用具有自动恢复功能的现货实例或跨提供商优化 GPU 成本时使用。"
+description_zh: "面向 ML 工作负载的多云编排，支持自动成本优化。适用于需要跨多个云运行训练或批处理作业、利用可自动恢复的抢占式实例，或在各供应商之间优化 GPU 成本时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

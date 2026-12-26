@@ -1,8 +1,8 @@
 ---
 name: "goofish-search-list"
-name_zh: "Goofish 搜索列表"
+name_zh: "闲鱼搜索结果列表"
 description: "Scrapes second-hand item search results from Goofish (闲鱼/xianyu, goofish.com) — China's largest second-hand marketplace. Input: keyword, optional sort/filter params. Output: list of items with id, title, price, image, location, want-count per page (30 items/page). Use when user mentions goofish, 闲鱼, xianyu, 二手交易, second-hand marketplace China, 二手商品搜索, search used goods, scrape goofish listings, xianyu search results, collect second-hand prices, monitor used item prices, 闲鱼关键词搜索, 闲鱼数据采集, 批量抓取闲鱼, goofish scraper, goofish data, xianyu data extraction, 二手商品价格监控, used iPhone prices, 二手手机价格. Also applies to: price research on Chinese second-hand market, competitor product monitoring via used goods listings, inventory analysis."
-description_zh: "从中国最大的二手市场 Goofish（闲鱼/闲鱼，goofish.com）抓取二手商品搜索结果。输入：关键字，可选的排序/过滤参数。输出：包含 id、标题、价格、图像、位置、每页需求数量的商品列表（30 件/页）。用户提及goofish、闲鱼、闲鱼、二手交易、中国二手市场、二手商品搜索、搜索二手商品、抓取闲鱼列表、闲鱼搜索结果、收集二手价格、监控二手商品价格、闲鱼关键词搜索、闲鱼数据采集、批量抓取闲鱼、闲鱼刮刀、闲鱼数据、闲鱼数据提取、二手商品价格监控、二手iPhone价格、二手手机价格时使用。也适用于：中国二手市场的价格研究、通过二手商品列表监控竞争对手产品、库存分析。"
+description_zh: "抓取 Goofish（闲鱼/xianyu，goofish.com）——中国最大的二手交易平台——的二手商品搜索结果。输入：关键词，可选排序/筛选参数。输出：每页商品列表，含 id、标题、价格、图片、所在地、想要人数（每页 30 条）。当用户提到 goofish、闲鱼、xianyu、二手交易、second-hand marketplace China、二手商品搜索、search used goods、scrape goofish listings、xianyu search results、collect second-hand prices、monitor used item prices、闲鱼关键词搜索、闲鱼数据采集、批量抓取闲鱼、goofish scraper、goofish data、xianyu data extraction、二手商品价格监控、used iPhone prices、二手手机价格 时使用。也适用于：中国二手市场的价格调研、通过二手商品 Listing 监控竞品、库存分析。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

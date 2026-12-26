@@ -1,8 +1,8 @@
 ---
 name: "optimization-awq"
-name_zh: "优化 Awq"
+name_zh: "《AWQ》权重量化"
 description: "Activation-aware weight quantization for 4-bit LLM compression with 3x speedup and minimal accuracy loss. Use when deploying large models (7B-70B) on limited GPU memory, when you need faster inference than GPTQ with better accuracy preservation, or for instruction-tuned and multimodal models. MLSys 2024 Best Paper Award winner."
-description_zh: "用于 4 位 LLM 压缩的激活感知权重量化，加速速度提高 3 倍，精度损失最小。当在有限的 GPU 内存上部署大型模型 (7B-70B) 时、当您需要比 GPTQ 更快的推理速度和更好的精度保留时，或者用于指令调整和多模态模型时，请使用。 MLSys 2024 最佳论文奖获得者。"
+description_zh: "激活感知权重量化，可实现 4-bit LLM 压缩，3× 加速且精度损失极小。适用于在显存有限时部署大模型（7B-70B）、需要比 GPTQ 更快且精度保持更好的推理，或处理指令微调与多模态模型。MLSys 2024 最佳论文奖。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

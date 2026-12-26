@@ -1,8 +1,8 @@
 ---
 name: "cosmic-eldritch-horror"
-name_zh: "宇宙的可怕的恐怖"
+name_zh: "宇宙恐怖与不可名状"
 description: "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms."
-description_zh: "Blender 的宇宙、恐怖和洛夫克拉夫特式恐怖艺术指导，具有非欧几里得线索、不可能的规模和难以理解的形式。"
+description_zh: "用于 Blender 的宇宙恐怖、邪神恐怖和 Lovecraft 式恐怖美术指导，包含非欧几里得线索、不可能的尺度和无法理解的存在形态。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

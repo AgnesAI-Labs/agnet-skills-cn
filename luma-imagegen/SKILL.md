@@ -1,8 +1,8 @@
 ---
 name: "luma-imagegen"
-name_zh: "Luma Imagegen"
+name_zh: "《Luma》图像生成"
 description: "Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon); collects a prompt and options interactively, then calls the API using the bundled script. Requires LUMA_API_KEY — will prompt the user if missing."
-description_zh: "当用户要求通过 Luma AI API（Dream Machine / Photon）生成图像时使用；以交互方式收集提示和选项，然后使用捆绑脚本调用 API。需要 LUMA_API_KEY — 如果缺少，将提示用户。"
+description_zh: "当用户要求通过 Luma AI API（Dream Machine / Photon）生成图像时使用；以交互方式收集提示词和选项，然后使用随附脚本调用 API。需要 LUMA_API_KEY，缺失时会提示用户。"
 author: "lumalabs"
 version: "1.0.0"
 license: MIT

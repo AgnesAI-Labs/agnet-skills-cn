@@ -1,8 +1,8 @@
 ---
 name: "painterly-style"
-name_zh: "绘画般的风格"
+name_zh: "绘画风格"
 description: "Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting."
-description_zh: "Blender 的绘画艺术指导涵盖水彩画和油画，使用柔和的边缘、颜料纹理和说明性灯光。"
+description_zh: "为 Blender 提供覆盖水彩与油画质感的绘画风格美术指导，使用柔和边缘、颜料纹理与插画式布光。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

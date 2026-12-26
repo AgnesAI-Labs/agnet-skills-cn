@@ -1,8 +1,8 @@
 ---
 name: "blender-hardsurface-modeling"
-name_zh: "Blender Hardsurface 建模"
+name_zh: "《Blender》硬表面建模"
 description: "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
-description_zh: "在 Blender 中对硬表面道具、家具、车辆和机械零件进行建模。选择斜角、布尔值、细分和加权法线堆栈，调整轮廓并解决挤压或着色接缝问题。"
+description_zh: "在 Blender 中为硬表面道具、家具、载具和机械零件建模。选择合适的倒角、布尔、细分与加权法线堆栈，调整轮廓并解决挤压或着色接缝问题。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

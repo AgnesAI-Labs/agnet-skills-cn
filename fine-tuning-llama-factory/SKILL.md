@@ -1,8 +1,8 @@
 ---
 name: "fine-tuning-llama-factory"
-name_zh: "微调微调美洲驼工厂"
+name_zh: "《LLaMA-Factory》微调"
 description: "Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimodal support"
-description_zh: "使用 LLaMA-Factory 微调 LLM 的专家指南 - WebUI 无代码、100 多个模型、2/3/4/5/6/8 位 QLoRA、多模式支持"
+description_zh: "使用 LLaMA-Factory 微调 LLM 的专家指南：WebUI 无代码操作、100+ 模型、2/3/4/5/6/8-bit QLoRA、多模态支持。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

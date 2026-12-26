@@ -1,8 +1,8 @@
 ---
 name: "dotnet-pinvoke"
-name_zh: ".NET P/Invoke"
+name_zh: ".NET P/Invoke 互操作"
 description: "Correctly call native (C/C++) libraries from .NET using P/Invoke and LibraryImport. Covers function signatures, string marshalling, memory lifetime, SafeHandle, and cross-platform patterns. USE FOR: writing new P/Invoke or LibraryImport declarations, reviewing or debugging existing native interop code, wrapping a C or C++ library for use in .NET, diagnosing crashes, memory leaks, or corruption at the managed/native boundary. DO NOT USE FOR: COM interop, C++/CLI mixed-mode assemblies, or pure managed code with no native dependencies."
-description_zh: "使用 P/Invoke 和 LibraryImport 从 .NET 正确调用本机 (C/C++) 库。涵盖函数签名、字符串编组、内存生命周期、SafeHandle 和跨平台模式。用途：编写新的 P/Invoke 或 LibraryImport 声明、检查或调试现有本机互操作代码、包装 C 或 C++ 库以在 .NET 中使用、诊断托管/本机边界处的崩溃、内存泄漏或损坏。请勿用于：COM 互操作、C++/CLI 混合模式程序集或没有本机依赖项的纯托管代码。"
+description_zh: "在 .NET 中通过 P/Invoke 与 LibraryImport 正确调用原生（C/C++）库。涵盖函数签名、字符串封送、内存生命周期、SafeHandle 以及跨平台模式。适用：编写新的 P/Invoke 或 LibraryImport 声明；评审或调试已有的原生互操作代码；为在 .NET 中使用而封装 C 或 C++ 库；诊断托管/原生边界处的崩溃、内存泄漏或内存损坏。不适用于：COM 互操作、C++/CLI 混合模式程序集，或无原生依赖的纯托管代码。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

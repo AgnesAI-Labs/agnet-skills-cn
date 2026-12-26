@@ -1,8 +1,8 @@
 ---
 name: "assemble-ppmplugin"
-name_zh: "组装 Ppmplugin"
+name_zh: "组装 .ppmplugin 包"
 description: "Assemble the final `.ppmplugin` binary bundle for a PAM native extension and verify its contents. First **reconciles** the manifest's declared `entrypoints` against the binaries actually staged — if the manifest declares a platform with no built binary it gates (build it / ship without it / stop) rather than shipping a broken bundle. Then re-runs the plugin's upload-compatibility checks on the reconciled manifest, zips the manifest plus whichever of `android/<PascalName>Plugin.dex` and `ios/<PascalName>Plugin.framework/` are present into `ppmplugin/<name>.ppmplugin`, and verifies the archive layout with `jar tf` (exactly the manifest + the shipped binaries — nothing missing, nothing extra). Output: a statically verified `.ppmplugin` file on disk. Prereqs: `jar` (JDK). Run after /generate-ppmplugin-manifest and the build skill(s)."
-description_zh: "为 PAM 本机扩展组装最终的“.ppmplugin”二进制包并验证其内容。首先**协调**清单声明的“入口点”与实际暂存的二进制文件 - 如果清单声明一个没有构建二进制文件的平台，它会进行控制（构建它/没有它的情况下发布/停止）而不是发送损坏的包。然后在协调后的清单上重新运行插件的上传兼容性检查，将清单以及“android/<PascalName>Plugin.dex”和“ios/<PascalName>Plugin.framework/”中存在的任何一个压缩到“ppmplugin/<name>.ppmplugin”中，并使用“jar tf”验证存档布局（确切地说清单+附带的二进制文件 - 没有丢失，没有额外的内容）。输出：磁盘上静态验证的“.ppmplugin”文件。先决条件：`jar` (JDK)。在 /generate-ppmplugin-manifest 和构建技能之后运行。"
+description_zh: "为 PAM 原生扩展组装最终的 `.ppmplugin` 二进制包并校验其内容。首先把清单中声明的 `entrypoints` 与实际暂存的二进制对齐——若清单声明了某平台却没有构建产物，就设关卡（构建它 / 不带它发布 / 中止），而不是发布一个损坏的包。然后对对齐后的清单重跑插件的上传兼容性检查，将清单与实际存在的 `android/<PascalName>Plugin.dex`、`ios/<PascalName>Plugin.framework/` 一起压缩为 `ppmplugin/<name>.ppmplugin`，再用 `jar tf` 校验归档结构（恰好是清单加已发布的二进制——不缺不多）。输出：磁盘上一个静态校验通过的 `.ppmplugin` 文件。前置条件：`jar`（JDK）。在 /generate-ppmplugin-manifest 和构建技能之后运行。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

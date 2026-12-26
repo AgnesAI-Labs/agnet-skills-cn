@@ -1,8 +1,8 @@
 ---
 name: "roblox-studio-workflow"
-name_zh: "Roblox 工作室工作流"
+name_zh: "《Roblox》Studio 工作流"
 description: "Edits and tests a Roblox place or Rojo project. Use for where scripts and assets belong in Studio, CollectionService tags vs Attributes, source of truth, Studio MCP, execute_luau or selecting a playtest mode. Not for installing Studio MCP (`roblox-get-started`) or Luau syntax (`roblox-luau`)."
-description_zh: "编辑和测试 Roblox 地点或 Rojo 项目。用于脚本和资产在 Studio 中的位置、CollectionService 标签与属性、事实来源、Studio MCP、execute_luau 或选择游戏测试模式。不适用于安装 Studio MCP（`roblox-get-started`）或 Luau 语法（`roblox-luau`）。"
+description_zh: "编辑并测试 Roblox place 或 Rojo 项目。适用于确定脚本与资产在 Studio 中应放在哪里、CollectionService tag 与 Attribute 的取舍、真源（source of truth）、Studio MCP、execute_luau，或选择试玩模式。不适用于安装 Studio MCP（`roblox-get-started`）或 Luau 语法（`roblox-luau`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

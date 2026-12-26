@@ -1,8 +1,8 @@
 ---
 name: "software-architecture"
-name_zh: "软件建筑学"
+name_zh: "软件架构"
 description: "Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software development."
-description_zh: "以质量为中心的软件架构指南。当用户想要编写代码、设计架构、分析代码时，在任何与软件开发相关的情况下，都应该使用这项技能。"
+description_zh: "面向高质量软件架构的指南。当用户希望编写代码、设计架构或分析代码时使用，凡是与软件开发相关的场景都适用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "build-game-monster-system"
-name_zh: "构建游戏怪物系统"
+name_zh: "游戏怪物系统"
 description: "Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts, procedural or imported creature rigs, semantic joints and sockets, hurtboxes and attack volumes, combat animation states, enemy-runtime adapters, LODs, deterministic review fixtures, and validating that every monster follows one shared system."
-description_zh: "为 Three.js 和网页动作游戏构建、集成、审核或重构已装备的怪物。用于怪物资产合同、程序或导入的生物装备、语义关节和插槽、伤害箱和攻击量、战斗动画状态、敌人运行时适配器、LOD、确定性审查装置，并验证每个怪物都遵循一个共享系统。"
+description_zh: "为 Three.js 和 Web 动作游戏构建、集成、审查或重构带绑定的怪物。适用于怪物资产契约、程序化或导入的生物绑定、语义化关节与插槽、受击盒与攻击体积、战斗动画状态、敌人运行时适配器、LOD、确定性的审查夹具，以及验证所有怪物都遵循同一套共享系统。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

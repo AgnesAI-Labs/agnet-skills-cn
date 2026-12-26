@@ -1,8 +1,8 @@
 ---
 name: "browser-extension-builder"
-name_zh: "浏览器扩展构建器"
+name_zh: "浏览器扩展开发"
 description: "Expert in building browser extensions that solve real problems - Chrome, Firefox, and cross-browser extensions. Covers extension architecture, manifest v3, content scripts, popup UIs, monetization strategies, and Chrome Web Store publishing. Use when: browser extension, chrome extension, firefox addon, extension, manifest v3."
-description_zh: "构建解决实际问题的浏览器扩展的专家 - Chrome、Firefox 和跨浏览器扩展。涵盖扩展架构、清单 v3、内容脚本、弹出 UI、货币化策略和 Chrome Web Store 发布。使用时间：浏览器扩展、chrome 扩展、firefox 插件、扩展、manifest v3。"
+description_zh: "构建解决真实问题的浏览器扩展的专家——覆盖 Chrome、Firefox 和跨浏览器扩展。内容涵盖扩展架构、manifest v3、内容脚本、弹窗 UI、变现策略以及 Chrome Web Store 发布。适用于：浏览器扩展、chrome 扩展、firefox 附加组件、extension、manifest v3。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

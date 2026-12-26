@@ -1,8 +1,8 @@
 ---
 name: "skill-integration-tester"
-name_zh: "技能集成测试"
+name_zh: "技能集成测试器"
 description: "Validate multi-skill workflows defined in CLAUDE.md by checking skill existence, inter-skill data contracts (JSON schema compatibility), file naming conventions, and handoff integrity. Use when adding new workflows, modifying skill outputs, or verifying pipeline health before release."
-description_zh: "通过检查技能是否存在、技能间数据契约（JSON 架构兼容性）、文件命名约定和切换完整性，验证 CLAUDE.md 中定义的多技能工作流程。在添加新工作流程、修改技能输出或在发布前验证管道运行状况时使用。"
+description_zh: "通过检查技能是否存在、技能间数据契约（JSON schema 兼容性）、文件命名约定和交接完整性，验证 CLAUDE.md 中定义的多技能工作流。适用于新增工作流、修改技能输出或发布前验证流水线健康度时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

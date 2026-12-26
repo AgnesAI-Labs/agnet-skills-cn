@@ -1,8 +1,8 @@
 ---
 name: "rename-process"
-name_zh: "重命名处理"
+name_zh: "项目重命名迁移"
 description: "Coordinate project or repository renames and moves involving Git, BB, services, or multiple machines. Preserve work and history while updating operational paths. Excludes ordinary file, code-symbol, and thread-title renames."
-description_zh: "协调涉及 Git、BB、服务或多台计算机的项目或存储库重命名和移动。在更新操作路径的同时保留工作和历史记录。不包括普通文件、代码符号和线程标题重命名。"
+description_zh: "协调涉及 Git、BB、服务或多台机器的项目或仓库重命名与迁移。在更新运维路径的同时保全工作和历史。不包含普通文件、代码符号和 thread 标题的重命名。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

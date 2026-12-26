@@ -1,8 +1,8 @@
 ---
 name: "prompt-library"
-name_zh: "提示词图书馆"
+name_zh: "提示词库"
 description: "Curated collection of high-quality prompts for various use cases. Includes role-based prompts, task-specific templates, and prompt refinement techniques. Use when user needs prompt templates, role-play prompts, or ready-to-use prompt examples for coding, writing, analysis, or creative tasks."
-description_zh: "针对各种用例精选的高质量提示集合。包括基于角色的提示、特定于任务的模板和提示细化技术。当用户需要提示模板、角色扮演提示或即用型提示示例来执行编码、写作、分析或创意任务时使用。"
+description_zh: "针对各类场景的高质量提示精选集。包含基于角色的提示、面向具体任务的模板和提示优化技巧。适用于用户需要提示模板、角色扮演提示，或用于编码、写作、分析、创作任务的现成提示示例时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

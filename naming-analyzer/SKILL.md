@@ -1,8 +1,8 @@
 ---
 name: "naming-analyzer"
-name_zh: "命名分析器"
+name_zh: "命名分析"
 description: "Suggest better variable, function, and class names based on context and conventions."
-description_zh: "根据上下文和约定建议更好的变量、函数和类名称。"
+description_zh: "根据上下文与约定，为变量、函数和类建议更好的名称。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

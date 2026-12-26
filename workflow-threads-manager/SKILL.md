@@ -1,8 +1,8 @@
 ---
 name: "workflow-threads-manager"
-name_zh: "工作流 Threads 管理器"
+name_zh: "多线程会话管理工作流"
 description: "Oversee the other Claude threads (sessions) working on the same project. Check what each is doing, confirm finished work is merged to main, has its changelog entry with screenshots, and is live, archive threads that are truly done, and restart or flag threads that were cut off. Use when the user says \"check threads\", \"check new changes\", \"are the threads merged and pushed\", \"archive the done threads\", or asks what the other sessions are up to. Project specifics (changelog format, live site, capture folders) go in an optional local references/<project>.md next to this skill."
-description_zh: "监督在同一项目上工作的其他克劳德线程（会话）。检查每个人正在做什么，确认已完成的工作已合并到主干，其更改日志条目带有屏幕截图，并且处于活动状态，存档真正完成的线程，并重新启动或标记已被切断的线程。当用户说“检查线程”、“检查新更改”、“线程是否已合并并推送”、“存档已完成的线程”或询问其他会话在做什么时使用。项目细节（变更日志格式、实时站点、捕获文件夹）位于此技能旁边的可选本地引用/<project>.md 中。"
+description_zh: "监管同一项目上其他正在工作的 Claude 线程（会话）。检查各自在做什么，确认已完成的工作已合并到 main、有带截图的更新日志条目并且已上线；归档真正完成的线程，并重启或标记被中断的线程。适用于用户说“check threads”、“check new changes”、“are the threads merged and pushed”、“archive the done threads”，或询问其他会话在做什么时。项目相关内容（更新日志格式、线上站点、截图目录）写在本技能旁可选的本地 references/<project>.md 中。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

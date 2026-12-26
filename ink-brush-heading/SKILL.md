@@ -1,8 +1,8 @@
 ---
 name: "ink-brush-heading"
-name_zh: "墨水刷子标题"
+name_zh: "水墨笔刷标题"
 description: "Create authentic hand-painted dry-brush ink and calligraphy headings for websites, combining bespoke generated horsehair brush artwork optically extracted into zero-halo transparent WebP/PNG assets with accessible HTML markup and cohesive brush/editorial typography pairing. Use when the user asks for a painting-style heading, hand-brushed calligraphy title, custom ink typography, or sumi-e / watercolor display lettering over photography or 3D scenes."
-description_zh: "为网站创建真实的手绘干笔墨水和书法标题，将光学提取的定制生成的马毛画笔艺术作品与可访问的 HTML 标记和内聚画笔/编辑排版配对结合到零光晕透明 WebP/PNG 资源中。当用户要求在摄影或 3D 场景上使用绘画风格标题、手写书法标题、自定义墨水排版或 sumi-e/水彩显示字体时使用。"
+description_zh: "为网站创建真正手绘质感的干笔水墨与书法标题，把定制生成的马尾毛画笔图形光学提取为零光晕的透明 WebP/PNG 素材，搭配无障碍 HTML 标记和协调的笔刷/编辑风排版。适用于用户要求绘画风标题、手写毛笔书法标题、定制水墨排版，或覆于摄影或 3D 场景之上的水墨画/水彩展示字体时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

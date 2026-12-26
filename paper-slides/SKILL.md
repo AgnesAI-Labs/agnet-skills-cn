@@ -1,8 +1,8 @@
 ---
 name: "paper-slides"
-name_zh: "论文幻灯片"
+name_zh: "论文演讲幻灯片生成"
 description: "Generate conference presentation slides (beamer LaTeX → PDF + editable PPTX) from a compiled paper, with speaker notes and full talk script. Use when user says \"做PPT\", \"做幻灯片\", \"make slides\", \"conference talk\", \"presentation slides\", \"生成slides\", \"写演讲稿\", or wants beamer slides for a conference talk."
-description_zh: "从已编译的论文生成会议演示幻灯片（beamer LaTeX → PDF + 可编辑的 PPTX），包含演讲者笔记和完整的演讲脚本。当用户说“做PPT”、“幻灯片做”、“制作幻灯片”、“会议演讲”、“演示幻灯片”、“生成幻灯片”、“写演讲稿”或想要为会议演讲使用投影仪幻灯片时使用。"
+description_zh: "从已编译的论文生成会议演讲幻灯片（beamer LaTeX → PDF + 可编辑 PPTX），含演讲者备注与完整讲稿。当用户说 \"做PPT\"、\"做幻灯片\"、\"make slides\"、\"conference talk\"、\"presentation slides\"、\"生成slides\"、\"写演讲稿\"，或想要会议演讲用的 beamer 幻灯片时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

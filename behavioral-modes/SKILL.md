@@ -1,8 +1,8 @@
 ---
 name: "behavioral-modes"
-name_zh: "行为的 Modes"
+name_zh: "AI 行为模式"
 description: "AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type."
-description_zh: "人工智能操作模式（集思广益、实施、调试、审查、教学、交付、编排）。用于根据任务类型调整行为。"
+description_zh: "AI 行为模式（头脑风暴、实现、调试、审查、教学、发布、编排）。用于根据任务类型调整行为。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

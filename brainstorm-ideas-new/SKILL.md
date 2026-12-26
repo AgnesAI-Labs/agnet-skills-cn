@@ -1,8 +1,8 @@
 ---
 name: "brainstorm-ideas-new"
-name_zh: "Brainstorm Ideas 新"
+name_zh: "新产品创意头脑风暴"
 description: "Brainstorm feature ideas for a new product in initial discovery from PM, Designer, and Engineer perspectives. Use when starting product discovery for a new product, exploring features for a startup idea, or doing initial ideation."
-description_zh: "从项目经理、设计师和工程师的角度集思广益，在最初的发现过程中对新产品的功能创意进行头脑风暴。在开始新产品的产品发现、探索启动想法的功能或进行初步构思时使用。"
+description_zh: "从产品经理、设计师和工程师视角，为处于初期探索阶段的新产品做功能创意发想。适用于启动新产品发现、为创业点子探索功能，或进行初步创意构想。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

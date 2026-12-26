@@ -1,8 +1,8 @@
 ---
 name: "game-bosses"
-name_zh: "游戏 Bosses"
+name_zh: "游戏首领战"
 description: "Design, implement or debug a playable boss fight with readable tells, committed attacks, phase changes, counterplay and persistent rewards. Use for a new guardian, a boss that feels unfair, a move that hits through cover or a multi-part creature whose attacks miss their animation cues."
-description_zh: "设计、实现或调试可玩的 Boss 战，其中包含可读的故事、持续的攻击、阶段变化、反击和持久奖励。用于新的守护者、感觉不公平的老板、穿过掩体的移动或攻击错过动画提示的多部分生物。"
+description_zh: "设计、实现或调试可玩的 Boss 战，包含清晰可读的预警、坚定的出招、阶段变化、反制手段和持续奖励。适用于全新守卫、让人感到不公平的 Boss、能穿透掩体命中的招式，或攻击与动画提示对不上的多部位生物。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "paper-compile"
-name_zh: "论文编译"
+name_zh: "论文 LaTeX 编译"
 description: "Compile LaTeX paper to PDF, fix errors, and verify output. Use when user says \"编译论文\", \"compile paper\", \"build PDF\", \"生成PDF\", or wants to compile LaTeX into a submission-ready PDF."
-description_zh: "将 LaTeX 论文编译为 PDF、修复错误并验证输出。当用户说“编译论文”、“编译论文”、“构建 PDF”、“生成 PDF”或想要将 LaTeX 编译为可提交的 PDF 时使用。"
+description_zh: "把 LaTeX 论文编译为 PDF，修复错误并校验输出。当用户说 \"编译论文\"、\"compile paper\"、\"build PDF\"、\"生成PDF\"，或想要把 LaTeX 编译成可直接投稿的 PDF 时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

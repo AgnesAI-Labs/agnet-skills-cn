@@ -1,8 +1,8 @@
 ---
 name: "nextjs-best-practices"
-name_zh: "Next.js 最佳 Practices"
+name_zh: "《Next.js》最佳实践"
 description: "Next.js App Router principles. Server Components, data fetching, routing patterns."
-description_zh: "Next.js 应用程序路由器原理。服务器组件、数据获取、路由模式。"
+description_zh: "Next.js App Router 原则。Server Components、数据获取、路由模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

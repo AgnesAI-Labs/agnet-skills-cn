@@ -1,8 +1,8 @@
 ---
 name: "plugin-settings"
-name_zh: "插件 Settings"
+name_zh: "插件设置模式"
 description: "This skill should be used when the user asks about \"plugin settings\", \"store plugin configuration\", \"user-configurable plugin\", \".local.md files\", \"plugin state files\", \"read YAML frontmatter\", \"per-project plugin settings\", or wants to make plugin behavior configurable. Documents the .claude/plugin-name.local.md pattern for storing plugin-specific configuration with YAML frontmatter and markdown content."
-description_zh: "当用户询问“插件设置”、“存储插件配置”、“用户可配置插件”、“.local.md 文件”、“插件状态文件”、“读取 YAML frontmatter”、“每个项目插件设置”或想要使插件行为可配置时，应使用此技能。记录 .claude/plugin-name.local.md 模式，用于使用 YAML frontmatter 和 markdown 内容存储特定于插件的配置。"
+description_zh: "当用户询问“plugin settings”“store plugin configuration”“user-configurable plugin”“.local.md files”“plugin state files”“read YAML frontmatter”“per-project plugin settings”，或想让插件行为可配置时使用本技能。记录用 YAML frontmatter 和 markdown 内容存储插件专属配置的 .claude/plugin-name.local.md 模式。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

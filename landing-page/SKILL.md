@@ -1,8 +1,8 @@
 ---
 name: "landing-page"
-name_zh: "落地页页面"
+name_zh: "高转化落地页设计"
 description: "Use when designing or rewriting a high-converting landing page (single-offer page) for SaaS/apps/services. Covers structure, layout patterns, conversion strategies, copywriting, SEO/AEO, and common pitfalls."
-description_zh: "在为 SaaS/应用程序/服务设计或重写高转化率登陆页面（单一优惠页面）时使用。涵盖结构、布局模式、转换策略、文案、SEO/AEO 和常见陷阱。"
+description_zh: "适用于为 SaaS/应用/服务设计或改写高转化落地页（单一报价页面）时。涵盖结构、布局模式、转化策略、文案、SEO/AEO 和常见陷阱。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "post-training-slime"
-name_zh: "帖子训练粘液"
+name_zh: "slime 强化学习后训练"
 description: "Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM models, implementing custom data generation workflows, or needing tight Megatron-LM integration for RL scaling."
-description_zh: "为使用 Slime（Megatron+SGLang 框架）进行 RL 的 LLM 后期训练提供指导。在训练 GLM 模型、实施自定义数据生成工作流程或需要紧密的 Megatron-LM 集成以进行 RL 扩展时使用。"
+description_zh: "指导使用 slime（Megatron+SGLang 框架）对 LLM 进行 RL 后训练。适用于训练 GLM 模型、实现自定义数据生成工作流，或需要与 Megatron-LM 紧密集成以扩展 RL 时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

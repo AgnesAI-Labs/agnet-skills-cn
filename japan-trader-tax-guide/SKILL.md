@@ -1,8 +1,8 @@
 ---
 name: "japan-trader-tax-guide"
-name_zh: "日本交易员税务指南"
+name_zh: "日本交易者税务指南"
 description: "Educational workflow and reference guide for Japan-resident solo traders holding US stocks and ETFs. Covers New NISA vs tokutei-kouza (特定口座) account placement, 10% US dividend withholding and foreign tax credit (外国税額控除) interplay, and capital-gains / loss-carryforward basics for swing trades. Not tax or legal advice."
-description_zh: "针对持有美国股票和 ETF 的日本居民个体交易者的教育工作流程和参考指南。涵盖新 NISA 与 tokutei-kouza（特定座口）账户配置、10% 美国股息预扣和外国税收抵免（外国税额控除）相互作用，以及波动交易的资本利得/损失结转基础知识。不是税务或法律建议。"
+description_zh: "面向居住在日本、持有美股和 ETF 的个人交易者的教学型工作流与参考指南。涵盖新 NISA 与特定口座（tokutei-kouza）的账户配置、10% 美国股息预扣税与外国税额控除的衔接，以及波段交易的资本利得与亏损结转基础。不构成税务或法律建议。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

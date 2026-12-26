@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-project-guidelines-example"
-name_zh: "CC 技能项目 Guidelines 示例"
+name_zh: "项目规范示例"
 description: "Project Guidelines Skill (Example)"
-description_zh: "项目指导技能（示例）"
+description_zh: "项目规范技能（示例）"
 author: "affaan-m"
 version: "1.0"
 license: MIT

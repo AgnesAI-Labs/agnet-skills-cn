@@ -1,8 +1,8 @@
 ---
 name: "red-team-tools"
-name_zh: "红色团队工具"
+name_zh: "红队工具与方法论"
 description: "This skill should be used when the user asks to \"follow red team methodology\", \"perform bug bounty hunting\", \"automate reconnaissance\", \"hunt for XSS vulnerabilities\", \"enumerate subdomains\", or needs security researcher techniques and tool configurations from top bug bounty hunters."
-description_zh: "当用户要求“遵循红队方法”、“执行错误赏金狩猎”、“自动侦察”、“寻找 XSS 漏洞”、“枚举子域”，或者需要来自顶级错误赏金猎人的安全研究人员技术和工具配置时，应该使用此技能。"
+description_zh: "当用户提出 “follow red team methodology”、“perform bug bounty hunting”、“automate reconnaissance”、“hunt for XSS vulnerabilities”、“enumerate subdomains”，或需要顶级漏洞赏金猎人的安全研究技巧与工具配置时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

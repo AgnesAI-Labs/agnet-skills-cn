@@ -1,8 +1,8 @@
 ---
 name: "skill-share"
-name_zh: "技能分享"
+name_zh: "技能创建与 Slack 分享"
 description: "A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery."
-description_zh: "该技能可创建新的 Claude 技能并使用 Rube 在 Slack 上自动共享它们，以实现无缝团队协作和技能发现。"
+description_zh: "创建新的 Claude 技能，并使用 Rube 自动分享到 Slack，实现团队协作与技能发现。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "wireshark-analysis"
-name_zh: "Wireshark 分析"
+name_zh: "《Wireshark》网络流量分析"
 description: "This skill should be used when the user asks to \"analyze network traffic with Wireshark\", \"capture packets for troubleshooting\", \"filter PCAP files\", \"follow TCP/UDP streams\", \"detect network anomalies\", \"investigate suspicious traffic\", or \"perform protocol analysis\". It provides comprehensive techniques for network packet capture, filtering, and analysis using Wireshark."
-description_zh: "当用户要求“使用 Wireshark 分析网络流量”、“捕获数据包进行故障排除”、“过滤 PCAP 文件”、“跟踪 TCP/UDP 流”、“检测网络异常”、“调查可疑流量”或“执行协议分析”时，应使用此技能。它提供了使用 Wireshark 进行网络数据包捕获、过滤和分析的全面技术。"
+description_zh: "当用户提出 “analyze network traffic with Wireshark”、“capture packets for troubleshooting”、“filter PCAP files”、“follow TCP/UDP streams”、“detect network anomalies”、“investigate suspicious traffic” 或 “perform protocol analysis” 时使用。本技能提供使用 Wireshark 进行网络数据包捕获、过滤和分析的全面技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

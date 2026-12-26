@@ -1,8 +1,8 @@
 ---
 name: "c-pro"
-name_zh: "C 亲"
+name_zh: "C 语言开发"
 description: "Write efficient C code with proper memory management, pointer"
-description_zh: "使用适当的内存管理、指针编写高效的 C 代码"
+description_zh: "编写高效的 C 代码，妥善管理内存并正确处理指针。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

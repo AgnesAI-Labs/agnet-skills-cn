@@ -1,8 +1,8 @@
 ---
 name: "json-canvas"
-name_zh: "JSON 画布"
+name_zh: "JSON Canvas 画布"
 description: "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian."
-description_zh: "创建和编辑包含节点、边、组和连接的 JSON Canvas 文件 (.canvas)。在处理 .canvas 文件、创建视觉画布、思维导图、流程图或用户在 Obsidian 中提及 Canvas 文件时使用。"
+description_zh: "创建和编辑 JSON Canvas 文件（.canvas），包含节点、边、分组与连接。适用于处理 .canvas 文件、创建可视化画布、思维导图、流程图，或用户提到 Obsidian 中的 Canvas 文件时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

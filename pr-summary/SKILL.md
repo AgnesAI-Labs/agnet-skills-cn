@@ -1,8 +1,8 @@
 ---
 name: "pr-summary"
-name_zh: "PR 摘要"
+name_zh: "更新 PR 摘要"
 description: "Refresh the current pull request description from its net changes, following the repository's PR template, when asked to update or write the PR summary. Works in any Scenario repository, whatever its default branch."
-description_zh: "当要求更新或写入 PR 摘要时，按照存储库的 PR 模板，从其净更改中刷新当前拉取请求描述。适用于任何场景存储库，无论其默认分支如何。"
+description_zh: "当被要求更新或撰写 PR 摘要时，按照仓库的 PR 模板，依据净变更刷新当前 pull request 的描述。适用于任何 Scenario 仓库，无论默认分支是什么。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

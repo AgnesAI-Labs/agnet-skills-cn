@@ -1,8 +1,8 @@
 ---
 name: "blue-laser-clean-glass-layout"
-name_zh: "蓝色激光干净玻璃布局"
+name_zh: "蓝色激光玻璃布局"
 description: "Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboard structure."
-description_zh: "创建一个干净的深色玻璃布局系统，具有薄薄的蓝色激光氛围、磨砂高级外壳和抛光仪表板结构。"
+description_zh: "创建干净的深色玻璃布局系统，带纤细的蓝色激光氛围、磨砂高级外壳和精致的仪表盘结构。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

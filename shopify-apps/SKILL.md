@@ -1,8 +1,8 @@
 ---
 name: "shopify-apps"
-name_zh: "Shopify 应用"
+name_zh: "《Shopify》应用开发"
 description: "Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and app extensions. Use when: shopify app, shopify, embedded app, polaris, app bridge."
-description_zh: "Shopify 应用程序开发的专家模式，包括 Remix/React Router 应用程序、带有 App Bridge 的嵌入式应用程序、webhook 处理、GraphQL 管理 API、Polaris 组件、计费和应用程序扩展。使用场合：shopify 应用程序、shopify、嵌入式应用程序、polaris、应用程序桥。"
+description_zh: "Shopify 应用开发的专家模式，涵盖 Remix/React Router 应用、基于 App Bridge 的嵌入式应用、webhook 处理、GraphQL Admin API、Polaris 组件、计费和扩展。适用于：shopify app、shopify、embedded app、polaris、app bridge。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

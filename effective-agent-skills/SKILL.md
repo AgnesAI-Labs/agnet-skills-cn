@@ -1,8 +1,8 @@
 ---
 name: "effective-agent-skills"
-name_zh: "有效的 智能体技能"
+name_zh: "智能体技能编写"
 description: "Write, review, and debug agent skills. Use when creating or editing SKILL.md files, improving skill structure, or diagnosing invocation and execution problems."
-description_zh: "编写、审查和调试代理技能。在创建或编辑 SKILL.md 文件、改进技能结构或诊断调用和执行问题时使用。"
+description_zh: "编写、审阅和调试智能体技能。适用于创建或编辑 SKILL.md 文件、改进技能结构，或诊断技能的调用与执行问题。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

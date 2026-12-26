@@ -1,8 +1,8 @@
 ---
 name: "paper-2-web"
-name_zh: "论文 2 网页"
+name_zh: "《Paper2All》论文多形态转化"
 description: "This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation videos (Paper2Video), and conference posters (Paper2Poster). Use this skill for tasks involving paper dissemination, conference preparation, creating explorable academic homepages, generating video abstracts, or producing print-ready posters from LaTeX or PDF sources."
-description_zh: "将学术论文转换为宣传和演示格式（包括交互式网站 (Paper2Web)、演示视频 (Paper2Video) 和会议海报 (Paper2Poster) 时，应使用此技能。使用此技能来完成涉及论文传播、会议准备、创建可探索的学术主页、生成视频摘要或从 LaTeX 或 PDF 源生成可打印海报的任务。"
+description_zh: "将学术论文转换为宣传和展示形式，包括交互式网站（Paper2Web）、演示视频（Paper2Video）和会议海报（Paper2Poster）。适用于论文传播、会议准备、制作可探索的学术主页、生成视频摘要，或从 LaTeX 或 PDF 源文件生成可直接印刷的海报。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

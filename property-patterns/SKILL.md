@@ -1,8 +1,8 @@
 ---
 name: "property-patterns"
-name_zh: "房产 Patterns"
+name_zh: "《MSBuild》属性模式"
 description: "Diagnose and fix concrete MSBuild property defects in projects and existing shared-file hierarchies. USE FOR: conditions, defaults, append versus overwrite, last-write-wins values, OS/TFM checks, portable paths, normalization, and reviews centered on those property defects. Property defects in Directory.Build.* remain in scope, including overwritten values across parent/child imports and conditions that run before TargetFramework is set, even when the fix changes import order or moves a property group to .targets. DO NOT USE FOR: placement-only or import-only requests with no concrete property defect, such as discovering shared files or choosing which file owns a target or customization (use directory-build-organization); item operations; target structure; broad reviews without a concrete property defect; non-MSBuild work."
-description_zh: "诊断并修复项目和现有共享文件层次结构中的具体 MSBuild 属性缺陷。用于：条件、默认值、追加与覆盖、最后写入获胜值、OS/TFM 检查、可移植路径、规范化以及以这些属性缺陷为中心的审查。 Directory.Build.* 中的属性缺陷仍然存在于范围内，包括跨父/子导入的覆盖值以及在设置 TargetFramework 之前运行的条件，即使修复更改了导入顺序或将属性组移动到 .targets 也是如此。请勿用于：没有具体属性缺陷的仅放置或仅导入请求，例如发现共享文件或选择哪个文件拥有目标或自定义（使用目录构建组织）；物品操作；目标结构；没有具体财产缺陷的广泛审查；非 MSBuild 工作。"
+description_zh: "诊断并修复项目与现有共享文件层级中的具体 MSBuild 属性缺陷。适用：条件、默认值、追加与覆盖、后写覆盖（last-write-wins）的值、OS/TFM 判断、可移植路径、归一化，以及围绕这些属性缺陷的评审。Directory.Build.* 中的属性缺陷也在范围内，包括父子导入之间被覆盖的值、在 TargetFramework 设置之前就运行的条件，即使修复需要改变导入顺序或把 property group 移到 .targets。不适用于：没有具体属性缺陷、只涉及放置或导入的请求，例如发现共享文件或选择由哪个文件拥有某个 target 或定制（改用 directory-build-organization）；项操作；target 结构；无具体属性缺陷的宽泛评审；非 MSBuild 工作。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

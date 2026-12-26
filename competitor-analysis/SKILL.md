@@ -1,8 +1,8 @@
 ---
 name: "competitor-analysis"
-name_zh: "竞争对手分析"
+name_zh: "竞品分析"
 description: "Analyze competitors with strengths, weaknesses, and differentiation opportunities. Identifies direct competitors and maps the competitive landscape. Use when doing competitive research, preparing a competitive brief, or finding differentiation opportunities."
-description_zh: "分析竞争对手的优势、劣势和差异化机会。识别直接竞争对手并绘制竞争格局。在进行竞争性研究、准备竞争性简报或寻找差异化机会时使用。"
+description_zh: "分析竞品的优势、劣势与差异化机会，识别直接竞争对手并绘制竞争格局。适用于做竞品调研、准备竞争简报，或寻找差异化机会。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

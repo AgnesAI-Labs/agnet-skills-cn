@@ -1,8 +1,8 @@
 ---
 name: "scenario-formats"
-name_zh: "Scenario Formats"
+name_zh: "《Scenario》多尺寸格式适配"
 description: "Use when one approved visual, image or video, must ship at many sizes or placements through Scenario: adapting a master to 1:1, 4:5, 9:16, or 16:9, social formats for feeds and stories, YouTube thumbnails, storefront capsules and app store graphics, marketplace product images, link previews, display banners, a website hero, or choosing between crop, resize, expand, and generative reframe. Keywords: aspect ratio, resize, reframe, outpaint, expand, derivative, safe zone, thumbnail, banner."
-description_zh: "当一个经过批准的视觉效果、图像或视频必须通过场景以多种尺寸或位置发布时使用：将母版调整为 1:1、4:5、9:16 或 16:9、提要和故事的社交格式、YouTube 缩略图、店面胶囊和应用程序商店图形、市场产品图像、链接预览、显示横幅、网站英雄，或在裁剪、调整大小、扩展和生成重构之间进行选择。关键词：长宽比、调整大小、重构、外涂、扩展、衍生、安全区、缩略图、横幅。"
+description_zh: "适用于把同一个已批准的视觉素材（图片或视频）通过 Scenario 输出到多种尺寸或投放位：把主素材适配为 1:1、4:5、9:16 或 16:9，信息流与快拍社交格式，YouTube 缩略图，商店胶囊位与应用商店图，电商平台商品图，链接预览，展示广告横幅，网站主视觉，或在裁剪、缩放、扩展与生成式重构图之间做选择。关键词：aspect ratio、resize、reframe、outpaint、expand、derivative、safe zone、thumbnail、banner。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

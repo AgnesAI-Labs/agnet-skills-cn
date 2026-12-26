@@ -1,8 +1,8 @@
 ---
 name: "curviate-network"
-name_zh: "Curviate 网络"
+name_zh: "《Curviate》人脉管理"
 description: "Grow and manage a LinkedIn network with the Curviate CLI. Covers `connect` (send with a note, sent, received, accept, decline, cancel), `profile follow`/`unfollow`, `profile relations`, `profile followers` and `profile following`, the de-duplication signal for a connect loop, and the invitation propagation delay. Use when sending or withdrawing connection requests, triaging received invitations, following a member, or listing connections and followers."
-description_zh: "使用 Curviate CLI 发展和管理 LinkedIn 网络。涵盖“连接”（带注释发送、发送、接收、接受、拒绝、取消）、“个人资料关注”/“取消关注”、“个人资料关系”、“个人资料关注者”和“个人资料关注”、连接循环的重复数据删除信号以及邀请传播延迟。在发送或撤回连接请求、对收到的邀请进行分类、关注成员或列出连接和关注者时使用。"
+description_zh: "使用 Curviate CLI 拓展和管理 LinkedIn 人脉。涵盖 `connect`（带附言发送、sent、received、accept、decline、cancel）、`profile follow`/`unfollow`、`profile relations`、`profile followers` 和 `profile following`、connect 循环中的去重信号，以及邀请传递延迟。用于发送或撤回连接请求、处理收到的邀请、关注成员，或列出联系人与关注者时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

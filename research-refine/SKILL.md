@@ -1,8 +1,8 @@
 ---
 name: "research-refine"
-name_zh: "研究精炼"
+name_zh: "研究方案细化"
 description: "Turn a vague research direction into a problem-anchored, elegant, frontier-aware, implementation-oriented method plan via iterative GPT-6-Astra review. Use when the user says \"refine my approach\", \"帮我细化方案\", \"decompose this problem\", \"打磨idea\", \"refine research plan\", \"细化研究方案\", or wants a concrete research method that stays simple, focused, and top-venue ready instead of a vague or overbuilt idea."
-description_zh: "通过迭代 GPT-6-Astra 评审，将模糊的研究方向转变为以问题为中心、优雅、前沿意识、以实施为导向的方法计划。当用户说“完善我的方法”、“帮我细化方案”、“分解这个问题”、“改进想法”、“细化研究计划”、“细化研究方案”时使用，或者想要一个简单、专注和顶级的具体研究方法，而不是模糊或过度构建的想法。"
+description_zh: "通过迭代式 GPT-6-Astra 评审，把模糊的研究方向变成问题锚定、简洁优雅、有前沿意识、面向实现的方法方案。当用户说 \"refine my approach\"、\"帮我细化方案\"、\"decompose this problem\"、\"打磨idea\"、\"refine research plan\"、\"细化研究方案\"，或想要一个具体、简洁聚焦、达到顶会水准的研究方法而不是含糊或过度堆砌的 idea 时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

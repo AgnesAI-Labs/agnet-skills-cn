@@ -1,8 +1,8 @@
 ---
 name: "graph-query"
-name_zh: "图查询"
+name_zh: "《AI Maestro》代码图谱查询"
 description: "Query the code graph database to understand component relationships, dependencies, and change impact. Use when the user asks to \"find callers\", \"check dependencies\", \"what uses this\", \"show relationships\", \"find serializers\", or when reading code and needing to understand what depends on a component before modifications."
-description_zh: "查询代码图数据库以了解组件关系、依赖关系和更改影响。当用户要求“查找调用者”、“检查依赖关系”、“使用它的用途”、“显示关系”、“查找序列化程序”时，或者在阅读代码并需要在修改之前了解组件依赖项时使用。"
+description_zh: "查询代码图谱数据库，了解组件关系、依赖和变更影响。适用于用户说 “find callers”、“check dependencies”、“what uses this”、“show relationships”、“find serializers”，或在阅读代码、修改前需要先弄清哪些部分依赖某个组件时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

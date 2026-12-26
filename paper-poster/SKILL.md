@@ -1,8 +1,8 @@
 ---
 name: "paper-poster"
-name_zh: "论文海报"
+name_zh: "论文海报（已弃用）"
 description: "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters."
-description_zh: "已弃用 — 由 /paper-poster-html 取代。仅保留作为肌肉记忆的重定向；请勿用于新海报。"
+description_zh: "已弃用——由 /paper-poster-html 取代。仅为肌肉记忆保留的重定向，请勿用于新海报。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

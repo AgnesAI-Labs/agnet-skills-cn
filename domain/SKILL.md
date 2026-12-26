@@ -1,8 +1,8 @@
 ---
 name: "domain"
-name_zh: "领域"
+name_zh: "《Railway》域名管理"
 description: "Add, view, or remove domains for Railway services. Use when user wants to add a domain, generate a railway domain, check current domains, get the URL for a service, or remove a domain."
-description_zh: "添加、查看或删除铁路服务的域。当用户想要添加域、生成铁路域、检查当前域、获取服务的 URL 或删除域时使用。"
+description_zh: "为 Railway 服务添加、查看或移除域名。当用户想添加域名、生成 railway 域名、查看当前域名、获取服务的 URL 或移除域名时使用。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

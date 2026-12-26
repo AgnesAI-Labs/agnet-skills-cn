@@ -1,8 +1,8 @@
 ---
 name: "institutional-flow-tracker"
-name_zh: "制度性的流量追踪器"
+name_zh: "机构资金流追踪"
 description: "Use this skill to track institutional investor ownership changes and portfolio flows using 13F filings data. Analyzes hedge funds, mutual funds, and other institutional holders to identify stocks with significant smart money accumulation or distribution. Helps discover stocks before major moves by following where sophisticated investors are deploying capital."
-description_zh: "使用此技能可以使用 13F 备案数据跟踪机构投资者所有权变化和投资组合流动。分析对冲基金、共同基金和其他机构持有人，以确定具有大量智能资金积累或分配的股票。通过跟踪经验丰富的投资者如何配置资金，帮助在重大波动之前发现股票。"
+description_zh: "使用 13F 申报数据追踪机构投资者的持股变动和组合资金流。分析对冲基金、共同基金等机构持有人，找出存在明显聪明资金吸筹或派发的股票。通过跟踪成熟投资者的资金流向，帮助在重大行情发生前发现标的。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "coordinate-components"
-name_zh: "Coordinate 组件"
+name_zh: "《Blazor》组件状态协调"
 description: "Share state between components that don't have a direct parent-child parameter relationship, using cascading values, scoped services with change events, or CascadingValueSource via DI. USE WHEN the user needs a CascadingParameter or CascadingValue that works across render mode boundaries, a shopping cart or notification count accessible from multiple pages, a theme or user preference cascaded app-wide, or when components in different parts of the tree must react when shared data changes. Also USE WHEN cascading values aren't reaching interactive children in per-page interactivity mode, or when the user needs to understand scoped vs singleton service lifetime for state on Blazor Server. DO NOT USE for direct parent-child parameter passing or EventCallback (see author-component), for persisting state across prerender-to-interactive transitions (see support-prerendering), or for service abstractions for data fetching in Auto/WebAssembly (see fetch-and-send-data)."
-description_zh: "使用级联值、具有更改事件的作用域服务或通过 DI 的 CascadingValueSource，在没有直接父子参数关系的组件之间共享状态。当用户需要跨渲染模式边界工作的 CascadingParameter 或 CascadingValue、可从多个页面访问的购物车或通知计数、应用程序范围级联的主题或用户首选项，或者当共享数据更改时树的不同部分中的组件必须做出反应时使用。当级联值未到达每页交互模式下的交互式子项时，或者当用户需要了解 Blazor 服务器上的状态的作用域与单例服务生命周期时，也可以使用。请勿用于直接父子参数传递或 EventCallback（请参阅作者组件）、跨预渲染到交互式转换的持久状态（请参阅支持预渲染）或用于在 Auto/WebAssembly 中获取数据的服务抽象（请参阅获取和发送数据）。"
+description_zh: "在不存在直接父子参数关系的组件之间共享状态，可使用级联值、带变更事件的 scoped 服务，或通过 DI 的 CascadingValueSource。当用户需要：能跨渲染模式边界生效的 CascadingParameter 或 CascadingValue；可从多个页面访问的购物车或通知计数；应用级级联的主题或用户偏好；或组件树不同部分的组件必须在共享数据变化时响应。也适用于：按页面交互模式下级联值无法到达交互式子组件，或需要理解 Blazor Server 上 scoped 与 singleton 服务生命周期对状态的影响。不适用于：直接父子传参或 EventCallback（见 author-component）、跨预渲染到交互式过渡的状态持久化（见 support-prerendering），或 Auto/WebAssembly 中数据获取的服务抽象（见 fetch-and-send-data）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

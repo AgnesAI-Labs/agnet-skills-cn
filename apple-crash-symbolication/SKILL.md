@@ -1,8 +1,8 @@
 ---
 name: "apple-crash-symbolication"
-name_zh: "Apple 崩溃 Symbolication"
+name_zh: "《Apple》崩溃日志符号化"
 description: "Symbolicate .NET runtime frames in Apple platform .ips crash logs (iOS, tvOS, Mac Catalyst, macOS). Extracts UUIDs and addresses from the native backtrace, locates dSYM debug symbols, and runs atos to produce function names with source file and line numbers. Automatically downloads .dwarf symbols from the Microsoft symbol server using Mach-O UUIDs. USE FOR triaging a .NET MAUI or Mono app crash from an .ips file on any Apple platform, resolving native backtrace frames in libcoreclr or libmonosgen-2.0 to .NET runtime source code, retrieving .ips crash logs from a connected iOS device or iPhone, or investigating EXC_CRASH, EXC_BAD_ACCESS, SIGABRT, or SIGSEGV originating from the .NET runtime. DO NOT USE FOR pure Swift/Objective-C crashes with no .NET components, or Android tombstone files. INVOKES Symbolicate-Crash.ps1 script, atos, dwarfdump, idevicecrashreport."
-description_zh: "在 Apple 平台 .ips 崩溃日志（iOS、tvOS、Mac Catalyst、macOS）中对 .NET 运行时框架进行符号化。从本机回溯中提取 UUID 和地址，定位 dSYM 调试符号，并运行 atos 以生成带有源文件和行号的函数名称。使用 Mach-O UUID 自动从 Microsoft 符号服务器下载 .dwarf 符号。用于对任何 Apple 平台上的 .ips 文件中的 .NET MAUI 或 Mono 应用程序崩溃进行分类，将 libcoreclr 或 libmonosgen-2.0 中的本机回溯帧解析为 .NET 运行时源代码，从连接的 iOS 设备或 iPhone 检索 .ips 崩溃日志，或调查源自 .NET 运行时的 EXC_CRASH、EXC_BAD_ACCESS、SIGABRT 或 SIGSEGV。请勿用于没有 .…"
+description_zh: "对 Apple 平台 .ips 崩溃日志（iOS、tvOS、Mac Catalyst、macOS）中的 .NET 运行时栈帧进行符号化。从原生回溯中提取 UUID 与地址，定位 dSYM 调试符号，并运行 atos 得到带源文件与行号的函数名。会按 Mach-O UUID 自动从 Microsoft 符号服务器下载 .dwarf 符号。适用：根据 .ips 文件排查任意 Apple 平台上的 .NET MAUI 或 Mono 应用崩溃、把 libcoreclr 或 libmonosgen-2.0 中的原生回溯帧解析到 .NET 运行时源码、从已连接的 iOS 设备或 iPhone 获取 .ips 崩溃日志，或调查来自 .NET 运行时的 EXC_CRASH、EXC_BAD_ACCESS、SIGABRT 或 SIGSEGV。不适用于不含 .NET 组件的纯 Swift/Objective-C 崩溃，或 Android tombstone 文件。调用：Symbolicate-Crash.ps1 脚本、atos、dwarfdump、idevicecrashreport。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

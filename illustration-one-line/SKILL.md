@@ -1,8 +1,8 @@
 ---
 name: "illustration-one-line"
-name_zh: "插画一线"
+name_zh: "一笔画插画"
 description: "Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding work. One continuous uniform black line (2.3 px at 480 wide) loops and doubles back to draw the whole figure. Flat coral, periwinkle and white patches sit behind the line, wobbly and deliberately knocked 2–6 px out of register like a misprinted riso. Tops carry coral stripe lines, and there is no ground plane, only a squiggle, a curl or a few speed strokes, all on warm beige paper. Covers the palette, a route-building toolkit (tube limbs, hand and shoe loops, wobble patches, masks), poses, composition and a render-critique loop. Use when asked for one-line, single-line, continuous-line, misregistered, riso-style or playful doodle illustrations, for empty states, onboarding, 404 pages, blog headers, feature spots, launch announcements or marketing cards."
-description_zh: "以单行风格绘制原创手写 SVG 点插图，快乐的动作人物从事设计和编码工作。一条连续的均匀黑线（2.3 像素，480 宽）循环并折回以绘制整个图形。扁平的珊瑚色、长春花色和白色斑块位于线条后面，摇摇晃晃，故意将套准偏离 2-6 像素，就像印刷错误的 riso 一样。上衣带有珊瑚条纹线，没有地平面，只有波浪线、卷曲或一些快速笔画，所有这些都在温暖的米色纸张上。涵盖调色板、路线构建工具包（管肢、手环和鞋环、摆动补丁、遮罩）、姿势、构图和渲染评论循环。当需要单行、单行、连续行、注册错误、Riso 风格或有趣的涂鸦插图、空状态、入门、404 页面、博客标题、功能点、发布公告或营销卡时使用。"
+description_zh: "以 One-line 风格绘制原创手写 SVG 点缀插画：欢快的动作人物在做设计与编程工作。一条连续均匀的黑色线（480 宽下 2.3 px）回环折返勾出整个形体。线条后方是扁平的珊瑚色、长春花紫和白色色块，边缘晃动并刻意错位 2–6 px，像印偏了的孔版印刷。上衣带珊瑚色条纹线条，没有地面，只有一段波浪线、一条卷线或几笔速度线，全部画在暖米色纸上。涵盖配色、路线构建工具包（管状四肢、手与鞋的环线、晃动色块、遮罩）、姿势、构图以及渲染—批评循环。适用于用户需要一笔画、单线、连续线条、错位印刷、孔版风格或俏皮涂鸦插画，或用于空状态、引导、404 页、博客头图、功能点睛图、发布公告或营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

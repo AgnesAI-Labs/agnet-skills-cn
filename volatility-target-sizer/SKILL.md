@@ -1,8 +1,8 @@
 ---
 name: "volatility-target-sizer"
-name_zh: "波动性目标尺寸测定器"
+name_zh: "波动率目标仓位计算"
 description: "Compute a volatility-targeted holding weight and the trade quantity needed to reach it, from a user-supplied price CSV. Pure sizing arithmetic (realized volatility, target weight, cap, no-trade band, optional trend multiplier, multi-asset portfolio volatility); not a trading signal. Use when the user asks how much to hold to keep volatility near a chosen target, how to size a 2x ETF, BTC or a multi-asset mix by volatility, or what trade is needed to rebalance."
-description_zh: "根据用户提供的价格 CSV 计算以波动率为目标的持有权重以及达到该权重所需的交易量。纯规模计算（已实现波动率、目标权重、上限、无交易区间、可选趋势乘数、多资产投资组合波动率）；不是交易信号。当用户询问需要持有多少资金才能将波动性保持在选定目标附近、如何根据波动性调整 2 倍 ETF、BTC 或多资产组合的规模，或者需要进行哪些交易来重新平衡时，请使用此选项。"
+description_zh: "根据用户提供的价格 CSV，计算按波动率目标确定的持仓权重以及达到该权重所需的交易数量。纯仓位算术（已实现波动率、目标权重、上限、无交易区间、可选的趋势乘数、多资产组合波动率），不是交易信号。适用于用户询问该持有多少才能使波动率接近选定目标、如何按波动率给 2x ETF、BTC 或多资产组合定仓位，或再平衡需要做多少交易时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

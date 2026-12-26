@@ -1,8 +1,8 @@
 ---
 name: "openapi-to-typescript"
-name_zh: "Openapi TypeScript"
+name_zh: "OpenAPI 转 TypeScript"
 description: "Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to generate types from OpenAPI, convert schema to TS, create API interfaces, or generate TypeScript types from an API specification."
-description_zh: "将 OpenAPI 3.0 JSON/YAML 转换为 TypeScript 接口和类型防护。当用户要求从 OpenAPI 生成类型、将模式转换为 TS、创建 API 接口或从 API 规范生成 TypeScript 类型时，应该使用此技能。"
+description_zh: "将 OpenAPI 3.0 JSON/YAML 转换为 TypeScript 接口和类型守卫。当用户要求从 OpenAPI 生成类型、把 schema 转换为 TS、创建 API 接口，或从 API 规范生成 TypeScript 类型时使用本技能。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

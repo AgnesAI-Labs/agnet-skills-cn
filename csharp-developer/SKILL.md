@@ -1,8 +1,8 @@
 ---
 name: "csharp-developer"
-name_zh: "C# 开发者"
+name_zh: "《C#》开发专家"
 description: "Use when building C# applications with .NET 10+, ASP.NET Core APIs, or Blazor web apps. Builds REST APIs using minimal or controller-based routing, configures database access with Entity Framework Core, implements async patterns and cancellation, and scaffolds Blazor components with state management. Invoke for C#, .NET, ASP.NET Core, Blazor, Entity Framework, EF Core, Minimal API, MAUI, SignalR."
-description_zh: "在使用 .NET 10+、ASP.NET Core API 或 Blazor Web 应用构建 C# 应用程序时使用。使用最小路由或基于控制器的路由构建 REST API，使用 Entity Framework Core 配置数据库访问，实现异步模式和取消，并使用状态管理搭建 Blazor 组件。调用 C#、.NET、ASP.NET Core、Blazor、Entity Framework、EF Core、Minimal API、MAUI、SignalR。"
+description_zh: "适用于使用 .NET 10+、ASP.NET Core API 或 Blazor Web 应用构建 C# 应用时。可使用最小 API 或基于控制器的路由构建 REST API，用 Entity Framework Core 配置数据库访问，实现异步模式和取消机制，并搭建带状态管理的 Blazor 组件。适用于 C#、.NET、ASP.NET Core、Blazor、Entity Framework、EF Core、Minimal API、MAUI、SignalR 等场景。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

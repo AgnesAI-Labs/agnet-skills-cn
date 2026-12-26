@@ -1,8 +1,8 @@
 ---
 name: "instagram-profile-posts"
-name_zh: "Instagram 配置帖子"
+name_zh: "《Instagram》用户主页帖子抓取"
 description: "Scrapes posts from an Instagram user's profile feed including captions, media URLs, like/comment counts, timestamps and location tags. Use when user mentions scraping Instagram posts, download Instagram feed, get posts from Instagram account, IG profile posts, Instagram user posts, pull posts from Instagram, Instagram post list, get someone's Instagram content, batch download Instagram, Instagram media scraper."
-description_zh: "从 Instagram 用户的个人资料源中抓取帖子，包括标题、媒体 URL、点赞/评论计数、时间戳和位置标签。当用户提到抓取 Instagram 帖子、下载 Instagram feed、从 Instagram 帐户获取帖子、IG 个人资料帖子、Instagram 用户帖子、从 Instagram 提取帖子、Instagram 帖子列表、获取某人的 Instagram 内容、批量下载 Instagram、Instagram 媒体抓取时使用。"
+description_zh: "抓取 Instagram 用户主页帖子流，包括文案、媒体 URL、点赞/评论数、时间戳和地点标签。适用于用户提到 scraping Instagram posts、download Instagram feed、get posts from Instagram account、IG profile posts、Instagram user posts、pull posts from Instagram、Instagram post list、get someone's Instagram content、batch download Instagram、Instagram media scraper 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

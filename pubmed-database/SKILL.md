@@ -1,8 +1,8 @@
 ---
 name: "pubmed-database"
-name_zh: "Pubmed 数据库"
+name_zh: "《PubMed》文献数据库"
 description: "Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython (Bio.Entrez). Use this for direct HTTP/REST work or custom API implementations."
-description_zh: "直接 REST API 访问 PubMed。高级布尔/MeSH 查询、电子实用程序 API、批处理、引文管理。对于 Python 工作流程，更喜欢 biopython (Bio.Entrez)。将其用于直接 HTTP/REST 工作或自定义 API 实现。"
+description_zh: "直接通过 REST API 访问 PubMed。支持高级布尔/MeSH 检索、E-utilities API、批量处理和引文管理。用 Python 工作流时优先使用 biopython（Bio.Entrez）；本技能用于直接 HTTP/REST 调用或自定义 API 实现。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

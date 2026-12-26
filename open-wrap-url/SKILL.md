@@ -1,8 +1,8 @@
 ---
 name: "open-wrap-url"
-name_zh: "打开封装 URL"
+name_zh: "打开 Power Apps Wrap 页面"
 description: "Use when the user wants to open the Power Apps Wrap page for an app ID in the active environment."
-description_zh: "当用户想要打开活动环境中应用 ID 的 Power Apps Wrap 页面时使用。"
+description_zh: "当用户想为当前环境中的某个 app ID 打开 Power Apps Wrap 页面时使用。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

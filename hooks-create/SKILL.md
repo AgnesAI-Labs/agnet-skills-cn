@@ -1,8 +1,8 @@
 ---
 name: "hooks-create"
-name_zh: "钩子创建"
+name_zh: "《Claude Code》钩子创建"
 description: "Author a working Claude Code hook from a plain-English description of what it should guarantee or do. You describe the behavior (\"never let the agent edit my migrations\", \"don't stop until the tests pass\", \"log every command\"); this skill picks the right lifecycle event, writes the hook script, and wires it into .claude/settings.json. Use when you want a deterministic guarantee or automation in your AI Layer and don't want to write the hook by hand. The meta-tool for the hooks primitive."
-description_zh: "根据应保证或执行的操作的简单英语描述，编写一个可用的克劳德代码挂钩。您描述行为（“永远不要让代理编辑我的迁移”、“在测试通过之前不要停止”、“记录每个命令”）；该技能选择正确的生命周期事件，编写钩子脚本，并将其连接到 .claude/settings.json 中。当您希望在 AI 层中获得确定性保证或自动化并且不想手动编写钩子时使用。 hooks 原语的元工具。"
+description_zh: "根据用平实英文描述的、应当保证的行为或动作，编写一个可用的 Claude Code hook。你描述想要的行为（“never let the agent edit my migrations”、“don't stop until the tests pass”、“log every command”）；本技能会选出合适的生命周期事件、编写 hook 脚本，并接入 .claude/settings.json。适用于想在自己的 AI 层中获得确定性保障或自动化、又不想手写 hook 时。它是 hook 这一原语的元工具。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

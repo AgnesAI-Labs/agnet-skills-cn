@@ -1,8 +1,8 @@
 ---
 name: "claims-drafting"
-name_zh: "Claims 起草"
+name_zh: "专利权利要求撰写"
 description: "Draft patent claims for an invention. Use when user says \"撰写权利要求\", \"draft claims\", \"写权利要求书\", \"claim drafting\", or wants to create patent claims. The core skill of the patent pipeline."
-description_zh: "起草发明的专利权利要求。当用户说“撰写权利要求”、“起草权利要求”、“撰写权利要求书”、“权利要求起草”或想要创建专利权利要求时使用。专利管道的核心技能。"
+description_zh: "为发明撰写专利权利要求。当用户说 \"撰写权利要求\"、\"draft claims\"、\"写权利要求书\"、\"claim drafting\"，或想要创建专利权利要求时使用。这是专利流水线的核心技能。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

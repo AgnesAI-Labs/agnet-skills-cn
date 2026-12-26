@@ -1,8 +1,8 @@
 ---
 name: "reference-list-builder"
-name_zh: "参考列表构建器"
+name_zh: "推荐人名单整理"
 description: "Format professional references properly and prepare reference materials. Use when the user mentions references, reference list, references page, or preparing referees for a job application."
-description_zh: "正确格式化专业参考文献并准备参考材料。当用户提及参考文献、参考文献列表、参考文献页面或为工作申请准备推荐人时使用。"
+description_zh: "规范排版职业推荐人信息并准备推荐人材料。适用于用户提到推荐人、推荐人名单、推荐人页面，或为求职申请准备推荐人时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

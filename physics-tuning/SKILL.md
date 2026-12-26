@@ -1,8 +1,8 @@
 ---
 name: "physics-tuning"
-name_zh: "物理微调"
+name_zh: "物理调校"
 description: "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel (`platformer`)."
-description_zh: "通过 Godot 检查进行与引擎无关的物理调整：固定时间步长和插值、针对隧道效应的 CCD、阻尼、解算器迭代和碰撞层矩阵。当身体抖动、快速物体穿过墙壁或物理感觉漂浮或错误时使用。不适用于引擎物理 API（“godot-physicals”、“unity-physicals”、“roblox-physicals”、“phaser-arcade-physicals”）或跳跃感（“platformer”）。"
+description_zh: "与引擎无关的物理调校，并带 Godot 检查：固定时间步与插值、防穿透的 CCD、阻尼、求解器迭代次数与碰撞层矩阵。适用于刚体抖动、高速物体穿墙，或物理手感轻飘、异常时。不适用于引擎物理 API（`godot-physics`、`unity-physics`、`roblox-physics`、`phaser-arcade-physics`）或跳跃手感（`platformer`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

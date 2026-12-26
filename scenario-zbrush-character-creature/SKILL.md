@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-character-creature"
-name_zh: "Scenario Zbrush 性格生物"
+name_zh: "《Scenario》ZBrush 角色生物雕刻"
 description: "Use when sculpting a realistic head, face, portrait, body or creature in ZBrush (anatomy, landmarks, proportions, \"the face looks off\", eyes, lips, jaw), adding skin, pores, wrinkles or reptile and dragon scales with alphas, Surface Noise, layers or morph targets, planning subdivision or HD Geometry for a film close-up, reprojecting detail, sculpting cloth folds or running Dynamics cloth, growing FiberMesh fur or hair, making horns, or judging a character sculpt the way a senior character artist would."
-description_zh: "在 ZBrush 中雕刻逼真的头部、脸部、肖像、身体或生物（解剖结构、地标、比例、“脸部看起来不一样”、眼睛、嘴唇、下巴）、使用 Alpha、表面噪波、图层或变形目标添加皮肤、毛孔、皱纹或爬行动物和龙鳞片、为电影特写镜头规划细分或高清几何、重新投影细节、雕刻布料褶皱或运行动态布料、生长 FiberMesh 毛皮或头发、制作角，或以资深角色艺术家的方式判断角色雕刻。"
+description_zh: "在 ZBrush 中雕刻写实头部、面部、肖像、身体或生物时使用（解剖、标志点、比例、「the face looks off」、眼睛、嘴唇、下颌），也用于用 alpha、Surface Noise、图层或 morph target 添加皮肤、毛孔、皱纹或爬行动物与龙的鳞片；为电影特写规划细分级别或 HD Geometry；重投影细节；雕刻布料褶皱或使用 Dynamics 布料；生成 FiberMesh 毛发；制作角；或以资深角色艺术家的标准评审角色雕刻。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

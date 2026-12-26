@@ -1,8 +1,8 @@
 ---
 name: "breakout-trade-planner"
-name_zh: "突破交易规划器"
+name_zh: "突破交易计划生成"
 description: "Generate Minervini-style breakout trade plans from VCP screener output with worst-case risk calculation, portfolio heat management, and Alpaca-compatible order templates (stop-limit bracket for pre-placement, limit bracket for post-confirmation). Use when user has VCP screener results and wants actionable trade plans with entry/stop/target levels and position sizing."
-description_zh: "根据 VCP 筛选器输出生成 Minervini 式突破交易计划，包括最坏情况风险计算、投资组合热度管理和羊驼兼容订单模板（用于预配置的止损限价括号，用于确认后的限价括号）。当用户获得 VCP 筛选结果并想要具有入场/止损/目标水平和头寸规模的可操作交易计划时使用。"
+description_zh: "根据 VCP screener 的输出生成 Minervini 风格的突破交易计划，包含最坏情况风险计算、组合热度管理，以及兼容 Alpaca 的订单模板（预先挂单用 stop-limit bracket，确认后挂单用 limit bracket）。当用户已有 VCP screener 结果，并想要含入场/止损/目标价位与仓位规模的可行交易计划时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

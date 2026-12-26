@@ -1,8 +1,8 @@
 ---
 name: "optimize-web-animations"
-name_zh: "优化网页 Animations"
+name_zh: "Web 动画性能优化"
 description: "Profile, audit, and optimize frontend page performance with emphasis on animation work, memory-leak risks, long-session slowdowns, CSS animations, canvas/WebGL requestAnimationFrame loops, marquees, skeletons, GSAP/Three/Matter effects, timers, listeners, and observers. Use when the user asks to make animations performant, pause offscreen animations, look for memory leaks, profile pages that slow the computer over time, fix janky scrolling, reduce CPU/GPU use, or repeat the \"only play in view\" optimization on React/Vite/Next/frontend pages using Codex Browser."
-description_zh: "分析、审核和优化前端页面性能，重点关注动画工作、内存泄漏风险、长时间会话减速、CSS 动画、canvas/WebGL requestAnimationFrame 循环、选取框、骨架、GSAP/三/物质效果、计时器、侦听器和观察者。当用户要求使动画具有高性能、暂停离屏动画、查找内存泄漏、分析随着时间的推移而减慢计算机速度的页面、修复卡顿滚动、减少 CPU/GPU 使用或使用 Codex 浏览器在 React/Vite/Next/前端页面上重复“仅在视图中播放”优化时使用。"
+description_zh: "以前端页面性能为重点做剖析、审查与优化，覆盖动画开销、内存泄漏风险、长时间运行后的变慢、CSS 动画、canvas/WebGL 的 requestAnimationFrame 循环、跑马灯、骨架屏、GSAP/Three/Matter 特效、定时器、监听器和观察者。适用于用户要求让动画更流畅、暂停离屏动画、排查内存泄漏、剖析越用越慢的页面、修复滚动卡顿、降低 CPU/GPU 占用，或在 React/Vite/Next 前端页面上用 Codex Browser 重复执行「仅视口内播放」类优化。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scroll-3d-scene-tour"
-name_zh: "滚动 3D 场景游览"
+name_zh: "滚动 3D 场景导览"
 description: "Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical chapter rail, and instant Free Orbit handoff. Use when the user asks to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll."
-description_zh: "将任何 Three.js 3D 场景转变为编辑滚动驱动的多章节游览，其中滚动可让摄像机平滑地滑过场景的不同部分，并具有每章焦距、浅焦景深、连续的一天中不同时间的情绪变形、交替磨砂玻璃卡、垂直章节导轨和即时自由轨道切换。当用户要求滚动浏览 3D 站点的不同部分、向 3D 场景添加滚动讲述相机章节或在滚动时改变照明/时间时使用。"
+description_zh: "把任意 Three.js 3D 场景变成编辑风格、由滚动驱动的多章节导览：滚动时相机平滑滑过场景的不同区域，各章节有各自的焦距、浅焦景深、连续变化的时段氛围，还有交替出现的磨砂玻璃卡片、竖向章节导轨，以及可即时切换到 Free Orbit 自由环绕模式。适用于用户要求滚动浏览 3D 站点的不同部分、为 3D 场景添加滚动叙事式相机章节，或在滚动时切换光照与时段氛围。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

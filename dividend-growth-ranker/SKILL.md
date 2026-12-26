@@ -1,8 +1,8 @@
 ---
 name: "dividend-growth-ranker"
-name_zh: "股息增长排名者"
+name_zh: "股息成长股排序"
 description: "Screen and rank US dividend growers using the researched G1 rules: four completed calendar years of regular dividends, at least 5% three-year DPS growth, no annual decrease, and at least 0.5% previous-year dividend yield. Use for G1 stock selection, dated dividend-growth screens, transparent rejection audits, or reproducing historical G1 selections from a documented snapshot. Produce an indicative top-ten allocation and residual BIL weight without RSI, valuation, cash-flow filters, or broker orders."
-description_zh: "使用研究的 G1 规则对美国股息增长者进行筛选和排名：四个完整日历年的定期股息、三年 DPS 增长至少 5%、每年不减少、以及上一年股息收益率至少 0.5%。用于 G1 股票选择、注明日期的股息增长屏幕、透明的拒绝审核或从记录的快照中复制历史 G1 选择。生成指示性前十名分配和剩余 BIL 权重，无需 RSI、估值、现金流过滤器或经纪商订单。"
+description_zh: "依据已研究的 G1 规则筛选并排序美股股息成长股：连续四个完整自然年派发常规股息、三年 DPS 增长至少 5%、年度股息不减少、上一年股息率至少 0.5%。用于 G1 选股、带日期的股息成长筛选、透明的拒绝审计，或从有记录的快照复现历史 G1 选股。产出指示性的前十配比与剩余 BIL 权重，不包含 RSI、估值、现金流筛选，也不涉及券商下单。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

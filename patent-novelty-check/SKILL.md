@@ -1,8 +1,8 @@
 ---
 name: "patent-novelty-check"
-name_zh: "专利新奇检查"
+name_zh: "专利新颖性查新"
 description: "Assess patent novelty and non-obviousness against prior art. Use when user says \"专利查新\", \"patent novelty\", \"可专利性评估\", \"patentability check\", or wants to evaluate if an invention is patentable."
-description_zh: "对照现有技术评估专利的新颖性和非显而易见性。当用户说“专利查新”、“专利新颖性”、“可专利性评估”、“专利性检查”或想要评估一项发明是否可申请专利时使用。"
+description_zh: "对照现有技术评估专利的新颖性与非显而易见性。当用户说 \"专利查新\"、\"patent novelty\"、\"可专利性评估\"、\"patentability check\"，或想评估一项发明是否可专利时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

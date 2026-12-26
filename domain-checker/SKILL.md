@@ -1,8 +1,8 @@
 ---
 name: "domain-checker"
-name_zh: "领域检查器"
+name_zh: "域名批量查询"
 description: "Check domain registration in batches using public RDAP APIs, without keys or login. Use only when the user explicitly invokes /domain-checker."
-description_zh: "使用公共 RDAP API 批量检查域注册，无需密钥或登录。仅当用户显式调用 /domain-checker 时使用。"
+description_zh: "通过公开的 RDAP API 批量查询域名注册情况，无需密钥或登录。仅在用户明确调用 /domain-checker 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

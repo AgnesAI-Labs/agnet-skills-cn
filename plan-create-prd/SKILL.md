@@ -1,8 +1,8 @@
 ---
 name: "plan-create-prd"
-name_zh: "计划创建 PRD"
+name_zh: "产品 PRD 生成"
 description: "Interactive, problem-first PRD generator — interviews the user to surface the thesis (the problem, and WHY build it) and a falsifiable hypothesis, then writes a focused PRODUCT-level PRD (problem · evidence · hypothesis · users · MVP · success metrics · non-goals · open questions). Use at the start of a greenfield effort to discuss the product. A PRD is INTENT (what/why), never engineering decisions (how) — those are the `plan-architecture` skill's spec."
-description_zh: "交互式、问题优先的 PRD 生成器 — 采访用户以提出论文（问题以及为什么构建它）和可证伪的假设，然后编写重点产品级 PRD（问题·证据·假设·用户·MVP·成功指标·非目标·开放性问题）。在绿地工作开始时使用来讨论产品。 PRD 是意图（什么/为什么），而不是工程决策（如何）——这些是“计划架构”技能的规范。"
+description_zh: "交互式、问题优先的 PRD 生成器——通过访谈用户提炼论题（问题是什么，以及为什么值得做）和可被证伪的假设，然后写出一份聚焦的产品级 PRD（问题 · 证据 · 假设 · 用户 · MVP · 成功指标 · 非目标 · 未决问题）。适用于全新项目启动时讨论产品。PRD 是意图（做什么/为什么），绝不是工程决策（怎么做）——工程决策属于 plan-architecture 技能的规范。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

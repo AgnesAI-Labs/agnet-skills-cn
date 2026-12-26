@@ -1,8 +1,8 @@
 ---
 name: "intended-vs-implemented"
-name_zh: "有意的 VS Implemented"
+name_zh: "意图与实现对照"
 description: "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to find where the code does something other than its docs say."
-description_zh: "移至 phuryn/product-engineering，在 ai-shipping 插件中维护；该副本说明了它的去向以及如何安装它。当被要求查找代码在何处执行除文档所述之外的操作时使用。"
+description_zh: "已迁移到 phuryn/product-engineering，由其中的 ai-shipping 插件维护；本副本只说明迁到哪里以及如何安装。当你需要找出代码在哪些地方与文档描述不一致时使用。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

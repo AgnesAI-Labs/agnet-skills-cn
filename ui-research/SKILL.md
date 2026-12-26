@@ -1,8 +1,8 @@
 ---
 name: "ui-research"
-name_zh: "UI 研究"
+name_zh: "界面设计调研"
 description: "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent. Use when the user asks to research a component, pattern, flow, or interaction, asks \"how do the best apps do this?\", wants references, prior art, or inspiration before designing, or asks for UI research to hand off. Not for research unrelated to interfaces. For building several versions to compare use prototype; for naming an effect use animation-vocabulary."
-description_zh: "在构建之前研究一个 UI 问题 - 打开最能解决该问题的产品、开源组件和文档，衡量它们的作用（状态、键盘、动作、复制），并将其转化为具有该项目精确值的建议。可以将结果作为切换提示传递给另一个代理。当用户要求研究组件、模式、流程或交互，询问“最好的应用程序如何做到这一点？”，在设计之前需要参考、现有技术或灵感，或要求交接 UI 研究时使用。不适用于与接口无关的研究。为了构建多个版本以进行比较，请使用原型；使用动画词汇来命名效果。"
+description_zh: "在动手构建前调研 UI 问题——打开解决得最好的产品、开源组件与文档，测量它们的做法（状态、键盘、动效、文案），并汇总成一份带本项目精确取值的建议。可以把结果作为交接提示词交给另一个智能体。适用于用户要求调研组件、模式、流程或交互，问「how do the best apps do this?」，在设计前想要参考、先例或灵感，或需要把 UI 调研交接出去时。不适用于与界面无关的调研。要构建多个版本作对比请用 prototype；要给效果命名请用 animation-vocabulary。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "chembl-database"
-name_zh: "Chembl 数据库"
+name_zh: "《ChEMBL》生物活性数据库"
 description: "Query ChEMBL's bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioactivity data (IC50, Ki), find inhibitors, perform SAR studies, for medicinal chemistry."
-description_zh: "查询 ChEMBL 的生物活性分子和药物发现数据。按结构/性质搜索化合物、检索生物活性数据（IC50、Ki）、查找抑制剂、执行 SAR 研究以及药物化学。"
+description_zh: "查询 ChEMBL 的生物活性分子与药物研发数据。按结构或性质搜索化合物，获取生物活性数据（IC50、Ki），查找抑制剂，开展 SAR 研究，用于药物化学。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

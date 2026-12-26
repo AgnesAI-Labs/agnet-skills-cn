@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-performance"
-name_zh: "Scenario Unreal 性能"
+name_zh: "《Scenario》Unreal 性能优化"
 description: "Use when an Unreal Engine 5.8 project misses its frame rate or stutters: \"optimize to 60 fps\", \"we run at 38 fps\", CPU or GPU bound, game or render thread too long, hitches, traversal or shader stutter (PSO), GC spikes, camera-cut spikes, Lumen, Nanite, VSM, ray tracing, foliage, crowds or Niagara too expensive, async compute, stat unit, ProfileGPU, Unreal Insights, TraceQuery, snapshothitches, scalability and device profiles, dynamic resolution and TSR, streaming budgets, or proving a fix with before and after captures."
-description_zh: "当虚幻引擎 5.8 项目错过其帧速率或卡顿时使用：“优化到 60 fps”、“我们以 38 fps 运行”、CPU 或 GPU 限制、游戏或渲染线程太长、故障、遍历或着色器卡顿 (PSO)、GC 峰值、相机剪切峰值、Lumen、Nanite、VSM、光线追踪、树叶、人群或 Niagara 太昂贵、异步计算、统计单元、ProfileGPU、Unreal Insights、TraceQuery、snapshothitches、可扩展性和设备配置文件、动态分辨率和 TSR、流预算或通过捕获前后证明修复。"
+description_zh: "Unreal Engine 5.8 项目达不到帧率或出现卡顿时使用：「optimize to 60 fps」「we run at 38 fps」、CPU 或 GPU 瓶颈、游戏线程或渲染线程耗时过长、卡顿、漫游或着色器卡顿（PSO）、GC 尖峰、切镜尖峰、Lumen、Nanite、VSM、光线追踪、植被、人群或 Niagara 开销过大、async compute、stat unit、ProfileGPU、Unreal Insights、TraceQuery、snapshothitches、可扩展性与设备配置、动态分辨率与 TSR、流送预算，或用修复前后的抓取数据证明修复有效。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

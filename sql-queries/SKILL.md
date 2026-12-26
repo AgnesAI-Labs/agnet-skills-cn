@@ -1,8 +1,8 @@
 ---
 name: "sql-queries"
-name_zh: "SQL 查询"
+name_zh: "SQL 查询生成"
 description: "Generate SQL queries from natural language descriptions. Supports BigQuery, PostgreSQL, MySQL, and other dialects. Reads database schemas from uploaded diagrams or documentation. Use when writing SQL, building data reports, exploring databases, or translating business questions into queries."
-description_zh: "从自然语言描述生成 SQL 查询。支持 BigQuery、PostgreSQL、MySQL 和其他方言。从上传的图表或文档中读取数据库架构。在编写 SQL、构建数据报告、探索数据库或将业务问题转换为查询时使用。"
+description_zh: "根据自然语言描述生成 SQL 查询，支持 BigQuery、PostgreSQL、MySQL 等方言。可从上传的图表或文档中读取数据库 schema。适用于编写 SQL、制作数据报表、探索数据库，或把业务问题转成查询。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

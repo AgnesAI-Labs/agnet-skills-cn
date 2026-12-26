@@ -1,8 +1,8 @@
 ---
 name: "sci-fi-punk-worlds"
-name_zh: "Sci Fi 朋克世界"
+name_zh: "科幻与朋克世界"
 description: "Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk."
-description_zh: "Blender 的科幻和朋克世界艺术指导，包括硬科幻、太空、赛博朋克、蒸汽朋克、柴油朋克、原子朋克、太阳朋克、生物朋克和时钟朋克。"
+description_zh: "为 Blender 提供科幻与朋克世界美术指导，涵盖硬科幻、太空、赛博朋克、蒸汽朋克、柴油朋克、原子朋克、太阳朋克、生物朋克与发条朋克。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "threejs-weather"
-name_zh: "Three.js 天气"
+name_zh: "《Three.js》天气系统"
 description: "Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a storm that is the rain leaned on rather than a second system, lightning on its own light with thunder scheduled by distance, snow that blows up into blizzards and keeps settling until the ground goes white, wet ground with puddles and splashes, and looping ambience that has no seam. Use for scene atmosphere, seasonal states, hero backdrops, or any world where clear/rain/storm/snow needs to be a control the viewer can turn."
-description_zh: "将天气放入 Three.js 场景中，该场景读取为天气 - 雨锚定在视锥体内，风暴是雨所依赖的而不是第二个系统，闪电自发光，雷声按距离安排，雪吹成暴风雪并不断下沉，直到地面变白，潮湿的地面上有水坑和飞溅，以及无缝的循环氛围。用于场景气氛、季节状态、英雄背景或任何需要观看者可以控制晴朗/雨/暴风雨/雪的世界。"
+description_zh: "为 Three.js 场景加入真正像天气的天气：锚定在视锥内的雨；由同一场雨加强而不是另起一套系统的暴风雨；自带光源、雷声按距离排期的闪电；能吹成暴风雪并持续堆积直至地面变白的雪；带积水和水花的湿地面；以及无接缝的循环环境音。适用于场景氛围、季节性状态、主视觉背景，或任何需要让晴/雨/暴风雨/雪成为观看者可切换的控制项的世界。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

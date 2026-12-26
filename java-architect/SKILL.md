@@ -1,8 +1,8 @@
 ---
 name: "java-architect"
-name_zh: "Java 建筑师"
+name_zh: "《Java》架构设计"
 description: "Use when building, configuring, or debugging enterprise Java applications with Spring Boot 3.x, microservices, or reactive programming. Invoke to implement WebFlux endpoints, optimize JPA queries and database performance, configure Spring Security with OAuth2/JWT, or resolve authentication issues and async processing challenges in cloud-native Spring applications."
-description_zh: "在使用 Spring Boot 3.x、微服务或反应式编程构建、配置或调试企业 Java 应用程序时使用。调用以实现 WebFlux 端点、优化 JPA 查询和数据库性能、使用 OAuth2/JWT 配置 Spring Security，或解决云原生 Spring 应用程序中的身份验证问题和异步处理挑战。"
+description_zh: "适用于使用 Spring Boot 3.x、微服务或响应式编程来构建、配置或调试企业级 Java 应用时。可用于实现 WebFlux 端点、优化 JPA 查询和数据库性能、配置带 OAuth2/JWT 的 Spring Security，或解决云原生 Spring 应用中的认证问题和异步处理难题。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

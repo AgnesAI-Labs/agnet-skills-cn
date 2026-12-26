@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-waf-cost-optimization"
-name_zh: "Google 云瓦夫成本优化"
+name_zh: "《Google Cloud》WAF 成本优化"
 description: "Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify cost requirements and constraints, and provide actionable recommendations for building cost-efficient workloads on Google Cloud."
-description_zh: "基于 Google Cloud 架构完善的框架 (WAF) 生成 Google Cloud 工作负载的成本优化指南。用于评估工作负载、确定成本要求和限制，并提供在 Google Cloud 上构建经济高效的工作负载的可行建议。"
+description_zh: "基于 Google Cloud Well-Architected Framework（WAF）为 Google Cloud 工作负载生成成本优化建议。用于评估工作负载、识别成本需求与约束，并为在 Google Cloud 上构建成本高效的工作负载提供可执行的建议。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "remotion"
-name_zh: "远程"
+name_zh: "《Remotion》React 视频制作"
 description: "Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling"
-description_zh: "Remotion 的最佳实践和综合指南 - 在 React 中使用动画、合成和媒体处理进行程序化视频创建"
+description_zh: "Remotion 的最佳实践与完整指南——在 React 中以编程方式制作视频，涵盖动画、合成与媒体处理。"
 author: "remotion-dev"
 version: "1.0.0"
 license: MIT

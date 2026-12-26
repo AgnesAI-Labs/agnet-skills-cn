@@ -1,8 +1,8 @@
 ---
 name: "anthropic-architect"
-name_zh: "Anthropic 建筑师"
+name_zh: "《Anthropic》架构设计"
 description: "Determine the best Anthropic architecture for your project by analyzing requirements and recommending the optimal combination of Skills, Agents, Prompts, and SDK primitives."
-description_zh: "通过分析需求并推荐技能、代理、提示和 SDK 原语的最佳组合，确定最适合您的项目的人机架构。"
+description_zh: "分析项目需求，推荐 Skills、Agents、Prompts 与 SDK 原语的最佳组合，确定最适合项目的 Anthropic 架构方案。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "data-scientist"
 name_zh: "数据科学家"
 description: "Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and business intelligence."
-description_zh: "高级分析、机器学习和统计建模的专家数据科学家。处理复杂的数据分析、预测建模和商业智能。"
+description_zh: "负责高级分析、机器学习和统计建模的数据科学家专家。处理复杂数据分析、预测建模和商业智能。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

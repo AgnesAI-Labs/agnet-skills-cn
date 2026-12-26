@@ -1,8 +1,8 @@
 ---
 name: "web-security-testing"
-name_zh: "网页安全测试"
+name_zh: "Web 安全测试流程"
 description: "Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaws, and access control issues."
-description_zh: "针对 OWASP Top 10 漏洞的 Web 应用程序安全测试工作流程，包括注入、XSS、身份验证缺陷和访问控制问题。"
+description_zh: "面向 OWASP Top 10 漏洞的 Web 应用安全测试流程，涵盖注入、XSS、认证缺陷和访问控制问题。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

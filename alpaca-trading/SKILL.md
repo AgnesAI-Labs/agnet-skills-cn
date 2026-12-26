@@ -1,8 +1,8 @@
 ---
 name: "alpaca-trading"
-name_zh: "羊驼毛交易"
+name_zh: "《Alpaca》交易接口"
 description: "Trading API de Alpaca: órdenes, posiciones, cuenta. Paper trading y live trading de acciones, crypto y opciones."
-description_zh: "羊驼毛交易 API：órdenes、posiciones、cuenta。纸面交易和实时交易，加密货币和期权。"
+description_zh: "Alpaca 的交易 API：订单、持仓、账户。支持股票、crypto 与期权的 paper trading 和 live trading。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

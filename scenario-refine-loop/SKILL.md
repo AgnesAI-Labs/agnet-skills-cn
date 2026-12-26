@@ -1,8 +1,8 @@
 ---
 name: "scenario-refine-loop"
-name_zh: "Scenario 精炼循环"
+name_zh: "《Scenario》精修迭代循环"
 description: "Use when a Scenario output must be checked and improved rather than accepted first roll: iterating a generation until it matches the brief, fixing a batch that came back off-brief, retrying failed shots methodically, wiring an automated generate, review, revise loop, or deciding whether to re-prompt, swap references, inpaint, post-process, or change model. Keywords: refine, iterate, critique, review loop, QA, self-correction, verify, acceptance criteria, retry, drift."
-description_zh: "当必须检查和改进场景输出而不是接受第一卷时使用：迭代一代直到它与概要匹配，修复临时返回的批次，有条不紊地重试失败的镜头，连接自动生成，审查，修改循环，或决定是否重新提示，交换引用，修复，后处理或更改模型。关键词：细化、迭代、批评、审查循环、QA、自我纠正、验证、验收标准、重试、漂移。"
+description_zh: "当 Scenario 的输出需要检查并改进、而不是一次抽卡就接受时使用：反复迭代生成直到符合简报、修复偏离简报的批次、有条理地重试失败镜头、搭建「生成—审查—修改」的自动化循环，或决定该重新写提示词、更换参考图、局部重绘、后期处理还是换模型。关键词：细化、迭代、评审、审查循环、QA、自我纠正、验证、验收标准、重试、偏离。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

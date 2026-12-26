@@ -1,8 +1,8 @@
 ---
 name: "github-workflow-automation"
-name_zh: "GitHub 工作流自动化"
+name_zh: "《GitHub》工作流自动化"
 description: "Automate GitHub workflows with AI assistance. Includes PR reviews, issue triage, CI/CD integration, and Git operations. Use when automating GitHub workflows, setting up PR review automation, creating GitHub Actions, or triaging issues."
-description_zh: "利用 AI 辅助实现 GitHub 工作流程自动化。包括 PR 审查、问题分类、CI/CD 集成和 Git 操作。在自动化 GitHub 工作流程、设置 PR 审核自动化、创建 GitHub Actions 或分类问题时使用。"
+description_zh: "借助 AI 自动化 GitHub 工作流。包括 PR 审查、issue 分流、CI/CD 集成和 Git 操作。当需要自动化 GitHub 工作流、设置 PR 审查自动化、创建 GitHub Actions 或对 issue 进行分流时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

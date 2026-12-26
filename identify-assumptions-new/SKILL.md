@@ -1,8 +1,8 @@
 ---
 name: "identify-assumptions-new"
-name_zh: "识别 Assumptions 新"
+name_zh: "新产品假设识别"
 description: "Identify risky assumptions for a new product idea across 8 risk categories including Go-to-Market, Strategy, and Team. Use when evaluating startup risks, assessing a new product concept, or mapping assumptions for a new venture."
-description_zh: "确定新产品创意的 8 个风险类别的风险假设，包括进入市场、战略和团队。在评估启动风险、评估新产品概念或绘制新企业的假设时使用。"
+description_zh: "跨越 8 类风险类别（包括 Go-to-Market、战略、团队等），识别新产品创意的风险假设。适用于评估创业风险、审视新产品概念，或为新业务梳理假设。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

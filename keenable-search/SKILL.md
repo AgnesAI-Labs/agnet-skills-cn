@@ -1,8 +1,8 @@
 ---
 name: "keenable-search"
-name_zh: "Keenable 搜索"
+name_zh: "《Keenable》网络搜索"
 description: "Web search for agents using the Keenable API. Works without an API key through the free public endpoint; KEENABLE_API_KEY unlocks the keyed endpoint"
-description_zh: "使用 Keenable API 进行网络搜索代理。通过免费的公共端点无需 API 密钥即可工作； KEENABLE_API_KEY 解锁密钥端点"
+description_zh: "使用 Keenable API 为智能体提供网络搜索。通过免费公开端点即可无需 API key 使用；配置 KEENABLE_API_KEY 可解锁带密钥的端点。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

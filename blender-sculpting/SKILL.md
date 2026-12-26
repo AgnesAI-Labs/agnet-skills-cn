@@ -1,8 +1,8 @@
 ---
 name: "blender-sculpting"
-name_zh: "Blender Sculpting"
+name_zh: "《Blender》雕刻建模"
 description: "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking."
-description_zh: "在 Blender 中雕刻有机形态和生物。用于重新拓扑或从高到低烘焙之前的多分辨率细节、体素重新网格、动态拓扑、蒙版、面集和程序雕刻操作。"
+description_zh: "在 Blender 中雕刻有机形体与生物。适用于重拓扑或高低模烘焙前的多级细分细节、体素重构、动态拓扑、遮罩、面组和程序化雕刻操作。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

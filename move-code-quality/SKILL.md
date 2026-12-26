@@ -1,8 +1,8 @@
 ---
 name: "move-code-quality"
-name_zh: "移动代码质量"
+name_zh: "Move 代码质量检查"
 description: "Analyzes Move language packages against the official Move Book Code Quality Checklist. Use this skill when reviewing Move code, checking Move 2024 Edition compliance, or analyzing Move packages for best practices. Activates automatically when working with .move files or Move.toml manifests."
-description_zh: "根据官方 Move Book 代码质量检查表分析 Move 语言包。在查看 Move 代码、检查 Move 2024 版本合规性或分析 Move 包以获得最佳实践时，请使用此技能。使用 .move 文件或 Move.toml 清单时自动激活。"
+description_zh: "对照官方《Move Book Code Quality Checklist》分析 Move 语言包。适用于审查 Move 代码、检查 Move 2024 Edition 合规性，或分析 Move 包的最佳实践时。处理 .move 文件或 Move.toml 清单时自动激活。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

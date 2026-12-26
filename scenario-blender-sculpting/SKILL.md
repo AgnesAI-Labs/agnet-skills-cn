@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-sculpting"
-name_zh: "Scenario Blender Sculpting"
+name_zh: "《Scenario》Blender 雕刻"
 description: "Use when sculpting in Blender through Python: sculpt a head, face or bust, a stylized or cartoon character, a creature or a realistic portrait; block out from primitives; cut planes, a jaw or gonial angle, cheekbones; fix a jaw or face that looks like a ball or balloon; stylized hair clumps; eyelids; an expression or smirk; plan remesh or multires resolution; reproduce Clay Strips, Crease, Draw Sharp, Scrape, Grab or mask moves without a tablet; final clay renders; or when a sculpt operator crashes headless."
-description_zh: "通过 Python 在 Blender 中进行雕刻时使用：雕刻头部、脸部或半身像、风格化或卡通人物、生物或逼真的肖像；阻止原语；切面、下巴或角、颧骨；修复看起来像球或气球的下巴或脸部；风格化的发束；眼睑；表情或傻笑；计划重新网格或多分辨率分辨率；无需平板电脑即可重现粘土条、折痕、锐利绘制、刮擦、抓取或遮罩动作；最终的粘土渲染；或者当雕刻操作员无头坠毁时。"
+description_zh: "当要通过 Python 在 Blender 中雕刻时使用：雕刻头部、面部或半身像、风格化或卡通角色、生物或写实肖像；从基本体起形；切出平面、下颌或下颌角、颧骨；修复像球或气球的下巴或脸；风格化发簇；眼睑；表情或坏笑；规划重网格或 multires 分辨率；不用数位板复现 Clay Strips、Crease、Draw Sharp、Scrape、Grab 或遮罩操作；最终 clay 渲染；或雕刻算子在无头模式崩溃的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

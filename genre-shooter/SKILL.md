@@ -1,8 +1,8 @@
 ---
 name: "genre-shooter"
-name_zh: "流派射手"
+name_zh: "射击品类"
 description: "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language."
-description_zh: "FPS、TPS、射击游戏、大逃杀游戏以及 Blender 中的撤离射击游戏地图和道具的艺术指导，包括视线和封面语言。"
+description_zh: "为 FPS、TPS、射击、大逃杀与撤离类射击游戏的地图与道具提供 Blender 美术指导，包含视距与掩体的设计语言。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

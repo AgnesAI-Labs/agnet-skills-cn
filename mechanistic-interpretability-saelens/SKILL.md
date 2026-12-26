@@ -1,8 +1,8 @@
 ---
 name: "mechanistic-interpretability-saelens"
-name_zh: "机械论的可解释性 Saelens"
+name_zh: "《SAELens》稀疏自编码器"
 description: "Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using SAELens to decompose neural network activations into interpretable features. Use when discovering interpretable features, analyzing superposition, or studying monosemantic representations in language models."
-description_zh: "提供使用 SAELens 训练和分析稀疏自动编码器 (SAE) 的指导，将神经网络激活分解为可解释的特征。在发现可解释的特征、分析叠加或研究语言模型中的单语义表示时使用。"
+description_zh: "指导如何使用 SAELens 训练和分析稀疏自编码器（SAE），将神经网络激活分解为可解释特征。适用于发现可解释特征、分析叠加现象，或研究语言模型中的单语义表示时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

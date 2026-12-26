@@ -1,8 +1,8 @@
 ---
 name: "paper-talk"
-name_zh: "论文谈话"
+name_zh: "会议报告全流程"
 description: "End-to-end conference talk pipeline: paper → slide outline → Beamer + PPTX → per-page polish → assurance checks (claim / citation / anonymity) → final export and report. Default-good for academic conference talks (NeurIPS / ICML / ICLR / VALSE / 投稿 talks). Trigger phrases: \"做 talk\", \"做 PPT 全流程\", \"talk pipeline\", \"end-to-end slides\", \"做演讲\", \"conference talk full workflow\". Use when the user wants the complete talk artifact, not just a slide deck."
-description_zh: "端到端会议演讲流程：论文→幻灯片大纲→Beamer + PPTX→每页润色→保证检查（声明/引用/匿名）→最终导出和报告。默认-适合学术会议演讲（NeurIPS / ICML / ICLR / VALSE / 投稿演讲）。触发短语：“做演讲”、“做 PPT 完整流程”、“演讲流程”、“端到端幻灯片”、“做演讲”、“会议演讲完整流程”。当用户想要完整的谈话工件而不仅仅是幻灯片时使用。"
+description_zh: "端到端会议报告流水线：论文 → 幻灯片大纲 → Beamer + PPTX → 逐页打磨 → 保障性检查（声明 / 引用 / 匿名性）→ 最终导出与报告。对学术会议报告（NeurIPS / ICML / ICLR / VALSE / 投稿 talks）默认即可用。触发短语：\"做 talk\"、\"做 PPT 全流程\"、\"talk pipeline\"、\"end-to-end slides\"、\"做演讲\"、\"conference talk full workflow\"。适用于用户想要完整报告产物、而不仅仅是一套幻灯片的场景。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

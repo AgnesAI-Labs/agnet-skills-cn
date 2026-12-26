@@ -1,8 +1,8 @@
 ---
 name: "plaid-fintech"
-name_zh: "格子 Fintech"
+name_zh: "《Plaid》金融集成"
 description: "Expert patterns for Plaid API integration including Link token flows, transactions sync, identity verification, Auth for ACH, balance checks, webhook handling, and fintech compliance best practices. Use when: plaid, bank account linking, bank connection, ach, account aggregation."
-description_zh: "Plaid API 集成的专家模式，包括链接令牌流、交易同步、身份验证、ACH 身份验证、余额检查、Webhook 处理和金融科技合规性最佳实践。使用场合：格子、银行帐户链接、银行连接、ach、帐户聚合。"
+description_zh: "Plaid API 集成的专家模式，包括 Link token 流程、交易同步、身份验证、用于 ACH 的 Auth、余额查询、webhook 处理和金融科技合规最佳实践。适用场景：plaid、银行账户关联、银行连接、ach、账户聚合。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

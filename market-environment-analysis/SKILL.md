@@ -2,7 +2,7 @@
 name: "market-environment-analysis"
 name_zh: "市场环境分析"
 description: "Comprehensive market environment analysis and reporting tool. Analyzes global markets including US, European, Asian markets, forex, commodities, and economic indicators. Provides risk-on/risk-off assessment, sector analysis, and technical indicator interpretation. Triggers on keywords like market analysis, market environment, global markets, trading environment, market conditions, investment climate, market sentiment, forex analysis, stock market analysis, 相場環境, 市場分析, マーケット状況, 投資環境."
-description_zh: "全面的市场环境分析和报告工具。分析全球市场，包括美国、欧洲、亚洲市场、外汇、大宗商品和经济指标。提供风险规避/风险评估、行业分析和技术指标解读。触发市场分析、市场环境、全球市场、交易环境、市场状况、投资环境、市场情绪、外汇分析、股票市场分析、相场环境、市场分析、マーケット状况、投资环境等关键词。"
+description_zh: "全面的市场环境分析与报告工具。分析包括美股、欧洲和亚洲市场在内的全球市场，以及外汇、大宗商品和经济指标。提供风险偏好/避险（risk-on/risk-off）评估、板块分析和技术指标解读。触发关键词包括 market analysis、market environment、global markets、trading environment、market conditions、investment climate、market sentiment、forex analysis、stock market analysis、相場環境、市場分析、マーケット状況、投資環境 等。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

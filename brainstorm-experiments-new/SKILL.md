@@ -1,8 +1,8 @@
 ---
 name: "brainstorm-experiments-new"
-name_zh: "Brainstorm 实验新"
+name_zh: "新产品实验设计"
 description: "Design lean startup experiments (pretotypes) for a new product. Creates XYZ hypotheses and suggests low-effort validation methods like landing pages, explainer videos, and pre-orders. Use when validating a new product idea, creating pretotypes, or testing market demand."
-description_zh: "为新产品设计精益启动实验（原型）。创建 XYZ 假设并建议轻松的验证方法，例如登陆页面、解释视频和预订单。在验证新产品创意、创建原型或测试市场需求时使用。"
+description_zh: "为新产品设计精益创业式实验（pretotype）。生成 XYZ 假设，并推荐落地页、讲解视频、预售等低成本验证方式。适用于验证新产品想法、制作 pretotype，或测试市场需求。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

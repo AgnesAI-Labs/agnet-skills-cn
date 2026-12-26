@@ -1,8 +1,8 @@
 ---
 name: "unreal-cpp-gameplay"
-name_zh: "Unreal CPP 玩法"
+name_zh: "《Unreal》C++ 玩法"
 description: "Unreal Engine 5 C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds. Use for GENERATED_BODY, Live Coding, \"unresolved external symbol\" or UHT errors. Not for Blueprints (`unreal-blueprints`), Enhanced Input (`unreal-enhanced-input`) or packaging (`unreal-packaging`); engine source builds are out of scope."
-description_zh: "Unreal Engine 5 C++ 游戏代码：UCLASS 和 UPROPERTY 反射、游戏框架、GC 安全指针、Build.cs 和命令行构建。用于 GENERATED_BODY、实时编码、“无法解析的外部符号”或 UHT 错误。不适用于蓝图（`unreal-blueprints`）、增强输入（`unreal-enhanced-input`）或包装（`unreal-packaging`）；引擎源代码构建超出了范围。"
+description_zh: "Unreal Engine 5 的 C++ 玩法代码：UCLASS 与 UPROPERTY 反射、Gameplay Framework、GC 安全的指针、Build.cs 以及命令行构建。适用于 GENERATED_BODY、Live Coding、「unresolved external symbol」或 UHT 报错。不适用于 Blueprint（`unreal-blueprints`）、Enhanced Input（`unreal-enhanced-input`）或打包（`unreal-packaging`）；引擎源码构建不在范围内。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

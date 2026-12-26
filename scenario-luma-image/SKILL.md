@@ -1,8 +1,8 @@
 ---
 name: "scenario-luma-image"
-name_zh: "Scenario Luma 图像"
+name_zh: "《Scenario》Luma 图像生成"
 description: "Use when generating or editing images with Luma Uni-1 models on Scenario via MCP: text-to-image, prompt-based editing of an existing image, style or character reference images with named roles, web search grounding for real-world subjects, rendering exact title text into posters, aspect ratio control, or choosing between Uni-1 Max and Uni-1. Keywords: Luma Labs, Uni-1, Photon, txt2img, img2img, image edit, reference images, webSearch, reasoning image model."
-description_zh: "通过 MCP 在场景上使用 Luma Uni-1 模型生成或编辑图像时使用：文本到图像、基于提示的现有图像编辑、具有命名角色的风格或角色参考图像、现实世界主题的网络搜索基础、将精确的标题文本渲染到海报中、纵横比控制或在 Uni-1 Max 和 Uni-1 之间进行选择。关键词：Luma Labs、Uni-1、Photon、txt2img、img2img、图像编辑、参考图像、webSearch、推理图像模型。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Luma Uni-1 模型生成或编辑图像：text-to-image、基于提示词编辑现有图像、带命名角色的风格或角色参考图、面向真实世界题材的 web search grounding、在海报中渲染精确的标题文字、宽高比控制，或在 Uni-1 Max 与 Uni-1 之间选择。关键词：Luma Labs、Uni-1、Photon、txt2img、img2img、image edit、reference images、webSearch、reasoning image model。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

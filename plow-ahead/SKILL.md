@@ -1,8 +1,8 @@
 ---
 name: "plow-ahead"
-name_zh: "犁前面"
+name_zh: "自主推进执行"
 description: "Use when the user explicitly wants autonomous progress without routine clarification stops: \"plow ahead\", \"do not stop\", \"use your best judgment\", \"keep going until done\", \"finish while I am away\", \"do not ask questions unless truly blocked\", or similar. Convert ordinary ambiguity into stated assumptions, proceed through implementation and validation, stop only for true blockers, and end with a clear recap of decisions, changes, verification, and residual risk."
-description_zh: "当用户明确希望自主进展而无需例行澄清时使用：“继续前进”，“不要停止”，“使用你的最佳判断”，“继续前进直到完成”，“在我离开时完成”，“除非真正被阻止，否则不要问问题”，或类似的。将普通的模糊性转化为既定的假设，继续实施和验证，仅针对真正的阻碍因素停止，最后以对决策、变更、验证和剩余风险的清晰回顾结束。"
+description_zh: "适用于用户明确希望自主推进、不做例行澄清停顿的场景：“plow ahead”、“do not stop”、“use your best judgment”、“keep going until done”、“finish while I am away”、“do not ask questions unless truly blocked” 或类似说法。把一般性的歧义转化为明示的假设，推进实现与验证，只在真正受阻时停下，最后清晰回顾所做的决策、改动、验证与剩余风险。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

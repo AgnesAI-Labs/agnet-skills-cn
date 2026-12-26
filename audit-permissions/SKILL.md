@@ -1,8 +1,8 @@
 ---
 name: "audit-permissions"
-name_zh: "审计 Permissions"
+name_zh: "《Power Pages》表权限审计"
 description: "Audits existing table permissions on a Power Pages site by analyzing them against site code and Dataverse metadata, then GRADES the configuration with deterministic 1–5 scores across 3 security/usability/correctness categories (9 dimensions). Detection is anchored by a recurring-issue catalog so findings and severities stay consistent run-to-run. Generates an HTML report with an at-a-glance verdict and per-category scores in the Overview plus a single list of **major/minor** issues (each major issue labelled permissions-only or upstream-caused with a short justification), and suggested fixes. Use when the user wants to review, verify, check, score, or grade table permissions for security issues. Supports SPA and PAC-downloaded non-SPA sites."
-description_zh: "通过根据站点代码和 Dataverse 元数据进行分析，审核 Power Pages 站点上的现有表权限，然后在 3 个安全性/可用性/正确性类别（9 个维度）中使用确定性 1-5 分对配置进行分级。检测以重复出现的问题目录为基础，因此结果和严重性在每次运行中都保持一致。生成一个 HTML 报告，其中包含概述中的概览结论和每个类别的分数，以及一个 **主要/次要** 问题列表（每个主要问题都标记为仅权限或上游引起，并附有简短的理由）以及建议的修复。当用户想要查看、验证、检查、评分或分级表权限的安全问题时使用。支持 SPA 和 PAC 下载的非 SPA 站点。"
+description_zh: "通过对照站点代码和 Dataverse 元数据分析现有表权限，审计 Power Pages 站点的表权限，再以确定性的 1–5 分在安全/可用性/正确性 3 个类别（9 个维度）上评级。检测以一组常见问题目录为锚，保证每次运行的结果和严重级别一致。生成 HTML 报告，包含概览中的一眼结论与各类别得分，以及单一的 major/minor 问题清单（每个 major 问题标注为仅权限问题或上游导致，并附简短理由）和修复建议。适用于用户想审查、验证、检查、评分或评级表权限的安全问题时。支持 SPA 站点和 PAC 下载的非 SPA 站点。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-caption-studio"
-name_zh: "Scenario 字幕工作室"
+name_zh: "《Scenario》视频字幕生成"
 description: "Use when a video needs its spoken words on screen through Scenario via MCP: burned-in styled captions for a TikTok, Reels, or Shorts cut, ad captions for sound-off feeds, YouTube subtitles, an SRT sidecar, transcription of a clip's audio, captions translated into another language, karaoke or word-by-word styles, or restyling and correcting an existing transcript. Keywords: captions, subtitles, SRT, transcribe, karaoke, word-by-word, burn in, closed captions, translate video, caption style."
-description_zh: "当视频需要通过 MCP 的 Scenario 在屏幕上显示口语文字时使用：TikTok、Reels 或 Shorts 剪辑的内置式字幕、有声提要的广告字幕、YouTube 字幕、SRT sidecar、剪辑音频的转录、翻译成其他语言的字幕、卡拉 OK 或逐字样式，或者重新设计和更正现有转录。关键词：字幕、字幕、SRT、转录、卡拉 OK、逐字、烧录、隐藏式字幕、翻译视频、字幕样式。"
+description_zh: "适用于通过 MCP 用 Scenario 为视频在画面上呈现语音内容：适配 TikTok、Reels 或 Shorts 片段的烧录式样式字幕、面向静音信息流的广告字幕、YouTube 字幕、SRT 外挂文件、片段音频转写、翻译成其他语言的字幕、卡拉 OK 或逐词样式，或重新设计样式并修正已有转写。关键词：captions、subtitles、SRT、transcribe、karaoke、word-by-word、burn in、closed captions、translate video、caption style。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "survival-crafting"
-name_zh: "生存 Crafting"
+name_zh: "生存建造系统设计"
 description: "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. Use for a Minecraft-, Valheim- or Don't Starve-like, or crafting that eats materials or needs that feel like chores. Not for RPG equipment stats (`rpg`), terrain generation (`procedural-gen`) or save files (`save-systems`)."
-description_zh: "在任何引擎中设计生存制作循环：收集、配方和科技树、承载重量、腐败、饥饿和温度以及基地建设。用于 Minecraft、Valheim 或 Don’t Starve 类游戏，或者需要消耗材料或需要做家务的工艺品。不适用于 RPG 装备统计数据 (`rpg`)、地形生成 (`procedural-gen`) 或保存文件 (`save-systems`)。"
+description_zh: "在任意引擎中设计生存建造循环：采集、配方与科技树、负重、腐败、饥饿与温度，以及基地建造。适用于类《Minecraft》《Valheim》或《Don't Starve》的游戏，或制作吞材料、需求像做家务的情况。不适用于 RPG 装备数值（`rpg`）、地形生成（`procedural-gen`）或存档（`save-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

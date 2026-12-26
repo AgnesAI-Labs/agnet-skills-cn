@@ -1,8 +1,8 @@
 ---
 name: "tokenization-huggingface-tokenizers"
-name_zh: "Tokenization Huggingface Tokenizers"
+name_zh: "《HuggingFace》Tokenizers 分词"
 description: "Fast tokenizers optimized for research and production. Rust-based implementation tokenizes 1GB in <20 seconds. Supports BPE, WordPiece, and Unigram algorithms. Train custom vocabularies, track alignments, handle padding/truncation. Integrates seamlessly with transformers. Use when you need high-performance tokenization or custom tokenizer training."
-description_zh: "针对研究和生产进行优化的快速分词器。基于 Rust 的实现在 20 秒内标记 1GB。支持 BPE、WordPiece 和 Unigram 算法。训练自定义词汇、跟踪对齐、处理填充/截断。与变压器无缝集成。当您需要高性能分词器或自定义分词器训练时使用。"
+description_zh: "面向研究与生产优化的快速分词器。基于 Rust 实现，20 秒内可分词 1GB 文本。支持 BPE、WordPiece 和 Unigram 算法。可训练自定义词表、追踪对齐信息、处理填充/截断。与 transformers 无缝集成。适用于需要高性能分词或自定义分词器训练时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

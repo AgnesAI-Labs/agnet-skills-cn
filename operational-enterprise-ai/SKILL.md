@@ -1,8 +1,8 @@
 ---
 name: "operational-enterprise-ai"
-name_zh: "运营的企业 AI"
+name_zh: "企业级 AI 运营页"
 description: "Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, approvals, auditability, exceptions, and rollback. Use for dark cinematic heroes, hairline grids, metric pauses, expandable solution rows, case-study evidence, security proof, and qualified demo or waitlist handoffs."
-description_zh: "创建或重新设计企业人工智能、自动化、安全和运营产品页面，解释系统边界、批准、可审计性、异常和回滚。用于黑暗的电影英雄、细线网格、度量暂停、可扩展的解决方案行、案例研究证据、安全证明以及合格的演示或候补名单交接。"
+description_zh: "创建或重新设计企业 AI、自动化、安全与运维产品页面，说明系统边界、审批、可审计性、异常和回滚。适用于深色电影感主视觉、发丝级网格、指标停顿、可展开的解决方案行、案例证据、安全佐证，以及带资格筛选的演示或候补名单引导。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

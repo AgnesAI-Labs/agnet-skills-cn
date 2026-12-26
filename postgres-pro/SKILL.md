@@ -1,8 +1,8 @@
 ---
 name: "postgres-pro"
-name_zh: "PostgreSQL 亲"
+name_zh: "《PostgreSQL》性能调优"
 description: "Use when optimizing PostgreSQL queries, configuring replication, or implementing advanced database features. Invoke for EXPLAIN analysis, JSONB operations, extension usage, VACUUM tuning, performance monitoring."
-description_zh: "在优化 PostgreSQL 查询、配置复制或实现高级数据库功能时使用。调用 EXPLAIN 分析、JSONB 操作、扩展使用、VACUUM 调整、性能监控。"
+description_zh: "在优化 PostgreSQL 查询、配置复制，或实现高级数据库特性时使用。调用后可做 EXPLAIN 分析、JSONB 操作、扩展使用、VACUUM 调优和性能监控。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

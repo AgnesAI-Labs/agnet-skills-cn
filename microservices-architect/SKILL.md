@@ -1,8 +1,8 @@
 ---
 name: "microservices-architect"
-name_zh: "Microservices 建筑师"
+name_zh: "微服务架构设计"
 description: "Designs distributed system architectures, decomposes monoliths into bounded-context services, recommends communication patterns, and produces service boundary diagrams and resilience strategies. Use when designing distributed systems, decomposing monoliths, or implementing microservices patterns — including service boundaries, DDD, saga patterns, event sourcing, CQRS, service mesh, or distributed tracing."
-description_zh: "设计分布式系统架构，将单体分解为有界上下文服务，推荐通信模式，并生成服务边界图和弹性策略。在设计分布式系统、分解单体应用或实现微服务模式时使用 - 包括服务边界、DDD、saga 模式、事件源、CQRS、服务网格或分布式跟踪。"
+description_zh: "设计分布式系统架构，把单体拆分为限界上下文服务，推荐通信模式，并产出服务边界图和韧性策略。适用于设计分布式系统、拆分单体或实施微服务模式时——包括服务边界、DDD、Saga 模式、事件溯源、CQRS、服务网格或分布式追踪。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

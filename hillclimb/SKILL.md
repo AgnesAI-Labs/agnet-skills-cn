@@ -1,8 +1,8 @@
 ---
 name: "hillclimb"
-name_zh: "Hillclimb"
+name_zh: "内容打磨与评分"
 description: "Load before you score a document, page, screen, deck or email, polish one to a quality bar, or decide if it is good enough to send or publish. Use for \"is this good enough?\", \"make this excellent\" or \"get it to 8/10\". Live signup or checkout flow: conversion-optimization."
-description_zh: "在对文档、页面、屏幕、幻灯片或电子邮件进行评分之前加载，将其完善到质量标准，或决定是否足以发送或发布。用于“这足够好吗？”、“做得很好”或“达到 8/10”。实时注册或结账流程：转化优化。"
+description_zh: "在给文档、页面、界面、演示文稿或邮件打分，把它打磨到质量标准，或判断它是否已经可以发送或发布之前加载。适用于「这样够好了吗」「把它做到优秀」「帮我打到 8 分」。线上正在运行的注册或结账流程请参考 conversion-optimization。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

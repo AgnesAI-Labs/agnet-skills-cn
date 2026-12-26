@@ -1,8 +1,8 @@
 ---
 name: "spec-miner"
-name_zh: "规格矿工"
+name_zh: "代码规格提取"
 description: "Reverse-engineering specialist that extracts specifications from existing codebases. Use when working with legacy or undocumented systems, inherited projects, or old codebases with no documentation. Invoke to map code dependencies, generate API documentation from source, identify undocumented business logic, figure out what code does, or create architecture documentation from implementation. Trigger phrases: reverse engineer, old codebase, no docs, no documentation, figure out how this works, inherited project, legacy analysis, code archaeology, undocumented features."
-description_zh: "从现有代码库中提取规范的逆向工程专家。在处理遗留或无文档的系统、继承的项目或没有文档的旧代码库时使用。调用以映射代码依赖关系、从源代码生成 API 文档、识别未记录的业务逻辑、弄清楚代码的用途，或从实现创建架构文档。触发短语：逆向工程、旧代码库、没有文档、没有文档、弄清楚它是如何工作的、继承的项目、遗留分析、代码考古、未记录的功能。"
+description_zh: "从现有代码库中反推出规格说明的逆向工程专家。适用于遗留系统、没有文档的系统、接手来的项目，或没有任何文档的老代码库。调用场景：梳理代码依赖、从源码生成 API 文档、识别未文档化的业务逻辑、弄清代码到底在做什么，或基于实现编写架构文档。触发语：reverse engineer、old codebase、no docs、no documentation、figure out how this works、inherited project、legacy analysis、code archaeology、undocumented features。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

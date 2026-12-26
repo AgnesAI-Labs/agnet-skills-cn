@@ -1,8 +1,8 @@
 ---
 name: "worktree-guide"
-name_zh: "Worktree 指南"
+name_zh: "工作树并行开发指南"
 description: "Interactive guide for parallel development with Ghostty, git worktrees, and Lazygit. Use when setting up multi-task workflows or learning the worktree system."
-description_zh: "使用 Ghostty、git worktrees 和 Lazygit 进行并行开发的交互式指南。在设置多任务工作流程或学习工作树系统时使用。"
+description_zh: "使用 Ghostty、git worktrees 和 Lazygit 进行并行开发的交互式指南。适用于搭建多任务工作流或学习 worktree 体系时。"
 author: "claude-code-templates"
 version: "1.0"
 license: MIT

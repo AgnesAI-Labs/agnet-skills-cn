@@ -1,8 +1,8 @@
 ---
 name: "eval-performance"
-name_zh: "Eval 性能"
+name_zh: "《MSBuild》求值性能诊断"
 description: "Diagnose measured MSBuild evaluation cost before targets run. USE FOR: evaluation-only repeats under global-property variants, expensive node_modules/.git/bin/obj globs, import depth >20, /pp >10K lines, file-I/O property functions, five-phase evaluation. DO NOT USE FOR: duplicate executions (find-repeated-work-within-one-build), execution bottlenecks (build-perf-diagnostics), incremental rebuilds (incremental-build), non-MSBuild systems."
-description_zh: "在目标运行之前诊断测量的 MSBuild 评估成本。用于：仅在全局属性变体下重复评估，昂贵的node_modules/.git/bin/obj globs，导入深度>20，/pp>10K行，文件I/O属性函数，五阶段评估。请勿用于：重复执行 (find-repeated-work-within-one-build)、执行瓶颈 (build-perf-diagnostics)、增量重建 (incremental-build)、非 MSBuild 系统。"
+description_zh: "在 target 执行之前，诊断实测的 MSBuild 求值开销。适用：全局属性变体下的纯求值重复、昂贵的 node_modules/.git/bin/obj glob、导入深度超过 20、/pp 超过 1 万行、文件 I/O 属性函数、五阶段求值。不适用于：重复执行（find-repeated-work-within-one-build）、执行瓶颈（build-perf-diagnostics）、增量重建（incremental-build）、非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

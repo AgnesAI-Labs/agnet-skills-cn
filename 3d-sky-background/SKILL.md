@@ -2,7 +2,7 @@
 name: "3d-sky-background"
 name_zh: "3D 天空背景"
 description: "Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions."
-description_zh: "为具有程序氛围或全景、地平线雾霾、对齐阳光和连贯环境照明的 3D 场景创建相机正确的天空背景。用于建筑天空、户外 3D 背景、黄金时段和昼夜天空过渡。"
+description_zh: "为 3D 场景创建与相机匹配的天空背景，可用程序化大气或全景图，包含地平线雾霭、方向一致的阳光和协调的环境光照。适用于建筑天空、户外 3D 背景、黄金时段以及昼夜天空过渡。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

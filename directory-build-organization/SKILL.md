@@ -1,8 +1,8 @@
 ---
 name: "directory-build-organization"
-name_zh: "目录构建组织"
+name_zh: "Directory.Build 构建基础设施组织"
 description: "USE ONLY for (1) two or more projects with repeated MSBuild policy, targets, or package versions, or (2) an existing Directory.Build.props/targets/rsp hierarchy with an import, placement, or layering defect. A one-project repo without an existing Directory.Build file is outside scope; do not load this skill. Covers centralizing shared policy and targets, Directory.Packages.props across projects, parent hierarchy/import structure, props-versus-targets placement, and folder/project exceptions. An existing hierarchy defect remains in scope when only one project is affected. For property value or condition semantics use property-patterns. Exclude legacy-to-SDK migration and non-MSBuild systems."
-description_zh: "仅适用于 (1) 两个或多个具有重复 MSBuild 策略、目标或包版本的项目，或 (2) 具有导入、放置或分层缺陷的现有 Directory.Build.props/targets/rsp 层次结构。没有现有 Directory.Build 文件的单项目存储库超出了范围；不要加载该技能。涵盖集中共享策略和目标、跨项目的 Directory.Packages.props、父层次结构/导入结构、道具与目标放置以及文件夹/项目例外。当只有一个项目受到影响时，现有的层次结构缺陷仍然存在。对于属性值或条件语义，请使用属性模式。排除旧版到 SDK 的迁移和非 MSBuild 系统。"
+description_zh: "仅在以下情况使用：(1) 两个或以上项目存在重复的 MSBuild 策略、target 或包版本，或 (2) 已有的 Directory.Build.props/targets/rsp 层级存在导入、放置或分层缺陷。单项目仓库且没有现有 Directory.Build 文件则超出范围，不要加载本技能。涵盖集中化共享策略与 target、跨项目的 Directory.Packages.props、父级层级/导入结构、props 与 targets 的放置，以及文件夹/项目的例外处理。已有的层级缺陷即使只影响一个项目也在范围内。属性值或条件语义请用 property-patterns。不包括旧式到 SDK 风格的迁移和非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-lookdev"
-name_zh: "Scenario Maya Lookdev"
+name_zh: "《Scenario》Maya 外观开发"
 description: "Use when shading an asset in Maya with Arnold: OpenPBR or aiStandardSurface materials, hooking up Substance Painter or UDIM texture sets, color spaces (sRGB, Raw, ACEScg), a normal map that looks wrong, displacement with black holes or faceting, skin SSS, chrome and metals, glass or crystal, car paint, aiStandardHair, porting Standard Surface to OpenPBR, or a lookdev turntable with chrome and gray balls. Also when textures render washed out, too dark or plastic in Arnold."
-description_zh: "使用 Arnold 在 Maya 中对资源进行着色时使用：OpenPBR 或 aiStandardSurface 材质、连接 Substance Painter 或 UDIM 纹理集、色彩空间（sRGB、Raw、ACEScg）、看起来错误的法线贴图、黑洞或小面置换、皮肤 SSS、铬和金属、玻璃或水晶、汽车油漆、aiStandardHair、将标准曲面移植到 OpenPBR 或带有铬和灰色的 Lookdev 转盘球。此外，当阿诺德中的纹理渲染褪色、太暗或塑料时。"
+description_zh: "在 Maya 中用 Arnold 为资产着色时使用：OpenPBR 或 aiStandardSurface 材质、接入 Substance Painter 或 UDIM 贴图集、色彩空间（sRGB、Raw、ACEScg）、法线贴图效果异常、置换出现黑斑或面片感、皮肤 SSS、铬与金属、玻璃或水晶、车漆、aiStandardHair、把 Standard Surface 迁移到 OpenPBR，或制作带铬球和灰球的外观开发转盘。也适用于 Arnold 渲染贴图发白、过暗或呈塑料感的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

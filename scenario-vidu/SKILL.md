@@ -1,8 +1,8 @@
 ---
 name: "scenario-vidu"
-name_zh: "Scenario Vidu"
+name_zh: "《Scenario》Vidu 视频生成"
 description: "Use when generating video with Vidu models on Scenario via MCP: text-to-video, image-to-video from a single still, start and end frame interpolation, reference-to-video keeping characters and props consistent from up to 7 reference images or reference videos, anime-style motion, movement amplitude control, or deciding between Q3, Q2, Q1, and 2.0 tiers. Keywords: Vidu Q3 Pro, Q2 Turbo, Shengshu Technology, T2V, I2V, R2V, Reference2V, start end frame, background music toggle."
-description_zh: "通过 MCP 在场景上使用 Vidu 模型生成视频时使用：文本到视频、单个静止图像到视频、开始和结束帧插值、参考视频使角色和道具与最多 7 个参考图像或参考视频保持一致、动漫风格的运动、运动幅度控制或在 Q3、Q2、Q1 和 2.0 层之间进行决定。关键词：Vidu Q3 Pro、Q2 Turbo、圣数科技、T2V、I2V、R2V、Reference2V、开始结束帧、背景音乐切换。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Vidu 模型生成视频时使用：文生视频、从单张静帧做图生视频、首尾帧插值、用最多 7 张参考图或参考视频保持角色和道具一致的参考转视频、动漫风格运动、运动幅度控制，或在 Q3、Q2、Q1 和 2.0 档位间选择。关键词：Vidu Q3 Pro、Q2 Turbo、Shengshu Technology、T2V、I2V、R2V、Reference2V、首尾帧、背景音乐开关。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

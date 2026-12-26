@@ -1,8 +1,8 @@
 ---
 name: "tavily-web"
-name_zh: "Tavily 网页"
+name_zh: "《Tavily》网络搜索"
 description: "Web search, content extraction, crawling, and research capabilities using Tavily API"
-description_zh: "使用 Tavily API 的网络搜索、内容提取、爬行和研究功能"
+description_zh: "使用 Tavily API 进行网络搜索、内容提取、抓取和研究。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

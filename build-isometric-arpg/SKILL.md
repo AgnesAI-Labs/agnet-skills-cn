@@ -1,8 +1,8 @@
 ---
 name: "build-isometric-arpg"
-name_zh: "构建等距 Arpg"
+name_zh: "等距 ARPG 开发"
 description: "Build or extend a playable isometric action RPG in Three.js, React, or similar web technology. Use for game-loop architecture, camera and movement, zones, combat integration, content data, progression, saves, or production-ready vertical slices."
-description_zh: "使用 Three.js、React 或类似的 Web 技术构建或扩展可玩的等距动作 RPG。用于游戏循环架构、摄像机和移动、区域、战斗集成、内容数据、进度、保存或生产就绪的垂直切片。"
+description_zh: "用 Three.js、React 或类似 Web 技术构建或扩展可玩的等距动作 RPG。适用于游戏循环架构、相机与移动、区域、战斗集成、内容数据、成长、存档，或可直接上线的垂直切片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

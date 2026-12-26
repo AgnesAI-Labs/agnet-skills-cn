@@ -1,8 +1,8 @@
 ---
 name: "canvas-app"
-name_zh: "画布应用"
+name_zh: "Canvas App 创建与编辑"
 description: "Creates or edits a Power Apps Canvas App through the Canvas Authoring MCP coauthoring session. Handles staged experience design, direct and partitioned targeted edits, planned multi-screen changes, responsive layout, and compile-error convergence. Trigger on requests to create, build, generate, modify, update, change, fix, or edit a Canvas App or .pa.yaml files."
-description_zh: "通过 Canvas 创作 MCP 共同创作会话创建或编辑 Power Apps Canvas 应用。处理分阶段的体验设计、直接和分区的有针对性的编辑、计划的多屏幕更改、响应式布局和编译错误收敛。触发创建、构建、生成、修改、更新、更改、修复或编辑 Canvas 应用程序或 .pa.yaml 文件的请求。"
+description_zh: "通过 Canvas Authoring MCP 协同创作会话创建或编辑 Power Apps Canvas App。涵盖分阶段体验设计、直接与分区的定向编辑、有规划的多屏改动、响应式布局以及编译错误收敛。当用户请求创建、构建、生成、修改、更新、更改、修复或编辑 Canvas App 或 .pa.yaml 文件时触发。"
 author: "Microsoft Corporation"
 version: "3.1.0"
 license: MIT

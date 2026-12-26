@@ -1,8 +1,8 @@
 ---
 name: "blender-simulation"
-name_zh: "Blender 模拟"
+name_zh: "《Blender》物理模拟"
 description: "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys."
-description_zh: "模拟 Blender 布料悬垂、刚体碰撞、柔软织物、头发动力学、流体或烟雾。用于固定、碰撞器、缓存烘焙、几何节点物理以及将运动转换为关键点。"
+description_zh: "模拟 Blender 布料垂坠、刚体碰撞、软织物、毛发动力学、流体或烟雾。适用于固定点、碰撞体、缓存烘焙、Geometry Nodes 物理，以及将运动转为关键帧。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

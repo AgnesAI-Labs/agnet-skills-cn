@@ -1,8 +1,8 @@
 ---
 name: "haskell-pro"
-name_zh: "Haskell 亲"
+name_zh: "《Haskell》开发专家"
 description: "Expert Haskell engineer specializing in advanced type systems, pure"
-description_zh: "Haskell 专家工程师，专门研究高级类型系统，纯"
+description_zh: "资深 Haskell 工程师，专精高级类型系统和纯函数式编程。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

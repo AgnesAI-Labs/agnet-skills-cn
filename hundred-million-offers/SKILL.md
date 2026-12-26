@@ -1,8 +1,8 @@
 ---
 name: "hundred-million-offers"
-name_zh: "一百百万 Offers"
+name_zh: "《Grand Slam Offer Creation》方案打造框架"
 description: "Load before you build or review an offer, add bonuses or a guarantee, name a package, set a deadline, or work out why a good product is not selling, even with all the facts given. Use for \"it's too expensive\" or \"nobody is buying\". What price to charge: monetizing-innovation."
-description_zh: "在制定或审查报价、添加奖金或保证、命名套餐、设定截止日期或找出为什么好产品卖不出去之前加载，即使给出了所有事实。用于“太贵了”或“没人买”。收取什么价格：货币化创新。"
+description_zh: "在打造或评审一个产品/服务方案、加入赠品或担保、给套餐命名、设定截止时间，或弄清楚一个好产品为什么卖不动之前加载，即使已给出全部事实也应加载。适用于「太贵了」「没人买」。该定什么价格请参考 monetizing-innovation。"
 author: "wondelai"
 version: "1.6.1"
 license: MIT

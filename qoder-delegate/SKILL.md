@@ -1,8 +1,8 @@
 ---
 name: "qoder-delegate"
-name_zh: "Qoder 代表"
+name_zh: "《Qoder》代码委派"
 description: "Delegate a coding task to the Qoder CLI (`qodercli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user asks to have Qoder implement, fix, refactor, or run a queue of coding tasks while the orchestrator remains the reviewer. DO NOT USE for tasks small enough to do inline, or when the user wants code written directly without delegation."
-description_zh: "将编码任务委托给 Qoder CLI (`qodercli`) 作为后台实现者，然后检查其差异并自行着陆。每当用户要求 Qoder 实施、修复、重构或运行编码任务队列，而编排器仍然是审阅者时，请使用此选项。不要用于小到足以内联执行的任务，或者当用户希望直接编写代码而无需委托时。"
+description_zh: "把编码任务委派给 Qoder CLI（`qodercli`）作为后台实现者，然后自己审查其 diff 并落地。适用于用户要求由 Qoder 实现、修复、重构，或运行一批编码任务且编排器仍作为审查者时。不适用于小到可以直接内联完成的任务，或用户要求直接写代码而不委派的场景。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

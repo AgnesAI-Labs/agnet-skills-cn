@@ -1,8 +1,8 @@
 ---
 name: "architecture-optimization"
-name_zh: "建筑学优化"
+name_zh: "架构优化"
 description: "Load before you speed up a slow API or query, untangle a working app's code, or review a fix for heavy load, even when the user supplies all the facts. Use for \"the site falls over at peak load\" or \"pages time out as data grows\". Code nobody dares change: remove-technical-debt."
-description_zh: "即使用户提供了所有事实，在加速缓慢的 API 或查询、理清正在运行的应用程序的代码或查看重负载的修复之前也要进行加载。用于“站点在峰值负载时崩溃”或“页面随着数据增长而超时”。无人敢更改的代码：删除技术债务。"
+description_zh: "在加速缓慢的 API 或查询、梳理一个能正常运行的应用的代码，或评审应对高负载的修复方案之前加载，即使用户已给出全部事实也应加载。适用于「网站一到高峰就崩」「数据一多页面就超时」。没人敢改的代码请参考 remove-technical-debt。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

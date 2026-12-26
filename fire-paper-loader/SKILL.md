@@ -1,8 +1,8 @@
 ---
 name: "fire-paper-loader"
-name_zh: "火论文装载机"
+name_zh: "烧纸环形加载动画"
 description: "Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so a main thread blocked by the page build cannot freeze it, with a progress count, an even-paced run into the hand-off, and a clean fade to the page. Covers the ember thread and ember gradient, porous char, worker start-up, parallel shader compile with a waited 1-px warm-up draw, hand-off without a stall, reduced motion and hidden-tab behaviour. Use for a loading screen, preloader, page loader, splash, \"kindling\", burn loader, ember ring, burning paper hole, fire loader, or a loader that must keep moving while heavy JavaScript, three.js or shader builds hold the main thread."
-description_zh: "构建一个烧纸环形加载器，其 GLSL 火焰由 Worker 从头部开始在 OffscreenCanvas 上绘制，因此被页面构建阻塞的主线程无法冻结它，具有进度计数、均匀节奏的运行到切换以及干净的淡入页面。涵盖 ember 线程和 ember 渐变、多孔炭、工作启动、并行着色器编译（带有等待的 1 像素热身绘制）、无停顿的交接、减少运动和隐藏选项卡行为。用于加载屏幕、预加载器、页面加载器、启动、“点燃”、燃烧加载器、余烬环、燃烧纸孔、火焰加载器或在繁重的 JavaScript、 Three.js 或着色器构建占据主线程时必须保持移动的加载器。"
+description_zh: "构建烧纸环形加载动画，其 GLSL 火焰由 Worker 在从 head 启动的 OffscreenCanvas 上绘制，这样被页面构建阻塞的主线程无法让它卡住；带进度计数、匀速跑向交接、并干净地淡出到页面。涵盖余烬线程与余烬渐变、多孔焦黑、Worker 启动、并行着色器编译加一次需等待的 1 px 预热绘制、无卡顿交接、减少动效和标签页隐藏行为。适用于加载画面、预加载器、页面加载、启动画面、“kindling”、燃烧加载、余烬环、烧纸孔洞、火焰加载，或必须在大量 JavaScript、three.js 或着色器构建占用主线程时仍保持移动的加载器。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

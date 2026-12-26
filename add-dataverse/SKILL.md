@@ -2,7 +2,7 @@
 name: "add-dataverse"
 name_zh: "添加 Dataverse"
 description: "Adds Dataverse tables to a Power Apps code app with generated TypeScript models and services. Can also create new Dataverse tables. Use when connecting to Dataverse, adding tables, creating schema, or querying Dataverse data."
-description_zh: "使用生成的 TypeScript 模型和服务将 Dataverse 表添加到 Power Apps 代码应用。还可以创建新的 Dataverse 表。在连接到 Dataverse、添加表、创建架构或查询 Dataverse 数据时使用。"
+description_zh: "向 Power Apps code app 添加 Dataverse 表，并生成 TypeScript 模型和服务。也可创建新的 Dataverse 表。用于连接 Dataverse、添加表、创建架构或查询 Dataverse 数据。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

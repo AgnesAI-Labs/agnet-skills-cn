@@ -1,8 +1,8 @@
 ---
 name: "design-spatial-ar-readouts"
-name_zh: "设计空间的 Ar Readouts"
+name_zh: "空间 AR 读数设计"
 description: "Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person footage. Use when a label needs to track a real object and remain legible."
-description_zh: "设计用于移动第一人称镜头的增强现实版式、测量支架、十字线和状态形状。当标签需要跟踪真实对象并保持清晰时使用。"
+description_zh: "为运动的第一人称素材设计增强现实排版、测量括号、瞄准标记和状态形状。适用于标签需要跟踪真实物体并保持清晰可读时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

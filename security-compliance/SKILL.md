@@ -1,8 +1,8 @@
 ---
 name: "security-compliance"
-name_zh: "安全合规"
+name_zh: "安全与合规"
 description: "Guides security professionals in implementing defense-in-depth security architectures, achieving compliance with industry frameworks (SOC2, ISO27001, GDPR, HIPAA), conducting threat modeling and risk assessments, managing security operations and incident response, and embedding security throughout the SDLC."
-description_zh: "指导安全专业人员实施深度防御安全架构、实现行业框架（SOC2、ISO27001、GDPR、HIPAA）合规性、进行威胁建模和风险评估、管理安全操作和事件响应，以及在整个 SDLC 中嵌入安全性。"
+description_zh: "指导安全专业人员实施纵深防御安全架构，满足行业框架（SOC2、ISO27001、GDPR、HIPAA）的合规要求，开展威胁建模与风险评估，管理安全运营与事件响应，并将安全贯穿整个 SDLC。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

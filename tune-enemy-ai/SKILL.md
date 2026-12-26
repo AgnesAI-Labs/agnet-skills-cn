@@ -1,8 +1,8 @@
 ---
 name: "tune-enemy-ai"
-name_zh: "调敌人 AI"
+name_zh: "敌人 AI 调优"
 description: "Build, debug, balance, or test combat enemy AI for playable action games. Use for aggro, target selection, navigation, spacing, attack choices, telegraphs, retreats, boss behavior, behavior-state machines, and deterministic AI regression tests."
-description_zh: "为可玩的动作游戏构建、调试、平衡或测试战斗敌人 AI。用于仇恨、目标选择、导航、间距、攻击选择、电报、撤退、Boss 行为、行为状态机和确定性 AI 回归测试。"
+description_zh: "为可玩的动作游戏构建、调试、平衡或测试战斗敌人 AI。适用于仇恨、目标选择、导航、走位间距、攻击选择、预警提示、撤退、Boss 行为、行为状态机以及确定性的 AI 回归测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

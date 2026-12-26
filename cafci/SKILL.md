@@ -1,8 +1,8 @@
 ---
 name: "cafci"
-name_zh: "Cafci"
+name_zh: "《CAFCI》阿根廷基金数据"
 description: "Datos de fondos comunes de inversion argentinos via CAFCI (Camara Argentina de Fondos Comunes de Inversion). Combina catalogo JSON (1152 fondos, 4615 clases, fees, IDs, metadata), snapshot diario XLSX (VCP, patrimonio, market share, variaciones), ficha individual markdown (rendimientos TNA por periodo) y composicion de cartera (top activos). Sin API key."
-description_zh: "通过 CAFCI (Camara Argentina de Fondos Comunes de Inversion) 获取阿根廷反转基金会资料。组合 JSON 目录（1152 个文件夹、4615 个类别、费用、ID、元数据）、快照日记 XLSX（VCP、遗产、市场份额、变量）、ficha 个人降价（rendimientos TNA por periodo）和组合 de cartera（顶级活动）。 Sin API 密钥。"
+description_zh: "通过 CAFCI（Camara Argentina de Fondos Comunes de Inversion）获取阿根廷共同基金数据。整合 JSON 目录（1152 只基金、4615 个份额类别、费用、ID、元数据）、每日 XLSX 快照（VCP、净资产、市场份额、变动）、单只基金 markdown 资料（各周期 TNA 收益率）以及投资组合构成（主要持仓）。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

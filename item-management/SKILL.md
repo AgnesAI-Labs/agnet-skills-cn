@@ -1,8 +1,8 @@
 ---
 name: "item-management"
-name_zh: "项目管理"
+name_zh: "《MSBuild》项管理"
 description: "Own concrete MSBuild ItemGroup and item-expression questions. USE FOR: Include, Remove, Update, item identity and metadata, transforms, filtering, batching, duplicate or overlapping items, and reviews that verify whether those operations are correct. Generated items stay in scope when the central defect is item identity, metadata, batching, duplicate declarations, or glob/Remove/Update semantics. For a generated artifact missing from compilation or output, wrong target timing/path, or FileWrites clean tracking without a broader item-semantics defect, use including-generated-files. The item operation may be broken, suspected, or already correct. Exclude property-only issues, general incrementality with no item question, broad reviews with no concrete item concern, and non-MSBuild systems."
-description_zh: "拥有具体的 MSBuild ItemGroup 和项目表达式问题。用途：包括、删除、更新、项目标识和元数据、转换、过滤、批处理、重复或重叠项目，以及验证这些操作是否正确的审查。当主要缺陷是项目标识、元数据、批处理、重复声明或 glob/Remove/Update 语义时，生成的项目将保留在范围内。对于编译或输出中缺少的生成工件、错误的目标计时/路径或没有更广泛的项目语义缺陷的 FileWrites 干净跟踪，请使用 include- generated-files。项目操作可能已损坏、可疑或已正确。排除仅属性问题、没有项目问题的一般增量、没有具体项目关注的广泛评论以及非 MSBuild 系统。"
+description_zh: "负责具体的 MSBuild ItemGroup 与项表达式问题。适用：Include、Remove、Update、项身份与元数据、transform、过滤、批处理、重复或重叠项，以及验证这些操作是否正确的评审。当核心缺陷是项身份、元数据、批处理、重复声明或 glob/Remove/Update 语义时，生成项也在范围内。若问题是生成产物在编译或输出中缺失、target 时序/路径错误，或 FileWrites 清理跟踪且没有更广泛的项语义缺陷，请用 including-generated-files。项操作可能已损坏、疑似有问题，或本身已经正确。不包括纯属性问题、不涉及项问题的通用增量性、没有具体项关注点的宽泛评审，以及非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

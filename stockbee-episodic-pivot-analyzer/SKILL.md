@@ -1,8 +1,8 @@
 ---
 name: "stockbee-episodic-pivot-analyzer"
-name_zh: "Stockbee 事件驱动转折分析器"
+name_zh: "《Stockbee》事件拐点分析器"
 description: "Analyze Stockbee-style Day 1 Episodic Pivot candidates from earnings, guidance raises, M&A, FDA/regulatory approvals, analyst actions, major contracts, product launches, short-squeeze catalysts, or theme/story events. Scores catalyst quality together with gap/range expansion, volume shock, neglect/revaluation context, liquidity, and risk to the EP-day low. Use when the user asks for EP candidates, episodic pivots, Day 1 catalyst trades, game-changing news reactions, delayed EP watchlists, or handoffs into PEAD monitoring."
-description_zh: "从收益、指导上涨、并购、FDA/监管部门批准、分析师行动、主要合同、产品发布、轧空催化剂或主题/故事事件中分析 Stockbee 式的第一天情景枢轴候选者。对催化剂质量以及缺口/范围扩大、成交量冲击、忽视/重估背景、流动性和欧洲股市日低点风险进行评分。当用户询问 EP 候选者、偶发性关键点、第一天催化剂交易、改变游戏规则的新闻反应、延迟 EP 观察列表或移交 PEAD 监控时使用。"
+description_zh: "分析 Stockbee 风格的第 1 天 Episodic Pivot（事件拐点）候选，来源包括财报、上调指引、并购、FDA/监管批准、分析师动作、重大合同、产品发布、空头挤压催化剂或题材/故事事件。评分同时考虑催化剂质量、跳空与振幅扩张、成交量冲击、被忽视/重估背景、流动性，以及相对 EP 当日低点的风险。适用于用户要求 EP 候选、事件拐点、第 1 天催化剂交易、颠覆性新闻反应、延迟 EP 观察清单，或移交 PEAD 监控时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "failed-rally-screener"
-name_zh: "Failed 拉力赛筛选器"
+name_zh: "反弹失败筛选器"
 description: "Screen US stocks and ETFs for a major run-up, a correction and a failed rebound on completed daily and weekly bars. Use for post-parabolic watchlists, failed-rally alerts, 反発失敗, 戻り売り候補, or historical replay from adjusted OHLC CSV or Financial Modeling Prep."
-description_zh: "筛选美国股票和 ETF 的主要上涨、调整以及已完成的日线和周线的反弹失败。用于抛物线后观察列表、失败集会警报、反発失败、戻り売り候补或调整后的 OHLC CSV 或财务建模准备的历史重播。"
+description_zh: "在已完成的大日线和周线 K 线上筛选美股和 ETF 中出现大幅上涨、回调且反弹失败的标的。适用于抛物线式上涨后的观察清单、反弹失败提醒、反発失敗、戻り売り候補，或基于调整后 OHLC CSV 或 Financial Modeling Prep 数据做历史回放。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

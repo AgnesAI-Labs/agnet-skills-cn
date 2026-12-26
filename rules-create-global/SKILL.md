@@ -1,8 +1,8 @@
 ---
 name: "rules-create-global"
-name_zh: "Rules 创建全球"
+name_zh: "项目全局规则创建"
 description: "Set up your project's global rules, a lean and well-structured root CLAUDE.md (plus a starter .claude/), following the course methodology. Greenfield: pass your PRD and/or architecture-spec path and it derives rules from your engineering decisions (a PRD alone is product context). Brownfield: leave it blank to derive from your primed codebase (run /prime-codebase first), or pass a codebase-analysis doc for a large repo. Use when initializing or re-deriving the AI Layer's rules, onboarding a codebase, or replacing a generic /init output. The customizable replacement for /init."
-description_zh: "按照课程方法设置项目的全局规则，一个精益且结构良好的根 CLAUDE.md（加上启动器 .claude/）。 Greenfield：传递您的 PRD 和/或架构规范路径，它会从您的工程决策中派生规则（PRD 本身就是产品上下文）。 Brownfield：将其留空以从您的已启动代码库中派生（首先运行 /prime-codebase），或传递大型存储库的代码库分析文档。在初始化或重新派生 AI 层规则、加入代码库或替换通用 /init 输出时使用。 /init 的可定制替代品。"
+description_zh: "按课程方法论搭建项目的全局规则：一份精炼、结构良好的根级 CLAUDE.md（外加起步用的 .claude/）。全新项目：传入你的 PRD 和/或架构规范路径，它会根据你的工程决策推导规则（仅有 PRD 只算产品上下文）。已有项目：留空即可根据已预热的代码库推导（先运行 /prime-codebase），大型仓库可传入一份代码库分析文档。适用于初始化或重新推导 AI 层的规则、让代码库上手，或替换通用的 /init 输出。这是可定制的 /init 替代方案。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

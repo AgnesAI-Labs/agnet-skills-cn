@@ -1,8 +1,8 @@
 ---
 name: "patentfig"
-name_zh: "Patentfig"
+name_zh: "《PatentFig》专利附图"
 description: "Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize drawings to SVG/DXF/vector PDF, AI-upscale images, and convert to filing-ready TIFF/PDF/PNG. Use when the user asks for patent drawings, patent figures, invention diagrams, USPTO/EPO-compliant line art, vectorizing a drawing for CAD, or preparing figures for a patent filing. Requires a PATENTFIG_API_KEY environment variable."
-description_zh: "通过 PatentFig AI API 生成符合专利局要求的图形 — 从文本（PNG 或 SVG）获取专利线条图，将绘图矢量化为 SVG/DXF/矢量 PDF、AI 高档图像，并转换为可归档的 TIFF/PDF/PNG。当用户请求专利图、专利图、发明图、符合 USPTO/EPO 的线条图、矢量化 CAD 图或准备专利申请图时使用。需要 PATENTFIG_API_KEY 环境变量。"
+description_zh: "通过 PatentFig AI API 生成符合专利局要求的附图——由文本生成专利线稿（PNG 或 SVG）、将图纸矢量化转换为 SVG/DXF/矢量 PDF、AI 放大图像，以及转换为可用于提交的 TIFF/PDF/PNG。当用户需要专利绘图、专利附图、发明示意图、符合 USPTO/EPO 要求的线稿、为 CAD 矢量化图纸，或准备专利申请附图时使用。需要 PATENTFIG_API_KEY 环境变量。"
 author: "TopLocalAI"
 version: "1.0.0"
 license: MIT

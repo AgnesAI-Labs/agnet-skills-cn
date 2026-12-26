@@ -1,8 +1,8 @@
 ---
 name: "prime-backend"
-name_zh: "素数后端"
+name_zh: "后端上下文预热"
 description: "Primes the agent with focused understanding of the backend portion of the codebase — API routes, services, data models, and database layer — without loading unrelated frontend code. Use at the start of a session when the work is scoped to API endpoints, business logic, or data access. Optionally pulls external task context from Jira issues and Confluence pages first."
-description_zh: "让代理重点了解代码库的后端部分（API 路由、服务、数据模型和数据库层），而无需加载不相关的前端代码。当工作范围仅限于 API 端点、业务逻辑或数据访问时，在会话开始时使用。 （可选）首先从 Jira 问题和 Confluence 页面中提取外部任务上下文。"
+description_zh: "让智能体聚焦理解代码库中的后端部分——API 路由、服务、数据模型与数据库层——而不加载无关的前端代码。适用于会话开始时工作范围限定在 API 端点、业务逻辑或数据访问的场景。可选择先拉取 Jira issue 与 Confluence 页面中的外部任务上下文。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

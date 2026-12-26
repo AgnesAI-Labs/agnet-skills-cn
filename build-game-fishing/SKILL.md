@@ -1,8 +1,8 @@
 ---
 name: "build-game-fishing"
-name_zh: "构建游戏钓鱼"
+name_zh: "游戏钓鱼系统"
 description: "Build or improve fishing in a video game. Use for shore casting, believable bites, fish species, rod upgrades, catch journals, keep or release choices, and handing a catch to a cooking system."
-description_zh: "在视频游戏中构建或改进钓鱼。用于海岸抛投、可信咬合、鱼种、鱼竿升级、捕获日志、保留或释放选择以及将捕获物交给烹饪系统。"
+description_zh: "在电子游戏中构建或改进钓鱼玩法。适用于岸边抛竿、可信的咬钩、鱼种、鱼竿升级、渔获图鉴、保留或放生的选择，以及把渔获交给烹饪系统。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

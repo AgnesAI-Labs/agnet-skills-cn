@@ -1,8 +1,8 @@
 ---
 name: "pb-deploy"
-name_zh: "PB 部署"
+name_zh: "《PocketBase》生产部署"
 description: "Production deployment for PocketBase. Use when deploying PocketBase to a server, setting up Docker, configuring systemd, reverse proxy (nginx/Caddy), TLS, SMTP, backups, S3 storage, rate limiting, or hardening for production. Provides ready-to-use configs."
-description_zh: "PocketBase 的生产部署。在将 PocketBase 部署到服务器、设置 Docker、配置 systemd、反向代理 (nginx/Caddy)、TLS、SMTP、备份、S3 存储、速率限制或生产强化时使用。提供即用型配置。"
+description_zh: "PocketBase 的生产部署。适用于将 PocketBase 部署到服务器、配置 Docker、systemd、反向代理（nginx/Caddy）、TLS、SMTP、备份、S3 存储、限流，或做生产环境加固时。提供开箱即用的配置。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

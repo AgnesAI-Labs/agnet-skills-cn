@@ -1,8 +1,8 @@
 ---
 name: "vue-expert"
-name_zh: "Vue 专家"
+name_zh: "《Vue》应用开发"
 description: "Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, sets up Pinia stores, scaffolds Quasar/Capacitor mobile apps, implements PWA features, and optimises Vite builds. Use when creating Vue 3 applications with Composition API, writing reusable composables, managing state with Pinia, building hybrid mobile apps with Quasar or Capacitor, configuring service workers, or tuning Vite configuration and TypeScript integration. For Nuxt projects, use nuxt-expert."
-description_zh: "使用 Composition API 模式构建 Vue 3 组件，在没有 Nuxt 的情况下在服务器上渲染 Vue，设置 Pinia 商店，搭建 Quasar/Capacitor 移动应用程序，实现 PWA 功能并优化 Vite 构建。使用 Composition API 创建 Vue 3 应用程序、编写可重用的可组合项、使用 Pinia 管理状态、使用 Quasar 或 Capacitor 构建混合移动应用程序、配置服务工作人员或调整 Vite 配置和 TypeScript 集成。对于 Nuxt 项目，请使用 nuxt-expert。"
+description_zh: "用 Composition API 模式构建 Vue 3 组件，在不使用 Nuxt 的情况下做 Vue 服务端渲染，搭建 Pinia store，生成 Quasar/Capacitor 移动应用脚手架，实现 PWA 特性，并优化 Vite 构建。适用于用 Composition API 创建 Vue 3 应用、编写可复用的 composable、用 Pinia 管理状态、用 Quasar 或 Capacitor 构建混合移动应用、配置 service worker，或调优 Vite 配置与 TypeScript 集成。Nuxt 项目请使用 nuxt-expert。"
 author: "https://github.com/Jeffallan"
 version: "1.2.0"
 license: MIT

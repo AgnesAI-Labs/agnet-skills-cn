@@ -1,8 +1,8 @@
 ---
 name: "stay-within-limits"
-name_zh: "留下来之内 Limits"
+name_zh: "用量限额内运行"
 description: "Use when long-running or parallel agent work must respect 5-hour and weekly usage limits by checking usage between waves, pausing near the cap, and resuming only when the window is clear."
-description_zh: "在长时间运行或并行代理工作时使用必须遵守 5 小时和每周的使用限制，方法是检查各轮之间的使用情况、在接近上限时暂停并仅在窗口空闲时恢复。"
+description_zh: "适用于长时间运行或并行的智能体工作必须遵守 5 小时与每周用量限额的场景：在每波工作之间检查用量，接近上限时暂停，只有窗口清空后才恢复。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

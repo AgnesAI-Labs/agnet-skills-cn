@@ -1,8 +1,8 @@
 ---
 name: "mobile-design"
-name_zh: "移动设计"
+name_zh: "移动端设计系统"
 description: "Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, not fixed values. Use when building React Native, Flutter, or native mobile apps."
-description_zh: "iOS 和 Android 应用程序的移动优先设计思维和决策。触摸交互、性能模式、平台约定。教导的是原则，而不是固定的价值观。在构建 React Native、Flutter 或本机移动应用程序时使用。"
+description_zh: "面向 iOS 和 Android 应用的移动优先设计思维与决策方法。涵盖触摸交互、性能模式和平台惯例。传授的是原则而非固定数值。适用于构建 React Native、Flutter 或原生移动应用时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

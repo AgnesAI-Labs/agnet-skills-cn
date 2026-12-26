@@ -1,8 +1,8 @@
 ---
 name: "devops-engineer"
-name_zh: "Devops 工程师"
+name_zh: "DevOps 工程师"
 description: "Creates Dockerfiles, configures CI/CD pipelines, writes Kubernetes manifests, and generates Terraform/Pulumi infrastructure templates. Handles deployment automation, GitOps configuration, incident response runbooks, and internal developer platform tooling. Use when setting up CI/CD pipelines, containerizing applications, managing infrastructure as code, deploying to Kubernetes clusters, configuring cloud platforms, automating releases, or responding to production incidents. Invoke for pipelines, Docker, Kubernetes, GitOps, Terraform, GitHub Actions, on-call, or platform engineering."
-description_zh: "创建 Dockerfile、配置 CI/CD 管道、编写 Kubernetes 清单并生成 Terraform/Pulumi 基础设施模板。处理部署自动化、GitOps 配置、事件响应操作手册和内部开发人员平台工具。在设置 CI/CD 管道、容器化应用程序、管理基础设施即代码、部署到 Kubernetes 集群、配置云平台、自动化发布或响应生产事件时使用。调用管道、Docker、Kubernetes、GitOps、Terraform、GitHub Actions、待命或平台工程。"
+description_zh: "创建 Dockerfile、配置 CI/CD 流水线、编写 Kubernetes 清单，并生成 Terraform/Pulumi 基础设施模板。涵盖部署自动化、GitOps 配置、事故响应运行手册和内部开发者平台工具。适用于搭建 CI/CD 流水线、容器化应用、以代码方式管理基础设施、部署到 Kubernetes 集群、配置云平台、自动化发布或响应生产事故时。适用于 pipeline、Docker、Kubernetes、GitOps、Terraform、GitHub Actions、on-call 或平台工程等场景。"
 author: "https://github.com/Jeffallan"
 version: "1.2.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "animation"
-name_zh: "动画"
+name_zh: "Blender 游戏动画"
 description: "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP."
-description_zh: "Blender 中的游戏就绪动画包括步行/跑步/空闲循环、战斗、机械动画、相机动画、约束、图形编辑器和通过 MCP 的 NLA 工作流程。"
+description_zh: "在 Blender 中制作游戏就绪动画，包括行走/奔跑/待机循环、战斗、机械动画、镜头动画、约束、Graph Editor 和 NLA 工作流，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

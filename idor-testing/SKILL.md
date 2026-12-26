@@ -1,8 +1,8 @@
 ---
 name: "idor-testing"
-name_zh: "Idor 测试"
+name_zh: "IDOR 越权访问测试"
 description: "This skill should be used when the user asks to \"test for insecure direct object references,\" \"find IDOR vulnerabilities,\" \"exploit broken access control,\" \"enumerate user IDs or object references,\" or \"bypass authorization to access other users' data.\" It provides comprehensive guidance for detecting, exploiting, and remediating IDOR vulnerabilities in web applications."
-description_zh: "当用户要求“测试不安全的直接对象引用”、“查找 IDOR 漏洞”、“利用损坏的访问控制”、“枚举用户 ID 或对象引用”或“绕过授权访问其他用户的数据”时，应使用此技能。它为检测、利用和修复 Web 应用程序中的 IDOR 漏洞提供了全面的指导。"
+description_zh: "当用户提出 “test for insecure direct object references”、“find IDOR vulnerabilities”、“exploit broken access control”、“enumerate user IDs or object references” 或 “bypass authorization to access other users' data” 时使用。本技能提供在 Web 应用中检测、利用和修复 IDOR 漏洞的全面指导。"
 author: "zebbern"
 version: "1.1"
 license: MIT

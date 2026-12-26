@@ -1,8 +1,8 @@
 ---
 name: "templates"
-name_zh: "模板"
+name_zh: "《Railway》模板部署"
 description: "Search and deploy services from Railway's template marketplace. Use when user wants to add a service from a template, find templates for a specific use case, or deploy tools like Ghost, Strapi, n8n, Minio, Uptime Kuma, etc. For databases (Postgres, Redis, MySQL, MongoDB), prefer the railway-database skill."
-description_zh: "从 Railway 模板市场搜索并部署服务。当用户想要从模板添加服务、查找特定用例的模板或部署 Ghost、Strapi、n8n、Minio、Uptime Kuma 等工具时使用。对于数据库（Postgres、Redis、MySQL、MongoDB），更喜欢铁路数据库技能。"
+description_zh: "搜索并部署 Railway 模板市场中的服务。当用户想从模板添加服务、寻找特定用途的模板，或部署 Ghost、Strapi、n8n、Minio、Uptime Kuma 等工具时使用。数据库（Postgres、Redis、MySQL、MongoDB）请优先使用 railway-database 技能。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

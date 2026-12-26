@@ -1,8 +1,8 @@
 ---
 name: "delegate-setup"
-name_zh: "代表配置"
+name_zh: "委派通道配置"
 description: "Configure delegation fleet lanes: which implementer CLI handles which kind of work, with optional model and effort (or variant) dials. Discovers installed CLIs, proposes a lane map for user approval, and writes global or project config only after explicit yes. Use when the user asks to set up, configure, or reconfigure delegation lanes, a fleet of lanes, per-orchestrator agent fleets, or which implementer handles feature/tests/ui work — not for dispatching a coding task to an implementer."
-description_zh: "配置委托车队通道：哪个实施者 CLI 处理哪种类型的工作，以及可选的模型和工作量（或变体）拨号。发现已安装的 CLI，提出供用户批准的通道图，并仅在明确“是”后写入全局或项目配置。当用户要求设置、配置或重新配置委托通道、通道队列、每个协调器代理队列或由哪个实施者处理功能/测试/UI 工作时使用，而不是用于将编码任务分派给实施者。"
+description_zh: "配置委派通道（lane）：由哪个实现者 CLI 处理哪类工作，并可选择模型与 effort（或 variant）调节。会发现已安装的 CLI，提出通道映射供用户确认，仅在用户明确同意后才写入全局或项目配置。适用于用户要求设置、配置或重新配置委派通道、一组通道、按编排器划分的智能体群组，或指定由哪个实现者处理功能/测试/UI 工作——不用于把某个编码任务派给实现者。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

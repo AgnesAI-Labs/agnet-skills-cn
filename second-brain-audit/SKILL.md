@@ -1,8 +1,8 @@
 ---
 name: "second-brain-audit"
-name_zh: "第二大脑审计"
+name_zh: "第二大脑事实审计"
 description: "Audit any second brain, notes folder, or agent memory for facts that have quietly stopped being true, then fix the worst one so it stops recurring. Works on a wiki, a single notes file, daily notes, or a non-markdown tool, and adapts the fix to whichever it finds. Checks every current-sounding claim in whatever the agent loads each session against the freshest evidence, and separates contradicted claims from unsupported ones. Use when an assistant gives an outdated answer, when notes or memory files may be stale, when a vault needs checking for contradictions, or when someone asks how to stop a second brain from rotting, mentions memory rot, or asks about state versus event."
-description_zh: "审核第二个大脑、笔记文件夹或特工记忆中是否有悄悄地不再真实的事实，然后修复最糟糕的事实，使其不再重复出现。适用于 wiki、单个笔记文件、每日笔记或非 Markdown 工具，并根据找到的内容调整修复程序。根据最新证据检查代理在每个会话中加载的每一个听起来最新的主张，并将相互矛盾的主张与不受支持的主张分开。当助手给出过时的答案、当笔记或记忆文件可能已经过时、当保险库需要检查矛盾时，或者当有人询问如何阻止第二个大脑腐烂、提到记忆腐烂或询问状态与事件时，使用此选项。"
+description_zh: "审计任何第二大脑、笔记文件夹或智能体记忆，找出那些悄无声息已不再成立的事实，并修复最严重的一条，让它不再反复出现。适用于 wiki、单个笔记文件、每日笔记或非 Markdown 工具，并会按实际情况调整修复方式。将智能体每次会话所加载内容中所有看似当下的说法与最新证据逐一比对，区分“与证据矛盾的说法”和“缺乏支撑的说法”。适用于助手给出过时答案、笔记或记忆文件可能已过时、vault 需要检查自相矛盾，或有人问如何防止第二大脑腐烂、提到记忆腐烂、或询问状态与事件的区分时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

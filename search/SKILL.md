@@ -1,8 +1,8 @@
 ---
 name: "search"
-name_zh: "搜索"
+name_zh: "《Bright Data》Google 搜索"
 description: "Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires BRIGHTDATA_API_KEY and BRIGHTDATA_UNLOCKER_ZONE environment variables."
-description_zh: "通过 Bright Data SERP API 搜索 Google。返回包含标题、链接和说明的结构化 JSON 结果。需要 BRIGHTDATA_API_KEY 和 BRIGHTDATA_UNLOCKER_ZONE 环境变量。"
+description_zh: "通过 Bright Data SERP API 搜索 Google，返回包含标题、链接和描述的结构化 JSON 结果。需要 BRIGHTDATA_API_KEY 和 BRIGHTDATA_UNLOCKER_ZONE 环境变量。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

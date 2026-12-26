@@ -1,8 +1,8 @@
 ---
 name: "recommerce-kits"
-name_zh: "Recommerce Kits"
+name_zh: "二手交易套件配置"
 description: "Assemble a complete setup from new or pre-owned items for an outcome such as recording a podcast, starting photography, or equipping a workshop. Use when several components must work together within one budget, including gear the buyer already owns. Produces a compatible bill of materials, alternatives, and acquisition dependencies; does not purchase or reserve items."
-description_zh: "使用新的或二手的物品组装完整的设置，以实现录制播客、开始摄影或装备工作室等成果。当多个组件必须在一项预算内协同工作时使用，包括买方已经拥有的装备。生成兼容的物料清单、替代品和采购依赖性；不购买或保留物品。"
+description_zh: "为由新品或二手物品组成完整配置以达成某个目标，例如录制播客、开始摄影或装备一间工坊。适用于多个组件必须在同一预算内协同工作的情况，包括买家已有的装备。产出兼容的物料清单、替代方案与获得依赖；不购买，也不预留物品。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

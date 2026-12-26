@@ -1,8 +1,8 @@
 ---
 name: "crafting-effective-readmes"
-name_zh: "Crafting 有效的 Readmes"
+name_zh: "README 撰写"
 description: "Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type."
-description_zh: "在编写或改进 README 文件时使用。并非所有自述文件都是相同的 - 提供与您的受众和项目类型相匹配的模板和指南。"
+description_zh: "适用于撰写或改进 README 文件。README 并非千篇一律——它提供与你的受众和项目类型相匹配的模板与指导。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-report"
-name_zh: "Scenario 报告"
+name_zh: "《Scenario》问题反馈"
 description: "Use when a Scenario user wants to report a bug or request a change, on the public tracker at github.com/scenario-labs/skills or by email to support@scenario.com: turning a failed generation, MCP tool error, or unclear skill into a reproducible report, collecting trace ids with diagnostics_run, stripping keys, signed asset URLs, and personal data, asking before sharing a team or project id, or building a prefilled issue URL. Keywords: file an issue, feature request, feedback."
-description_zh: "当场景用户想要报告错误或请求更改时，请在 github.com/scenario-labs/skills 上的公共跟踪器上或通过电子邮件发送至 support@scenario.com：将失败的生成、MCP 工具错误或不清楚的技能转换为可重现的报告，使用diagnostics_run 收集跟踪 ID，剥离密钥、签名的资产 URL 和个人数据，在共享团队或项目 ID 之前询问，或构建预填充的问题 URL。关键词：提出问题、功能请求、反馈。"
+description_zh: "当 Scenario 用户要报告 bug 或提出变更请求时使用：通过 github.com/scenario-labs/skills 的公开问题追踪器或发邮件到 support@scenario.com，把失败的生成、MCP 工具报错或不清晰的技能说明整理成可复现的报告、用 diagnostics_run 收集 trace id、清除密钥/带签名的资产 URL 和个人数据、在分享团队或项目 id 前先询问，或生成预填好的 issue 链接。关键词：提交 issue、功能请求、反馈。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "rag-qdrant"
-name_zh: "RAG Qdrant"
+name_zh: "《Qdrant》向量检索引擎"
 description: "High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG systems requiring fast nearest neighbor search, hybrid search with filtering, or scalable vector storage with Rust-powered performance."
-description_zh: "用于 RAG 和语义搜索的高性能矢量相似性搜索引擎。在构建需要快速最近邻搜索、带过滤的混合搜索或具有 Rust 驱动性能的可扩展向量存储的生产 RAG 系统时使用。"
+description_zh: "面向 RAG 和语义搜索的高性能向量相似度搜索引擎。适用于构建需要快速最近邻搜索、带过滤的混合检索，或借助 Rust 驱动的高性能实现可扩展向量存储的生产级 RAG 系统。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

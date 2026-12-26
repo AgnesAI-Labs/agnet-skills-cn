@@ -1,8 +1,8 @@
 ---
 name: "typescript-pro"
-name_zh: "TypeScript 亲"
+name_zh: "《TypeScript》精通"
 description: "Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns."
-description_zh: "掌握具有高级类型、泛型和严格类型安全性的 TypeScript。处理复杂的类型系统、装饰器和企业级模式。"
+description_zh: "精通 TypeScript，涵盖高级类型、泛型与严格类型安全。可处理复杂类型系统、装饰器与企业级模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "doordash-spend-guard"
-name_zh: "Doordash 花费守卫"
+name_zh: "《DoorDash》消费守门"
 description: "Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/weekly/monthly caps, cooldown between orders, and blocked hours — enforced deterministically by routing every cart-mutation and checkout through the dd-guard wrapper script, which prices the cart, checks the policy against a persistent spend ledger, and refuses out-of-policy checkouts with exit code 2. Use when the user wants budget limits on agent food ordering, asks \"how much have I spent on DoorDash\", wants to set spending caps, or whenever building carts / checking out with dd-cli while this skill is installed. Pairs with a PreToolUse hook that denies raw dd-cli checkout calls that bypass the wrapper."
-description_zh: "通过 DoorDash CLI (dd-cli) 进行代理驱动的 DoorDash 订购的硬性支出政策。每订单上限、每日/每周/每月上限、订单之间的冷却时间和封锁时间 — 通过通过 dd-guard 包装脚本路由每个购物车突变和结账来确定性地执行，该脚本为购物车定价，根据持久支出分类账检查策略，并使用退出代码 2 拒绝不符合策略的结账。当用户希望对代理食品订购进行预算限制时使用，询问“我在 DoorDash 上花了多少钱”，想要设置支出上限，或者每当安装此技能时使用 dd-cli 构建购物车/结账。与 PreToolUse 挂钩配对，拒绝绕过包装器的原始 dd-cli 签出调用。"
+description_zh: "面向智能体通过 DoorDash CLI（dd-cli）点餐的硬性消费策略。包含单笔上限、日/周/月额度、订单间冷却时间和禁止时段——通过让所有购物车变更与结账都经由 dd-guard 包装脚本确定性执行：脚本会为购物车定价、对照持久化消费台账检查策略，并以退出码 2 拒绝超政策结账。当用户想给智能体点餐设置预算限制、询问 \"how much have I spent on DoorDash\"、想设置消费上限，或在安装本 skill 后用 dd-cli 构建购物车/结账时使用。配合 PreToolUse hook 拒绝绕过包装脚本的原始 dd-cli 结账调用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

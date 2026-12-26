@@ -1,8 +1,8 @@
 ---
 name: "semantic-scholar"
-name_zh: "语义学者"
+name_zh: "Semantic Scholar 论文搜索"
 description: "Search published venue papers (IEEE, ACM, Springer, etc.) via Semantic Scholar API. Complements /arxiv (preprints) with citation counts, venue metadata, and TLDR. Use when user says \"search semantic scholar\", \"find IEEE papers\", \"find journal papers\", \"venue papers\", \"citation search\", or wants published literature beyond arXiv preprints."
-description_zh: "通过 Semantic Sc​​holar API 搜索已发表的会场论文（IEEE、ACM、Springer 等）。通过引用计数、地点元数据和 TLDR 补充 /arxiv（预印本）。当用户说“搜索语义学者”、“查找 IEEE 论文”、“查找期刊论文”、“场地论文”、“引文搜索”或想要 arXiv 预印本之外的已发表文献时使用。"
+description_zh: "通过 Semantic Scholar API 搜索已发表会场论文（IEEE、ACM、Springer 等）。与 /arxiv（预印本）互补，提供引用数、会场元数据和 TLDR。当用户说 \"search semantic scholar\"、\"find IEEE papers\"、\"find journal papers\"、\"venue papers\"、\"citation search\"，或想要 arXiv 预印本之外的已发表文献时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

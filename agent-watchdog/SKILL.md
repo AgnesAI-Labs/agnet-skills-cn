@@ -1,8 +1,8 @@
 ---
 name: "agent-watchdog"
-name_zh: "智能体看门狗"
+name_zh: "智能体监督审查"
 description: "Use when asked to watch, babysit, audit, review, compare, or fix another agent's work from a Codex session ID, Claude Code session/transcript, chat/thread link, PR, branch, log, or pasted run summary. Monitor until the other agent is done or blocked, reconstruct what the user asked, independently investigate the same problem to form your own hypotheses and approach, inspect what the agent actually changed and verified, compare the two investigations, report gaps and add-on directions, and optionally make scoped fixes when the user authorizes repair."
-description_zh: "当被要求通过 Codex 会话 ID、Claude Code 会话/脚本、聊天/线程链接、PR、分支、日志或粘贴的运行摘要观看、看护、审核、审查、比较或修复其他代理的工作时使用。进行监视，直到其他代理完成或被阻止，重建用户要求的内容，独立调查相同的问题以形成您自己的假设和方法，检查代理实际更改和验证的内容，比较两次调查，报告差距和附加方向，并可选择在用户授权修复时进行范围修复。"
+description_zh: "当被要求根据 Codex 会话 ID、Claude Code 会话/逐字稿、聊天/thread 链接、PR、分支、日志或粘贴的运行摘要，去观察、看护、审计、评审、对比或修复另一个智能体工作时使用。持续监控直到另一个智能体完成或受阻，还原用户原本的需求，独立调查同一问题以形成自己的假设和方法，检查该智能体实际改动了什么并验证了什么，对比两项调查，报告差距与可延伸的方向，并在用户授权修复时做范围受限的修复。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "3d-survey-scan"
-name_zh: "3D 调查扫描"
+name_zh: "3D 扫描脉冲"
 description: "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live."
-description_zh: "将可重播的世界空间调查脉冲添加到现有 Three.js 场景。用于青色扫描仪，可短暂追踪网格边缘并穿过实体建筑、地形或水域，同时相机和游戏保持实时状态。"
+description_zh: "为现有 Three.js 场景添加可重放的世界空间扫描脉冲。适用于青色扫描仪短暂描绘网格边缘并扫过实体建筑、地形或水面，同时相机与玩法保持实时的场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "prioritize-features"
-name_zh: "Prioritize Features"
+name_zh: "功能优先级排序"
 description: "Prioritize a backlog of feature ideas based on impact, effort, risk, and strategic alignment with top 5 recommendations. Use when prioritizing a feature backlog, making scope decisions, or ranking product ideas."
-description_zh: "根据影响、工作量、风险以及与前 5 个建议的战略一致性，对积压的功能想法进行优先级排序。在确定功能待办事项的优先级、制定范围决策或对产品创意进行排名时使用。"
+description_zh: "依据影响力、工作量、风险以及与战略的契合度，为功能创意待办列表排定优先级，并给出前 5 项推荐。适用于为功能待办排优先级、做范围决策，或为产品创意排序。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

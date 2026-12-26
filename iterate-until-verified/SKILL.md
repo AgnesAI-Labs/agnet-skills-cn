@@ -1,8 +1,8 @@
 ---
 name: "iterate-until-verified"
-name_zh: "迭代直到 Verified"
+name_zh: "迭代至验证通过"
 description: "Apply a prompt-agnostic execution and verification loop to any substantial task while preserving the original request. Use when the user asks to fan out work, use subagents or independent reviewers, loop until done, benchmark against references, apply a harsh critic, compare candidates blind, improve an existing prompt with verification, or continue until explicit quality gates pass."
-description_zh: "将与提示无关的执行和验证循环应用于任何实质性任务，同时保留原始请求。当用户要求分散工作、使用子代理或独立审阅者、循环直到完成、对照参考文献进行基准测试、应用严厉的批评家、盲目比较候选人、通过验证改进现有提示或继续直到通过明确的质量关卡时使用。"
+description_zh: "对任何较大任务套用与提示词无关的执行与验证循环，同时保留原始请求。适用于用户要求分发任务、使用子代理或独立审查者、循环直到完成、对照参考做基准比对、引入严苛批评者、盲测比较候选方案、通过验证改进现有提示词，或持续迭代直到通过明确的质量门槛。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

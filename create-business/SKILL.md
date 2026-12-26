@@ -1,8 +1,8 @@
 ---
 name: "create-business"
-name_zh: "创建商业"
+name_zh: "创建业务"
 description: "Load before you test a business idea, choose its first customers, shape the offer, set its first price or judge a startup plan, even if the user gives all the facts. Use for \"I have an idea for a company\" or \"will anyone pay for this\". Already have paying customers: grow-business."
-description_zh: "在测试商业想法、选择第一个客户、制定报价、设定第一个价格或判断启动计划之前加载，即使用户提供了所有事实。用于“我对一家公司有一个想法”或“有人愿意为此付费吗”。已经有付费客户：发展业务。"
+description_zh: "在验证一个商业想法、挑选它的首批客户、设计产品/服务方案、定下首个价格，或评估创业计划之前加载，即使用户给出全部事实也应加载。适用于「我有个公司的点子」「真的会有人为这个付钱吗」。已经有付费客户，请参考 grow-business。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

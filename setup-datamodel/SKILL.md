@@ -1,8 +1,8 @@
 ---
 name: "setup-datamodel"
-name_zh: "配置 Datamodel"
+name_zh: "设置数据模型与连接器"
 description: "Use when the user wants to design or redesign the Dataverse schema and connector plan for an existing mobile app, or has an ER diagram (image, Mermaid, or text) to apply. Skip when the user is creating a brand-new app — /create-mobile-app handles the data model inline."
-description_zh: "当用户想要为现有移动应用程序设计或重新设计 Dataverse 架构和连接器计划，或者有要应用的 ER 图（图像、美人鱼或文本）时使用。当用户创建全新应用程序时跳过 - /create-mobile-app 内联处理数据模型。"
+description_zh: "当用户想为现有移动应用设计或重新设计 Dataverse 架构和连接器方案，或已有 ER 图（图片、Mermaid 或文本）需要应用时使用。若用户正在创建全新应用则跳过——/create-mobile-app 会内联处理数据模型。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

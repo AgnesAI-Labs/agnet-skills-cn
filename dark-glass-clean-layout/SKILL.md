@@ -1,8 +1,8 @@
 ---
 name: "dark-glass-clean-layout"
-name_zh: "黑暗玻璃干净布局"
+name_zh: "深色玻璃净雅布局"
 description: "Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and restrained atmospheric depth."
-description_zh: "创建一个深色玻璃布局系统，具有磨砂优质外壳、干净的多列工作区结构、浮动数据卡和有限的大气深度。"
+description_zh: "创建深色玻璃布局系统，包含磨砂高级外壳、干净的多栏工作区结构、悬浮数据卡片和克制的氛围纵深。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

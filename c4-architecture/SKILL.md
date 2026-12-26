@@ -1,8 +1,8 @@
 ---
 name: "c4-architecture"
-name_zh: "C4 建筑学"
+name_zh: "C4 架构文档生成"
 description: "Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include \"architecture diagram\", \"C4 diagram\", \"system context\", \"container diagram\", \"component diagram\", \"deployment diagram\", \"document architecture\", \"visualize architecture\"."
-description_zh: "使用 C4 模型 Mermaid 图生成架构文档。当要求创建架构图、记录系统架构、可视化软件结构、创建 C4 图或生成上下文/容器/组件/部署图时使用。触发器包括“架构图”、“C4图”、“系统上下文”、“容器图”、“组件图”、“部署图”、“文档架构”、“可视化架构”。"
+description_zh: "使用 C4 模型和 Mermaid 图生成架构文档。适用于创建架构图、记录系统架构、可视化软件结构、生成 C4 图，或生成上下文/容器/组件/部署图。触发词包括“architecture diagram”“C4 diagram”“system context”“container diagram”“component diagram”“deployment diagram”“document architecture”“visualize architecture”。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

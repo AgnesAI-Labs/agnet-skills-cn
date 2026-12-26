@@ -1,8 +1,8 @@
 ---
 name: "scenario-chatgpt-pet-update"
-name_zh: "Scenario Chatgpt 宠物更新"
+name_zh: "《Scenario》ChatGPT 宠物更新"
 description: "Use when changing an existing ChatGPT pet or Codex pet sprite sheet with Scenario: fixing a broken row, frame, jump or edge, regenerating one animation state, adding the sixteen look directions to a 1536x1872 v1 sheet, giving the pet a new outfit, color or accessory, renaming it in its pet.json, or checking a pet sheet and previewing it as an animated GIF."
-description_zh: "在使用场景更改现有 ChatGPT 宠物或 Codex 宠物精灵表时使用：修复损坏的行、框架、跳跃或边缘，重新生成一个动画状态，将 16 个外观方向添加到 1536x1872 v1 表中，为宠物提供新的服装、颜色或配件，在其 pet.json 中重命名，或检查宠物表并将其预览为动画 GIF。"
+description_zh: "适用于用 Scenario 修改现有 ChatGPT 宠物或 Codex 宠物精灵表：修复损坏的行、帧、跳跃或边缘，重新生成某个动画状态，为 1536x1872 v1 精灵表补上十六个注视方向，为宠物换新服装、配色或配饰，在 pet.json 中重命名，或检查宠物精灵表并用动图 GIF 预览。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

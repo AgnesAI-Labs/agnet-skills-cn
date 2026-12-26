@@ -1,8 +1,8 @@
 ---
 name: "progressive-web-app"
-name_zh: "进步的网页应用"
+name_zh: "渐进式 Web 应用开发"
 description: "Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app manifests, Workbox, 'add to home screen', or wants their web app to work offline, feel native, or be installable."
-description_zh: "构建具有离线支持、可安装性和缓存策略的渐进式 Web 应用程序 (PWA)。每当用户提及 PWA、服务工作人员、Web 应用程序清单、Workbox、“添加到主屏幕”或希望其 Web 应用程序离线工作、感觉原生或可安装时触发。"
+description_zh: "构建具备离线支持、可安装性和缓存策略的渐进式 Web 应用（PWA）。当用户提到 PWA、service worker、web app manifest、Workbox、'add to home screen'，或希望 Web 应用可离线运行、体验接近原生、可安装时触发。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

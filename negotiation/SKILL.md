@@ -1,8 +1,8 @@
 ---
 name: "negotiation"
-name_zh: "谈判"
+name_zh: "谈判策略"
 description: "Load before you ask for a raise, answer a job offer, negotiate a vendor or contract price, settle a pricing dispute, or plan a difficult conversation, even with all the facts given. Use for \"how do I ask for a raise\", \"they won't budge\". Persuasive copy: influence-psychology."
-description_zh: "在要求加薪、回答工作机会、与供应商或合同价格谈判、解决定价纠纷或计划一场艰难的对话之前，即使已经提供了所有事实，也请先加载。用于“我如何要求加薪”、“他们不会让步”。有说服力的文案：影响心理学。"
+description_zh: "在要求加薪、回应工作录用、洽谈供应商或合同价格、解决价格争议，或规划一场艰难的对话之前加载，即使已给出全部事实也应加载。适用于「怎么开口谈加薪」「对方就是不让步」。说服性文案请参考 influence-psychology。"
 author: "wondelai"
 version: "1.7.1"
 license: MIT

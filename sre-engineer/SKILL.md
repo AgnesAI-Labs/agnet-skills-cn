@@ -1,8 +1,8 @@
 ---
 name: "sre-engineer"
-name_zh: "Sre 工程师"
+name_zh: "SRE 可靠性工程"
 description: "Defines service level objectives, creates error budget policies, designs incident response procedures, develops capacity models, and produces monitoring configurations and automation scripts for production systems. Use when defining SLIs/SLOs, managing error budgets, building reliable systems at scale, incident management, chaos engineering, toil reduction, or capacity planning."
-description_zh: "定义服务水平目标，创建错误预算策略，设计事件响应程序，开发容量模型，并为生产系统生成监控配置和自动化脚本。在定义 SLI/SLO、管理错误预算、大规模构建可靠系统、事件管理、混沌工程、减少工作量或容量规划时使用。"
+description_zh: "定义服务水平目标、制定错误预算策略、设计事故响应流程、构建容量模型，并为生产系统产出监控配置与自动化脚本。适用于定义 SLI/SLO、管理错误预算、规模化建设可靠系统、事故管理、混沌工程、减少重复性运维劳动（toil）或容量规划。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

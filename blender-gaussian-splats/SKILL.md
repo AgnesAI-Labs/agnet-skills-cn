@@ -1,8 +1,8 @@
 ---
 name: "blender-gaussian-splats"
-name_zh: "Blender 高斯 Splats"
+name_zh: "《Blender》高斯泼溅扫描"
 description: "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3."
-description_zh: "在 Blender 中检查并导入来自 PLY 或 SPZ 的 3D 高斯喷射扫描。检查点预算、不透明度、旋转和球谐函数，然后预览本地裁剪或创建过滤后的副本。本机编辑需要 Blender 5.3。"
+description_zh: "在 Blender 中检查并导入来自 PLY 或 SPZ 的 3D 高斯泼溅（Gaussian splat）扫描。检查点数预算、不透明度、旋转与球谐，然后预览局部裁剪或创建过滤后的副本。原生编辑需要 Blender 5.3。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

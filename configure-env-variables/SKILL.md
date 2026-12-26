@@ -1,8 +1,8 @@
 ---
 name: "configure-env-variables"
-name_zh: "配置 Env Variables"
+name_zh: "《Power Pages》环境变量配置"
 description: "Configures environment variables for Power Pages site settings to support ALM across environments. Creates environment variable definitions in Dataverse, guides the user through linking site settings to those variables via the Power Pages Management app, adds the variables to the solution, and generates a deployment-settings.json file with per-stage override values. Use when asked to: \"configure environment variables\", \"add env vars\", \"set up deployment variables\", \"make site settings environment-specific\", \"configure ALM variables\", \"set up env-specific settings\", \"add deployment settings\", \"configure per-environment settings\"."
-description_zh: "配置 Power Pages 站点设置的环境变量以支持跨环境的 ALM。在 Dataverse 中创建环境变量定义，指导用户通过 Power Pages Management 应用程序将站点设置链接到这些变量，将变量添加到解决方案，并生成包含每个阶段覆盖值的部署-settings.json 文件。当要求执行以下操作时使用：“配置环境变量”、“添加环境变量”、“设置部署变量”、“使站点设置特定于环境”、“配置 ALM 变量”、“设置特定于环境的设置”、“添加部署设置”、“配置每个环境设置”。"
+description_zh: "为 Power Pages 站点设置配置环境变量，以支持跨环境的 ALM。在 Dataverse 中创建环境变量定义，引导用户通过 Power Pages Management 应用把站点设置关联到这些变量，把变量加入解决方案，并生成包含各阶段覆盖值的 deployment-settings.json 文件。适用于用户要求：\"configure environment variables\"、\"add env vars\"、\"set up deployment variables\"、\"make site settings environment-specific\"、\"configure ALM variables\"、\"set up env-specific settings\"、\"add deployment settings\"、\"configure per-environment settings\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

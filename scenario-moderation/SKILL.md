@@ -1,8 +1,8 @@
 ---
 name: "scenario-moderation"
-name_zh: "Scenario 节制"
+name_zh: "《Scenario》生成拦截排查"
 description: "Use when a Scenario generation is blocked, refused, or returns a moderation or sensitive-content error, when a video is rejected after rendering or its audio track is flagged, when an output is flagged for likeness to a real person or for IP and copyright detection, when the same prompt passes on one model and fails on another, or when a team's own characters, weapons, or props get flagged. Keywords: blocked prompt, content moderation, refused generation, provider filter, false positive."
-description_zh: "当场景生成被阻止、拒绝或返回审核或敏感内容错误时，当视频在渲染后被拒绝或其音轨被标记时，当输出被标记为与真人相似或用于 IP 和版权检测时，当相同的提示在一个模型上通过而在另一个模型上失败时，或者当团队自己的角色、武器或道具被标记时，请使用。关键词：阻止提示、内容审核、拒绝生​​成、提供商过滤器、误报。"
+description_zh: "当 Scenario 的生成被拦截、被拒绝或返回内容审核/敏感内容错误时使用；也适用于视频渲染后被拒或音轨被标记、输出被判定与真人相似或触发 IP 与版权检测、同一提示词在一个模型上通过却在另一个模型上失败，以及团队自己的角色、武器或道具被误判的情况。关键词：提示词被拦截、内容审核、生成被拒、服务商过滤、误判。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

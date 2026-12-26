@@ -1,8 +1,8 @@
 ---
 name: "agent-experience"
-name_zh: "智能体经验"
+name_zh: "智能体会话体验报告"
 description: "Measure how people actually experienced a conversational AI agent, one whole conversation at a time, instead of grading each reply on its own. Exports conversations from your eval or tracing platform (Langfuse included, others by writing a small exporter), has Claude label each one for where the user repeated themselves, settled for less or corrected the agent, then a script sorts every conversation into confirmed success, success with a grind or failure, by what the user wanted and by agent version. Not set up yet; the first run sets it up for your agent and rewrites this file. Use when asked how an agent is really doing, why users aren't getting what they came for even though the evals pass, to \"run the experience report\", or to compare two versions of an agent."
-description_zh: "衡量人们对对话式人工智能代理的实际体验，一次完整的对话，而不是单独对每个回复进行评分。从您的评估或跟踪平台（包括 Langfuse，其他人通过编写一个小型导出器）导出对话，让 Claude 为每个对话标记用户重复的地方、减少或纠正代理，然后脚本根据用户想要的内容和代理版本将每个对话分类为已确认的成功、成功或失败。尚未设置；第一次运行为您的代理进行设置并重写此文件。当被问及代理的实际情况如何、为什么即使评估通过但用户没有得到他们想要的东西、“运行体验报告”或比较代理的两个版本时使用。"
+description_zh: "以整段会话为单位，衡量人们实际与对话式 AI 智能体交互的体验，而不是逐条给回复打分。从你的评估或追踪平台导出会话（内置支持 Langfuse，其他平台写一个小导出器即可），让 Claude 为每段会话标注用户在哪里重复了自己、将就了更差的结果或纠正了智能体，然后用脚本按用户想要什么以及按智能体版本，把每段会话归为确认成功、费力成功或失败。尚未配置；首次运行会为你的智能体完成配置，并重写此文件。适用于询问智能体真实表现如何、为何评估通过用户却仍没得到想要的、要求“运行体验报告”，或对比智能体的两个版本时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "animate-procedural-birds"
-name_zh: "动画程序性的 Birds"
+name_zh: "程序化小鸟动画"
 description: "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes."
-description_zh: "在 Three.js 中构建并制作一只小鸟的动画，该鸟具有可识别的物种轮廓、折叠翅膀、独立的头部和尾部运动、接地的脚趾以及在近距离镜头中保持的阴影。用于野生动物场景中的栖息、起飞、飞行和着陆。"
+description_zh: "在 Three.js 中构建并动画化一只小型鸟，具备可辨识的物种轮廓、可折叠的翅膀、独立的头部与尾部运动、着地的脚趾，以及在近景镜头下也站得住脚的投影。适用于野生动物场景中的栖停、起飞、飞行和降落。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "summarize-meeting"
-name_zh: "摘要会议"
+name_zh: "会议纪要整理"
 description: "Summarize a meeting transcript into structured notes with date, participants, topic, key decisions, summary points, and action items. Use when processing meeting recordings, creating meeting notes, writing meeting minutes, or recapping discussions."
-description_zh: "将会议记录总结为结构化笔记，其中包含日期、参与者、主题、关键决策、总结要点和行动项目。在处理会议录音、创建会议记录、编写会议纪要或回顾讨论时使用。"
+description_zh: "把会议转写文本总结成结构化纪要，包含日期、参会人、议题、关键决策、要点摘要和行动项。适用于处理会议录音、整理会议笔记、撰写会议纪要，或回顾讨论内容。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

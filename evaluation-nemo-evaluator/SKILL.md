@@ -1,8 +1,8 @@
 ---
 name: "evaluation-nemo-evaluator"
-name_zh: "评价 Nemo Evaluator"
+name_zh: "NeMo Evaluator 评测"
 description: "Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend execution. Use when needing scalable evaluation on local Docker, Slurm HPC, or cloud platforms. NVIDIA's enterprise-grade platform with container-first architecture for reproducible benchmarking."
-description_zh: "通过多后端执行，通过 18 多个工具（MMLU、HumanEval、GSM8K、安全性、VLM）的 100 多个基准评估法学硕士。当需要在本地 Docker、Slurm HPC 或云平台上进行可扩展评估时使用。 NVIDIA 的企业级平台采用容器优先架构，可实现可重复的基准测试。"
+description_zh: "在来自 18+ 评测框架的 100+ 基准（MMLU、HumanEval、GSM8K、安全性、VLM）上评估 LLM，支持多后端执行。适用于需要在本地 Docker、Slurm HPC 或云平台上进行可扩展评估的场景。这是 NVIDIA 的企业级平台，采用容器优先架构，保证基准测试可复现。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

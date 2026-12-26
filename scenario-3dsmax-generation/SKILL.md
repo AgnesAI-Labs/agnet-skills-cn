@@ -1,8 +1,8 @@
 ---
 name: "scenario-3dsmax-generation"
-name_zh: "Scenario 3ds Max 生成"
+name_zh: "《Scenario》3ds Max AI 资产生成"
 description: "Use when generated AI assets must land in a 3ds Max scene or a 3ds Max scene must feed a generator: import a GLB or FBX from Scenario, AI props or furniture at the wrong scale, a generated model with too many polygons or no UVs, AI PBR textures or seamless materials, an HDRI or skybox from a site photo, a Gaussian splat world (SPZ, PLY), render enhancement, client variants, season or time-of-day versions, upscale to 4K, a viewport capture, playblast or render turned into an image edit or a video, or choosing between tyDiffusion, Chaos AI Enhancer, Veras, Cosmos AI, Autodesk Assistant and the Scenario MCP. Keywords: Scenario MCP, generative AI in 3ds Max, text to 3D, image to 3D, AI render, make it look like the reference."
-description_zh: "当生成的 AI 资源必须落在 3ds Max 场景中或 3ds Max 场景必须为生成器提供数据时使用：从场景导入 GLB 或 FBX、尺寸错误的 AI 道具或家具、生成的模型包含太多多边形或没有 UV、AI PBR 纹理或无缝材质、现场照片中的 HDRI 或天空盒、高斯平面世界（SPZ、PLY）、渲染增强、客户端变体、季节或时间版本，升级到 4K，将视口捕获、播放预览或渲染转换为图像编辑或视频，或者在 tyDiffusion、Chaos AI Enhancer、Veras、Cosmos AI、Autodesk Assistant 和 Scenario MCP 之间进行选择。关键词：场景 MCP、3ds Max 中的生成 AI、文本转 3D、图像转 3D、AI 渲染，使其看起来像参考。"
+description_zh: "当生成的 AI 资产必须落入 3ds Max 场景，或 3ds Max 场景要喂给生成器时使用：导入来自 Scenario 的 GLB 或 FBX、尺度不对的 AI 道具或家具、面数过多或没有 UV 的生成模型、AI PBR 贴图或无缝材质、从场地照片生成 HDRI 或天空盒、高斯 splat 世界（SPZ、PLY）、渲染增强、客户变体、季节或时段版本、放大到 4K、视口截图、把 playblast 或渲染结果变成图像编辑或视频，或在 tyDiffusion、Chaos AI Enhancer、Veras、Cosmos AI、Autodesk Assistant 和 Scenario MCP 之间选择。关键词：Scenario MCP、3ds Max 中的生成式 AI、文生 3D、图生 3D、AI 渲染、让效果贴近参考图。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "compose-a-woodland-landing-page"
-name_zh: "作曲林地落地页页面"
+name_zh: "林地落地页编排"
 description: "Compose a Sylva-style botanical landing page as a six-chapter field guide, alternating light editorial spreads, dark participation cards and live woodland views."
-description_zh: "撰写 Sylva 风格的植物登陆页面作为六章实地指南、交替浅色编辑跨页、深色参与卡和现场林地景观。"
+description_zh: "编排一个 Sylva 风格的植物学落地页，作为六章田野指南，交替使用浅色编辑跨页、深色参与卡片和实时林地视图。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

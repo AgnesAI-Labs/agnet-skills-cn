@@ -1,8 +1,8 @@
 ---
 name: "high-perf-browser"
-name_zh: "高 Perf 浏览器"
+name_zh: "《High Performance Browser Networking》网络性能优化"
 description: "Load before you speed up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or CDN caching or pick WebSockets or server-sent events, even with all the facts given. Use for \"my site is slow\" or \"clicks feel laggy\". Backend or database overload: system-design."
-description_zh: "在加速缓慢的网页、修复 PageSpeed 或 Core Web Vitals 分数、设置浏览器或 CDN 缓存或选择 WebSocket 或服务器发送的事件之前加载，即使给出了所有事实。用于“我的网站速度很慢”或“点击感觉迟缓”。后端或数据库过载：系统设计。"
+description_zh: "在加速缓慢的网页、改善 PageSpeed 或 Core Web Vitals 评分、配置浏览器或 CDN 缓存，或在 WebSockets 与 server-sent events 之间做选择之前加载，即使已给出全部事实也应加载。适用于「我的网站很慢」「点击感觉很卡」。后端或数据库过载请参考 system-design。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

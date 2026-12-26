@@ -1,8 +1,8 @@
 ---
 name: "predictable-revenue"
-name_zh: "可预测的收入"
+name_zh: "《Predictable Revenue》销售体系框架"
 description: "Load before you build or review an outbound B2B sales team, split prospecting from closing, write cold emails, or work out how many reps and leads you need, even when given all the facts. Use for \"fill my pipeline\" or \"set up an SDR team\". For persuasion, see influence-psychology."
-description_zh: "在建立或审查外向 B2B 销售团队、将潜在客户与成交分开、撰写冷冰冰的电子邮件或计算出您需要多少销售代表和潜在客户（即使已提供所有事实）之前加载。用于“填充我的管道”或“建立 SDR 团队”。关于说服力，请参阅影响心理学。"
+description_zh: "在搭建或评审 outbound B2B 销售团队、把拓客与成单拆开、撰写冷启动邮件，或测算需要多少销售与线索之前加载，即使已给出全部事实也应加载。适用于「帮我把销售管道填满」「组建一支 SDR 团队」。说服技巧请参考 influence-psychology。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

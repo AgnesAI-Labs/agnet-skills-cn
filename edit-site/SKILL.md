@@ -1,8 +1,8 @@
 ---
 name: "edit-site"
-name_zh: "编辑站点"
+name_zh: "《Power Pages》非 SPA 站点定制"
 description: "Plans, coordinates and customizes PAC CLI-downloaded Standard or Enhanced data model non-SPA Power Pages sites created from Microsoft templates or manually in Design Studio. Use for requests involving pages, localized content, navigation, assets, snippets, site markers, Liquid/web templates, page layouts, or styling. Coordinated work produces an approved browser-viewable plan, executes changes in dependency order, verifies the local result, and optionally hands off to deployment. Not for React, Angular, Vue, or Astro SPA sites."
-description_zh: "规划、协调和自定义通过 Microsoft 模板或在 Design Studio 中手动创建的 PAC CLI 下载的标准或增强型数据模型非 SPA Power Pages 站点。用于涉及页面、本地化内容、导航、资产、片段、站点标记、Liquid/Web 模板、页面布局或样式的请求。协调工作会生成经批准的浏览器可查看计划、执行依赖关系顺序的更改、验证本地结果，并有选择地移交给部署。不适用于 React、Angular、Vue 或 Astro SPA 网站。"
+description_zh: "规划、协调并定制由 PAC CLI 下载、基于 Microsoft 模板或在 Design Studio 中手动创建的 Standard 或 Enhanced 数据模型非 SPA Power Pages 站点。适用于涉及页面、本地化内容、导航、资源、代码片段、站点标记、Liquid/Web 模板、页面布局或样式的请求。协作式工作会产出经批准的可浏览器查看的方案，按依赖顺序执行改动，验证本地结果，并可选移交部署。不适用于 React、Angular、Vue 或 Astro SPA 站点。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "open-banking-io"
-name_zh: "打开银行业 Io"
+name_zh: "open-banking.io 银行数据"
 description: "Read bank account balances and transactions from EU/UK banks via the open-banking.io PSD2 API. Use when the user wants to check balances, list recent transactions, categorise spending, or reconcile payments across European bank accounts — without eIDAS certificates or an AISP licence."
-description_zh: "通过 open-banking.io PSD2 API 读取欧盟/英国银行的银行账户余额和交易。当用户想要检查余额、列出最近的交易、对支出进行分类或协调欧洲银行帐户之间的付款时使用，而无需 eIDAS 证书或 AISP 许可证。"
+description_zh: "通过 open-banking.io 的 PSD2 API 读取欧盟/英国银行的账户余额与交易。当用户想要查询余额、列出近期交易、对支出分类，或在多家欧洲银行账户之间对账时使用——无需 eIDAS 证书或 AISP 牌照。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

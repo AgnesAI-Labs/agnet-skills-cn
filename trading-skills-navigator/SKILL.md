@@ -1,8 +1,8 @@
 ---
 name: "trading-skills-navigator"
-name_zh: "交易技能导航器"
+name_zh: "交易技能导航"
 description: "Recommend the right trading workflow, skillset, API profile, and setup path from a natural-language goal. Use this as the on-ramp when a user expresses a trading or investing goal and needs to know which skill/workflow to use, where to start, or whether something works without paid API keys — e.g. \"where do I start\", \"which skill should I use\", \"I want to swing trade only when the market is favorable\", \"what works without API keys\", \"どれを使えばいい\", \"API キー無しで 使えるものは\". Routes and explains only; it never executes trades or auto-runs other skills, and it is honest when no workflow has shipped yet."
-description_zh: "根据自然语言目标推荐正确的交易工作流程、技能组、API 配置文件和设置路径。当用户表达交易或投资目标并需要知道要使用哪种技能/工作流程、从哪里开始，或者某些东西是否无需付费 API 密钥即可工作时，可以将此作为入口 - 例如“我从哪里开始”，“我应该使用哪种技能”，“我只想在市场有利时进行交易”，“没有API密钥什么有效”，“どれを使えばいい”，“API キー无しで使えるものは”。仅提供路线和解释；它从不执行交易或自动运行其他技能，并且在尚未发布任何工作流程时它是诚实的。"
+description_zh: "根据自然语言目标推荐合适的交易工作流、技能组合、API 配置和上手路径。当用户表达交易或投资目标，需要知道该用哪个技能/工作流、从哪里开始，或哪些功能无需付费 API 密钥时，可将其作为入口——例如 \"where do I start\"、\"which skill should I use\"、\"I want to swing trade only when the market is favorable\"、\"what works without API keys\"、\"どれを使えばいい\"、\"API キー無しで 使えるものは\"。只做路由和解释，从不执行交易，也不会自动运行其他技能；若尚无已发布的工作流，会如实说明。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

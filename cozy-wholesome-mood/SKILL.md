@@ -1,8 +1,8 @@
 ---
 name: "cozy-wholesome-mood"
-name_zh: "舒适有益健康的心情"
+name_zh: "温馨治愈氛围"
 description: "Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes."
-description_zh: "Blender 资源和场景的舒适、可爱、健康、轻松、和平的情绪方向。"
+description_zh: "为 Blender 资产与场景提供温馨、可爱、治愈、放松、宁静的氛围指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

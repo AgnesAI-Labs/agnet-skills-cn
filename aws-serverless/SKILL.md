@@ -1,8 +1,8 @@
 ---
 name: "aws-serverless"
-name_zh: "AWS 无服务器"
+name_zh: "《AWS》Serverless 开发"
 description: "Specialized skill for building production-ready serverless applications on AWS. Covers Lambda functions, API Gateway, DynamoDB, SQS/SNS event-driven patterns, SAM/CDK deployment, and cold start optimization."
-description_zh: "在 AWS 上构建生产就绪的无服务器应用程序的专业技能。涵盖 Lambda 函数、API 网关、DynamoDB、SQS/SNS 事件驱动模式、SAM/CDK 部署和冷启动优化。"
+description_zh: "在 AWS 上构建可用于生产的无服务器应用的专项技能。涵盖 Lambda 函数、API Gateway、DynamoDB、SQS/SNS 事件驱动模式、SAM/CDK 部署以及冷启动优化。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

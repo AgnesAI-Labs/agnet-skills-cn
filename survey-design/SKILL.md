@@ -1,8 +1,8 @@
 ---
 name: "survey-design"
-name_zh: "调查设计"
+name_zh: "问卷设计"
 description: "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks about facts, pilots it, and reports the sample honestly."
-description_zh: "撰写或审阅调查或问卷：客户反馈、NPS、CSAT、CES、定价、市场研究、应用内调查。从决定开始，询问事实，试点，如实报告样本。"
+description_zh: "撰写或评审问卷：客户反馈、NPS、CSAT、CES、定价、市场调研、应用内问卷。从要做的决策出发，多问事实，先做小规模试测（pilot），并如实报告样本情况。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

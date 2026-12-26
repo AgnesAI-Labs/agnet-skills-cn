@@ -1,8 +1,8 @@
 ---
 name: "pygame-core"
-name_zh: "Pygame 核心"
+name_zh: "《pygame》核心开发"
 description: "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict. Not for engine-neutral input or saves (`input-systems`, `save-systems`) or jump feel (`platformer`)."
-description_zh: "使用 pygame-ce（作为 pygame 导入）在 Python 中构建和调试 2D 游戏：事件更新绘制循环、增量时间、曲面和矩形、精灵组和无头测试。当代码导入 pygame 时使用，或者窗口显示没有响应，每个 PC 的速度不同或 pygame 和 pygame-ce 冲突。不适用于与引擎无关的输入或保存（“输入系统”、“保存系统”）或跳跃感觉（“平台游戏”）。"
+description_zh: "用 Python 和 pygame-ce（以 pygame 名称导入）构建并调试 2D 游戏：事件-更新-绘制循环、delta time、Surface 与 Rect、Sprite 分组以及无头测试。适用于代码导入 pygame，或窗口无响应、不同电脑速度不一致、pygame 与 pygame-ce 冲突时。不适用于与引擎无关的输入或存档（`input-systems`、`save-systems`）或跳跃手感（`platformer`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

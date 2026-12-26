@@ -1,8 +1,8 @@
 ---
 name: "subagent-driven-development"
-name_zh: "子代理驱动的开发"
+name_zh: "子智能体驱动开发"
 description: "Use when executing implementation plans with independent tasks in the current session"
-description_zh: "在当前会话中执行具有独立任务的实施计划时使用"
+description_zh: "在当前会话中执行包含独立任务的实施计划时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "adr-verbatim"
-name_zh: "Adr 逐字记录"
+name_zh: "ADR 决策记录"
 description: "Record concise ADRs that preserve the user's decisions without conversational noise. Use for \"adr-verbatim\", \"new ADR\", \"document that as an ADR\", \"record this decision\", or supplied ADR wording."
-description_zh: "记录简洁的 ADR，以保留用户的决定，而无需对话噪音。用于“adr-verbatim”、“新 ADR”、“将其记录为 ADR”、“记录此决定”或提供的 ADR 措辞。"
+description_zh: "记录简洁的 ADR（架构决策记录），忠实保留用户的决策并去掉对话中的冗余噪音。适用于 “adr-verbatim”、“new ADR”、“document that as an ADR”、“record this decision” 这类触发语，或用户直接提供了 ADR 措辞时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

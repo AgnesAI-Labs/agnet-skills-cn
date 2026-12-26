@@ -1,8 +1,8 @@
 ---
 name: "strategy-portfolio-analyzer"
-name_zh: "策略投资组合分析器"
+name_zh: "策略组合分析器"
 description: "Compare explicit, fully funded, long-only allocations of one starting capital across several strategies from dated net series. Builds the base portfolio, a candidate funded from named sources, the same capital moved to cash or to a passive control, leave-one-out and a fixed grid, keeps every result including the losers, and reports redundancy from returns and, separately, from holdings, risk contributions, signed metric differences, a crisis-benefit versus normal-period-drag split and risk limit breaches. Use when someone asks what changes if a candidate strategy is funded from an existing portfolio, which risks are already owned, or whether holding more cash would do the same. Research-only beta; offline and standard library only; never optimizes weights, never issues trade instructions and never claims an audit passed. Do not use for brokerage holdings review (portfolio-manager), factor attribution (residual-edge-analyzer), position sizing (volatility-target-sizer) or significance and disposition (trading-strategy-auditor)."
-description_zh: "比较来自过时网络系列的多种策略中一项​​起始资本的明确、资金充足、仅做多的分配。构建基础投资组合，从指定来源资助的候选者，将相同的资本转移到现金或被动控制、留一法和固定网格，保留包括失败者在内的所有结果，并报告收益的冗余，并分别报告持有量、风险贡献、签名指标差异、危机收益与正常周期阻力的分割和风险限额突破。当有人询问如果候选策略由现有投资组合提供资金时会发生什么变化，哪些风险已经被承担，或者持有更多现金是否会产生同样的效果时使用。仅限研究测试版；仅离线和标准库；从不优化权重，从不发布交易指令，从不声称审计已通过。请勿用于经纪持股审查（投资组合经理）、因素归因（剩余优势分析器）、头寸规模调整（波动率目标调整器）或重要性和处置（交易策略审计师）。"
+description_zh: "基于带日期的净值序列，比较同一笔初始资金在多个策略之间的显式、全额出资、仅做多配置。会构建基础组合、由指定来源出资的候选组合、把这笔资金改为现金或被动对照的版本、留一法和固定网格，并保留所有结果（包括亏损者）；分别从收益和持仓报告冗余，并给出风险贡献、带符号的指标差异、危机获益与常态拖累的拆分以及风险限额突破。适用于有人问「若把现有组合的一部分资金投给某个候选策略会发生什么」、哪些风险已经持有、或持有更多现金是否会得到相同效果时。仅限研究用途的 beta 版本；离线运行且只用标准库；从不优化权重、从不下达交易指令，也从不声称通过了审计。不用于券商持仓复查（portfolio-manager）、因子归因（residual-edge-analyzer）、仓位计算（volatility-target-sizer）或显著性与处置判断（trading-strategy-auditor）。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

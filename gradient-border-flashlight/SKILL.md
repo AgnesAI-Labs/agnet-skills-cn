@@ -1,8 +1,8 @@
 ---
 name: "gradient-border-flashlight"
-name_zh: "渐变边界手电筒"
+name_zh: "渐变边框探照灯"
 description: "Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradient border, including adjacent cards across gutters. Use for subtle page-wide hover interactions."
-description_zh: "在卡片组上添加一个指针驱动的手电筒，照亮每个渐变边框的表面和最近的部分，包括跨槽的相邻卡片。用于微妙的页面范围悬停交互。"
+description_zh: "在卡片组上添加随指针移动的探照灯效果，同时点亮卡片表面和每张卡片渐变边框上最近的一段，并覆盖跨间隙的相邻卡片。适用于克制的全页悬停交互。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

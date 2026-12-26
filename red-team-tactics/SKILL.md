@@ -1,8 +1,8 @@
 ---
 name: "red-team-tactics"
-name_zh: "红色团队战术"
+name_zh: "红队战术"
 description: "Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting."
-description_zh: "红队战术原则基于 MITRE ATT&CK。攻击阶段、检测规避、报告。"
+description_zh: "基于 MITRE ATT&CK 的红队战术原则，涵盖攻击阶段、检测规避与报告。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

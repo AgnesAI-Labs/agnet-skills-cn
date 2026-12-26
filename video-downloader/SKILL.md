@@ -1,8 +1,8 @@
 ---
 name: "video-downloader"
-name_zh: "视频下载器"
+name_zh: "视频下载"
 description: "Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and quality options."
-description_zh: "从 YouTube 和其他平台下载视频以供离线观看、编辑或存档。处理各种格式和质量选项。"
+description_zh: "从 YouTube 及其他平台下载视频，用于离线观看、剪辑或归档。支持多种格式和质量选项。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

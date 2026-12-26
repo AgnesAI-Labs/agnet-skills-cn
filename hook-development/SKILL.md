@@ -1,8 +1,8 @@
 ---
 name: "hook-development"
-name_zh: "钩子开发"
+name_zh: "《Claude Code》钩子开发"
 description: "This skill should be used when the user asks to \"create a hook\", \"add a PreToolUse/PostToolUse/Stop hook\", \"validate tool use\", \"implement prompt-based hooks\", \"use ${CLAUDE_PLUGIN_ROOT}\", \"set up event-driven automation\", \"block dangerous commands\", or mentions hook events (PreToolUse, PostToolUse, Stop, SubagentStop, SessionStart, SessionEnd, UserPromptSubmit, PreCompact, Notification). Provides comprehensive guidance for creating and implementing Claude Code plugin hooks with focus on advanced prompt-based hooks API."
-description_zh: "当用户要求“创建挂钩”、“添加 PreToolUse/PostToolUse/Stop 挂钩”、“验证工具使用”、“实现基于提示的挂钩”、“使用 ${CLAUDE_PLUGIN_ROOT}”、“设置事件驱动的自动化”、“阻止危险命令”或提及挂钩事件（PreToolUse、PostToolUse、Stop、SubagentStop、SessionStart、SessionEnd、UserPromptSubmit、预压缩、通知）。提供创建和实现 Claude Code 插件挂钩的全面指导，重点关注基于提示的高级挂钩 API。"
+description_zh: "当用户要求“create a hook”“add a PreToolUse/PostToolUse/Stop hook”“validate tool use”“implement prompt-based hooks”“use ${CLAUDE_PLUGIN_ROOT}”“set up event-driven automation”“block dangerous commands”，或提到 hook 事件（PreToolUse、PostToolUse、Stop、SubagentStop、SessionStart、SessionEnd、UserPromptSubmit、PreCompact、Notification）时使用本技能。为创建和实现 Claude Code 插件钩子提供全面指导，重点在于高级的 prompt-based hooks API。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

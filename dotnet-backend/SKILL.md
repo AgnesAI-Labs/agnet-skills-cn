@@ -1,8 +1,8 @@
 ---
 name: "dotnet-backend"
-name_zh: ".NET 后端"
+name_zh: ".NET 后端开发"
 description: "Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns."
-description_zh: "使用 EF Core、身份验证、后台作业和生产 API 模式构建 ASP.NET Core 8+ 后端服务。"
+description_zh: "使用 EF Core、认证、后台作业和生产级 API 模式构建 ASP.NET Core 8+ 后端服务。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

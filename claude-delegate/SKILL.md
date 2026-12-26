@@ -1,8 +1,8 @@
 ---
 name: "claude-delegate"
-name_zh: "Claude 代表"
+name_zh: "《Claude Code》代码委派"
 description: "Delegate a coding task to a separate Claude Code CLI process or another Claude session as an implementer, then review its diff and land it yourself. Use only when the user explicitly asks to delegate implementation to Claude Code, another Claude session, or the `claude` CLI — for example, \"have another Claude implement this\", \"delegate this to Claude Code\", or \"run this queue through a separate Claude session.\" Do not trigger merely because the current orchestrator is Claude, and do not use when the user asks the current Claude to implement directly without delegation."
-description_zh: "作为实施者将编码任务委托给单独的 Claude Code CLI 流程或另一个 Claude 会话，然后检查其差异并自行解决。仅当用户明确要求将实现委托给 Claude Code、另一个 Claude 会话或“claude” CLI 时使用 - 例如，“让另一个 Claude 实现此操作”、“将其委托给 Claude Code”或“通过单独的 Claude 会话运行此队列”。不要仅仅因为当前编排者是Claude而触发，也不要在用户要求当前Claude直接执行而无需委托时使用。"
+description_zh: "把编码任务委派给另一个 Claude Code CLI 进程或其他 Claude 会话作为实现者，然后自己审查其 diff 并落地。仅在用户明确要求把实现工作委派给 Claude Code、另一个 Claude 会话或 `claude` CLI 时使用——例如「have another Claude implement this」「delegate this to Claude Code」「run this queue through a separate Claude session」。不要仅因为当前编排器是 Claude 就触发，也不要在用户要求当前 Claude 直接实现而不委派时使用。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

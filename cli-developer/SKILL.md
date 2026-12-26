@@ -1,8 +1,8 @@
 ---
 name: "cli-developer"
-name_zh: "CLI 开发者"
+name_zh: "CLI 工具开发"
 description: "Use when building CLI tools, implementing argument parsing, or adding interactive prompts. Invoke for parsing flags and subcommands, displaying progress bars and spinners, generating bash/zsh/fish completion scripts, CLI design, shell completions, and cross-platform terminal applications using commander, click, typer, or cobra."
-description_zh: "在构建 CLI 工具、实现参数解析或添加交互式提示时使用。调用以解析标志和子命令、显示进度条和旋转器、生成 bash/zsh/fish 完成脚本、CLI 设计、shell 完成以及使用 Commander、Click、Typer 或 Cobra 的跨平台终端应用程序。"
+description_zh: "适用于构建 CLI 工具、实现参数解析或添加交互式提示时。可用于解析 flag 和子命令、显示进度条与加载动画、生成 bash/zsh/fish 补全脚本、CLI 设计、shell 补全，以及使用 commander、click、typer 或 cobra 构建跨平台终端应用。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

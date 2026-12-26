@@ -1,8 +1,8 @@
 ---
 name: "technology-selection"
-name_zh: "技术选择"
+name_zh: ".NET AI 与机器学习"
 description: "Guides technology selection and implementation of AI and ML features in .NET 8+ applications using ML.NET, Microsoft.Extensions.AI (MEAI), Microsoft Agent Framework (MAF), GitHub Copilot SDK, ONNX Runtime, and OllamaSharp. Covers the full spectrum from classic ML through modern LLM orchestration to local inference. Use when adding classification, regression, clustering, anomaly detection, recommendation, LLM integration (text generation, summarization, reasoning), RAG pipelines with vector search, agentic workflows with tool calling, Copilot extensions, or custom model inference via ONNX Runtime to a .NET project. DO NOT USE FOR projects targeting .NET Framework (requires .NET 8+), the task is pure data engineering or ETL with no ML/AI component, or the project needs a custom deep learning training loop (use Python with PyTorch/TensorFlow, then export to ONNX for .NET inference)."
-description_zh: "使用 ML.NET、Microsoft.Extensions.AI (MEAI)、Microsoft Agent Framework (MAF)、GitHub Copilot SDK、ONNX Runtime 和 OllamaSharp 指导 .NET 8+ 应用程序中 AI 和 ML 功能的技术选择和实现。涵盖从经典 ML 到现代 LLM 编排再到本地推理的全方位。在将分类、回归、聚类、异常检测、推荐、LLM 集成（文本生成、摘要、推理）、带有矢量搜索的 RAG 管道、带有工具调用的代理工作流、Copilot 扩展或通过 ONNX 运行时的自定义模型推理添加到 .NET 项目时使用。请勿用于面向 .NET Framework 的项目（需要 .…"
+description_zh: "指导在 .NET 8+ 应用中进行 AI 与 ML 功能的技术选型与实现，涉及 ML.NET、Microsoft.Extensions.AI (MEAI)、Microsoft Agent Framework (MAF)、GitHub Copilot SDK、ONNX Runtime 和 OllamaSharp。覆盖从经典机器学习到现代 LLM 编排再到本地推理的完整谱系。当需要为 .NET 项目加入分类、回归、聚类、异常检测、推荐、LLM 集成（文本生成、摘要、推理）、带向量搜索的 RAG 管线、带工具调用的智能体工作流、Copilot 扩展，或通过 ONNX Runtime 进行自定义模型推理时使用。不适用于：目标为 .NET Framework 的项目（需要 .NET 8+）；纯数据工程或 ETL 而无 ML/AI 组件的任务；需要自定义深度学习训练循环的项目（应使用 Python 配合 PyTorch/TensorFlow，再导出为 ONNX 供 .NET 推理）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

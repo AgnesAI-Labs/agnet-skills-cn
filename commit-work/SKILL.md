@@ -1,8 +1,8 @@
 ---
 name: "commit-work"
-name_zh: "提交工作"
+name_zh: "规范提交"
 description: "Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit messages (including Conventional Commits). Use when the user asks to commit, craft a commit message, stage changes, or split work into multiple commits."
-description_zh: "创建高质量的 git 提交：审查/暂存预期的更改，拆分为逻辑提交，并编写清晰的提交消息（包括常规提交）。当用户要求提交、制作提交消息、阶段更改或将工作拆分为多个提交时使用。"
+description_zh: "创建高质量的 git 提交：审查/暂存预期的改动、拆分为逻辑清晰的多个提交，并撰写明确的提交信息（含 Conventional Commits）。当用户要求提交、拟定提交信息、暂存改动，或把工作拆成多个提交时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

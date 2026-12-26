@@ -1,8 +1,8 @@
 ---
 name: "threejs-gltf-loading"
-name_zh: "Three.js GLTF 加载中"
+name_zh: "《Three.js》glTF 加载"
 description: "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`)."
-description_zh: "将 glTF/GLB 模型加载到 Three.js r187 中并播放它们的动画：GLTFLoader、DRACO、Meshopt 和 KTX2 解码器、AnimationMixer 交叉淡入淡出和 SkeletonUtils 克隆。 Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton.不适用于场景设置（` Threejs-scene-setup`）或照明（` Threejs-materials-lighting`）。"
+description_zh: "把 glTF/GLB 模型加载进 three.js r187 并播放动画：GLTFLoader、DRACO、Meshopt 与 KTX2 解码器、AnimationMixer 交叉淡入淡出以及 SkeletonUtils 克隆。适用于模型不可见或过小、解码器文件 404、动画不播放，或克隆体共用同一骨架的情况。不适用于场景搭建（`threejs-scene-setup`）或光照（`threejs-materials-lighting`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

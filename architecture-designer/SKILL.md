@@ -1,8 +1,8 @@
 ---
 name: "architecture-designer"
-name_zh: "建筑学设计师"
+name_zh: "架构设计"
 description: "Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions. Invoke to create architecture diagrams, write Architecture Decision Records (ADRs), evaluate technology trade-offs, design component interactions, and plan for scalability. Use for system design, architecture review, microservices structuring, ADR authoring, scalability planning, and infrastructure pattern selection — distinct from code-level design patterns or database-only design tasks."
-description_zh: "在设计新的高级系统架构、审查现有设计或做出架构决策时使用。调用以创建架构图、编写架构决策记录 (ADR)、评估技术权衡、设计组件交互以及规划可扩展性。用于系统设计、架构审查、微服务构建、ADR 编写、可扩展性规划和基础设施模式选择 - 与代码级设计模式或仅数据库设计任务不同。"
+description_zh: "适用于设计新的高层系统架构、评审现有设计或做架构决策时。可用于创建架构图、编写架构决策记录（ADR）、评估技术权衡、设计组件交互和规划可扩展性。覆盖系统设计、架构评审、微服务结构划分、ADR 撰写、可扩展性规划和基础设施模式选择——区别于代码级设计模式或仅限数据库的设计任务。"
 author: "https://github.com/Jeffallan"
 version: "1.1.1"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "migrate-mstest-v3-to-v4"
-name_zh: "迁移 Mstest V3 V4"
+name_zh: "《MSTest》v3 升级到 v4"
 description: "Use this skill before answering, planning, or editing any MSTest 3.x-to-4.x upgrade or post-upgrade failure. Triggers include \"MSTest v4 breaking changes\"; CS0507/CS0103/CS1061/CS1615; ExecuteAsync, CallerInfo, DisplayName, or custom TestMethodAttribute; ClassCleanupBehavior; ContainsKey; ThrowsExactly or ExpectedException; IsInstanceOfType out parameters; TestTimeout.Infinite; removed TestContext properties; ITestMethod changes; StringAssert overloads; MSTEST0056/MSTEST0057; renamed assemblies or executor URI; net6/net7 compatibility; TestCase.Id history; TestName in ClassInitialize; TreatDiscoveryWarningsAsErrors; ReflectionTypeLoadException during discovery; inherited test attributes; custom data-source display names; and MSTest.Sdk/MTP or vstest.console discovery changes. Do not use for v1/v2-to-v3 leftovers, framework conversion, runner-only migration, or a general .NET upgrade."
-description_zh: "在回答、计划或编辑任何 MSTest 3.x 到 4.x 升级或升级后失败之前，请使用此技能。触发器包括“MSTest v4 重大更改”； CS0507/CS0103/CS1061/CS1615； ExecuteAsync、CallerInfo、DisplayName 或自定义 TestMethodAttribute；类CleanupBehavior；包含键；抛出Exactly或ExpectedException； IsInstanceOfType 输出参数；测试超时。无限；删除了 TestContext 属性； ITest方法改变； StringAssert 重载； MSTEST0056/MSTEST0057；重命名的程序集或执行器 URI； net6/net7 兼容性； TestCase.Id 历史记录； ClassInitialize 中的测试名称；将发现警告视为错误；…"
+description_zh: "在回答、规划或修改任何 MSTest 3.x 到 4.x 升级或升级后失败前，先使用本技能。触发场景包括：\"MSTest v4 breaking changes\"；CS0507/CS0103/CS1061/CS1615；ExecuteAsync、CallerInfo、DisplayName 或自定义 TestMethodAttribute；ClassCleanupBehavior；ContainsKey；ThrowsExactly 或 ExpectedException；IsInstanceOfType 的 out 参数；TestTimeout.Infinite；被移除的 TestContext 属性；ITestMethod 变更；StringAssert 重载；MSTEST0056/MSTEST0057；程序集或 executor URI 改名；net6/net7 兼容性；TestCase.Id 历史；ClassInitialize 中的 TestName；TreatDiscoveryWarningsAsErrors；发现阶段的 ReflectionTypeLoadException；继承的测试特性；自定义数据源显示名；以及 MSTest.Sdk/MTP 或 vstest.console 的发现行为变更。不适用于 v1/v2 升 v3 的遗留问题、测试框架切换、仅迁移运行器或一般性 .NET 升级。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

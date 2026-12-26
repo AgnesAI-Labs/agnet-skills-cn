@@ -1,8 +1,8 @@
 ---
 name: "render-depth-snow"
-name_zh: "渲染深度雪"
+name_zh: "带景深飘雪渲染"
 description: "Build small, windblown Three.js snow with optical depth, irregular translucent ice, bokeh and shutter trails. Use for snowfall that looks flat, oversized, round or streaky."
-description_zh: "建造小型、被风吹动的 Three.js 雪，具有光学深度、不规则的半透明冰、散景和快门轨迹。用于看起来平坦、超大、圆形或条纹的降雪。"
+description_zh: "构建小巧、随风飘动的 Three.js 雪，带光学景深、不规则半透明冰晶、焦外虚化和快门拖尾。适用于雪花看起来扁平、过大、太圆或成条纹时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

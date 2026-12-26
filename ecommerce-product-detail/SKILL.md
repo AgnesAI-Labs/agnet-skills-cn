@@ -1,8 +1,8 @@
 ---
 name: "ecommerce-product-detail"
-name_zh: "电商产品细节"
+name_zh: "电商商品详情提取"
 description: "Extract complete product information from any e-commerce product page. Returns name, price, currency, brand, images, description, SKU/ASIN/EAN/UPC/GTIN/MPN identifiers, stock availability, rating, review count, variants, and seller. Works on Shopify, Amazon, WooCommerce, eBay, Walmart, Etsy, AliExpress, Alibaba, Target, Best Buy, Rakuten, Magento, BigCommerce, PrestaShop, and any public e-commerce site. Accepts product URL, keyword, or product identifier (SKU/ASIN/EAN/UPC). Use when: scrape product page, get product details, extract price and availability, product info extraction, check product data, product detail scraping, get product from URL, keyword product search, ASIN lookup, EAN search, UPC lookup, price check, product research, compare products, monitor product price, get product images, product brand and description, ecommerce data extraction, product catalog scraping, product page scraper, get item price, fetch product info."
-description_zh: "从任何电子商务产品页面提取完整的产品信息。返回名称、价格、货币、品牌、图片、描述、SKU/ASIN/EAN/UPC/GTIN/MPN 标识符、库存情况、评级、评论计数、变体和卖家。适用于 Shopify、亚马逊、WooCommerce、eBay、沃尔玛、Etsy、速卖通、阿里巴巴、Target、百思买、乐天、Magento、BigCommerce、PrestaShop 和任何公共电子商务网站。接受产品 URL、关键字或产品标识符 (SKU/ASIN/EAN/UPC)。…"
+description_zh: "从任意电商商品页提取完整商品信息，返回名称、价格、币种、品牌、图片、描述、SKU/ASIN/EAN/UPC/GTIN/MPN 标识、库存情况、评分、评价数、变体与卖家。支持 Shopify、Amazon、WooCommerce、eBay、Walmart、Etsy、AliExpress、Alibaba、Target、Best Buy、Rakuten、Magento、BigCommerce、PrestaShop 以及任意公开电商站点。接受商品 URL、关键词或商品标识（SKU/ASIN/EAN/UPC）。适用场景：抓取商品页、获取商品详情、提取价格与库存、提取商品信息、查验商品数据、商品详情抓取、按 URL 获取商品、关键词商品搜索、ASIN 查询、EAN 搜索、UPC 查询、比价、商品调研、对比商品、监控商品价格、获取商品图片、获取商品品牌与描述、电商数据提取、商品目录抓取、商品页抓取、获取商品价格、抓取商品信息。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

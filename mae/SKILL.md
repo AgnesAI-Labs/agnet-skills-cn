@@ -1,8 +1,8 @@
 ---
 name: "mae"
-name_zh: "梅埃"
+name_zh: "《MAE》阿根廷市场数据"
 description: "Datos de mercado del MAE (Mercado Abierto Electronico de Argentina): renta fija, cauciones, REPO, FOREX, contratos de futuro dolar (DDF), indice ARS-MAE, licitaciones primarias, comunicados institucionales, flujos de fondos para curvas. Sin API key."
-description_zh: "阿根廷电子市场数据 (Mercado Abierto Electronico de Argentina)：租金、股票、REPO、外汇、未来美元合约 (DDF)、ARS-MAE 指数、初级许可、机构机构、流动资金。 Sin API 密钥。"
+description_zh: "获取 MAE（Mercado Abierto Electronico de Argentina）的市场数据：固定收益、cauciones、REPO、FOREX、美元期货合约（DDF）、ARS-MAE 指数、一级招标、机构公告、曲线资金流。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

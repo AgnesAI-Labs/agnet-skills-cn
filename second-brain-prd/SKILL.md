@@ -1,8 +1,8 @@
 ---
 name: "second-brain-prd"
-name_zh: "第二大脑 PRD"
+name_zh: "第二大脑 PRD 生成"
 description: "Generate a personalized, phased PRD for building an AI second brain in TypeScript from a filled-out requirements template. Memory, hooks, hybrid search, integrations, skills, a proactive heartbeat, chat, security and deployment, in build order. Use when the user wants to build a second brain, has filled out the requirements template, or says \"create my second brain PRD\", \"generate my PRD\", \"build my second brain plan\" or \"/second-brain-prd\"."
-description_zh: "生成个性化、分阶段的 PRD，用于根据填写的需求模板在 TypeScript 中构建人工智能第二大脑。内存、挂钩、混合搜索、集成、技能、主动心跳、聊天、安全性和部署，按构建顺序排列。当用户想要构建第二个大脑、已填写需求模板或说“创建我的第二个大脑 PRD”、“生成我的 PRD”、“构建我的第二个大脑计划”或“/第二个大脑-prd”时使用。"
+description_zh: "根据填写好的需求模板，生成一份个性化、分阶段的 PRD，用于以 TypeScript 构建 AI 第二大脑。按构建顺序涵盖记忆、hooks、混合检索、集成、技能、主动心跳、对话、安全与部署。适用于用户想构建第二大脑、已填写需求模板，或说 “create my second brain PRD”、“generate my PRD”、“build my second brain plan”、“/second-brain-prd” 时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-world-building"
-name_zh: "Scenario Unreal 世界建筑物"
+name_zh: "《Scenario》Unreal 场景搭建"
 description: "Use when building or fixing an Unreal Engine 5 level or open world: World Partition, OFPA, Data Layers, Level Instances, Packed Level Actors, HLOD, landscape size, heightmap import or clipping, edit layers, terrain material rules, foliage and grass, a PCG forest or rock scatter, runtime GPU grass, Nanite and tessellation choices, modular kits, a river or village, streaming pop-in, cells not loading, landscape black spots, \"PCG shows nothing in the editor\", or a world too heavy to hand to lighting."
-description_zh: "在构建或修复虚幻引擎 5 关卡或开放世界时使用：世界分区、OFPA、数据层、关卡实例、打包关卡 Actor、HLOD、景观大小、高度图导入或剪裁、编辑图层、地形材质规则、树叶和草地、PCG 森林或岩石散布、运行时 GPU 草地、Nanite 和镶嵌选择、模块化套件、河流或村庄、流式弹出窗口、单元未加载、景观黑点、“PCG 在编辑器”，或者是一个太沉重而无法用手照明的世界。"
+description_zh: "构建或修复 Unreal Engine 5 关卡或开放世界时使用：World Partition、OFPA、Data Layers、Level Instances、Packed Level Actors、HLOD、地形尺寸、高度图导入或裁切、编辑层、地形材质规则、植被与草、PCG 森林或岩石散布、运行时 GPU 草、Nanite 与曲面细分的取舍、模块化套件、河流或村庄、流送突然加载、cell 不加载、地形黑斑、「PCG shows nothing in the editor」，或世界过于沉重无法交给灯光阶段。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

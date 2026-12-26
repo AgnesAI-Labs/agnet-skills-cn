@@ -1,8 +1,8 @@
 ---
 name: "lean-analytics"
-name_zh: "精益分析"
+name_zh: "《Lean Analytics》指标分析"
 description: "Load before you pick a startup's key metric, set its target, judge if a number is good, or review a dashboard, even with all the numbers given. Use for \"which KPIs should we track\", \"is our churn good\", \"do we have product-market fit\". To fix weak retention: improve-retention."
-description_zh: "在选择初创公司的关键指标、设定其目标、判断数字是否良好或查看仪表板之前加载，即使给出了所有数字。用于“我们应该跟踪哪些 KPI”、“我们的客户流失情况是否良好”、“我们的产品是否适合市场”。解决留存率低的问题：提高留存率。"
+description_zh: "在挑选初创公司的关键指标、设定指标目标、判断一个数字好不好，或评审数据看板之前加载，即使已给出全部数字也应加载。适用于「我们该追踪哪些 KPI」「我们的流失率算好吗」「我们有没有 product-market fit」。要改善薄弱的留存请参考 improve-retention。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

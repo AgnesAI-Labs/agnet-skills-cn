@@ -1,8 +1,8 @@
 ---
 name: "scenario-video-assembly"
-name_zh: "Scenario 视频组装"
+name_zh: "《Scenario》视频组装"
 description: "Use when generated clips must become a finished video on Scenario via MCP: cutting a shot list together, laying a timeline, concatenating with transitions, overlaying a logo or title card, adding a music bed or voiceover, burning in or exporting captions and subtitles, trimming and splitting, or producing vertical and square variants of one master. Keywords: edit, assemble, stitch, concat, compositor, timeline, layers, overlay, captions, SRT, ad, UGC, social cut."
-description_zh: "当生成的剪辑必须通过 MCP 成为场景上的成品视频时使用：将镜头列表剪切在一起、放置时间线、连接转场、覆盖徽标或标题卡、添加音乐床或画外音、刻录或导出字幕和副标题、修剪和分割，或生成一个母版的垂直和方形变体。关键词：编辑、组装、缝合、连接、合成器、时间线、图层、叠加、字幕、SRT、广告、UGC、社交剪切。"
+description_zh: "当需要通过 MCP 在 Scenario 上把生成的片段组装成完整视频时使用：把镜头脚本剪到一起、铺设时间线、带转场拼接、叠加 logo 或标题卡、加入配乐底或旁白、烧录或导出字幕、裁剪与分割，或由一个母版产出竖屏和方形变体。关键词：剪辑、组装、拼接、合并、合成器、时间线、图层、叠加、字幕、SRT、广告、UGC、社交平台剪辑。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

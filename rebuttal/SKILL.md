@@ -1,8 +1,8 @@
 ---
 name: "rebuttal"
-name_zh: "反驳"
+name_zh: "审稿意见回复"
 description: "Workflow 4: Submission rebuttal pipeline. Parses external reviews, enforces coverage and grounding, drafts a safe text-only rebuttal under venue limits, and manages follow-up rounds. Use when user says \"rebuttal\", \"reply to reviewers\", \"ICML rebuttal\", \"OpenReview response\", or wants to answer external reviews safely."
-description_zh: "工作流程 4：提交反驳管道。解析外部评论，加强覆盖范围和基础，在场地限制下起草安全的纯文本反驳，并管理后续回合。当用户说“反驳”、“回复评论者”、“ICML 反驳”、“OpenReview 响应”或想要安全地回答外部评论时使用。"
+description_zh: "Workflow 4：投稿 rebuttal 流水线。解析外部审稿意见，强制覆盖率与依据性，在会场字数限制内起草安全的纯文本 rebuttal，并管理后续轮次。当用户说 \"rebuttal\"、\"reply to reviewers\"、\"ICML rebuttal\"、\"OpenReview response\"，或想要安全地回应外部审稿意见时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

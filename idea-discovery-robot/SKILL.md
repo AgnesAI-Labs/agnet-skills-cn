@@ -1,8 +1,8 @@
 ---
 name: "idea-discovery-robot"
-name_zh: "想法发现机器人"
+name_zh: "机器人创意发现"
 description: "Workflow 1 adaptation for robotics and embodied AI. Orchestrates robotics-aware literature survey, idea generation, novelty check, and critical review to go from a broad robotics direction to benchmark-grounded, simulation-first ideas. Use when user says \"robotics idea discovery\", \"机器人找idea\", \"embodied AI idea\", \"机器人方向探索\", \"sim2real 选题\", or wants ideas for manipulation, locomotion, navigation, drones, humanoids, or general robot learning."
-description_zh: "工作流程 1 适用于机器人技术和具体人工智能。协调机器人意识文献调查、想法生成、新颖性检查和批判性审查，从广泛的机器人方向转向基于基准、模拟优先的想法。当用户说“机器人创意发现”、“机器人寻找创意”、“体现人工智能创意”、“机器人方向探索”、“sim2real 选题”，或想要操作、运动、导航、无人机、类人机器人或一般机器人学习的创意时使用。"
+description_zh: "Workflow 1 面向机器人学与具身 AI 的适配版本。编排具备机器人学视角的文献调研、idea 生成、新颖性检查与批判性评审，从宽泛的机器人方向走到有基准支撑、仿真优先的 idea。当用户说 \"robotics idea discovery\"、\"机器人找idea\"、\"embodied AI idea\"、\"机器人方向探索\"、\"sim2real 选题\"，或想要操作、运动、导航、无人机、人形机器人或通用机器人学习方向的 idea 时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "code-reviewer"
 name_zh: "代码审查"
 description: "You MUST use this when asked to review code: a pull request, a branch, a commit, staged or uncommitted changes, or \"check this before I merge\". Scopes the review to the diff, reads the surrounding code, hunts for real bugs (correctness, security, data loss, concurrency, broken callers, missing tests), verifies every finding against the code before reporting it, and returns a short severity-ranked list with a concrete failure scenario for each. Use it for any language; not for writing new code or for style-only cleanups."
-description_zh: "当要求审查代码时，您必须使用此选项：拉取请求、分支、提交、暂存或未提交的更改，或“在合并之前检查此内容”。将审查范围确定为差异，读取周围的代码，寻找真正的错误（正确性、安全性、数据丢失、并发、损坏的调用者、缺失的测试），在报告之前对照代码验证每个发现，并返回一个简短的严重性排名列表，其中每个发现都有具体的故障场景。将其用于任何语言；不适用于编写新代码或仅进行样式清理。"
+description_zh: "当被要求审查代码时必须使用本技能：pull request、分支、提交、已暂存或未提交的变更，或“check this before I merge”。它把审查范围限定在本次 diff，阅读周边代码，搜寻真正的 bug（正确性、安全、数据丢失、并发、调用方被破坏、缺少测试），在报告前逐条对照代码验证每个发现，并返回一份简短的按严重程度排序的清单，每条都带具体的失败场景。适用于任何语言；不用于编写新代码或仅做风格清理。"
 author: "claude-code-templates"
 version: "2.0.0"
 license: MIT

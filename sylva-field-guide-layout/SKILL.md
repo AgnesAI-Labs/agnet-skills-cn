@@ -1,8 +1,8 @@
 ---
 name: "sylva-field-guide-layout"
-name_zh: "席尔瓦领域指南布局"
+name_zh: "《Sylva》野外图鉴布局"
 description: "Lay out a botanical editorial UI with continuous vertical rules, sparse diagonal guides, large lightweight typography and aligned chapter labels and specimen captions."
-description_zh: "布局植物编辑用户界面，具有连续的垂直规则、稀疏的对角线参考线、大型轻量级排版以及对齐的章节标签和标本标题。"
+description_zh: "布局一个植物学编辑风 UI，包含连续垂直细线、稀疏斜向辅助线、轻量大字号排版，以及对齐的章节标签和标本图注。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

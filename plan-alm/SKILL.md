@@ -1,8 +1,8 @@
 ---
 name: "plan-alm"
-name_zh: "计划 Alm"
+name_zh: "《Power Pages》ALM 规划"
 description: "Creates an ALM (Application Lifecycle Management) plan for deploying a Power Pages site across environments. Gathers your promotion strategy, target environments, and approval requirements upfront, then generates a visual HTML plan document for your review and approval. **plan-alm does not deploy anything itself** — it is a planner. After you approve the plan, run the individual ALM skills (setup-solution, setup-pipeline, deploy-pipeline, or export-solution/import-solution); each detects the approved plan and executes the right step in order, keeping the plan updated as it runs. Use when asked to: \"plan my alm\", \"set up alm\", \"create deployment plan\", \"plan my deployments\", \"help me deploy to multiple environments\", \"set up promotion strategy\", \"create cicd plan\", \"plan site promotion\", \"help me go to production\", \"set up pipeline for my site\"."
-description_zh: "创建用于跨环境部署 Power Pages 站点的 ALM（应用程序生命周期管理）计划。预先收集您的促销策略、目标环境和审批要求，然后生成可视化 HTML 计划文档供您审核和审批。 **plan-alm 本身不部署任何东西**——它是一个规划器。批准计划后，运行单独的 ALM 技能（设置解决方案、设置管道、部署管道或导出解决方案/导入解决方案）；每个都检测已批准的计划并按顺序执行正确的步骤，使计划在运行时保持更新。当被要求时使用：“计划我的 alm”、“设置 alm”、“创建部署计划”、“计划我的部署”、“帮助我部署到多个环境”、“设置升级策略”、“创建 CICD 计划”、“计划站点升级”、“帮助我投入生产”、“为我的站点设置管道”。"
+description_zh: "创建跨环境部署 Power Pages 站点的 ALM（应用生命周期管理）方案。先收集提升策略、目标环境和审批要求，再生成可视化 HTML 方案文档供审阅与批准。**plan-alm 本身不部署任何内容**——它只是规划器。批准方案后，运行各个 ALM 技能（setup-solution、setup-pipeline、deploy-pipeline，或 export-solution/import-solution）；每个技能都会检测到已批准的方案，按顺序执行对应步骤，并在运行过程中更新方案。适用于用户要求：\"plan my alm\"、\"set up alm\"、\"create deployment plan\"、\"plan my deployments\"、\"help me deploy to multiple environments\"、\"set up promotion strategy\"、\"create cicd plan\"、\"plan site promotion\"、\"help me go to production\"、\"set up pipeline for my site\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

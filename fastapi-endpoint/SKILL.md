@@ -1,8 +1,8 @@
 ---
 name: "fastapi-endpoint"
-name_zh: "Fastapi Endpoint"
+name_zh: "《FastAPI》接口构建"
 description: "Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for auth, and pytest tests. Uses interview-driven planning to clarify data models, authentication method, pagination strategy, and caching before writing any code."
-description_zh: "使用异步 SQLAlchemy、Pydantic v2 模型、用于身份验证的依赖项注入和 pytest 测试来规划和构建生产就绪的 FastAPI 端点。在编写任何代码之前，使用访谈驱动的计划来阐明数据模型、身份验证方法、分页策略和缓存。"
+description_zh: "规划并构建可上线的 FastAPI 端点，采用异步 SQLAlchemy、Pydantic v2 模型、用于认证的依赖注入以及 pytest 测试。通过访谈式规划在写代码前厘清数据模型、认证方式、分页策略和缓存方案。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

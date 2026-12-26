@@ -1,8 +1,8 @@
 ---
 name: "pair-trade-screener"
-name_zh: "一对交易筛选器"
+name_zh: "配对交易筛选器"
 description: "Statistical arbitrage tool for identifying and analyzing pair trading opportunities. Detects cointegrated stock pairs within sectors, analyzes spread behavior, calculates z-scores, and provides entry/exit recommendations for market-neutral strategies. Use when user requests pair trading opportunities, statistical arbitrage screening, mean-reversion strategies, or market-neutral portfolio construction. Supports correlation analysis, cointegration testing, and spread backtesting."
-description_zh: "用于识别和分析配对交易机会的统计套利工具。检测行业内的协整股票对，分析价差行为，计算 z 分数，并为市场中性策略提供进入/退出建议。当用户请求配对交易机会、统计套利筛选、均值回归策略或市场中性投资组合构建时使用。支持相关分析、协整测试、价差回测。"
+description_zh: "用于识别和分析配对交易机会的统计套利工具。在行业内检测协整的股票配对，分析价差行为，计算 z-score，并为市场中性策略提供出入场建议。适用于用户请求配对交易机会、统计套利筛选、均值回归策略或构建市场中性组合时。支持相关性分析、协整检验和价差回测。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "optimization-gptq"
-name_zh: "优化 GPTQ"
+name_zh: "《GPTQ》训练后量化"
 description: "Post-training 4-bit quantization for LLMs with minimal accuracy loss. Use for deploying large models (70B, 405B) on consumer GPUs, when you need 4× memory reduction with <2% perplexity degradation, or for faster inference (3-4× speedup) vs FP16. Integrates with transformers and PEFT for QLoRA fine-tuning."
-description_zh: "LLM 的训练后 4 位量化，精度损失最小。当您需要 4 倍内存减少且困惑度降低 <2% 时，或者需要比 FP16 更快的推理（3-4 倍加速）时，可用于在消费类 GPU 上部署大型模型（70B、405B）。与变压器和 PEFT 集成以进行 QLoRA 微调。"
+description_zh: "面向 LLM 的训练后 4-bit 量化，精度损失极小。适用于在消费级 GPU 上部署大模型（70B、405B）、需要 4× 显存降低且困惑度退化 <2%，或需要比 FP16 更快推理（3-4× 加速）时。可与 transformers 和 PEFT 集成用于 QLoRA 微调。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

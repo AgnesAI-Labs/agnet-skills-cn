@@ -1,8 +1,8 @@
 ---
 name: "msbuild"
-name_zh: "MSBuild"
+name_zh: "《MSBuild》构建排障"
 description: "MSBuild build-infrastructure troubleshooting and authoring. Use when a build, restore, pack or publish actually fails with MSBuild/SDK/NuGet errors (MSBxxxx, NETSDKxxxx, NUxxxx, or build-infra CS errors such as CS8002), when a binary log (.binlog) is involved or should be captured, for incremental-build or build-performance questions, or to review/repair MSBuild logic in .props/.targets/.proj/.csproj/.fsproj/.vbproj or Directory.Build files (imports, hooks, conditions, custom targets, NuGet build/buildTransitive packaging). Do NOT load to run dotnet build/dotnet test to verify a change, for failing test assertions, ordinary code bugs or C# refactoring, routine .csproj package edits, framework upgrades, migrating non-SDK/packages.config projects to SDK style (including migration plans), SDK installation, runtime profiling, or non-MSBuild builds."
-description_zh: "MSBuild 构建基础架构故障排除和创作。当构建、恢复、打包或发布实际上因 MSBuild/SDK/NuGet 错误（MSBxxxx、NETSDKxxxx、NUxxxx 或构建基础设施 CS 错误，例如 CS8002）而失败时、涉及或应捕获二进制日志 (.binlog) 时、用于增量构建或构建性能问题或用于检查/修复 MSBuild 逻辑时使用.props/.targets/.proj/.csproj/.fsproj/.vbproj 或 Directory.Build 文件（导入、挂钩、条件、自定义目标、NuGet build/buildTransitive 打包）。不要加载以运行 dotnet build/dotnet test 来验证更改、失败的测试断言、普通代码错误或 C# 重构、例行 .csproj 包编辑、框架升级、将非 SDK/packages.…"
+description_zh: "MSBuild 构建基础设施排障与编写。适用场景：构建、还原、打包或发布确实因 MSBuild/SDK/NuGet 错误而失败（MSBxxxx、NETSDKxxxx、NUxxxx，或 CS8002 这类构建基础设施 CS 错误）；涉及或需要捕获二进制日志（.binlog）；增量构建或构建性能问题；审查/修复 .props/.targets/.proj/.csproj/.fsproj/.vbproj 或 Directory.Build 文件中的 MSBuild 逻辑（导入、钩子、条件、自定义目标、NuGet build/buildTransitive 打包）。不要为了验证改动而运行 dotnet build/dotnet test 时加载本技能，也不适用于失败的测试断言、普通代码 Bug 或 C# 重构、常规 .csproj 包编辑、框架升级、把非 SDK/packages.config 项目迁移到 SDK 风格（含迁移计划）、SDK 安装、运行时性能分析或非 MSBuild 构建。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "read-all-adrs"
-name_zh: "读取全部 Adrs"
+name_zh: "读取全部 ADR"
 description: "Read every ADR markdown file in the project's docs/adr/ folder so you have full context on past decisions. Use only when the user explicitly calls it."
-description_zh: "阅读项目 docs/adr/ 文件夹中的每个 ADR markdown 文件，以便您了解过去决策的完整背景。仅当用户明确调用它时才使用。"
+description_zh: "读取项目 docs/adr/ 文件夹中的每个 ADR Markdown 文件，以掌握历史决策的完整上下文。仅在用户显式调用时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "curviate-inbox"
-name_zh: "Curviate 收件箱"
+name_zh: "《Curviate》收件箱"
 description: "Read and send LinkedIn messages with the Curviate CLI. Covers `inbox` (list, get, messages, search, mark-read), `inboxes` (personal and company-page discovery), `message` (new, send, get, edit, delete, react, attachment, InMail), replying as a company page, retrieval mode (`--mode`/`--max-age`) on the two inbox reads, and `webhook` for delivery of message events. Use when triaging conversations, reading a thread, sending or replying to a DM or InMail, or wiring event delivery."
-description_zh: "使用 Curviate CLI 阅读和发送 LinkedIn 消息。涵盖“收件箱”（列表、获取、消息、搜索、标记已读）、“收件箱”（个人和公司页面发现）、“消息”（新建、发送、获取、编辑、删除、反应、附件、InMail）、作为公司页面回复、两个收件箱读取的检索模式（“--mode”/“--max-age”）以及用于传递消息事件的“webhook”。在对对话进行分类、阅读主题、发送或回复 DM 或 InMail 或连接事件传递时使用。"
+description_zh: "使用 Curviate CLI 读取和发送 LinkedIn 消息。涵盖 `inbox`（list、get、messages、search、mark-read）、`inboxes`（个人与公司页面发现）、`message`（new、send、get、edit、delete、react、attachment、InMail）、以公司页面身份回复、两个 inbox 读取命令上的检索模式（`--mode`/`--max-age`），以及用于投递消息事件的 `webhook`。用于梳理对话、查看会话线程、发送或回复私信/InMail，或配置事件投递时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

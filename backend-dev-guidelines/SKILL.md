@@ -1,8 +1,8 @@
 ---
 name: "backend-dev-guidelines"
-name_zh: "后端开发 Guidelines"
+name_zh: "后端开发规范"
 description: "Comprehensive backend development guide for Node.js/Express/TypeScript microservices. Use when creating routes, controllers, services, repositories, middleware, or working with Express APIs, Prisma database access, Sentry error tracking, Zod validation, unifiedConfig, dependency injection, or async patterns. Covers layered architecture (routes → controllers → services → repositories), BaseController pattern, error handling, performance monitoring, testing strategies, and migration from legacy patterns."
-description_zh: "Node.js/Express/TypeScript 微服务的综合后端开发指南。在创建路由、控制器、服务、存储库、中间件或使用 Express API、Prisma 数据库访问、Sentry 错误跟踪、Zod 验证、unifiedConfig、依赖项注入或异步模式时使用。涵盖分层架构（路由→控制器→服务→存储库）、BaseController 模式、错误处理、性能监控、测试策略以及从遗留模式的迁移。"
+description_zh: "面向 Node.js/Express/TypeScript 微服务的后端开发综合指南。适用于创建路由、控制器、服务、仓储、中间件，或处理 Express API、Prisma 数据库访问、Sentry 错误追踪、Zod 校验、unifiedConfig、依赖注入或异步模式时。涵盖分层架构（routes → controllers → services → repositories）、BaseController 模式、错误处理、性能监控、测试策略以及从旧模式迁移。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

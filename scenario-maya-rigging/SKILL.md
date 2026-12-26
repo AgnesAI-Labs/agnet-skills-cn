@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-rigging"
-name_zh: "Scenario Maya 索具"
+name_zh: "《Scenario》Maya 绑定"
 description: "Use when rigging a character, creature or prop in Maya: \"rig this character\", placing or orienting joints, Orient Joint doing nothing, IK/FK switch and matching, pole vector flips or elbow drift, space switching, foot roll, spline IK spine, offsetParentMatrix, blendMatrix or matrix rigging, controls and lockdown for animators, Quick Rig, HumanIK, AdvancedSkeleton or mGear, a game skeleton for Unreal or Unity, or a slow rig (parallel evaluation, profiling, GPU Override not kicking in)."
-description_zh: "在 Maya 中装备角色、生物或道具时使用：“装备此角色”、放置或定向关节、方向关节不执行任何操作、IK/FK 切换和匹配、极向量翻转或肘部漂移、空间切换、脚滚动、样条 IK 脊柱、offsetParentMatrix、blendMatrix 或矩阵装备、动画师的控制和锁定、Quick Rig、HumanIK、AdvancedSkeleton 或 mGear、Unreal 或 Unity 的游戏骨架或慢速骨架装备（并行评估、分析、GPU 覆盖未启动）。"
+description_zh: "在 Maya 中为角色、生物或道具绑定时使用：「rig this character」、放置或定向关节、Orient Joint 失效、IK/FK 切换与匹配、极向量翻转或肘部漂移、空间切换、脚部滚动、spline IK 脊柱、offsetParentMatrix、blendMatrix 或矩阵绑定、面向动画师的控制器与锁定、Quick Rig、HumanIK、AdvancedSkeleton 或 mGear、用于 Unreal 或 Unity 的游戏骨架，或绑定运行缓慢（并行求值、性能分析、GPU Override 未生效）。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "mechanistic-interpretability-pyvene"
-name_zh: "机械论的可解释性 Pyvene"
+name_zh: "《pyvene》因果干预"
 description: "Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention framework. Use when conducting causal tracing, activation patching, interchange intervention training, or testing causal hypotheses about model behavior."
-description_zh: "提供使用 pyvene 的声明性干预框架对 PyTorch 模型执行因果干预的指导。在进行因果追踪、激活修补、交换干预训练或测试有关模型行为的因果假设时使用。"
+description_zh: "指导如何使用 pyvene 的声明式干预框架对 PyTorch 模型执行因果干预。适用于进行因果追踪、激活修补、互换干预训练，或检验关于模型行为的因果假设时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "youtube-channel-api-skill"
-name_zh: "YouTube 频道 API 技能"
+name_zh: "《YouTube》频道数据提取"
 description: "This skill helps users automatically extract structured channel data from YouTube search results via BrowserAct API. Agent should proactively apply this skill when users express needs like finding YouTube channels about specific topics, collecting data on YouTube content creators, tracking YouTube influencers in specific industries, getting YouTube channel information for competitor analysis, searching for YouTube channels related to keywords, monitoring YouTube channel updates for specific keywords, finding YouTube channels that recently published videos, extracting YouTube channel subscriber counts, discovering YouTube vloggers in specific niches, building a YouTube channel database for market research, batch extracting YouTube channel links and descriptions, or monitoring competitor channel growth."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动从 YouTube 搜索结果中提取结构化频道数据。当用户表达诸如查找特定主题的 YouTube 频道、收集 YouTube 内容创作者数据、跟踪特定行业的 YouTube 影响者、获取 YouTube 频道信息以进行竞争对手分析、搜索与关键字相关的 YouTube 频道、监控特定关键字的 YouTube 频道更新、查找最近发布视频的 YouTube 频道、提取 YouTube 频道订阅者数量、发现特定细分市场的 YouTube 视频博主、建立 YouTube 频道数据库进行市场研究、批量提取 YouTube 频道链接和描述或监控竞争对手频道增长等需求时，代理应主动应用此技能。"
+description_zh: "该技能帮助用户通过 BrowserAct API 自动从 YouTube 搜索结果中提取结构化频道数据。当用户提出以下需求时，Agent 应主动应用：查找关于特定主题的 YouTube 频道、收集 YouTube 内容创作者数据、追踪特定行业的 YouTube 网红、为竞品分析获取 YouTube 频道信息、按关键词搜索相关 YouTube 频道、监控特定关键词的 YouTube 频道更新、查找近期发布过视频的 YouTube 频道、提取 YouTube 频道订阅者数、发现特定细分领域的 YouTube vlogger、构建用于市场研究的 YouTube 频道数据库、批量提取 YouTube 频道链接与简介，或监控竞品频道增长。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

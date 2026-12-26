@@ -1,8 +1,8 @@
 ---
 name: "setup-app-insights"
-name_zh: "配置应用 Insights"
+name_zh: "配置 Application Insights"
 description: "Configure optional customer-owned Application Insights telemetry for a Power Apps mobile app — enable it against an existing Azure resource, change the resource, or disable it. Standalone, and invoked by /edit-app."
-description_zh: "为 Power Apps 移动应用配置可选的客户拥有的 Application Insights 遥测 — 针对现有 Azure 资源启用它、更改资源或禁用它。独立，并由 /edit-app 调用。"
+description_zh: "为 Power Apps 移动应用配置可选的、由客户自有的 Application Insights 遥测——针对现有 Azure 资源启用、更改资源或禁用它。可独立使用，也会由 /edit-app 调用。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

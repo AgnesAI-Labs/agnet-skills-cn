@@ -1,8 +1,8 @@
 ---
 name: "auto-review-loop-minimax"
-name_zh: "自动审查循环 Minimax"
+name_zh: "《MiniMax》自动评审循环"
 description: "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\"."
-description_zh: "使用 MiniMax API 的自主多轮研究审查循环。当您想要使用 MiniMax 而不是 Codex MCP 进行外部审查时使用。使用“自动审查循环最小最大”或“最小最大审查”触发。"
+description_zh: "使用 MiniMax API 的自主多轮研究评审循环。当你想用 MiniMax 而不是 Codex MCP 做外部评审时使用。用 \"auto review loop minimax\" 或 \"minimax review\" 触发。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

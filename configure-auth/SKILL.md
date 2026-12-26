@@ -1,8 +1,8 @@
 ---
 name: "configure-auth"
-name_zh: "配置认证"
+name_zh: "《Blazor》认证与授权"
 description: "Add authentication and authorization to a Blazor Web App, accounting for the app's render mode. USE WHEN the user needs [Authorize] on pages, AuthorizeView, role or policy-based access, login/logout Identity pages, or AuthenticationStateProvider. Also USE WHEN auth state is null after WebAssembly loads, SignInManager throws in an interactive component, NotAuthorized content never renders in static SSR, or HttpContext.User is null in an interactive component. DO NOT USE for general component authoring (see author-component), for prerendering concerns unrelated to auth (see support-prerendering), or for managing non-auth cascading state (see coordinate-components)."
-description_zh: "向 Blazor Web 应用程序添加身份验证和授权，考虑应用程序的呈现模式。当用户需要在页面、AuthorizeView、基于角色或策略的访问、登录/注销身份页面或 AuthenticationStateProvider 上 [Authorize] 时使用。另外，当 WebAssembly 加载后身份验证状态为 null、SignInManager 抛出交互式组件、NotAuthorized 内容永远不会在静态 SSR 中呈现或 HttpContext.User 在交互式组件中为 null 时，请使用。请勿用于一般组件创作（请参阅作者组件）、与身份验证无关的预渲染问题（请参阅支持预渲染）或管理非身份验证级联状态（请参阅协调组件）。"
+description_zh: "为 Blazor Web App 添加认证与授权，并考虑应用的渲染模式。当用户需要在页面上使用 [Authorize]、AuthorizeView、基于角色或策略的访问控制、登录/登出 Identity 页面，或 AuthenticationStateProvider 时使用。也适用于：WebAssembly 加载后认证状态为 null、交互式组件中 SignInManager 抛异常、静态 SSR 下 NotAuthorized 内容从不渲染，或交互式组件中 HttpContext.User 为 null 的情况。不适用于：通用组件编写（见 author-component）、与认证无关的预渲染问题（见 support-prerendering），或管理非认证的级联状态（见 coordinate-components）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

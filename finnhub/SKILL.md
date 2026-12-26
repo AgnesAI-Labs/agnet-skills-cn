@@ -1,8 +1,8 @@
 ---
 name: "finnhub"
-name_zh: "Finnhub"
+name_zh: "《Finnhub》实时金融数据"
 description: "API de datos financieros completa: stocks US/global, forex, crypto, fundamentales, noticias, earnings, recomendaciones, WebSocket. 60 calls/min gratis."
-description_zh: "完整金融数据 API：美国/全球股票、外汇、加密货币、基本面、新闻、收益、推荐、WebSocket。免费 60 次/分钟。"
+description_zh: "完整的金融数据 API：美股/全球股票、外汇、crypto、基本面、新闻、盈利、评级建议、WebSocket。免费额度 60 次调用/分钟。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "paper-cinder-transition"
-name_zh: "论文煤渣过渡"
+name_zh: "纸燃余烬转场"
 description: "Change between pages, chapters or scenes with a paper-burn transition, a ragged ember line that sweeps across the frame, chars the old page ahead of it and reveals the next scene live behind it, written as one WebGL composite pass over a frozen frame and a scissored live scene. Covers the front's silhouette, the luminous ember gradient with a beading gold thread, torn porous charcoal that is alpha-masked, baked noise, finite-difference slopes, the 0.75-scale live scene, sweep direction, timing, reduced motion and visibility pausing. Use for a burn transition, paper burn, cinder wipe, chapter change by fire, charring page reveal, burn-away section change, ember dissolve, or when a fade, slide or generic dissolve between scenes reads as cheap."
-description_zh: "通过烧纸过渡在页面、章节或场景之间切换，一条参差不齐的余烬线扫过框架，将其前面的旧页面烧焦，并显示其后面的下一个实时场景，编写为一个 WebGL 复合材料通过冻结的框架和剪切的实时场景。覆盖正面的轮廓、带有串珠金线的发光余烬渐变、阿尔法遮罩的撕裂多孔木炭、烘焙噪声、有限差分斜率、0.75 比例的现场场景、扫描方向、计时、减少运动和可见性暂停。用于刻录过渡、纸张刻录、煤渣擦拭、用火更改章节、炭化页面显示、烧掉部分更改、余烬溶解，或者当场景之间的淡入淡出、幻灯片或通用溶解看起来很廉价时。"
+description_zh: "用烧纸转场在页面、章节或场景之间切换：一条粗糙的余烬线扫过画面，先焦黑前方的旧页面，再在其后实时揭示下一个场景；实现为对冻结帧和裁剪后的实时场景做一次 WebGL 合成通道。涵盖前沿轮廓、带串珠金线的发光余烬渐变、经 alpha 遮罩的多孔撕裂炭黑、烘焙噪波、有限差分斜率、0.75 缩放的实时场景、扫动方向、时序、减少动效和不可见时暂停。适用于燃烧转场、烧纸、余烬擦除、以火翻章、焦黑页面揭示、烧尽式分区切换、余烬溶解，或当场景间的淡入淡出、滑动或普通溶解显得廉价时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

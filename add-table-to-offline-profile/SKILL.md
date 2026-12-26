@@ -1,8 +1,8 @@
 ---
 name: "add-table-to-offline-profile"
-name_zh: "添加表格离线配置"
+name_zh: "向离线配置文件添加表"
 description: "Internal mobile-app workflow read and executed only by mobile orchestrators to add one Dataverse table to an existing Mobile Offline Profile."
-description_zh: "内部移动应用程序工作流程仅由移动协调器读取和执行，以将一个 Dataverse 表添加到现有的移动离线配置文件中。"
+description_zh: "内部移动应用工作流，仅由移动应用编排器读取和执行，用于向现有 Mobile Offline Profile 添加一张 Dataverse 表。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

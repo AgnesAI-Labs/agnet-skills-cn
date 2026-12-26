@@ -1,8 +1,8 @@
 ---
 name: "paint-ink-on-scroll"
-name_zh: "油漆墨水滚动"
+name_zh: "滚动水墨绘制"
 description: "Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular bristles and wet-to-dry ink for maps, architecture and illustrations on scroll."
-description_zh: "当透明背景绘图首次进入视口时对其进行动画处理。使用特定主题的画笔路径、不规则的刷毛和干湿墨水绘制卷轴上的地图、建筑和插图。"
+description_zh: "在透明背景的画作首次进入视口时播放动画。使用针对主题的笔刷路径、不规则笔毛和由湿到干的水墨，为地图、建筑和插画随滚动呈现。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

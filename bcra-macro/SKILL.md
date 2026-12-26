@@ -1,8 +1,8 @@
 ---
 name: "bcra-macro"
-name_zh: "Bcra 宏"
+name_zh: "《BCRA》宏观统计"
 description: "API de Estadísticas Monetarias v4.0 del BCRA con 638 series macroeconómicas (reservas, tipo de cambio, tasas, M1/M2/M3, inflación, CER, UVA)."
-description_zh: "API de Estadísticas Monetarias v4.0 del BCRA con 638 系列宏观经济（储备、tipo de cambio、tasas、M1/M2/M3、inflación、CER、UVA）。"
+description_zh: "BCRA 的货币统计 API v4.0，包含 638 个宏观经济序列（储备、汇率、利率、M1/M2/M3、通胀、CER、UVA）。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

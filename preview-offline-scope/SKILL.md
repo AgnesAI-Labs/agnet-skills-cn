@@ -2,7 +2,7 @@
 name: "preview-offline-scope"
 name_zh: "预览离线范围"
 description: "Use when the user wants to estimate the download size + sync frequency cost of an offline profile BEFORE pushing to users. Read-only. Wraps verify-offline-profile.js with per-table row-count estimates."
-description_zh: "当用户想要在推送给用户之前估计离线配置文件的下载大小 + 同步频率成本时使用。只读。使用每个表的行计数估计来包装 verify-offline-profile.js。"
+description_zh: "当用户想在推送给用户之前估算离线配置文件的下载大小和同步频率成本时使用。只读操作。对 verify-offline-profile.js 做封装，并给出每张表的行数估算。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

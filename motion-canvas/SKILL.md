@@ -1,8 +1,8 @@
 ---
 name: "motion-canvas"
-name_zh: "动效画布"
+name_zh: "《Motion Canvas》编程视频制作"
 description: "Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using TypeScript"
-description_zh: "完整的 Motion Canvas 生产就绪指南，包含 ESM/CommonJS 解决方法、完整设置模板以及使用 TypeScript 创建程序化视频的故障排除"
+description_zh: "Motion Canvas 的完整生产级指南，包含 ESM/CommonJS 兼容方案、完整配置模板，以及用 TypeScript 以编程方式制作视频的排障方法。"
 author: "motion-canvas"
 version: "2.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "notion-template-business"
-name_zh: "Notion 模板商业"
+name_zh: "《Notion》模板生意"
 description: "Expert in building and selling Notion templates as a business - not just making templates, but building a sustainable digital product business. Covers template design, pricing, marketplaces, marketing, and scaling to real revenue. Use when: notion template, sell templates, digital product, notion business, gumroad."
-description_zh: "作为业务构建和销售 Notion 模板的专家 - 不仅仅是制作模板，而是构建可持续的数字产品业务。涵盖模板设计、定价、市场、营销和扩大实际收入。使用场合：概念模板、销售模板、数字产品、概念业务、gumroad。"
+description_zh: "构建并销售 Notion 模板生意的专家——不只是做模板，而是建立可持续的数字产品业务。涵盖模板设计、定价、交易市场、营销以及扩展到真实营收。触发关键词：notion template、sell templates、digital product、notion business、gumroad。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

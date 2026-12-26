@@ -1,8 +1,8 @@
 ---
 name: "multimodal-stable-diffusion"
-name_zh: "多式联运稳定扩散"
+name_zh: "《Stable Diffusion》图像生成"
 description: "State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating images from text prompts, performing image-to-image translation, inpainting, or building custom diffusion pipelines."
-description_zh: "通过 HuggingFace 扩散器使用稳定扩散模型生成最先进的文本到图像。在根据文本提示生成图像、执行图像到图像转换、修复或构建自定义扩散管道时使用。"
+description_zh: "通过 HuggingFace Diffusers 使用 Stable Diffusion 模型进行最先进的文生图。适用于根据文本提示生成图像、进行图生图转换、图像修复，或构建自定义扩散流水线。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

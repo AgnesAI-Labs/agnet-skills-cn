@@ -1,8 +1,8 @@
 ---
 name: "tradingview"
-name_zh: "Tradingview"
+name_zh: "《TradingView》市场数据"
 description: "Datos de mercado de TradingView via APIs publicas internas sin auth: Scanner (~300 columnas con quote/indicadores tecnicos/financials/earnings/ratings/targets), Symbol Search v3 (ISIN/CUSIP/CIK), News Headlines, scraping HTML de subpages (technicals/financials/forecast/options/ideas). Cobertura GLOBAL: 100k+ stocks, 50k+ cryptos, indices, forex, bonos. 24 modos CLI."
-description_zh: "通过 API 公开的 TradingView 数据：扫描仪（约 300 个报价/指标技术/财务/收益/评级/目标列）、符号搜索 v3 (ISIN/CUSIP/CIK)、新闻标题、抓取 HTML 子页面（技术/财务/预测/选项/想法）。 Cobertura GLOBAL：100k+ 股票、50k+ 加密货币、指数、外汇、奖金。 24 种 CLI。"
+description_zh: "通过无需认证的公开内部 API 获取 TradingView 市场数据：Scanner（约 300 列，含报价/技术指标/财务/盈利/评级/目标价）、Symbol Search v3（ISIN/CUSIP/CIK）、News Headlines、子页面 HTML 抓取（technicals/financials/forecast/options/ideas）。全球覆盖：10 万+ 股票、5 万+ crypto、指数、外汇、债券。24 种 CLI 模式。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

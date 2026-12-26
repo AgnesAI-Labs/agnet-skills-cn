@@ -1,8 +1,8 @@
 ---
 name: "distributed-training-deepspeed"
-name_zh: "分布式训练 Deepspeed"
+name_zh: "《DeepSpeed》分布式训练"
 description: "Expert guidance for distributed training with DeepSpeed - ZeRO optimization stages, pipeline parallelism, FP16/BF16/FP8, 1-bit Adam, sparse attention"
-description_zh: "DeepSpeed 分布式训练的专家指导 - ZeRO 优化阶段、管道并行性、FP16/BF16/FP8、1 位 Adam、稀疏注意力"
+description_zh: "DeepSpeed 分布式训练的专家指南：ZeRO 优化阶段、流水线并行、FP16/BF16/FP8、1-bit Adam、稀疏注意力。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

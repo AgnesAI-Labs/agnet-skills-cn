@@ -1,8 +1,8 @@
 ---
 name: "system-profile"
-name_zh: "系统配置"
+name_zh: "系统性能剖析"
 description: "Profile a target (script, process, GPU, memory, interconnect) for performance analysis. Use when user says \"profile\", \"benchmark\", \"bottleneck\", or wants performance analysis."
-description_zh: "分析目标（脚本、进程、GPU、内存、互连）以进行性能分析。当用户说“配置文件”、“基准”、“瓶颈”或想要进行性能分析时使用。"
+description_zh: "对目标（脚本、进程、GPU、内存、互连）做性能剖析。当用户说 \"profile\"、\"benchmark\"、\"bottleneck\"，或想要性能分析时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

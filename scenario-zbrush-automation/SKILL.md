@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-automation"
-name_zh: "Scenario Zbrush 自动化"
+name_zh: "《Scenario》ZBrush 自动化"
 description: "Use when automating ZBrush 2026: batch processing a folder of OBJ or ZTL files, a ZBrush Python script or ZScript, recording a macro to learn a palette path, the ZBrush -script command line, scripting UV Master, Decimation Master or Multi Map Exporter, exporting every SubTool, GoZ or GoB round trips with Maya or Blender, renaming SubTools, or batch reports. Also when a plugin press never returns, a dialog stalls a batch, one file kills the whole run, or GoZ updates the wrong SubTool."
-description_zh: "在自动化 ZBrush 2026 时使用：批处理 OBJ 或 ZTL 文件的文件夹、ZBrush Python 脚本或 ZScript、记录宏以学习调色板路径、ZBrush -script 命令行、编写 UV Master、Decimation Master 或多贴图导出器脚本、使用 Maya 或 Blender 导出每个 SubTool、GoZ 或 GoB 往返、重命名 SubTools 或批处理报告。此外，当插件按下永远不会返回时，对话框会导致批次停止，一个文件会终止整个运行，或者 GoZ 更新错误的子工具。"
+description_zh: "自动化 ZBrush 2026 时使用：批处理整个文件夹的 OBJ 或 ZTL 文件、编写 ZBrush Python 脚本或 ZScript、录制宏以获知调板路径、ZBrush -script 命令行、用脚本操作 UV Master、Decimation Master 或 Multi Map Exporter、导出所有 SubTool、与 Maya 或 Blender 的 GoZ/GoB 往返、重命名 SubTool，或生成批处理报告。也适用于插件按键无响应、对话框阻塞批处理、单个文件导致整轮中断，或 GoZ 更新到错误的 SubTool。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

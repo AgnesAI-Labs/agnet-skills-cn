@@ -1,8 +1,8 @@
 ---
 name: "context-window-management"
-name_zh: "上下文窗户管理"
+name_zh: "上下文窗口管理"
 description: "Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot Use when: context window, token limit, context management, context engineering, long context."
-description_zh: "管理 LLM 上下文窗口的策略，包括摘要、修剪、路由和避免上下文腐烂 使用时机：上下文窗口、令牌限制、上下文管理、上下文工程、长上下文。"
+description_zh: "管理 LLM 上下文窗口的策略，包括摘要、裁剪、路由，以及避免上下文腐化。适用于：context window、token limit、context management、context engineering、long context。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "maui-dependency-injection"
-name_zh: "MAUI 依赖注入"
+name_zh: "《.NET MAUI》依赖注入"
 description: "Guidance for configuring dependency injection in .NET MAUI apps — service registration in MauiProgram.cs, lifetime selection (Singleton / Transient / Scoped), constructor injection, Shell navigation auto-resolution, platform-specific registrations, and testability patterns. USE FOR: \"dependency injection\", \"DI setup\", \"AddSingleton\", \"AddTransient\", \"AddScoped\", \"service registration\", \"constructor injection\", \"IServiceProvider\", \"MauiProgram DI\", \"register services\", \"BindingContext injection\". DO NOT USE FOR: data binding (use maui-data-binding), Shell route configuration (use maui-shell-navigation), unit-test mocking frameworks (use standard xUnit and NSubstitute patterns)."
-description_zh: "在 .NET MAUI 应用程序中配置依赖项注入的指南 - MauiProgram.cs 中的服务注册、生命周期选择（单例/瞬态/作用域）、构造函数注入、Shell 导航自动解析、特定于平台的注册和可测试性模式。用于：“依赖注入”、“DI 设置”、“AddSingleton”、“AddTransient”、“AddScoped”、“服务注册”、“构造函数注入”、“IServiceProvider”、“MauiProgram DI”、“注册服务”、“BindingContext 注入”。请勿用于：数据绑定（使用 maui-data-binding）、Shell 路由配置（使用 maui-shell-navigation）、单元测试模拟框架（使用标准 xUnit 和 NSubstitute 模式）。"
+description_zh: "在 .NET MAUI 应用中配置依赖注入的指导——在 MauiProgram.cs 中注册服务、生命周期选择（Singleton / Transient / Scoped）、构造函数注入、Shell 导航自动解析、平台特定注册，以及可测试性模式。适用：“dependency injection”、“DI setup”、“AddSingleton”、“AddTransient”、“AddScoped”、“service registration”、“constructor injection”、“IServiceProvider”、“MauiProgram DI”、“register services”、“BindingContext injection”。不适用于：数据绑定（改用 maui-data-binding）、Shell 路由配置（改用 maui-shell-navigation）、单元测试 mock 框架（改用标准 xUnit 与 NSubstitute 模式）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

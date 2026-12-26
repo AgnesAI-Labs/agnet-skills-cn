@@ -1,8 +1,8 @@
 ---
 name: "pb-sdk"
-name_zh: "PB SDK"
+name_zh: "《PocketBase》SDK 接入"
 description: "JavaScript SDK usage for PocketBase client applications. Use when calling PocketBase from frontend or Node.js, authenticating users, subscribing to realtime events, uploading files, or working with the PocketBase JS/TS SDK. Covers CRUD, auth flows, authStore, realtime SSE, file handling, batch operations, and query syntax."
-description_zh: "PocketBase 客户端应用程序的 JavaScript SDK 使用情况。从前端或 Node.js 调用 PocketBase、验证用户身份、订阅实时事件、上传文件或使用 PocketBase JS/TS SDK 时使用。涵盖 CRUD、身份验证流程、authStore、实时 SSE、文件处理、批处理操作和查询语法。"
+description_zh: "PocketBase 客户端应用的 JavaScript SDK 用法。适用于在前端或 Node.js 中调用 PocketBase、对用户认证、订阅实时事件、上传文件，或使用 PocketBase JS/TS SDK 时。涵盖 CRUD、认证流程、authStore、实时 SSE、文件处理、批量操作与查询语法。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

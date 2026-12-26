@@ -1,8 +1,8 @@
 ---
 name: "add-workiq"
-name_zh: "添加 Workiq"
+name_zh: "添加 Work IQ"
 description: "Adds Work IQ (M365 Copilot Search) to a Power Apps code app via the Work IQ Copilot MCP connector (shared_a365copilotchatmcp), then wires up a production-ready McpSession wrapper for AI-powered, knowledge-grounded search and chat. Use when integrating Microsoft 365 Copilot search/chat. The CopilotChat tool searches internal Microsoft 365 content (documents, emails, chats, sites, files) across your organization — prefer workload-specific tools (SharePoint, OneDrive, Teams, Mail) when the workload is explicit; do not use it for general knowledge, news, public web, or external information."
-description_zh: "通过 Work IQ Copilot MCP 连接器 (shared_a365copilotchatmcp) 将 Work IQ (M365 Copilot Search) 添加到 Power Apps 代码应用，然后连接生产就绪的 McpSession 包装器，以进行 AI 支持的、基于知识的搜索和聊天。在集成 Microsoft 365 Copilot 搜索/聊天时使用。 CopilotChat 工具在整个组织中搜索内部 Microsoft 365 内容（文档、电子邮件、聊天、网站、文件）——当工作负载明确时，更喜欢特定于工作负载的工具（SharePoint、OneDrive、Teams、Mail）；请勿将其用于一般知识、新闻、公共网络或外部信息。"
+description_zh: "通过 Work IQ Copilot MCP 连接器（shared_a365copilotchatmcp）向 Power Apps code app 添加 Work IQ（M365 Copilot Search），并接入一个可直接用于生产的 McpSession 封装，实现 AI 驱动的、基于知识的搜索与对话。用于集成 Microsoft 365 Copilot 搜索/对话。CopilotChat 工具会在整个组织范围内搜索 Microsoft 365 内部内容（文档、邮件、聊天、站点、文件）——当工作负载明确时应优先使用对应工作负载的工具（SharePoint、OneDrive、Teams、Mail）；不要用它查询通用知识、新闻、公共网络或外部信息。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

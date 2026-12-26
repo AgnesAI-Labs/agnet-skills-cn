@@ -1,8 +1,8 @@
 ---
 name: "pdb-database"
-name_zh: "PDB 数据库"
+name_zh: "《RCSB》PDB 结构数据库"
 description: "Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/mmCIF), retrieve metadata, for structural biology and drug discovery."
-description_zh: "访问 RCSB PDB 以获取 3D 蛋白质/核酸结构。按文本/序列/结构搜索、下载坐标 (PDB/mmCIF)、检索元数据，用于结构生物学和药物发现。"
+description_zh: "访问 RCSB PDB 的 3D 蛋白质/核酸结构。按文本、序列或结构搜索，下载坐标文件（PDB/mmCIF），获取元数据，用于结构生物学和药物研发。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

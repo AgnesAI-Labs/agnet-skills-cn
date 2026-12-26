@@ -1,8 +1,8 @@
 ---
 name: "privacy-policy"
-name_zh: "隐私政策"
+name_zh: "隐私政策起草"
 description: "Draft a detailed privacy policy covering data types, jurisdiction, GDPR and compliance considerations, and clauses needing legal review. Use when creating a privacy policy, updating data protection documentation, or preparing for compliance."
-description_zh: "起草一份详细的隐私政策，涵盖数据类型、管辖权、GDPR 和合规性考虑因素以及需要法律审查的条款。在创建隐私策略、更新数据保护文档或准备合规性时使用。"
+description_zh: "起草详细的隐私政策，涵盖数据类型、管辖权、GDPR 与合规考量，以及需要法务审核的条款。适用于创建隐私政策、更新数据保护文档，或为合规做准备。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

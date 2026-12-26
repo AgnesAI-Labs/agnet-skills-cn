@@ -1,8 +1,8 @@
 ---
 name: "weekly-project-roundup"
-name_zh: "每周项目综述"
+name_zh: "每周项目汇总"
 description: "Turn four projects from the past week into a single social post and a 2×2 demo video. Use the original launch posts to write URL-first descriptions and assemble existing recordings into a 4K60 grid, or capture a missing demo."
-description_zh: "将过去一周的四个项目变成一个社交帖子和一个 2×2 演示视频。使用原始发布帖子编写 URL 优先描述并将现有录音组装到 4K60 网格中，或捕获缺失的演示。"
+description_zh: "把上周的四个项目汇成一条社交帖子和一段 2×2 演示视频。沿用原始发布帖撰写以 URL 为先的描述，并把现有录像组装成 4K60 网格，或补拍缺失的演示。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

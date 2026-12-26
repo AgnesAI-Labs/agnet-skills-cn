@@ -1,8 +1,8 @@
 ---
 name: "user-segmentation"
-name_zh: "用户细分"
+name_zh: "用户分群"
 description: "Segment users from feedback data based on behavior, JTBD, and needs. Identifies at least 3 distinct user segments. Use when segmenting a user base, analyzing diverse user feedback, or building a segmentation model."
-description_zh: "根据行为、JTBD 和需求从反馈数据中细分用户。识别至少 3 个不同的用户群体。在细分用户群、分析不同的用户反馈或构建细分模型时使用。"
+description_zh: "基于行为、JTBD 和需求，从反馈数据中划分用户群体，至少识别出 3 个互不相同的用户分群。适用于划分用户群、分析多样化的用户反馈，或构建分群模型。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

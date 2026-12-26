@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-animation"
-name_zh: "Scenario Maya 动画"
+name_zh: "《Scenario》Maya 动画"
 description: "Use when animating a character or prop in Maya through Python: a walk or run cycle, a jump or landing, a heavy lift, throw or punch, an acting or dialogue shot, lip sync, eye darts and blinks, stepped blocking, splining, polish, Graph Editor tangents, animation layers, mocap cleanup or retargeting, game clips and root motion, or reviewing a playblast. Also when motion looks floaty, weightless, mushy, poppy, posey, sliding or chattery, or feet slap or skate."
-description_zh: "通过 Python 在 Maya 中为角色或道具制作动画时使用：步行或跑步循环、跳跃或着陆、举重、投掷或拳击、表演或对话镜头、口型同步、眼部飞镖和眨眼、步进阻挡、样条线、抛光、图形编辑器切线、动画层、动作捕捉清理或重定向、游戏剪辑和根运动或查看播放预览。此外，当动作看起来飘逸、失重、糊状、罂粟花、姿态、滑动或喋喋不休，或者脚拍打或滑行时。"
+description_zh: "当要通过 Python 在 Maya 中为角色或道具做动画时使用：走或跑循环、跳跃或落地、重物搬举、投掷或出拳、表演或对白镜头、口型同步、眼球转动与眨眼、阶梯式 blocking、spline 过渡、精修、Graph Editor 切线、动画层、动作捕捉清理或重定向、游戏片段与根运动，或审看 playblast。也适用于动作显得飘、没重量、糊、突跳、摆拍感强、打滑或抖动，或脚拍地/滑步的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

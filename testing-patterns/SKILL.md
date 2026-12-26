@@ -1,8 +1,8 @@
 ---
 name: "testing-patterns"
-name_zh: "测试 Patterns"
+name_zh: "测试模式与工具"
 description: "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle."
-description_zh: "玩笑测试模式、工厂函数、模拟策略和 TDD 工作流程。在编写单元测试、创建测试工厂或遵循 TDD 红绿重构周期时使用。"
+description_zh: "Jest 测试模式、工厂函数、mock 策略与 TDD 工作流。适用于编写单元测试、创建测试工厂，或遵循 TDD 红-绿-重构循环时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

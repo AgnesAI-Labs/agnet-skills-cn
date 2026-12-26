@@ -1,8 +1,8 @@
 ---
 name: "forest-floor-specimen"
-name_zh: "森林地板标本"
+name_zh: "林地地表标本"
 description: "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section."
-description_zh: "使用蕨叶、折叠的羽片、苔藓垫和接地的石头来模拟动画 3D 植物学研究，用于轻松的编辑旅程部分。"
+description_zh: "为轻量编辑风格的 Journey 章节建模一个动态 3D 植物学小品，包含蕨类叶片、折叠的羽片、苔藓团和落地的石块。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

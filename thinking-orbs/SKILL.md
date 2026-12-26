@@ -1,8 +1,8 @@
 ---
 name: "thinking-orbs"
-name_zh: "思考 Orbs"
+name_zh: "thinking-orbs 思考状态球"
 description: "Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, copilot, voice, search, generation, or tool-running interface needs a semantic working, searching, solving, listening, composing, or shaping state; when replacing a generic spinner with an AI activity orb; or when implementing the library's size, theme, speed, pause, reduced-motion, and canvas behavior."
-description_zh: "使用 React Thinking-orbs 库添加可访问的动画 AI 加载和代理状态指示器。当聊天、副驾驶、语音、搜索、生成或工具运行界面需要语义工作、搜索、解决、聆听、撰写或塑造状态时使用；当用 AI 活动球替换通用旋转器时；或者在实现库的大小、主题、速度、暂停、简化运动和画布行为时。"
+description_zh: "用 React 的 thinking-orbs 库添加无障碍的动画 AI 加载和智能体状态指示器。适用于聊天、copilot、语音、搜索、生成或工具运行界面需要语义化的工作、搜索、求解、聆听、编写或塑形状态时；用 AI 活动球替换通用 spinner 时；或实现该库的尺寸、主题、速度、暂停、减少动效和 canvas 行为时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

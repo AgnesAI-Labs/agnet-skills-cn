@@ -1,8 +1,8 @@
 ---
 name: "traction-eos"
-name_zh: "牵引力 Eos"
+name_zh: "EOS 企业运营系统"
 description: "Load before you set quarterly company goals, run a weekly leadership meeting, decide who owns what or build a scorecard, even when the user supplies all the facts. Use for \"our business is chaotic\" or \"the same problems keep coming back\". To manage one team: high-output-management."
-description_zh: "在设定季度公司目标、召开每周领导会议、决定谁拥有什么或建立记分卡之前加载，即使用户提供了所有事实。用于“我们的业务很混乱”或“同样的问题不断出现”。管理一支团队：高产出管理。"
+description_zh: "在设定公司季度目标、主持每周管理层会议、明确各事项的负责人，或搭建记分卡之前加载，即使用户已给出全部事实也应加载。适用于「我们的业务一团乱」「同样的问题反复出现」。管理单个团队请参考 high-output-management。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

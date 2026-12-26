@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-moe-training"
-name_zh: "Emerging Techniques 萌训练"
+name_zh: "MoE 混合专家训练"
 description: "Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limited compute (5× cost reduction vs dense models), implementing sparse architectures like Mixtral 8x7B or DeepSeek-V3, or scaling model capacity without proportional compute increase. Covers MoE architectures, routing mechanisms, load balancing, expert parallelism, and inference optimization."
-description_zh: "使用 DeepSpeed 或 HuggingFace 训练混合专家 (MoE) 模型。在训练计算量有限的大型模型（与密集模型相比成本降低 5 倍）、实施 Mixtral 8x7B 或 DeepSeek-V3 等稀疏架构或在不按比例增加计算量的情况下扩展模型容量时使用。涵盖 MoE 架构、路由机制、负载均衡、专家并行和推理优化。"
+description_zh: "使用 DeepSpeed 或 HuggingFace 训练混合专家（MoE）模型。适用于在算力有限时训练大规模模型（相比稠密模型成本降低 5×）、实现 Mixtral 8x7B 或 DeepSeek-V3 等稀疏架构，或在不按比例增加算力的前提下扩展模型容量。涵盖 MoE 架构、路由机制、负载均衡、专家并行和推理优化。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

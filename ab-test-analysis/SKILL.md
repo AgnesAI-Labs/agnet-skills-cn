@@ -1,8 +1,8 @@
 ---
 name: "ab-test-analysis"
-name_zh: "Ab 测试分析"
+name_zh: "A/B 测试分析"
 description: "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, checking if a test reached significance, interpreting split test data, or deciding whether to ship a variant."
-description_zh: "分析 A/B 测试结果的统计显着性、样本量验证、置信区间以及发货/延长/停止建议。在评估实验结果、检查测试是否达到显着性、解释拆分测试数据或决定是否发布变体时使用。"
+description_zh: "基于统计显著性、样本量校验和置信区间分析 A/B 测试结果，并给出上线、延长或停止的建议。适用于评估实验结果、判断测试是否达到显著性、解读分流测试数据，或决定是否上线某个变体。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

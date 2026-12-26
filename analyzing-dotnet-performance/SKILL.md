@@ -1,8 +1,8 @@
 ---
 name: "analyzing-dotnet-performance"
-name_zh: "Analyzing .NET 性能"
+name_zh: ".NET 性能模式分析"
 description: "Scans .NET code for ~50 performance anti-patterns across async, memory, strings, collections, LINQ, regex, serialization, and I/O with tiered severity classification. Use when analyzing .NET code for optimization opportunities, reviewing hot paths, or auditing allocation-heavy patterns."
-description_zh: "扫描 .NET 代码，以查找跨异步、内存、字符串、集合、LINQ、正则表达式、序列化和 I/O 的约 50 种性能反模式，并进行分层严重性分类。在分析 .NET 代码以寻找优化机会、检查热路径或审核大量分配模式时使用。"
+description_zh: "扫描 .NET 代码中的约 50 种性能反模式，覆盖异步、内存、字符串、集合、LINQ、正则、序列化与 I/O，并分级标注严重程度。适用：分析 .NET 代码寻找优化机会、评审热路径，或审计高分配模式。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

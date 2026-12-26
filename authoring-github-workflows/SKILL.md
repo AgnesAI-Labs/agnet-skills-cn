@@ -1,8 +1,8 @@
 ---
 name: "authoring-github-workflows"
-name_zh: "编写 GitHub 工作流"
+name_zh: "《GitHub Actions》工作流安全编写"
 description: "Author and review GitHub Actions workflow YAML safely so syntactically-valid YAML can't ship a workflow that GitHub Actions refuses to run. USE FOR: editing, adding, or reviewing any file under .github/workflows/, writing run-name/name/if/env/run values that contain ${{ }} expressions, diagnosing a run that fails with 'This run likely failed because of a workflow file issue' and no jobs starting, deciding when a workflow scalar must be quoted, validating workflows with actionlint. DO NOT USE FOR: authoring application YAML unrelated to GitHub Actions, Azure Pipelines, GitLab CI, or non-workflow YAML. SCOPE: this skill covers *syntactic/structural* correctness of workflow YAML (quoting, parsing, actionlint); for *semantic and functional* workflow design (what a workflow should do, agentic-workflow behavior), see .github/agents/agentic-workflows.agent.md — the two are complementary. INVOKES: actionlint (downloaded pinned binary) plus git/grep for inspection."
-description_zh: "安全地编写和审查 GitHub Actions 工作流程 YAML，以便语法有效的 YAML 无法传送 GitHub Actions 拒绝运行的工作流程。用途：编辑、添加或查看 .github/workflows/ 下的任何文件，写入包含 ${{ }} 表达式的 run-name/name/if/env/run 值，诊断因“此运行可能因工作流文件问题而失败”且没有作业启动而失败的运行，决定何时必须引用工作流标量，使用 actionlint 验证工作流。请勿用于：创作与 GitHub Actions、Azure Pipelines、GitLab CI 或非工作流 YAML 无关的应用程序 YAML。范围：此技能涵盖工作流程 YAML 的*语法/结构*正确性（引用、解析、actionlint）；对于*语义和功能*工作流设计（工作流应该做什么，代理工作流行为），请参阅 .…"
+description_zh: "安全地编写和评审 GitHub Actions 工作流 YAML，避免语法上合法却会被 GitHub Actions 拒绝运行的 workflow。适用：编辑、新增或评审 .github/workflows/ 下的任何文件；编写包含 ${{ }} 表达式的 run-name/name/if/env/run 值；诊断那种以 “This run likely failed because of a workflow file issue” 失败且没有任何作业启动的运行；判断某个 workflow 标量何时必须加引号；用 actionlint 校验工作流。不适用于：与 GitHub Actions 无关的应用 YAML、Azure Pipelines、GitLab CI 或非工作流 YAML。范围：本技能覆盖 workflow YAML 的语法与结构正确性（引号、解析、actionlint）；语义与功能设计（工作流应做什么、agentic-workflow 行为）见 .github/agents/agentic-workflows.agent.md，两者互补。调用：actionlint（下载固定版本的二进制）以及 git/grep 用于检查。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

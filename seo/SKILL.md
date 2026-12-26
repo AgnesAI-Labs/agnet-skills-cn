@@ -1,8 +1,8 @@
 ---
 name: "seo"
-name_zh: "SEO"
+name_zh: "SEO 优化"
 description: "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\"."
-description_zh: "优化搜索引擎可见性和排名。当被要求“改进 SEO”、“优化搜索”、“修复元标记”、“添加结构化数据”、“站点地图优化”或“搜索引擎优化”时使用。"
+description_zh: "优化搜索引擎可见性与排名。当用户要求 \"improve SEO\"、\"optimize for search\"、\"fix meta tags\"、\"add structured data\"、\"sitemap optimization\" 或 \"search engine optimization\" 时使用。"
 author: "web-quality-skills"
 version: "1.0"
 license: MIT

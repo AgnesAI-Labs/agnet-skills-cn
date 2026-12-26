@@ -2,7 +2,7 @@
 name: "cartoon-style"
 name_zh: "卡通风格"
 description: "Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation."
-description_zh: "Blender 的卡通艺术指导，具有挤压拉伸可读形状、大胆的颜色以及游戏和动画的图形轮廓。"
+description_zh: "用于 Blender 的卡通美术指导，包含挤压拉伸、易读的形体、大胆配色和图形化剪影，适用于游戏和动画。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

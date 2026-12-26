@@ -1,8 +1,8 @@
 ---
 name: "set-dressing"
-name_zh: "设置敷料"
+name_zh: "场景陈设"
 description: "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP."
-description_zh: "通过 MCP 使用道具密度、叙事集群和可读性规则来设置室内和室外的装饰和环境故事讲述位置。"
+description_zh: "通过 MCP 为室内外场景进行布景陈设与环境叙事摆放，运用道具密度、叙事性道具组合与可读性规则。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

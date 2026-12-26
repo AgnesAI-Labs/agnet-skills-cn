@@ -1,8 +1,8 @@
 ---
 name: "plan-youtube-tutorial"
-name_zh: "计划 YouTube 教程"
+name_zh: "《YouTube》教程规划"
 description: "Plan or update a hands-on YouTube tutorial in Tutorial.MD from the real project, its first prompts, audience questions and analytics. Use for a roughly 30-minute build breakdown with five chapters, Codex demos, source-backed skills, three-screen collages, presenter layouts and recordable dialogue."
-description_zh: "根据真实项目、其首次提示、观众问题和分析，在Tutorial.MD 中规划或更新YouTube 实践教程。用于大约 30 分钟的构建分解，包括五个章节、Codex 演示、源支持的技能、三屏拼贴、演示者布局和可录制的对话。"
+description_zh: "基于真实项目、其最初的提示词、观众问题和数据，在 Tutorial.MD 中规划或更新一条实操型 YouTube 教程。适用于大致 30 分钟的构建拆解，含五个章节、Codex 演示、有来源支撑的技能、三屏拼贴、主讲人布局和可录制的对话。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

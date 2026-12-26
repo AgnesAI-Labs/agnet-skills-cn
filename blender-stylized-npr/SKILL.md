@@ -1,8 +1,8 @@
 ---
 name: "blender-stylized-npr"
-name_zh: "Blender Stylized NPR"
+name_zh: "《Blender》风格化渲染"
 description: "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games."
-description_zh: "在 Blender 中创建动画、卡通或卡通着色。用于卡通带、边缘照明、墨水轮廓、倒置的船体、线条艺术、蜡笔和游戏的风格化渲染。"
+description_zh: "在 Blender 中制作动漫、卡通或赛璐璐着色风格。适用于色阶带、轮廓光、墨线描边、反向外壳、Line Art、Grease Pencil，以及游戏用的风格化渲染。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

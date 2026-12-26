@@ -1,8 +1,8 @@
 ---
 name: "lod-pipeline"
-name_zh: "罗德流水线"
+name_zh: "LOD 管线"
 description: "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP."
-description_zh: "通过 MCP 在 Blender 中进行专用 LOD 生成、命名、屏幕尺寸目标和游戏网格验证。"
+description_zh: "通过 MCP 在 Blender 中为游戏网格生成专用 LOD，并处理命名、屏幕尺寸目标与校验。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

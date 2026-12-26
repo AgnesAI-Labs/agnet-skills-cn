@@ -1,8 +1,8 @@
 ---
 name: "plan-arbiter"
-name_zh: "计划仲裁者"
+name_zh: "多方案仲裁"
 description: "Use when asked to compare, cross-review, merge, judge, choose, or arbitrate competing plans from multiple agents such as Codex and Claude Code; when given two or more proposed plans, session IDs, transcripts, plan documents, PR descriptions, or pasted strategies; or when the user wants one recommended execution plan after agents review each other's proposals."
-description_zh: "当被要求比较、交叉审查、合并、判断、选择或仲裁来自多个代理（例如 Codex 和 Claude Code）的竞争计划时使用；当给出两个或多个拟议计划、会议 ID、成绩单、计划文件、公关描述或粘贴策略时；或者当用户在代理审查彼此的建议后想要一个推荐的执行计划时。"
+description_zh: "适用于要求对比、交叉评审、合并、评判、挑选或仲裁来自多个智能体（如 Codex 和 Claude Code）的竞争性方案时；当给出两个及以上候选方案、会话 ID、逐字稿、计划文档、PR 描述或粘贴的策略时；或用户希望在各智能体互审彼此提案后得到一份推荐的执行计划时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

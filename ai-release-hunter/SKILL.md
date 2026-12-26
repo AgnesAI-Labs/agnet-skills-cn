@@ -1,8 +1,8 @@
 ---
 name: "ai-release-hunter"
-name_zh: "AI 发布猎人"
+name_zh: "AI 发布追踪"
 description: "Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork changelog, the claude.dev blog and Hacker News, deduplicated against a local state file and sent by email. Use when the user asks for a daily AI news digest, to scan AI labs for new releases, or to set up a scheduled release-hunter job."
-description_zh: "Anthropic、Meta、Vercel Labs、OpenAI 和 Google GitHub 存储库、Claude Cowork 变更日志、claude.dev 博客和 Hacker News 的人工智能版本每日摘要，针对本地状态文件进行重复数据删除并通过电子邮件发送。当用户请求每日 AI 新闻摘要、扫描 AI 实验室是否有新版本或设置预定的版本搜寻作业时使用。"
+description_zh: "每日汇总来自 Anthropic、Meta、Vercel Labs、OpenAI 和 Google 的 GitHub 仓库、Claude Cowork 更新日志、claude.dev 博客以及 Hacker News 的 AI 发布信息，与本地状态文件去重后通过邮件发送。适用于用户需要每日 AI 新闻摘要、扫描 AI 实验室的新发布，或设置定时 release-hunter 任务时。"
 author: "Daniel Avila"
 version: "1.0.0"
 license: MIT

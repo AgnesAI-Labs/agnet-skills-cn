@@ -1,8 +1,8 @@
 ---
 name: "platform-oauth-linked-billing"
-name_zh: "平台 OAuth 链接的计费"
+name_zh: "《Claude》Platform OAuth 关联计费"
 description: "Use when adding Claude Platform OAuth (linked billing) to an app, so that customers link their own Claude Console organization and the Claude calls they start are billed to them. Invoke it before writing any code for \"connect your Claude org\", \"bill Claude usage to the customer\", user profiles, auth.claude.com, PAR/PKCE with Anthropic, workload identity federation or billing_policy."
-description_zh: "在将 Claude Platform OAuth（链接计费）添加到应用程序时使用，以便客户链接他们自己的 Claude Console 组织，并且他们发起的 Claude 呼叫将向他们计费。在编写“连接您的 Claude 组织”、“向客户计费 Claude 使用情况”、用户配置文件、auth.claude.com、带有 Anthropic 的 PAR/PKCE、工作负载身份联合或 billing_policy 的任何代码之前调用它。"
+description_zh: "当为应用添加 Claude Platform OAuth（关联计费）时使用，让客户关联自己的 Claude Console 组织，并由客户为发起的 Claude 调用付费。在为“connect your Claude org”“bill Claude usage to the customer”、用户档案、auth.claude.com、与 Anthropic 的 PAR/PKCE、工作负载身份联合或 billing_policy 编写任何代码之前调用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

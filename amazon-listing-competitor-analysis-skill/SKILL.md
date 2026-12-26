@@ -1,8 +1,8 @@
 ---
 name: "amazon-listing-competitor-analysis-skill"
-name_zh: "Amazon 上市竞争对手分析技能"
+name_zh: "《Amazon》竞品分析"
 description: "This skill helps users analyze Amazon competitor listings by ASIN and produce structured competitive intelligence plus strategic opportunity points for their own go-to-market. The Agent should proactively apply this skill when users want to analyze a competitor Amazon listing by ASIN, understand what a top-ranked product does right in content keywords or visuals, find market gaps and unmet buyer needs, turn competitor research into opportunity maps for their brand, identify keyword placement patterns on rival listings, extract SEO insights from Amazon product pages, reverse-engineer competitor bullet and title strategies, mine competitor reviews for buyer psychology, compare seller and A plus content patterns, run gap analysis before launching a new SKU, research why a listing wins conversion signals, synthesize whitespace you can own versus the diagnosed listing, or say just look at this ASIN with a competitive or optimization angle."
-description_zh: "这项技能可以帮助用户按 ASIN 分析亚马逊竞争对手列表，并生成结构化的竞争情报以及自己进入市场的战略机会点。当用户想要通过 ASIN 分析亚马逊竞争对手列表时，代理应主动应用此技能，了解排名靠前的产品在内容关键字或视觉效果方面的表现，发现市场差距和未满足的买家需求，将竞争对手研究转化为其品牌的机会地图，识别竞争对手列表上的关键字放置模式，从亚马逊产品页面中提取 SEO 见解，逆向设计竞争对手项目符号和标题策略，挖掘竞争对手评论以了解买家心理，比较卖家和 A + 内容模式，在推出新 SKU 之前进行差距分析，研究列表赢得转化的原因信号，合成您可以拥有的空白与诊断的列表，或者说只是从竞争或优化的角度来看这个 ASIN。"
+description_zh: "本技能帮助用户按 ASIN 分析 Amazon 竞品 Listing，产出结构化的竞争情报与面向自身市场推广的战略机会点。当用户希望按 ASIN 分析竞品 Amazon Listing、了解排名靠前的商品在内容关键词或视觉上的优势、发掘市场空白与未被满足的买家需求、把竞品调研转化为品牌的机会地图、识别竞品 Listing 的关键词布局模式、从 Amazon 商品页提取 SEO 洞察、逆向拆解竞品的五点描述与标题策略、挖掘竞品评价中的买家心理、对比卖家和 A+ 内容的做法、在新 SKU 上架前做差距分析、研究某 Listing 为何在转化信号上胜出、梳理相对该竞品可切入的空白领域，或以竞争/优化视角审视某个 ASIN 时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "research-wiki"
-name_zh: "研究 Wiki"
+name_zh: "研究知识库"
 description: "Persistent research knowledge base that accumulates papers, ideas, experiments, claims, and their relationships across the entire research lifecycle. Inspired by Karpathy's LLM Wiki pattern. Use when user says \"知识库\", \"research wiki\", \"add paper\", \"wiki query\", \"查知识库\", or wants to build/query a persistent field map."
-description_zh: "持久的研究知识库，在整个研究生命周期中积累论文、想法、实验、主张及其关系。受到 Karpathy 的 LLM Wiki 模式的启发。当用户说“知识库”、“研究维基”、“添加论文”、“维基查询”、“查知识库”或想要构建/查询持久字段地图时使用。"
+description_zh: "跨整个研究生命周期持续累积论文、idea、实验、声明及其关系的持久化研究知识库。受 Karpathy 的 LLM Wiki 模式启发。当用户说 \"知识库\"、\"research wiki\"、\"add paper\"、\"wiki query\"、\"查知识库\"，或想构建/查询一张持久的领域地图时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

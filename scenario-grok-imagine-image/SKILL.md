@@ -1,8 +1,8 @@
 ---
 name: "scenario-grok-imagine-image"
-name_zh: "Scenario Grok 想象图像"
+name_zh: "《Scenario》Grok Imagine 图像"
 description: "Use when generating or editing images with Grok Imagine models on Scenario via MCP: text-to-image, instruction editing with up to three reference images, posters, packaging, ads, or infographics with exact in-image text, photoreal shots from camera and lighting cues, extended aspect ratios up to 20:9 and 9:20, quality and resolution tiers, or batches of variations. Keywords: Grok Imagine Image 2.0, Image Quality, xAI, Aurora, Grok, txt2img, img2img, typography, 2K."
-description_zh: "通过 MCP 在 Scenario 上使用 Grok Imagine 模型生成或编辑图像时使用：文本到图像、最多三个参考图像的指令编辑、海报、包装、广告或具有精确图像内文本的信息图表、来自相机和灯光提示的真实照片、高达 20:9 和 9:20 的扩展宽高比、质量和分辨率层或批量变化。关键词：Grok Imagine Image 2.0、图像质量、xAI、Aurora、Grok、txt2img、img2img、版式、2K。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Grok Imagine 模型生成或编辑图像：text-to-image、最多三张参考图的指令编辑、带精确图内文字的海报、包装、广告或信息图、依据相机与布光线索生成写实照片、最高 20:9 和 9:20 的扩展宽高比、质量与分辨率档位，或批量变体。关键词：Grok Imagine Image 2.0、Image Quality、xAI、Aurora、Grok、txt2img、img2img、typography、2K。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

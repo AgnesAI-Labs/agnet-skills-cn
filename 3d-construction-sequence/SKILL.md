@@ -1,8 +1,8 @@
 ---
 name: "3d-construction-sequence"
-name_zh: "3D 建筑序列"
+name_zh: "3D 建造组装动画"
 description: "Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows."
-description_zh: "对现有 Three.js 架构或设备进行动画处理，将结构线框组装成成品实体。用于使用刚性零件和同步阴影进行可重播的 3D 构建、制造序列或分阶段重建。"
+description_zh: "让现有 Three.js 建筑或设备从结构线框动画组装为成品实体。适用于可回放的三维建造过程、制作流程或分阶段重建，要求部件刚性和阴影同步。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

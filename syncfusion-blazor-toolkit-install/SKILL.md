@@ -1,8 +1,8 @@
 ---
 name: "syncfusion-blazor-toolkit-install"
-name_zh: "Syncfusion Blazor 工具包安装"
+name_zh: "《Syncfusion》Blazor Toolkit 安装"
 description: "Install, upgrade, or troubleshoot setup of the open-source Syncfusion Blazor Toolkit (v2.0.1+) in a web-hosted Blazor app: package identity, service registration, SfThemeRoot/CSS-isolation theming, host files, namespaces, split Web App registration, and interactive render-mode boundaries. USE ONLY WHEN: the user asks to install, migrate, register, configure hosting or theming, or diagnose a setup failure for Syncfusion.Blazor.Toolkit in legacy Blazor Server, standalone WebAssembly, or a Blazor Web App. Also use for accidental commercial Syncfusion.Blazor installs or license prompts when the user intended the open-source Toolkit. DO NOT USE WHEN: the Toolkit is already installed and the question is about component APIs or behavior, such as grid columns, data binding, or events (use author-component); the user asks to create a Blazor project (use create-blazor-project); the app is .NET MAUI Blazor Hybrid; or the user asks only about commercial Syncfusion components with no Toolkit setup."
-description_zh: "在 Web 托管的 Blazor 应用程序中安装、升级开源 Syncfusion Blazor Toolkit (v2.0.1+) 或对其设置进行故障排除：包标识、服务注册、SfThemeRoot/CSS 隔离主题、主机文件、命名空间、拆分 Web 应用程序注册和交互式渲染模式边界。仅在以下情况下使用：用户要求安装、迁移、注册、配置托管或主题，或诊断旧版 Blazor 服务器、独立 WebAssembly 或 Blazor Web 应用中的 Syncfusion.Blazor.Toolkit 设置失败。当用户想要使用开源工具包时，也可用于意外的商业 Syncfusion.Blazor 安装或许可证提示。不要使用以下情况：工具包已安装，并且问题与组件 API 或行为有关，例如网格列、数据绑定或事件（使用作者组件）；…"
+description_zh: "在 Web 宿主 Blazor 应用中安装、升级或排查开源 Syncfusion Blazor Toolkit（v2.0.1+）的配置问题：包标识、服务注册、SfThemeRoot/CSS 隔离主题、宿主文件、命名空间、拆分式 Web App 注册，以及交互式渲染模式边界。仅在以下情况使用：用户要求为旧版 Blazor Server、独立 WebAssembly 或 Blazor Web App 安装、迁移、注册、配置托管或主题，或诊断 Syncfusion.Blazor.Toolkit 的配置失败；也适用于误装了商业版 Syncfusion.Blazor，或在用户本意是开源 Toolkit 时出现许可证提示的情况。不适用于：Toolkit 已安装且问题在于组件 API 或行为（如 grid 列、数据绑定或事件，改用 author-component）；用户要求创建 Blazor 项目（改用 create-blazor-project）；应用是 .NET MAUI Blazor Hybrid；或用户只问商业版 Syncfusion 组件而不涉及 Toolkit 配置。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "manage-flows"
-name_zh: "管理 Flows"
+name_zh: "《Power Automate》流程生命周期管理"
 description: "Manage flow lifecycle - publish, test, delete, batch operations, inventory reports, and edits to an existing flow. Use when the user asks to publish, test, delete, batch manage, get an inventory of flows, or change, fix, update, rename, remove actions from or modify an existing flow. Inventories page large environment lists and state which environments were covered."
-description_zh: "管理流程生命周期 - 发布、测试、删除、批量操作、库存报告以及对现有流程的编辑。当用户要求发布、测试、删除、批量管理、获取流清单或更改、修复、更新、重命名、删除操作或修改现有流时使用。库存页面大型环境列表并说明涵盖哪些环境。"
+description_zh: "管理流程生命周期——发布、测试、删除、批量操作、清单报告，以及编辑已有流程。适用于用户要求发布、测试、删除、批量管理流程、获取流程清单，或修改、修复、更新、重命名、移除已有流程中的操作时。清单会分页处理大型环境列表，并说明覆盖了哪些环境。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scanning-tools"
-name_zh: "扫描工具"
+name_zh: "安全扫描工具"
 description: "This skill should be used when the user asks to \"perform vulnerability scanning\", \"scan networks for open ports\", \"assess web application security\", \"scan wireless networks\", \"detect malware\", \"check cloud security\", or \"evaluate system compliance\". It provides comprehensive guidance on security scanning tools and methodologies."
-description_zh: "当用户要求“执行漏洞扫描”、“扫描网络中的开放端口”、“评估 Web 应用程序安全性”、“扫描无线网络”、“检测恶意软件”、“检查云安全性”或“评估系统合规性”时，应使用此技能。它提供了有关安全扫描工具和方法的全面指导。"
+description_zh: "当用户提出 “perform vulnerability scanning”、“scan networks for open ports”、“assess web application security”、“scan wireless networks”、“detect malware”、“check cloud security” 或 “evaluate system compliance” 时使用。本技能提供安全扫描工具与方法论的全面指导。"
 author: "zebbern"
 version: "1.1"
 license: MIT

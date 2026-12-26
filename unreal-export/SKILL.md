@@ -1,8 +1,8 @@
 ---
 name: "unreal-export"
-name_zh: "Unreal 出口"
+name_zh: "《Unreal》导出"
 description: "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP."
-description_zh: "通过 MCP 导出特定于虚幻引擎的 Blender，用于 FBX 比例、LOD、UCX 碰撞、套接字、材质和骨架网格物体工作流程。"
+description_zh: "通过 MCP 执行面向 Unreal Engine 的 Blender 导出，处理 FBX 缩放、LOD、UCX 碰撞、插槽（socket）、材质与骨骼网格工作流。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

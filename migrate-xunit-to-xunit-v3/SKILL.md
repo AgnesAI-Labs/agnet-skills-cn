@@ -1,8 +1,8 @@
 ---
 name: "migrate-xunit-to-xunit-v3"
-name_zh: "迁移 Xunit Xunit V3"
+name_zh: "《xUnit》v2 升级到 xunit.v3"
 description: "Migrate .NET test projects from xUnit.net v2 to xunit.v3 and fix v3 breaks. Use for package/CPM conversion, OutputType=Exe, preserving the VSTest or MTP runner (including projects currently using YTest.MTP.XUnit2), incompatible TFMs, async void tests, string-to-Type attributes, custom Fact/Theory/BeforeAfterTest attributes, Xunit.SkippableFact, xunit.abstractions/extensibility consolidation, and Xunit.Combinatorial/StaFact compatibility. Do not use for framework conversion or a runner-only migration. For xUnit v3 MTP filter syntax, also use migrate-vstest-to-mtp."
-description_zh: "将 .NET 测试项目从 xUnit.net v2 迁移到 xunit.v3 并修复 v3 中断。用于包/CPM 转换、OutputType=Exe、保留 VSTest 或 MTP 运行程序（包括当前使用 YTest.MTP.XUnit2 的项目）、不兼容的 TFM、异步 void 测试、字符串到类型属​​性、自定义 Fact/Theory/BeforeAfterTest 属性、Xunit.SkippableFact、xunit.abstractions/可扩展性合并以及 Xunit.Combinatorial/StaFact 兼容性。请勿用于框架转换或仅运行程序迁移。对于 xUnit v3 MTP 过滤器语法，还可以使用 migrate-vstest-to-mtp。"
+description_zh: "将 .NET 测试项目从 xUnit.net v2 迁移到 xunit.v3 并修复 v3 破坏性变更。用于包/CPM 转换、OutputType=Exe、保留 VSTest 或 MTP 运行器（包括当前使用 YTest.MTP.XUnit2 的项目）、不兼容的 TFM、async void 测试、字符串转 Type 的特性、自定义 Fact/Theory/BeforeAfterTest 特性、Xunit.SkippableFact、xunit.abstractions/extensibility 合并，以及 Xunit.Combinatorial/StaFact 兼容。不适用于框架切换或仅迁移运行器。xUnit v3 的 MTP 筛选器语法另见 migrate-vstest-to-mtp。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

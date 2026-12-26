@@ -1,8 +1,8 @@
 ---
 name: "animate-ashwyrm-moves"
-name_zh: "动画 Ashwyrm Moves"
+name_zh: "《Ashwyrm》动作重定向"
 description: "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or Three.js character switcher."
-description_zh: "在 Blender 中的另一个 HumGen 角色上重新定位、烘焙和审核 25 个动作的 Ashwyrm 或 Ivory Knight 动作库。用于 GLB 或 Three.js 角色切换器中的反向膝盖、滑动脚、僵硬的步态、漂移的手部接触、骨折的坐姿臀部、睡眠转换、根部运动、手势计时和动画错误。"
+description_zh: "在 Blender 中把 25 个动作的 Ashwyrm 或 Ivory Knight 动作库重定向、烘焙并审查到另一个 HumGen 角色上。适用于反向膝盖、脚底打滑、步态僵硬、手部接触漂移、坐姿胯部错位、睡眠过渡、根运动、手势时机，以及 GLB 或 Three.js 角色切换器中的动画问题。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

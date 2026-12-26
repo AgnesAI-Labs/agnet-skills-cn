@@ -1,8 +1,8 @@
 ---
 name: "n8n-code-javascript"
-name_zh: "N8N 代码 JavaScript"
+name_zh: "《n8n》JavaScript 代码节点"
 description: "Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with dates using DateTime, troubleshooting Code node errors, or choosing between Code node modes."
-description_zh: "在 n8n Code 节点中编写 JavaScript 代码。在 n8n 中编写 JavaScript、使用 $input/$json/$node 语法、使用 $helpers 发出 HTTP 请求、使用 DateTime 处理日期、排除代码节点错误或在代码节点模式之间进行选择时使用。"
+description_zh: "在 n8n Code 节点中编写 JavaScript 代码。适用于在 n8n 中写 JavaScript、使用 $input/$json/$node 语法、用 $helpers 发起 HTTP 请求、用 DateTime 处理日期、排查 Code 节点报错，或在 Code 节点模式之间做选择。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

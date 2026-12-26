@@ -1,8 +1,8 @@
 ---
 name: "sql-pro"
-name_zh: "SQL 亲"
+name_zh: "SQL 专家"
 description: "Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems."
-description_zh: "通过云原生数据库、OLTP/OLAP 优化和高级查询技术掌握现代 SQL。性能调优、数据建模和混合分析系统方面的专家。"
+description_zh: "掌握现代 SQL，涵盖云原生数据库、OLTP/OLAP 优化和高级查询技巧。专精性能调优、数据建模和混合分析系统。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

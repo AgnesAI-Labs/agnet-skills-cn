@@ -1,8 +1,8 @@
 ---
 name: "feedback-mastery"
-name_zh: "反馈精通"
+name_zh: "反馈沟通技巧"
 description: "Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparation-Delivery-Follow-up model and Situation-Behavior-Impact (SBI) feedback technique. Use when preparing for difficult conversations, giving feedback, or managing conflicts."
-description_zh: "使用结构化框架应对困难的对话并提供建设性的反馈。涵盖准备-交付-后续模型和情境-行为-影响 (SBI) 反馈技术。在准备困难的对话、提供反馈或管理冲突时使用。"
+description_zh: "使用结构化框架应对艰难对话并给出建设性反馈。涵盖准备—表达—跟进模型与情境-行为-影响（SBI）反馈技巧。适用于准备艰难对话、给出反馈或处理冲突时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

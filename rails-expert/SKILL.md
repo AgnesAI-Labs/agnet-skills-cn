@@ -1,8 +1,8 @@
 ---
 name: "rails-expert"
-name_zh: "Rails 专家"
+name_zh: "《Rails》应用开发"
 description: "Rails 7+ specialist that optimizes Active Record queries with includes/eager_load, implements Turbo Frames and Turbo Streams for partial page updates, configures Action Cable for WebSocket connections, sets up Sidekiq workers for background job processing, and writes comprehensive RSpec test suites. Use when building Rails 7+ web applications with Hotwire, real-time features, or background job processing. Invoke for Active Record optimization, Turbo Frames/Streams, Action Cable, Sidekiq, RSpec Rails."
-description_zh: "Rails 7+ 专家，使用includes/eager_load 优化Active Record 查询，为部分页面更新实现Turbo Frames 和Turbo Streams，为WebSocket 连接配置Action Cable，为后台作业处理设置Sidekiq 工作人员，并编写全面的RSpec 测试套件。在构建具有 Hotwire、实时功能或后台作业处理的 Rails 7+ Web 应用程序时使用。调用 Active Record 优化、Turbo Frames/Streams、Action Cable、Sidekiq、RSpec Rails。"
+description_zh: "Rails 7+ 专家：用 includes/eager_load 优化 Active Record 查询，用 Turbo Frames 和 Turbo Streams 实现局部页面更新，配置 Action Cable 的 WebSocket 连接，搭建 Sidekiq worker 处理后台任务，并编写完整的 RSpec 测试套件。适用于构建采用 Hotwire、带实时特性或后台任务处理的 Rails 7+ Web 应用。调用场景：Active Record 优化、Turbo Frames/Streams、Action Cable、Sidekiq、RSpec Rails。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

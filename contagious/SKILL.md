@@ -1,8 +1,8 @@
 ---
 name: "contagious"
-name_zh: "具有传染性的"
+name_zh: "《Contagious》口碑传播框架"
 description: "Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for \"how do we go viral\" or \"nobody is sharing it\". Message heard but forgotten: made-to-stick."
-description_zh: "在设计推荐或邀请计划、共享产品或活动、制作共享卡或判断病毒式传播计划之前加载，即使用户提供了所有事实。用于“我们如何病毒式传播”或“没有人分享”。听到但忘记的信息：定制。"
+description_zh: "在设计推荐或邀请计划、让产品或活动被分享、制作分享卡片，或评估病毒传播方案之前加载，即使用户已给出全部事实也应加载。适用于「怎么才能火起来」「没人转发」。信息被听到却被遗忘，请参考 made-to-stick。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

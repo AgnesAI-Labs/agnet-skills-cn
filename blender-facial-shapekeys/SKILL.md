@@ -1,8 +1,8 @@
 ---
 name: "blender-facial-shapekeys"
-name_zh: "Blender 面部 Shapekeys"
+name_zh: "《Blender》面部形态键"
 description: "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh."
-description_zh: "设置 Blender 形状键和面部装备。用于 ARKit 混合形状、口型同步视位、镜像表情、矫正变形和驱动程序。检查关键点是否确实使网格变形。"
+description_zh: "设置 Blender 形态键（shape key）与面部绑定。适用于 ARKit blendshape、口型同步 viseme、镜像表情、修正 morph 和驱动器。检查这些键是否真的使网格发生形变。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

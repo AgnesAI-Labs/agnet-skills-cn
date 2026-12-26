@@ -1,8 +1,8 @@
 ---
 name: "check-updates"
-name_zh: "检查 Updates"
+name_zh: "检查依赖更新"
 description: "Use when a Power Apps mobile project needs dependency updates, template migration, native-host repair, or an npm audit review. Uses published host compatibility and migration metadata before individually approved JavaScript updates, with previews, validation, and rollback."
-description_zh: "当 Power Apps 移动项目需要依赖项更新、模板迁移、本机主机修复或 npm 审核时使用。在单独批准的 JavaScript 更新之前使用已发布的主机兼容性和迁移元数据，并进行预览、验证和回滚。"
+description_zh: "当 Power Apps 移动项目需要依赖更新、模板迁移、原生宿主修复或 npm audit 审查时使用。会在逐项批准 JavaScript 更新之前，先依据已发布的宿主兼容性与迁移元数据，并提供预览、验证和回滚。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

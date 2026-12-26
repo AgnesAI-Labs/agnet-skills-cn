@@ -1,8 +1,8 @@
 ---
 name: "visual-plan"
-name_zh: "视觉计划"
+name_zh: "交互式视觉计划"
 description: "Turn ordinary text plans into rich interactive visual plans with diagrams, file maps, annotated code, open questions, and UI/prototype review when useful."
-description_zh: "将普通的文本计划转变为丰富的交互式视觉计划，其中包含图表、文件映射、带注释的代码、开放式问题以及有用的 UI/原型审查。"
+description_zh: "把普通的文本计划转成丰富的交互式视觉计划，包含图表、文件地图、带注释的代码、未决问题，以及在需要时的 UI/原型评审。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

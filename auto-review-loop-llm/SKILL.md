@@ -1,8 +1,8 @@
 ---
 name: "auto-review-loop-llm"
-name_zh: "自动审查循环 LLM"
+name_zh: "通用 LLM 自动评审循环"
 description: "Autonomous research review loop using any OpenAI-compatible LLM API. Configure via llm-chat MCP server or environment variables. Trigger with \"auto review loop llm\" or \"llm review\"."
-description_zh: "使用任何 OpenAI 兼容的 LLM API 进行自主研究审查循环。通过 llm-chat MCP 服务器或环境变量进行配置。使用“自动审核循环 llm”或“llm 审核”触发。"
+description_zh: "使用任意 OpenAI 兼容 LLM API 的自主研究评审循环。通过 llm-chat MCP server 或环境变量配置。用 \"auto review loop llm\" 或 \"llm review\" 触发。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

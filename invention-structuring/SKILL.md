@@ -1,8 +1,8 @@
 ---
 name: "invention-structuring"
-name_zh: "发明 Structuring"
+name_zh: "发明披露结构化"
 description: "Structure a raw invention idea into a formal invention disclosure. Use when user says \"构建发明\", \"structure invention\", \"发明构建\", \"invention disclosure\", or wants to formalize a rough idea into a patent-ready structure."
-description_zh: "将原始发明想法构建为正式的发明公开。当用户说“构建发明”、“结构发明”、“发明构建”、“发明公开”或想要将粗略的想法形式化为可申请专利的结构时使用。"
+description_zh: "把原始发明构想整理成正式的发明披露文件。当用户说 \"构建发明\"、\"structure invention\"、\"发明构建\"、\"invention disclosure\"，或想把粗略想法规范化为可申请专利的结构时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

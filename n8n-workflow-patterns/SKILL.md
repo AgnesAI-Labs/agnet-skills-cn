@@ -1,8 +1,8 @@
 ---
 name: "n8n-workflow-patterns"
-name_zh: "N8N 工作流 Patterns"
+name_zh: "《n8n》工作流模式"
 description: "Proven architectural patterns for building n8n workflows."
-description_zh: "用于构建 n8n 工作流程的经过验证的架构模式。"
+description_zh: "构建 n8n 工作流的成熟架构模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

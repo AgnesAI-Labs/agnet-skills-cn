@@ -1,8 +1,8 @@
 ---
 name: "better-prompt"
-name_zh: "更好提示词"
+name_zh: "提示词深化"
 description: "Rewrite a prompt into a deeper version of the same task, the way a top professional would approach it. Use only when explicitly invoked with /better-prompt."
-description_zh: "将提示重写为同一任务的更深版本，就像顶级专业人士处理它的方式一样。仅在使用 /better-prompt 显式调用时使用。"
+description_zh: "像顶尖专业人士那样，把提示词改写成同一任务的更深入版本。仅在用户明确以 /better-prompt 调用时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

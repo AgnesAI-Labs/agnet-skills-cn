@@ -1,8 +1,8 @@
 ---
 name: "parallel-agents"
-name_zh: "平行智能体"
+name_zh: "并行智能体编排"
 description: "Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when comprehensive analysis requires multiple perspectives."
-description_zh: "多代理编排模式。当多个独立任务可以使用不同领域的专业知识运行时或当综合分析需要多个视角时使用。"
+description_zh: "多智能体编排模式。适用于多个独立任务可由不同领域专长并行执行，或全面分析需要多视角时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

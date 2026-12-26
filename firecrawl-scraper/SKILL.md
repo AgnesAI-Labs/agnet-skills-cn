@@ -1,8 +1,8 @@
 ---
 name: "firecrawl-scraper"
-name_zh: "Firecrawl 抓取器"
+name_zh: "《Firecrawl》网页抓取"
 description: "Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API"
-description_zh: "使用 Firecrawl API 进行深度网络抓取、屏幕截图、PDF 解析和网站爬行"
+description_zh: "使用 Firecrawl API 进行深度网页抓取、截图、PDF 解析和整站抓取。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

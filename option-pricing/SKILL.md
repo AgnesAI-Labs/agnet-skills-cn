@@ -1,8 +1,8 @@
 ---
 name: "option-pricing"
-name_zh: "期权定价"
+name_zh: "期权定价工具"
 description: "Pricing completo de opciones europeas y americanas. 9 metodos: Black-Scholes, Binomial CRR, Trinomial, Monte Carlo (antithetic) + Longstaff-Schwartz, Bjerksund-Stensland 2002 / BAW (American closed-form), Heston 1993 (vol estocastica, sonrisa via Fourier), Bates 1996 (Heston + Merton jumps, crash risk), greeks (BS), implied vol, P(ITM) y P(Profit). Disenado para backtesting: cada funcion es flat Python vectorizado con numpy (sin abstracciones), usa math.erfc (no scipy). BS 2.4 us/op, BS2 3.6 us, Heston 400 us, Binomial N=500 5.6 ms. CLI con 15 modos mas validate y bench. Time complexity O(1) para todos los closed-form."
-description_zh: "欧洲和美洲的完整定价。 9 种方法：Black-Scholes、二项式 CRR、三项式、蒙特卡洛（对立）+ Longstaff-Schwartz、Bjerksund-Stensland 2002 / BAW（美国封闭式）、Heston 1993（vol estocastica、sonrisa via Fourier）、Bates 1996（Heston + Merton 跳跃、崩溃风险）、Greeks (BS)、隐含 vol、 P(ITM) y P(利润)。回溯测试的方法：cada 函数与 numpy 的扁平 Python 向量（sin Abstracciones），美国 math.erfc（无 scipy）。 BS 2.4 us/op，BS2 3.6 us，Heston 400 us，二项式 N=500 5.6 ms。 CLI 包含 15 种模式来验证工作台。…"
+description_zh: "完整的欧式与美式期权定价。9 种方法：Black-Scholes、Binomial CRR、Trinomial、Monte Carlo（antithetic）+ Longstaff-Schwartz、Bjerksund-Stensland 2002 / BAW（美式闭式解）、Heston 1993（随机波动率，Fourier 计算微笑）、Bates 1996（Heston + Merton 跳跃，崩盘风险）、greeks（BS）、隐含波动率、P(ITM) 与 P(Profit)。为回测设计：每个函数都是向量化的纯 Python（numpy），无抽象层，使用 math.erfc（不用 scipy）。BS 2.4 us/op，BS2 3.6 us，Heston 400 us，Binomial N=500 5.6 ms。CLI 含 15 种模式及 validate 与 bench。所有闭式解的时间复杂度为 O(1)。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

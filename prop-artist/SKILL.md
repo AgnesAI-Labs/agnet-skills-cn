@@ -1,8 +1,8 @@
 ---
 name: "prop-artist"
-name_zh: "支柱艺术家"
+name_zh: "道具建模师"
 description: "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop."
-description_zh: "家具、工具、家居用品、kitbash 零件和可读游戏道具的日常和英雄道具建模。当硬表面过于科幻/机械且资产是接地道具时使用。"
+description_zh: "日常与主视觉道具建模，涵盖家具、工具、家居物件、套件拼装部件（kitbash）与可读的游戏道具。当硬表面风格过于科幻/机械化、而资产是写实接地气的道具时使用。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

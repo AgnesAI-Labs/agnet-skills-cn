@@ -1,8 +1,8 @@
 ---
 name: "downtrend-duration-analyzer"
-name_zh: "下降趋势持续时间分析器"
+name_zh: "下跌趋势时长分析"
 description: "Analyze historical downtrend durations and generate interactive HTML histograms showing typical correction lengths by sector and market cap."
-description_zh: "分析历史下降趋势持续时间并生成交互式 HTML 直方图，显示按行业和市值划分的典型修正长度。"
+description_zh: "分析历史下跌趋势的持续时间，并生成交互式 HTML 直方图，按行业与市值展示典型的回调时长。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

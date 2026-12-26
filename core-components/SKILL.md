@@ -1,8 +1,8 @@
 ---
 name: "core-components"
-name_zh: "核心组件"
+name_zh: "核心组件库"
 description: "Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library."
-description_zh: "核心组件库和设计系统模式。在构建 UI、使用设计令牌或使用组件库时使用。"
+description_zh: "核心组件库与设计系统模式。适用于构建 UI、使用设计令牌或处理组件库时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

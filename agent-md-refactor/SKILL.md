@@ -1,8 +1,8 @@
 ---
 name: "agent-md-refactor"
-name_zh: "智能体 MD 重构"
+name_zh: "智能体规范文件重构"
 description: "Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles. Splits monolithic files into organized, linked documentation."
-description_zh: "重构臃肿的 AGENTS.md、CLAUDE.md 或类似的代理指令文件，以遵循渐进公开原则。将整体文件拆分为有组织的、链接的文档。"
+description_zh: "重构臃肿的 AGENTS.md、CLAUDE.md 或类似的智能体指令文件，使其遵循渐进式披露原则。把单体文件拆分为组织良好、相互链接的文档。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

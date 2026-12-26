@@ -1,8 +1,8 @@
 ---
 name: "threads-profile-search"
-name_zh: "Threads 配置搜索"
+name_zh: "《Threads》用户账号搜索"
 description: "Discovers Threads user accounts by keyword, extracting profile data including username, display name, verification status, biography, and follower count. Use when user asks to find Threads accounts, search Threads profiles, discover Threads users by keyword, look up Threads creators, find influencers on Threads, search for people on Threads, get Threads user details, collect Threads profile information, find accounts related to a topic on Threads, search Threads for accounts by name or keyword, or enumerate Threads users matching a search term."
-description_zh: "按关键字发现 Threads 用户帐户，提取个人资料数据，包括用户名、显示名称、验证状态、传记和关注者计数。当用户要求查找 Threads 帐户、搜索 Threads 个人资料、按关键字发现 Threads 用户、查找 Threads 创建者、查找 Threads 上的影响者、搜索 Threads 上的人员、获取 Threads 用户详细信息、收集 Threads 个人资料信息、查找与 Threads 上的主题相关的帐户、按名称或关键字搜索 Threads 帐户或枚举与搜索词匹配的 Threads 用户时使用。"
+description_zh: "按关键词发现 Threads 用户账号，提取主页数据，包括用户名、显示名、认证状态、简介和粉丝数。适用于用户要求查找 Threads 账号、搜索 Threads 主页、按关键词发现 Threads 用户、查询 Threads 创作者、在 Threads 上寻找网红、搜索 Threads 上的人、获取 Threads 用户详情、收集 Threads 主页信息、查找 Threads 上某主题相关账号、按姓名或关键词搜索 Threads 账号，或枚举匹配某搜索词的 Threads 用户。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

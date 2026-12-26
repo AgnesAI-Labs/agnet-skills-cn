@@ -1,8 +1,8 @@
 ---
 name: "efficient-frontier"
-name_zh: "高效边境"
+name_zh: "efficient-frontier 别名"
 description: "Alias for /efficient-orchestrator. Run only when the user explicitly invokes /efficient-frontier; never self-activate."
-description_zh: "/efficiency-orchestrator 的别名。仅当用户显式调用 /efficient-frontier 时运行；永远不会自我激活。"
+description_zh: "/efficient-orchestrator 的别名。仅在用户明确调用 /efficient-frontier 时运行；绝不自动激活。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "ai-agents-architect"
-name_zh: "AI 智能体建筑师"
+name_zh: "AI 智能体架构师"
 description: "Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning strategies, and multi-agent orchestration. Use when: build agent, AI agent, autonomous agent, tool use, function calling."
-description_zh: "设计和构建自主人工智能代理的专家。掌握工具使用、内存系统、规划策略和多代理编排。使用时机：构建代理、AI代理、自主代理、工具使用、函数调用。"
+description_zh: "设计并构建自主 AI 智能体的专家。精通工具使用、记忆系统、规划策略和多智能体编排。适用于：build agent、AI agent、autonomous agent、tool use、function calling。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

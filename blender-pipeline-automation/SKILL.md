@@ -1,8 +1,8 @@
 ---
 name: "blender-pipeline-automation"
-name_zh: "Blender 流水线自动化"
+name_zh: "《Blender》批处理自动化"
 description: "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation."
-description_zh: "在无头搅拌机中批量转换 FBX、GLB、OBJ、USD 或 .blend 文件的文件夹。清点库、在多个文件上运行技能、分片作业或诊断 CLI 和 CI 自动化。"
+description_zh: "在无头 Blender 中批量转换一个文件夹里的 FBX、GLB、OBJ、USD 或 .blend 文件。清点资产库、对多个文件运行技能、拆分任务，或诊断 CLI 与 CI 自动化。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

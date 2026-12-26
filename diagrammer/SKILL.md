@@ -1,8 +1,8 @@
 ---
 name: "diagrammer"
-name_zh: "Diagrammer"
+name_zh: "蓝图风格 SVG 图渲染"
 description: "Render clean blueprint-style SVG diagrams from JSON specs. Use when users ask to draw, sketch, or diagram a request flow, neural net, transformer block, system architecture, state machine, data pipeline, or any node-and-edge technical visual they want as an SVG for docs, READMEs, posts, or slides."
-description_zh: "根据 JSON 规范渲染干净的蓝图样式 SVG 图表。当用户要求绘制、草绘或绘制请求流、神经网络、变压器块、系统架构、状态机、数据管道或任何他们想要作为文档、自述文件、帖子或幻灯片的 SVG 的节点和边缘技术视觉效果时使用。"
+description_zh: "根据 JSON 规格渲染简洁的蓝图风格 SVG 图表。适用于用户要求绘制、草图或图示请求流程、神经网络、Transformer 模块、系统架构、状态机、数据管道，以及任何需要输出 SVG 用于文档、README、文章或幻灯片的节点与连线技术可视化。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

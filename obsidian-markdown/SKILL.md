@@ -1,8 +1,8 @@
 ---
 name: "obsidian-markdown"
-name_zh: "Obsidian Markdown"
+name_zh: "《Obsidian》Markdown 编辑"
 description: "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes."
-description_zh: "使用维基链接、嵌入、标注、属性和其他黑曜石特定语法创建和编辑黑曜石风格的 Markdown。在 Obsidian 中处理 .md 文件时，或者当用户提及 wiki 链接、标注、frontmatter、标签、嵌入或 Obsidian 注释时使用。"
+description_zh: "创建和编辑 Obsidian Flavored Markdown，涵盖 wikilink、嵌入、callout、properties 等 Obsidian 专有语法。适用于处理 Obsidian 中的 .md 文件，或用户提到 wikilinks、callouts、frontmatter、tags、embeds 或 Obsidian 笔记时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

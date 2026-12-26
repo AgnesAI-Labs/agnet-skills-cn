@@ -1,8 +1,8 @@
 ---
 name: "business-contact-social-links-skill"
-name_zh: "商业联系方式社交链接技能"
+name_zh: "企业联系方式与社交链接提取"
 description: "This skill helps users automatically extract official website and social media profiles. Agent should proactively apply this skill when users express needs like search for official website and social media contacts of a company, find YouTube and LinkedIn profiles by company name, extract social media links from a specific website URL, discover a company's X and Facebook presence, gather business contact details using their brand name, retrieve TikTok and Instagram links from a target website, track competitor social media strategy, extract multi-platform social links for lead generation, find official contact channels of local businesses, collect canonical profile URLs for outreach campaigns, or build a contact database from Yellow Pages leads."
-description_zh: "该技能可以帮助用户自动提取官方网站和社交媒体资料。当用户表达诸如搜索公司的官方网站和社交媒体联系人、按公司名称查找 YouTube 和 LinkedIn 个人资料、从特定网站 URL 提取社交媒体链接、发现公司的 X 和 Facebook 存在、使用其品牌名称收集业务联系详细信息、从目标网站检索 TikTok 和 Instagram 链接、跟踪竞争对手社交媒体策略、提取多平台社交链接以产生潜在客户、查找本地企业的官方联系渠道、收集用于外展活动的规范个人资料 URL 或从 Yellow 建立联系人数据库等需求时，代理应主动应用此技能页数领先。"
+description_zh: "本 skill 帮助用户自动提取企业官网和社交媒体主页。当用户提出以下需求时，Agent 应主动应用本 skill：查询某公司的官网与社交媒体联系方式、按公司名称查找 YouTube 和 LinkedIn 主页、从指定网站 URL 提取社交媒体链接、发现某公司在 X 和 Facebook 上的存在、按品牌名收集企业联系方式、从目标网站获取 TikTok 和 Instagram 链接、追踪竞争对手的社交媒体策略、为销售线索开发提取多平台社交链接、查找本地企业的官方联系渠道、为外联活动收集规范的账号主页 URL，或基于 Yellow Pages 线索构建联系人数据库。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

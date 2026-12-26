@@ -1,8 +1,8 @@
 ---
 name: "feature-design-assistant"
-name_zh: "特征设计助手"
+name_zh: "功能设计助手"
 description: "Turn ideas into fully formed designs and specs through natural collaborative dialogue. Use when planning new features, designing architecture, or making significant changes to the codebase."
-description_zh: "通过自然的协作对话将想法转化为完整的设计和规格。在规划新功能、设计架构或对代码库进行重大更改时使用。"
+description_zh: "通过自然的协作式对话把想法转化为完整成型的设计与规格。适用于规划新功能、设计架构，或对代码库做重大改动时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

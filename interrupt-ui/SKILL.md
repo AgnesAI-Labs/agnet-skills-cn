@@ -1,8 +1,8 @@
 ---
 name: "interrupt-ui"
-name_zh: "中断 UI"
+name_zh: "动画可中断性修复"
 description: "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations."
-description_zh: "使每个动画都可中断 - 中途中断每个动画，找到跳转、重新启动、忽略点击或阻止页面的动画，并修复原因。当快速触发动画跳转或重新启动时，当对话框、菜单或抽屉在打开时无法关闭时，当动画完成之前单击被忽略时，或者当要求检查动画是否可中断时使用。要从头开始构建拖动或滑动，请使用手势；要查看缓动和持续时间，请使用 review-animations。"
+description_zh: "让每个动画都可中断——把每个动画中途打断，找出会跳变、重来、忽略点击或阻塞页面的那些，并修复根因。适用于动画被快速触发时跳变或重来、对话框、菜单或抽屉在打开过程中无法关闭、动画结束前点击被忽略，或被要求检查动画是否可中断时。若要从头构建拖拽或滑动，请用 gestures；若审查缓动与时长，请用 review-animations。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

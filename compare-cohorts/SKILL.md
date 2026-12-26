@@ -1,8 +1,8 @@
 ---
 name: "compare-cohorts"
-name_zh: "比较 Cohorts"
+name_zh: "匹配队列对比分析"
 description: "Use when comparing process cohorts, departments, periods or before-and-after results under matched definitions."
-description_zh: "在匹配定义下比较流程群组、部门、期间或前后结果时使用。"
+description_zh: "适用于在匹配定义下对比流程队列、部门、时期或前后结果时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "report-issue"
-name_zh: "报告问题"
+name_zh: "报告插件问题"
 description: "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the canvas-apps plugin to the GitHub repository."
-description_zh: "当用户想要“报告错误”、“提交问题”、“报告问题”、“提交错误报告”或向 GitHub 存储库报告 canvas-apps 插件的任何问题时，请使用此技能。"
+description_zh: "当用户想要 \"report a bug\"、\"file an issue\"、\"report an issue\"、\"submit a bug report\"，或向 GitHub 仓库报告 canvas-apps 插件的任何问题时使用本技能。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "live-polls"
-name_zh: "直播 Polls"
+name_zh: "现场投票互动"
 description: "A poll or vote in a meeting, workshop or training: 'run a quick poll', dot-voting, a confidence vote, a word cloud, a quiz. Ask the room before the discussion and decide with the result. AskOne by default."
-description_zh: "会议、研讨会或培训中的民意调查或投票：“进行快速民意调查”、点投票、信任投票、词云、测验。在讨论之前询问房间并根据结果做出决定。默认情况下询问一个。"
+description_zh: "在会议、工作坊或培训中做投票：'run a quick poll'、点投（dot-voting）、信心投票、词云、测验。在讨论前先问全场，再根据结果做决定。默认使用 AskOne。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

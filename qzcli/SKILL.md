@@ -1,8 +1,8 @@
 ---
 name: "qzcli"
-name_zh: "Qzcli"
+name_zh: "启智平台任务管理"
 description: "Manage GPU compute jobs on the Qizhi (启智) platform using qzcli — a kubectl-style CLI tool. Use when user says \"qzcli\", \"启智平台\", \"submit job\", \"stop job\", \"查计算组\", \"avail\", \"list jobs\", \"batch submit\", or needs to manage distributed training jobs on a Qizhi instance."
-description_zh: "使用 qzcli（一种 kubectl 风格的 CLI 工具）在启智平台上管理 GPU 计算作业。当用户说“qzcli”、“启智平台”、“提交作业”、“停止作业”、“查计算组”、“可用”、“列出作业”、“批量提交”或需要在启智实例上管理分布式训练作业时使用。"
+description_zh: "使用 qzcli——类 kubectl 的命令行工具——在启智（Qizhi）平台上管理 GPU 计算任务。当用户说 \"qzcli\"、\"启智平台\"、\"submit job\"、\"stop job\"、\"查计算组\"、\"avail\"、\"list jobs\"、\"batch submit\"，或需要在启智实例上管理分布式训练任务时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "build-readable-3d-books"
-name_zh: "构建可读的 3D Books"
+name_zh: "可翻阅 3D 书籍"
 description: "Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads, turn leaves, switch volumes and return it to the shelf."
-description_zh: "在 3D 场景中构建交互式书架。当访问者应该能够拿起实体书、阅读插图跨页、翻页、切换卷并将其放回书架时使用。"
+description_zh: "在 3D 场景中构建可交互的书架。适用于访客可以拿起实体书、翻阅图文跨页、翻页、切换分卷并放回书架的场合。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

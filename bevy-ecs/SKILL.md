@@ -1,8 +1,8 @@
 ---
 name: "bevy-ecs"
-name_zh: "群聚 Ecs"
+name_zh: "《Bevy》ECS 开发"
 description: "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001 query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI, generation, physics or shaders (`game-ai`, `procedural-gen`, `physics-tuning`, `shader-programming`)."
-description_zh: "使用 Rust 构建和调试 Bevy 0.20 游戏：组件、查询和命令系统、时间表、状态、观察者和无头测试。当 Cargo.toml 依赖于大量、B0001 查询冲突恐慌或 0.20 之前的代码（EventReader、SpriteBundle）时使用。不适用于与引擎无关的 AI、生成、物理或着色器（“game-ai”、“procedural-gen”、“physical-tuning”、“shader-programming”）。"
+description_zh: "用 Rust 构建并调试 Bevy 0.20 游戏：组件、Query 与 Commands 系统、schedule、State、observer 以及无头测试。适用于 Cargo.toml 依赖 bevy、B0001 查询冲突 panic，或 0.20 之前的旧代码（EventReader、SpriteBundle）。不适用于与引擎无关的 AI、程序化生成、物理或着色器（`game-ai`、`procedural-gen`、`physics-tuning`、`shader-programming`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

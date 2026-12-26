@@ -2,7 +2,7 @@
 name: "mcp-integration"
 name_zh: "MCP 集成"
 description: "This skill should be used when the user asks to \"add MCP server\", \"integrate MCP\", \"configure MCP in plugin\", \"use .mcp.json\", \"set up Model Context Protocol\", \"connect external service\", mentions \"${CLAUDE_PLUGIN_ROOT} with MCP\", or discusses MCP server types (SSE, stdio, HTTP, WebSocket). Provides comprehensive guidance for integrating Model Context Protocol servers into Claude Code plugins for external tool and service integration."
-description_zh: "当用户要求“添加 MCP 服务器”、“集成 MCP”、“在插件中配置 MCP”、“使用 .mcp.json”、“设置模型上下文协议”、“连接外部服务”、提及“${CLAUDE_PLUGIN_ROOT} 与 MCP”或讨论 MCP 服务器类型（SSE、stdio、HTTP、WebSocket）时，应使用此技能。提供将模型上下文协议服务器集成到 Claude Code 插件中以进行外部工具和服务集成的全面指南。"
+description_zh: "当用户要求“add MCP server”“integrate MCP”“configure MCP in plugin”“use .mcp.json”“set up Model Context Protocol”“connect external service”，提到“${CLAUDE_PLUGIN_ROOT} with MCP”，或讨论 MCP 服务器类型（SSE、stdio、HTTP、WebSocket）时使用本技能。为在 Claude Code 插件中集成 Model Context Protocol 服务器以接入外部工具和服务提供全面指导。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

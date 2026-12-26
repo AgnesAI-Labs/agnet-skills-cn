@@ -1,8 +1,8 @@
 ---
 name: "fetch-and-send-data"
-name_zh: "获取发送数据"
+name_zh: "《Blazor》数据获取与提交"
 description: "Implement API calls and async request lifecycles in Blazor components. DO NOT USE FOR: EditForm field validation, ValidationMessageStore, or showing and clearing field errors such as duplicate email (use collect-user-input), even when an existing API or submission handler supplies the error. USE FOR: fetching or submitting data when the request itself needs work, cancellation, loading and retry states, HttpClient registration, and shared API client abstractions for server and WebAssembly execution. Also exclude Aspire orchestration, service discovery, same-origin proxying, and browser telemetry integration (use add-aspire-to-blazor), prerendering persistence (use support-prerendering), and scaffolding (use create-blazor-project)."
-description_zh: "在 Blazor 组件中实现 API 调用和异步请求生命周期。请勿用于：EditForm 字段验证、ValidationMessageStore 或显示和清除字段错误，例如重复电子邮件（使用收集用户输入），即使现有 API 或提交处理程序提供了错误。用途：当请求本身需要工作、取消、加载和重试状态、HttpClient 注册以及服务器和 WebAssembly 执行的共享 API 客户端抽象时获取或提交数据。还排除 Aspire 编排、服务发现、同源代理和浏览器遥测集成（使用 add-aspire-to-blazor）、预渲染持久性（使用 support-prerendering）和脚手架（使用 create-blazor-project）。"
+description_zh: "在 Blazor 组件中实现 API 调用与异步请求生命周期。适用：请求本身需要额外处理时的数据获取或提交、取消、加载与重试状态、HttpClient 注册，以及面向 server 与 WebAssembly 执行的共享 API 客户端抽象。也不包括 Aspire 编排、服务发现、同源代理与浏览器遥测集成（改用 add-aspire-to-blazor）、预渲染持久化（改用 support-prerendering）以及脚手架（改用 create-blazor-project）。不适用于：EditForm 字段校验、ValidationMessageStore，或显示与清除字段错误（如重复邮箱）（改用 collect-user-input），即使已有 API 或提交处理器提供了该错误。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

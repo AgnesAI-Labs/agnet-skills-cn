@@ -1,8 +1,8 @@
 ---
 name: "support-prerendering"
-name_zh: "支持 Prerendering"
+name_zh: "《Blazor》预渲染支持"
 description: "Make interactive Blazor components work correctly with prerendering. USE FOR fixing duplicate data loads, UI flicker during prerender-to-interactive handoff, null references during prerender, persisting state across prerender, disabling prerendering, excluding pages from interactive routing, or detecting whether a component is currently prerendering. DO NOT USE for choosing which render mode to use (see create-blazor-project) or general component authoring (see author-component)."
-description_zh: "使交互式 Blazor 组件通过预渲染正常工作。用于修复重复数据加载、预渲染到交互式切换期间的 UI 闪烁、预渲染期间的空引用、跨预渲染的持久状态、禁用预渲染、从交互式路由中排除页面或检测组件当前是否正在预渲染。请勿用于选择要使用的渲染模式（请参阅 create-blazor-project）或一般组件创作（请参阅author-component）。"
+description_zh: "让交互式 Blazor 组件在预渲染下正确工作。适用：修复重复数据加载、预渲染到交互式移交期间的 UI 闪烁、预渲染期间的 null 引用、跨预渲染持久化状态、禁用预渲染、将页面排除出交互式路由，或检测组件当前是否正在预渲染。不适用于选择渲染模式（见 create-blazor-project）或通用组件编写（见 author-component）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

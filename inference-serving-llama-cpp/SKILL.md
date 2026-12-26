@@ -1,8 +1,8 @@
 ---
 name: "inference-serving-llama-cpp"
-name_zh: "推理服务美洲驼 CPP"
+name_zh: "《llama.cpp》本地推理"
 description: "Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA is unavailable. Supports GGUF quantization (1.5-8 bit) for reduced memory and 4-10× speedup vs PyTorch on CPU."
-description_zh: "在 CPU、Apple Silicon 和消费类 GPU 上运行 LLM 推理，无需 NVIDIA 硬件。用于边缘部署、M1/M2/M3 Mac、AMD/Intel GPU 或 CUDA 不可用时。支持 GGUF 量化（1.5-8 位），以减少内存，与 CPU 上的 PyTorch 相比，速度提高 4-10 倍。"
+description_zh: "无需 NVIDIA 硬件即可在 CPU、Apple Silicon 和消费级 GPU 上运行 LLM 推理。适用于边缘部署、M1/M2/M3 Mac、AMD/Intel GPU，或无法使用 CUDA 的场景。支持 GGUF 量化（1.5-8 bit）以减少内存占用，在 CPU 上比 PyTorch 快 4-10×。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "pre-mortem"
-name_zh: "Pre Mortem"
+name_zh: "事前验尸"
 description: "Use for a pre-mortem, or before committing to a plan, launch or migration: \"what could go wrong?\", \"stress test this plan\", \"how might this fail?\", \"risks before we ship\". Assumes failure, lists causes, ranks them and sets mitigations. Skip for explaining a failure that already happened."
-description_zh: "用于事前分析，或在制定计划、启动或迁移之前：“可能会出现什么问题？”、“对该计划进行压力测试”、“这可能会失败吗？”、“发货前的风险”。假设失败，列出原因，对其进行排名并设置缓解措施。跳过解释已经发生的故障。"
+description_zh: "用于事前验尸（pre-mortem），或在承诺一个计划、发布或迁移之前：\"what could go wrong?\"、\"stress test this plan\"、\"how might this fail?\"、\"risks before we ship\"。假设已经失败，列出原因、排序并设定缓解措施。不适用于解释已经发生的失败。"
 author: "ysskrishna"
 version: "2026.10.5"
 license: MIT

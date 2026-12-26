@@ -1,8 +1,8 @@
 ---
 name: "qa-review"
-name_zh: "QA 审查"
+name_zh: "质检复核"
 description: "Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP."
-description_zh: "使用视口屏幕截图、验证清单、命名审核以及通过 MCP 进行发货/不发货判决的 Blender 资产的生产 QA 门。"
+description_zh: "通过 MCP 使用视口截图、校验清单、命名审查与是否放行（ship/no-ship）判定，对 Blender 资产进行生产级 QA 把关。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

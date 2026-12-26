@@ -1,8 +1,8 @@
 ---
 name: "design-first-ui-prompting"
-name_zh: "设计第一 UI Prompting"
+name_zh: "设计先行 UI 提示词"
 description: "Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, variations, typography/spacing rules, and iteration workflow for consistent UI outputs."
-description_zh: "当您需要设计优先、规范驱动、可略读的 UI 生成提示时使用。涵盖提示结构、约束、变化、排版/间距规则以及一致 UI 输出的迭代工作流程。"
+description_zh: "适用于需要设计先行、规范驱动、可快速浏览的 UI 生成提示词时。涵盖提示词结构、约束、变体、排版/间距规则，以及保证 UI 输出一致的迭代流程。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

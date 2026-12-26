@@ -1,8 +1,8 @@
 ---
 name: "optimization-gguf"
-name_zh: "优化 Gguf"
+name_zh: "《GGUF》量化格式"
 description: "GGUF format and llama.cpp quantization for efficient CPU/GPU inference. Use when deploying models on consumer hardware, Apple Silicon, or when needing flexible quantization from 2-8 bit without GPU requirements."
-description_zh: "GGUF 格式和 llama.cpp 量化可实现高效的 CPU/GPU 推理。在消费类硬件、Apple Silicon 上部署模型时，或者需要从 2-8 位进行灵活量化且无需 GPU 时使用。"
+description_zh: "GGUF 格式与 llama.cpp 量化，用于高效的 CPU/GPU 推理。适用于在消费级硬件或 Apple Silicon 上部署模型，或需要无需 GPU 的 2-8 bit 灵活量化时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

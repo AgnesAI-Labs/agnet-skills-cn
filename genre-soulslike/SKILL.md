@@ -1,8 +1,8 @@
 ---
 name: "genre-soulslike"
-name_zh: "流派 Soulslike"
+name_zh: "魂类品类"
 description: "Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability."
-description_zh: "Blender 中灵魂类游戏的艺术指导，具有巨大的忧郁空间、雾门、篝火地标和致命的可读性。"
+description_zh: "为魂类（soulslike）游戏提供 Blender 美术指导，包含宏大而忧郁的空间、雾门、篝火地标与致命危险的视觉可读性。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

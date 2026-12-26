@@ -1,8 +1,8 @@
 ---
 name: "analyze-feature-requests"
-name_zh: "分析特征 Requests"
+name_zh: "功能需求分析排序"
 description: "Analyze and prioritize a list of feature requests by theme, strategic alignment, impact, effort, and risk. Use when reviewing customer feature requests, triaging a backlog, or making prioritization decisions."
-description_zh: "按主题、战略一致性、影响、工作量和风险分析功能请求列表并确定其优先级。在审查客户功能请求、对待办事项进行分类或做出优先级决策时使用。"
+description_zh: "按主题、战略契合度、影响、投入和风险，对一组功能需求进行分析和排序。适用于审阅客户提出的功能需求、对需求池做分诊，或做优先级决策。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

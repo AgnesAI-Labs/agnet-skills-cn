@@ -1,8 +1,8 @@
 ---
 name: "fine-tuning-peft"
-name_zh: "微调微调 Peft"
+name_zh: "《PEFT》参数高效微调"
 description: "Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) with limited GPU memory, when you need to train <1% of parameters with minimal accuracy loss, or for multi-adapter serving. HuggingFace's official library integrated with transformers ecosystem."
-description_zh: "使用 LoRA、QLoRA 和 25 多种方法对法学硕士进行参数高效的微调。当对 GPU 内存有限的大型模型 (7B-70B) 进行微调时、当您需要以最小的精度损失训练 <1% 的参数时或用于多适配器服务时使用。 HuggingFace 的官方库与 Transformer 生态系统集成。"
+description_zh: "使用 LoRA、QLoRA 及 25+ 方法对 LLM 进行参数高效微调。适用于 GPU 显存有限时微调大模型（7B-70B）、只需训练 <1% 的参数且精度损失极小，或需要多适配器推理服务时。HuggingFace 官方库，与 transformers 生态集成。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

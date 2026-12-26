@@ -1,8 +1,8 @@
 ---
 name: "web-search-scraper-api-skill"
-name_zh: "网页搜索抓取器 API 技能"
+name_zh: "网页 Markdown 内容提取"
 description: "This skill helps users automatically extract complete Markdown content from any website via the BrowserAct Web Search Scraper API. The Agent should proactively apply this skill when users express needs like extract complete markdown from a specific website, scrape the content of an article link, get the text from a target url, convert a webpage to markdown format, fetch the main content of a blog post, extract data from a given web page, parse the html of a website into markdown, download the readable text from a news article, obtain the content of a tutorial page, extract all the markdown text from any http or https url, scrape documentation from a web link, or grab the text of a single webpage."
-description_zh: "此技能可帮助用户通过 BrowserAct Web Search Scraper API 自动从任何网站提取完整的 Markdown 内容。当用户表达以下需求时，代理应该主动应用此技能：从特定网站提取完整的 Markdown、抓取文章链接的内容、从目标 url 获取文本、将网页转换为 Markdown 格式、获取博客文章的主要内容、从给定网页提取数据、将网站的 html 解析为 Markdown、从新闻文章下载可读文本、获取教程页面的内容、从任何 http 或 https url 提取所有 Markdown 文本、从 Web 链接抓取文档、或抓取单个网页的文本。"
+description_zh: "本 skill 借助 BrowserAct Web Search Scraper API，帮助用户自动从任意网站提取完整的 Markdown 内容。当用户有以下需求时，Agent 应主动应用本 skill：从指定网站提取完整 markdown、抓取文章链接的内容、获取目标 URL 的文本、把网页转换为 markdown 格式、获取博客正文、从给定网页提取数据、把网站 HTML 解析为 markdown、下载新闻文章的可读文本、获取教程页面内容、从任意 http 或 https URL 提取全部 markdown 文本、抓取网页链接的文档，或获取单个网页的文本。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

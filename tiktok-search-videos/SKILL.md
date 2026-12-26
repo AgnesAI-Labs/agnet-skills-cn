@@ -1,8 +1,8 @@
 ---
 name: "tiktok-search-videos"
-name_zh: "TikTok 搜索视频"
+name_zh: "《TikTok》视频搜索"
 description: "TikTok keyword search video scraper: input search keyword → output paginated video list with full metadata (author, engagement stats, music, video meta). Use when user mentions TikTok search scraping, search TikTok by keyword, TikTok search results, extract TikTok search data, scrape TikTok videos by keyword, TikTok keyword videos, TikTok keyword search, TikTok search results collection, find TikTok videos by topic, tiktok search scraper, tiktok keyword scraper. Also applies to market research on TikTok content for specific topics, competitor content monitoring, or discovering videos and creators around a keyword."
-description_zh: "TikTok 关键字搜索视频抓取工具：输入搜索关键字 → 输出包含完整元数据（作者、参与度统计数据、音乐、视频元）的分页视频列表。当用户提及 TikTok 搜索抓取时使用，按关键字搜索 TikTok，TikTok 搜索结果，提取 TikTok 搜索数据，按关键字抓取 TikTok 视频，TikTok 关键字视频，TikTok 关键字搜索，TikTok 搜索结果集合，按主题查找 TikTok 视频，tiktok 搜索抓取，tiktok 关键字抓取。也适用于针对特定主题的 TikTok 内容的市场研究、竞争对手内容监控或围绕关键字发现视频和创作者。"
+description_zh: "TikTok 关键词搜索视频抓取器：输入搜索关键词 → 输出分页视频列表及完整元数据（作者、互动数据、音乐、视频元数据）。适用于用户提到 TikTok search scraping、search TikTok by keyword、TikTok search results、extract TikTok search data、scrape TikTok videos by keyword、TikTok keyword videos、TikTok keyword search、TikTok search results collection、find TikTok videos by topic、tiktok search scraper、tiktok keyword scraper 等场景。也适用于对 TikTok 上特定主题内容做市场调研、竞品内容监控，或围绕某关键词发现视频和创作者。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "wordpress-penetration-testing"
-name_zh: "Wordpress 渗透测试"
+name_zh: "《WordPress》渗透测试"
 description: "This skill should be used when the user asks to \"pentest WordPress sites\", \"scan WordPress for vulnerabilities\", \"enumerate WordPress users, themes, or plugins\", \"exploit WordPress vulnerabilities\", or \"use WPScan\". It provides comprehensive WordPress security assessment methodologies."
-description_zh: "当用户要求“渗透测试 WordPress 站点”、“扫描 WordPress 漏洞”、“枚举 WordPress 用户、主题或插件”、“利用 WordPress 漏洞”或“使用 WPScan”时，应使用此技能。它提供了全面的 WordPress 安全评估方法。"
+description_zh: "当用户提出 “pentest WordPress sites”、“scan WordPress for vulnerabilities”、“enumerate WordPress users, themes, or plugins”、“exploit WordPress vulnerabilities” 或 “use WPScan” 时使用。本技能提供全面的 WordPress 安全评估方法论。"
 author: "zebbern"
 version: "1.1"
 license: MIT

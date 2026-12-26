@@ -1,8 +1,8 @@
 ---
 name: "data-feeds"
-name_zh: "数据 Feeds"
+name_zh: "《Bright Data》结构化数据订阅"
 description: "Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more. Uses Bright Data's Web Data APIs with automatic polling. Returns clean JSON with product details, profiles, reviews, posts, and comments."
-description_zh: "从 40 多个网站提取结构化数据，包括 Amazon、LinkedIn、Instagram、TikTok、Facebook、YouTube 等。使用 Bright Data 的 Web 数据 API 进行自动轮询。返回包含产品详细信息、配置文件、评论、帖子和评论的干净 JSON。"
+description_zh: "从 Amazon、LinkedIn、Instagram、TikTok、Facebook、YouTube 等 40+ 网站提取结构化数据。使用 Bright Data 的 Web Data API 并自动轮询，返回干净的 JSON，包含产品详情、个人资料、评论、帖子和留言。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

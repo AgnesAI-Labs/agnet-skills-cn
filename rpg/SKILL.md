@@ -1,8 +1,8 @@
 ---
 name: "rpg"
-name_zh: "RPG"
+name_zh: "RPG 系统设计"
 description: "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and inventory. Not for crafting and carry weight (`survival-crafting`) or dialogue (`dialogue-systems`)."
-description_zh: "在任何引擎中设计 RPG 进程和战斗数字：带有修改器堆栈的统计数据、XP 曲线、伤害公式、物品和装备（插槽、稀有度、词缀）和任务。用于日式角色扮演游戏或暗黑破坏神风格的掠夺者，或在卸下装备后统计数据错误。与“保存系统”配对以保存角色和库存。不适用于制作和承载重量（“生存制作”）或对话（“对话系统”）。"
+description_zh: "在任意引擎中设计 RPG 的成长与战斗数值：带修正器栈的属性、经验曲线、伤害公式、物品与装备（槽位、稀有度、词缀）以及任务。适用于 JRPG 或《Diablo》风格的刷宝游戏，或卸下装备后属性不正确的情况。角色与背包存档请配合 `save-systems`。不适用于制作系统与负重（`survival-crafting`）或对话（`dialogue-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "finviz"
-name_zh: "Finviz"
+name_zh: "《Finviz》美股数据抓取"
 description: "Scraper de Finviz: datos fundamentales, técnicos, insider trading, news y screener para acciones US. Sin API oficial."
-description_zh: "Scraper de Finviz：基本面数据、技术、内幕交易、美国行动新闻和筛选器。仙API官方。"
+description_zh: "Finviz 抓取：美股的基本面、技术面数据、内部人交易、新闻与筛选器。无官方 API。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

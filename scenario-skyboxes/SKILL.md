@@ -1,8 +1,8 @@
 ---
 name: "scenario-skyboxes"
-name_zh: "Scenario Skyboxes"
+name_zh: "《Scenario》天空盒与 360 全景"
 description: "Use when a task involves generating or iterating on skyboxes, 360 panoramas, equirectangular images, environment maps, HDRI-style backdrops, or VR backdrops through the Scenario MCP. Triggers include text-to-skybox, turning a photo into a 360 environment, restyling a panorama's mood, upscaling a skybox without breaking the seam wrap, or exporting equirectangular or cubemap layouts for game engines such as Unity, Unreal, or Godot."
-description_zh: "当任务涉及通过场景 MCP 生成或迭代天空盒、360 度全景图、等距柱状图像、环境地图、HDRI 风格背景或 VR 背景时使用。触发器包括文本到天空盒、将照片转变为 360 度环境、重新设计全景图的氛围、在不破坏接缝包裹的情况下放大天空盒，或者为 Unity、Unreal 或 Godot 等游戏引擎导出等距矩形或立方体贴图布局。"
+description_zh: "当任务涉及通过 Scenario MCP 生成或迭代天空盒、360 全景、等距柱状图、环境贴图、HDRI 风格背景或 VR 背景时使用。触发场景包括文生天空盒、把照片变成 360 环境、调整全景的氛围、放大天空盒且不破坏接缝，或为 Unity、Unreal、Godot 等游戏引擎导出等距柱状图或立方体贴图布局。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

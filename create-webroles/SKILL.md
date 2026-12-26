@@ -1,8 +1,8 @@
 ---
 name: "create-webroles"
-name_zh: "创建 Webroles"
+name_zh: "《Power Pages》Web 角色创建"
 description: "Creates and configures web roles for a Power Pages SPA site. Web roles control access and permissions for site users, including authenticated and anonymous roles. Use when the user wants to create, add, set up, or manage web roles for their site. Also supports PAC-downloaded non-SPA sites with nested or directly opened metadata roots."
-description_zh: "为 Power Pages SPA 站点创建和配置 Web 角色。 Web 角色控制站点用户的访问和权限，包括经过身份验证的角色和匿名角色。当用户想要为其站点创建、添加、设置或管理 Web 角色时使用。还支持具有嵌套或直接打开元数据根的 PAC 下载的非 SPA 站点。"
+description_zh: "为 Power Pages SPA 站点创建并配置 Web 角色。Web 角色控制站点用户的访问与权限，包括已认证和匿名角色。适用于用户想为站点创建、添加、设置或管理 Web 角色时。也支持 PAC 下载的非 SPA 站点（元数据根目录可嵌套或直接打开）。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

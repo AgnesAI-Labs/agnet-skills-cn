@@ -1,8 +1,8 @@
 ---
 name: "dialogue-systems"
-name_zh: "对话 Systems"
+name_zh: "对话系统"
 description: "Implements branching dialogue in Ink, Yarn Spinner or JSON. Use for conversation trees, choices, conditions, variables, localization IDs, bark triggers, .ink or .yarn files, or dead ends. Not for writing lines of dialogue alone, visual-novel backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`game-ui-ux`)."
-description_zh: "在 Ink、Yarn Spinner 或 JSON 中实现分支对话。用于对话树、选择、条件、变量、本地化 ID、bark 触发器、.ink 或 .yarn 文件或死胡同。不适用于单独编写对话行、视觉小说积压和跳过（“视觉小说”）、任务（“RPG”）或文本框小部件（“game-ui-ux”）。"
+description_zh: "用 Ink、Yarn Spinner 或 JSON 实现分支对话。适用于对话树、选项、条件、变量、本地化 ID、bark 触发、.ink 或 .yarn 文件，或死路问题。不适用于单纯撰写对话台词、视觉小说的回想与快进（`visual-novel`）、任务系统（`rpg`）或文本框控件（`game-ui-ux`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

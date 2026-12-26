@@ -1,8 +1,8 @@
 ---
 name: "geo-fundamentals"
-name_zh: "地理 Fundamentals"
+name_zh: "GEO 生成引擎优化基础"
 description: "Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity)."
-description_zh: "AI 搜索引擎的生成引擎优化（ChatGPT、Claude、Perplexity）。"
+description_zh: "面向 AI 搜索引擎（ChatGPT、Claude、Perplexity）的生成引擎优化（GEO）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

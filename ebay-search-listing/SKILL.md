@@ -1,8 +1,8 @@
 ---
 name: "ebay-search-listing"
-name_zh: "Ebay 搜索上市"
+name_zh: "《eBay》搜索列表提取"
 description: "Extracts product listings from any eBay search or category page URL, returning per-item cards (itemNumber, url, title, subtitle, caption, price, priceWithCurrency, currency, wasPrice, bids, shipping, seller, sellerFeedbackCount, sellerPositiveRating, reviewsCount, starRating, image) plus pagination state (currentPage, nextPageUrl, hasNextPage, totalResultsApprox). Works across all eBay regional TLDs. Use when user mentions eBay, ebay.com, eBay scraper, eBay search results, eBay category page, eBay SRP, eBay product list, eBay item cards, scrape eBay listings, extract eBay items, eBay bulk products, eBay keyword search, eBay category scraper, eBay pagination, eBay startUrls, eBay items scraper, eBay marketplace scraping. Also applies to price comparison across marketplaces, competitive listing monitoring, category catalog audits, brand keyword tracking on eBay, and paginated bulk extraction of eBay item cards from a search or category URL."
-description_zh: "从任何 eBay 搜索或类别页面 URL 中提取产品列表，返回每个项目卡（itemNumber、url、标题、副标题、标题、价格、priceWithCurrency、货币、wasPrice、出价、运费、卖家、sellerFeedbackCount、sellerPositiveRating、reviewsCount、starRating、图像）以及分页状态（currentPage、nextPageUrl、hasNextPage、totalResultsApprox）。适用于所有 eBay 区域 TLD。当用户提及 eBay、ebay.…"
+description_zh: "从任意 eBay 搜索或分类页 URL 提取商品列表，返回每条商品卡片（itemNumber、url、title、subtitle、caption、price、priceWithCurrency、currency、wasPrice、bids、shipping、seller、sellerFeedbackCount、sellerPositiveRating、reviewsCount、starRating、image）及分页状态（currentPage、nextPageUrl、hasNextPage、totalResultsApprox）。支持所有 eBay 地区站点。当用户提到 eBay、ebay.com、eBay scraper、eBay search results、eBay category page、eBay SRP、eBay product list、eBay item cards、scrape eBay listings、extract eBay items、eBay bulk products、eBay keyword search、eBay category scraper、eBay pagination、eBay startUrls、eBay items scraper、eBay marketplace scraping 时使用。也适用于跨平台的比价、竞品 Listing 监控、品类目录审计、eBay 品牌关键词跟踪，以及按搜索或分类 URL 分页批量提取 eBay 商品卡片。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

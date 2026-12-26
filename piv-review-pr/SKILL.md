@@ -1,8 +1,8 @@
 ---
 name: "piv-review-pr"
-name_zh: "Piv 审查 PR"
+name_zh: "PR 审查"
 description: "Full pull-request review — fetch the PR, run the project's validation, review the diff with fresh eyes (dispatching the code-reviewer agent), categorize issues by severity, post the review to GitHub (approve / request-changes / comment), and save a report. The agentic gate that runs on an open PR before a human approves. Use after piv-create-pr."
-description_zh: "完整的拉取请求审查 - 获取 PR，运行项目验证，以新的眼光审查差异（派遣代码审查代理），按严重性对问题进行分类，将审查发布到 GitHub（批准/请求更改/评论），并保存报告。在人类批准之前在开放 PR 上运行的代理门。在 piv-create-pr 之后使用。"
+description_zh: "完整的 pull request 审查——获取 PR、运行项目验证、以全新视角审阅 diff（派发 code-reviewer 智能体）、按严重程度对问题分类、把审查发布到 GitHub（approve / request-changes / comment），并保存一份报告。这是在人工批准之前对已打开的 PR 运行的智能体关卡。适用于 piv-create-pr 之后。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

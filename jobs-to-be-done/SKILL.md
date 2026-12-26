@@ -1,8 +1,8 @@
 ---
 name: "jobs-to-be-done"
-name_zh: "JTBD 任务"
+name_zh: "《Jobs to Be Done》需求分析框架"
 description: "Load before you explain why customers buy, switch or leave, work out what they use instead, or decide which need a product or feature serves, even with all the facts given. Use for \"why do people churn\" or \"why did they pick a competitor\". Wording interview questions: mom-test."
-description_zh: "在解释客户购买、更换或离开的原因、弄清楚他们使用什么产品或决定产品或功能满足哪些需求之前，即使给出了所有事实，也请先进行加载。用于“人们为什么流失”或“他们为什么选择竞争对手”。面试问题的措辞：妈妈测试。"
+description_zh: "在解释客户为何购买、转向竞品或离开，弄清楚他们实际用什么替代，或判断某个产品或功能满足的是哪种需求之前加载，即使已给出全部事实也应加载。适用于「用户为什么会流失」「他们为什么选了竞品」。访谈问题的措辞请参考 mom-test。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

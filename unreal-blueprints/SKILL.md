@@ -1,8 +1,8 @@
 ---
 name: "unreal-blueprints"
-name_zh: "Unreal Blueprints"
+name_zh: "《Unreal》Blueprint 蓝图"
 description: "Unreal Engine 5 Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint calls another, \"cast failed\", slow Event Tick or Blueprint compile errors. Not for C++ (`unreal-cpp-gameplay`), input assets (`unreal-enhanced-input`) or AI trees (`unreal-behavior-trees`)."
-description_zh: "虚幻引擎 5 蓝图可视化脚本：蓝图类与关卡蓝图、事件图以及演员表、接口和事件调度程序。用于 BP 图表，一个蓝图如何调用另一个蓝图、“转换失败”、缓慢的事件 Tick 或蓝图编译错误。不适用于 C++ (`unreal-cpp-gameplay`)、输入资产 (`unreal-enhanced-input`) 或 AI 树 (`unreal-behavior-trees`)。"
+description_zh: "Unreal Engine 5 的 Blueprint 可视化脚本：Blueprint Class 与 Level Blueprint 的区别、Event Graph，以及 Cast、Interface 与 Event Dispatcher。适用于 BP 图表、一个 Blueprint 如何调用另一个、「cast failed」、Event Tick 过慢或 Blueprint 编译错误。不适用于 C++（`unreal-cpp-gameplay`）、输入资产（`unreal-enhanced-input`）或 AI 行为树（`unreal-behavior-trees`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

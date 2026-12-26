@@ -1,8 +1,8 @@
 ---
 name: "gpt-review"
-name_zh: "GPT 审查"
+name_zh: "《GPT》代码审查"
 description: "Launch an independent GPT-6.3-Astra code review at Max reasoning through Codex first (Cursor CLI as backup) and return it verbatim. Use for /gpt-review, or when the user or another agent asks for a GPT review."
-description_zh: "首先通过 Codex 在 Max Reasoning 上启动独立的 GPT-6.3-Astra 代码审查（Cursor CLI 作为备份）并逐字返回。用于 /gpt-review，或者当用户或其他代理请求 GPT 审核时。"
+description_zh: "优先通过 Codex（Cursor CLI 作为备用）以 Max 推理强度启动独立的 GPT-6.3-Astra 代码审查，并原样返回结果。适用于 /gpt-review，或用户/其他智能体要求进行 GPT 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

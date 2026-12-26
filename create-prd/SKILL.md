@@ -1,8 +1,8 @@
 ---
 name: "create-prd"
-name_zh: "创建 PRD"
+name_zh: "编写产品需求文档"
 description: "Create a lean, decision-ready Product Requirements Document with an 8-section template: summary, contacts, background, objective, market segments, value propositions (6-part JTBD template), solution, and release. Lean by default (about one to two pages), with a fuller spec on request. Use when writing a PRD, documenting product requirements, preparing a feature spec, or reviewing an existing PRD."
-description_zh: "使用 8 部分模板创建精益、可供决策使用的产品需求文档：摘要、联系人、背景、目标、细分市场、价值主张（6 部分 JTBD 模板）、解决方案和发布。默认情况下精益（大约一到两页），可根据要求提供更完整的规格。在编写 PRD、记录产品需求、准备功能规范或审查现有 PRD 时使用。"
+description_zh: "用 8 段式模板生成精简、便于决策的产品需求文档（PRD）：摘要、相关联系人、背景、目标、细分市场、价值主张（6 部分 JTBD 模板）、解决方案和发布计划。默认精简（约一到两页），需要时可展开完整规格。适用于撰写 PRD、记录产品需求、准备功能规格，或评审现有 PRD。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

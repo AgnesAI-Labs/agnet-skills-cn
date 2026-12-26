@@ -1,8 +1,8 @@
 ---
 name: "drizzle-orm-expert"
-name_zh: "毛毛雨 Orm 专家"
+name_zh: "《Drizzle》ORM 专家"
 description: "Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integration. Use when building type-safe database layers with Drizzle."
-description_zh: "Drizzle ORM for TypeScript 专家 — 模式设计、关系查询、迁移和无服务器数据库集成。使用 Drizzle 构建类型安全的数据库层时使用。"
+description_zh: "TypeScript 下 Drizzle ORM 的专家——涵盖 schema 设计、关系查询、迁移以及无服务器数据库集成。当用 Drizzle 构建类型安全的数据库层时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

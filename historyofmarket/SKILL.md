@@ -1,8 +1,8 @@
 ---
 name: "historyofmarket"
-name_zh: "Historyofmarket"
+name_zh: "《History of Market》历史数据"
 description: "History of Market (historyofmarket.com) — API publica con 88 datasets historicos de indices US desde 1871. S&P 500 (price, CAPE, EPS, drawdowns, changes, constituents), Nasdaq Composite/Nasdaq 100 (price, volatility, VXN, changes), Dow Jones, SOX/SMH, sector ETFs (XLK, XLF), Magnificent 7 y macro. Sin API key, CORS libre, CC BY 4.0."
-description_zh: "市场历史 (historyofmarket.com) — API publica con 88 个数据集历史数据美国 desde 1871。S&P 500（价格、CAPE、EPS、回撤、变化、成分）、纳斯达克综合指数/纳斯达克 100（价格、波动性、VXN、变化）、道琼斯、SOX/SMH、行业 ETF（XLK、XLF）、Magnificent 7 年宏。 Sin API 密钥、CORS 自由、CC BY 4.0。"
+description_zh: "History of Market（historyofmarket.com）——公开 API，含 88 个自 1871 年起的美国指数历史数据集。S&P 500（价格、CAPE、EPS、回撤、变更、成分股）、Nasdaq Composite/Nasdaq 100（价格、波动率、VXN、变更）、Dow Jones、SOX/SMH、板块 ETF（XLK、XLF）、Magnificent 7 与宏观数据。无需 API key、CORS 开放、CC BY 4.0。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

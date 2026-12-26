@@ -1,8 +1,8 @@
 ---
 name: "monetizing-innovation"
-name_zh: "Monetizing 创新"
+name_zh: "《Monetizing Innovation》定价与变现"
 description: "Load before you set or review a price, sort features into plans, choose freemium or a free trial, or test what customers will pay, even with all facts given. Use for \"how much should we charge\", \"should we raise prices\". Guarantees, bonuses, offer wording: hundred-million-offers."
-description_zh: "在设置或审查价格、将功能分类到计划中、选择免费增值或免费试用或测试客户愿意支付的价格之前加载，即使给出了所有事实。用于“我们应该收费多少”、“我们应该提高价格”。保证、奖金、优惠措辞：亿优惠。"
+description_zh: "在制定或评审价格、把功能分配到不同套餐、选择 freemium 还是免费试用，或测试客户的付费意愿之前加载，即使已给出全部事实也应加载。适用于「我们该定多少钱」「要不要涨价」。担保、赠品与方案文案请参考 hundred-million-offers。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

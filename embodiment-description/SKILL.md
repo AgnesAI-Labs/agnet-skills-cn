@@ -1,8 +1,8 @@
 ---
 name: "embodiment-description"
-name_zh: "实施例描述"
+name_zh: "专利实施例撰写"
 description: "Write detailed embodiment descriptions for patent specifications. Use when user says \"撰写实施例\", \"write embodiment\", \"实施例描述\", \"detailed description\", or wants to describe how to practice an invention."
-description_zh: "为专利说明书撰写详细的实施例描述。当用户说“编写实施例”、“编写实施例”、“实施例描述”、“详细描述”或想要描述如何实践一项发明时使用。"
+description_zh: "为专利说明书撰写详细的实施例描述。当用户说 \"撰写实施例\"、\"write embodiment\"、\"实施例描述\"、\"detailed description\"，或想要描述如何实施一项发明时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

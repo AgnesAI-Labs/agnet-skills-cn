@@ -1,8 +1,8 @@
 ---
 name: "google-maps-reviews-api-skill"
-name_zh: "Google Maps 审查 API 技能"
+name_zh: "《Google Maps》评论采集"
 description: "This skill is designed to help users automatically extract reviews from Google Maps via the Google Maps Reviews API. Agent should proactively apply this skill when users request to find reviews for local businesses (e.g., coffee shops, clinics), monitor customer feedback for a specific brand or location, analyze sentiment of reviews for competitors, extract reviews for a chain of stores or services, track reputation of a local restaurant, gather user testimonials for a specific venue, conduct market research on service quality of local businesses, monitor reviews for a new retail location, collect feedback on public attractions or parks, identify common complaints for a specific service provider, research the best-rated places in a city, analyze recurring themes in reviews for a specific industry."
-description_zh: "该技能旨在帮助用户通过 Google Maps Reviews API 自动从 Google Maps 中提取评论。当用户请求查找本地企业（例如咖啡店、诊所）的评论、监控特定品牌或地点的客户反馈、分析竞争对手的评论情绪、提取连锁商店或服务的评论、跟踪本地餐厅的声誉、收集特定场所的用户评价、对本地企业的服务质量进行市场研究、监控新零售地点的评论、收集有关公共景点或公园的反馈、识别特定服务提供商的常见投诉、研究评价最高的地点时，代理应主动应用此技能在一个城市，分析特定行业评论中反复出现的主题。"
+description_zh: "本 skill 用于通过 Google Maps Reviews API 自动提取 Google Maps 评论。当用户有以下需求时，Agent 应主动应用本 skill：查找本地商家（如咖啡店、诊所）的评论、监控某品牌或地点的顾客反馈、分析竞争对手的评论情感、提取连锁门店或服务的评论、追踪某家本地餐厅的口碑、收集某场所的用户评价、对本地商家的服务质量做市场调研、监控新开零售门店的评论、收集景点或公园的反馈、识别某服务商的常见投诉、调研某城市评分最高的场所，或分析某行业评论中反复出现的主题。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

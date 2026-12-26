@@ -1,8 +1,8 @@
 ---
 name: "ftd-detector"
-name_zh: "FTD 检测器"
+name_zh: "FTD 跟进日检测"
 description: "Detects Follow-Through Day (FTD) signals for market bottom confirmation using William O'Neil's methodology. Dual-index tracking (S&P 500 + NASDAQ) with state machine for rally attempt, FTD qualification, and post-FTD health monitoring. Use when user asks about market bottom signals, follow-through days, rally attempts, re-entry timing after corrections, or whether it's safe to increase equity exposure. Complementary to market-top-detector (defensive) - this skill is offensive (bottom confirmation)."
-description_zh: "使用 William O'Neil 的方法检测后续日 (FTD) 信号以确认市场底部。双指数跟踪（标准普尔 500 + 纳斯达克），具有用于集会尝试、FTD 资格和 FTD 后健康监控的状态机。当用户询问市场底部信号、后续交易日、反弹尝试、修正后重新入场时机或增加股票敞口是否安全时使用。与市场顶部探测器（防御性）的补充 - 该技能是进攻性的（底部确认）。"
+description_zh: "使用 William O'Neil 的方法检测用于确认市场底部的 Follow-Through Day（FTD，跟进日）信号。双指数跟踪（S&P 500 + NASDAQ），并以状态机管理反弹尝试、FTD 确认条件及 FTD 之后的市场健康度监测。适用于用户询问市场底部信号、跟进日、反弹尝试、回调后的重新入场时机，或是否适合加仓股票敞口。与偏向防御的 market-top-detector 互补，本技能偏向进攻（确认底部）。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

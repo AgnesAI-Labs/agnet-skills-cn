@@ -2,7 +2,7 @@
 name: "data-privacy-compliance"
 name_zh: "数据隐私合规"
 description: "Data privacy and regulatory compliance specialist for GDPR, CCPA, HIPAA, and international data protection laws. Use when implementing privacy controls, conducting data protection impact assessments, ensuring regulatory compliance, or managing data subject rights. Expert in consent management, data minimization, and privacy-by-design principles."
-description_zh: "GDPR、CCPA、HIPAA 和国际数据保护法的数据隐私和监管合规专家。在实施隐私控制、进行数据保护影响评估、确保法规遵从性或管理数据主体权利时使用。同意管理、数据最小化和隐私设计原则方面的专家。"
+description_zh: "数据隐私与法规合规专家，熟悉 GDPR、CCPA、HIPAA 及国际数据保护法。适用于实施隐私控制、开展数据保护影响评估、确保法规合规或管理数据主体权利时。精通同意管理、数据最小化与隐私设计（privacy-by-design）原则。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

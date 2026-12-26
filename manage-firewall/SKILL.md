@@ -1,8 +1,8 @@
 ---
 name: "manage-firewall"
-name_zh: "管理防火墙"
+name_zh: "《Power Pages》WAF 管理"
 description: "Inspects and configures the web application firewall (WAF) in front of a Power Pages production site. Lists the current state, recommends enabling protection when it is off, and walks the user through adding, updating, or removing custom rules — IP blocks, country blocks, path blocks, and rate limits. Use when the user wants to turn on WAF, block traffic by IP or country, rate-limit login or signup pages, protect pages from brute-force attempts, restrict access to specific paths, review the current firewall configuration, or asks \"is my site protected against bots / common web attacks?\" — even if they say \"add rate limit\" or \"protect login page\" without mentioning \"firewall\" or \"WAF\"."
-description_zh: "检查和配置 Power Pages 生产站点前面的 Web 应用程序防火墙 (WAF)。列出当前状态，建议在保护关闭时启用保护，并引导用户添加、更新或删除自定义规则 - IP 阻止、国家/地区阻止、路径阻止和速率限制。当用户想要打开 WAF、按 IP 或国家/地区阻止流量、限制登录或注册页面速率、保护页面免受暴力尝试、限制对特定路径的访问、检查当前防火墙配置或询问“我的网站是否受到机器人/常见 Web 攻击？”时使用。 — 即使他们说“添加速率限制”或“保护登录页面”而没有提及“防火墙”或“WAF”。"
+description_zh: "检查并配置 Power Pages 生产站点前端 Web 应用防火墙（WAF）。列出当前状态，在防护关闭时建议启用，并引导用户添加、更新或移除自定义规则——IP 封禁、国家/地区封禁、路径封禁和速率限制。适用于用户想开启 WAF、按 IP 或国家/地区拦截流量、为登录或注册页面限速、保护页面免受暴力尝试、限制特定路径访问、查看当前防火墙配置，或询问 \"is my site protected against bots / common web attacks?\"——即使只说 \"add rate limit\" 或 \"protect login page\" 而未提及 \"firewall\" 或 \"WAF\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

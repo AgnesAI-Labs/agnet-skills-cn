@@ -1,8 +1,8 @@
 ---
 name: "release-it"
-name_zh: "发布 It"
+name_zh: "《Release It!》稳定性设计"
 description: "Load before you set timeouts, retries, health checks or alerts, plan a deploy or migration without downtime, restart a crashed system, or prevent or review outages, even with all facts given. Use for \"one slow API took down our app\" or \"it crashes under load\". Sizing: system-design."
-description_zh: "在设置超时、重试、运行状况检查或警报、计划部署或迁移而不停机、重新启动崩溃的系统或防止或审查中断之前加载，即使给出了所有事实。用于“一个缓慢的 API 导致我们的应用程序崩溃”或“它在负载下崩溃”。规模调整：系统设计。"
+description_zh: "在设置超时、重试、健康检查或告警，规划零停机的部署或迁移，重启已崩溃的系统，或预防与复盘故障之前加载，即使已给出全部事实也应加载。适用于「一个慢 API 把整个应用拖垮了」「一压测就崩」。容量评估请参考 system-design。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "skill-designer"
-name_zh: "技能设计师"
+name_zh: "技能设计器"
 description: "Design new Claude skills from structured idea specifications. Use when the skill auto-generation pipeline needs to produce a Claude CLI prompt that creates a complete skill directory (SKILL.md, references, scripts, tests) following repository conventions."
-description_zh: "根据结构化的想法规范设计新的克劳德技能。当技能自动生成管道需要生成 Claude CLI 提示时使用，该提示根据存储库约定创建完整的技能目录（SKILL.md、引用、脚本、测试）。"
+description_zh: "根据结构化的创意规格设计新的 Claude 技能。当技能自动生成流水线需要产出 Claude CLI 提示词，以按仓库约定创建完整技能目录（SKILL.md、references、scripts、tests）时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

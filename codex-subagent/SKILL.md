@@ -1,8 +1,8 @@
 ---
 name: "codex-subagent"
-name_zh: "Codex 子代理"
+name_zh: "《Codex CLI》子智能体"
 description: "Launch OpenAI Codex CLI as a subagent (ChatGPT subscription auth, no API key). Use when delegating a self-contained coding task to Codex from another agent — parallel implementation work, a second opinion, or an independent verification pass."
-description_zh: "将 OpenAI Codex CLI 作为子代理启动（ChatGPT 订阅身份验证，无 API 密钥）。当将独立编码任务从另一个代理委托给 Codex 时使用 - 并行实施工作、第二意见或独立验证通过。"
+description_zh: "把 OpenAI Codex CLI 作为子智能体启动（使用 ChatGPT 订阅认证，无需 API key）。适用于从另一个智能体把独立的编码任务委派给 Codex——例如并行实现、获取第二意见，或做一轮独立验证。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

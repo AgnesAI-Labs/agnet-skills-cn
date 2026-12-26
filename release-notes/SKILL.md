@@ -1,8 +1,8 @@
 ---
 name: "release-notes"
-name_zh: "发布笔记"
+name_zh: "发布说明生成"
 description: "Generate user-facing release notes from tickets, PRDs, or changelogs. Creates clear, engaging summaries organized by category (new features, improvements, fixes). Use when writing release notes, creating changelogs, announcing product updates, or summarizing what shipped."
-description_zh: "从票证、PRD 或变更日志生成面向用户的发行说明。创建按类别（新功能、改进、修复）组织的清晰、引人入胜的摘要。在编写发行说明、创建变更日志、宣布产品更新或总结已发布内容时使用。"
+description_zh: "根据工单、PRD 或 changelog 生成面向用户的发布说明：按类别（新功能、改进、修复）组织，输出清晰有吸引力的摘要。适用于撰写发布说明、生成 changelog、发布产品更新公告，或总结本次上线的内容。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

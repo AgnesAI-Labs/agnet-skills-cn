@@ -1,8 +1,8 @@
 ---
 name: "moss-glass-controls"
-name_zh: "苔藓玻璃 Controls"
+name_zh: "苔藓玻璃控件"
 description: "Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around the edge on hover."
-description_zh: "构建 Sylva 风格的深色玻璃动作药丸和林地卡片，带有嵌入式边缘、浅色图标以及悬停时沿边缘移动的渐变。"
+description_zh: "构建 Sylva 风格的深色玻璃操作胶囊按钮和林地卡片，带有内嵌边框、浅色图标凹槽，以及悬停时沿边缘流动的渐变。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "cross-sectional-edge-miner"
-name_zh: "十字剖面的边缘矿工"
+name_zh: "截面超额收益挖掘"
 description: "Compare historical US equity signals with simple momentum on identical month-end universes. Use for individual-stock edge discovery, Rank IC, quintile returns, residual momentum, up-day consistency or resilience on falling market days. Requires an offline research_panel v1.0 snapshot and its pinned structural check. Research only."
-description_zh: "将历史美国股市信号与相同月末宇宙的简单动量进行比较。用于个股边缘发现、排名 IC、五分位数回报、剩余动量、上涨一致性或下跌市场日的弹性。需要离线 Research_panel v1.0 快照及其固定结构检查。仅供研究。"
+description_zh: "在相同的月末股票池上，把历史美股信号与简单动量做对比。可用于个股层面的 edge 发现、Rank IC、五分位收益、残差动量、上涨日一致性，或在市场下跌日的抗跌性。需要离线的 research_panel v1.0 快照及其固定的结构检查。仅用于研究。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

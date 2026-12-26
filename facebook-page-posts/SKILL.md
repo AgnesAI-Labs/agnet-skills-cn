@@ -1,8 +1,8 @@
 ---
 name: "facebook-page-posts"
-name_zh: "Facebook 页面帖子"
+name_zh: "《Facebook》主页帖子抓取"
 description: "Scrapes posts from any public Facebook Page timeline, returning structured data including post text, author info, engagement metrics (likes/comments/shares), reaction breakdowns (like/love/haha/wow/sad/angry/care), hashtags and external links, and media type. Use when user wants to scrape Facebook posts, extract Facebook page content, get Facebook post data, collect Facebook engagement stats, download Facebook posts, monitor a Facebook page, crawl Facebook timeline, get Facebook reactions, get like count/comment count/share count from Facebook, Facebook post bulk export, Facebook social media analytics. Supports date range filtering (afterTime/beforeTime) and cursor-based pagination for bulk collection."
-description_zh: "从任何公共 Facebook 页面时间线中抓取帖子，返回结构化数据，包括帖子文本、作者信息、参与度指标（喜欢/评论/分享）、反应细分（喜欢/爱/哈哈/哇/悲伤/愤怒/关心）、主题标签和外部链接以及媒体类型。当用户想要抓取 Facebook 帖子、提取 Facebook 页面内容、获取 Facebook 帖子数据、收集 Facebook 参与统计、下载 Facebook 帖子、监控 Facebook 页面、抓取 Facebook 时间线、获取 Facebook 反应、从 Facebook 获取点赞数/评论数/分享数、Facebook 帖子批量导出、Facebook 社交媒体分析时使用。支持日期范围过滤（afterTime/beforeTime）和基于游标的分页以进行批量收集。"
+description_zh: "抓取任意公开 Facebook 主页时间线上的帖子，返回结构化数据，包括帖子文本、作者信息、互动指标（点赞/评论/分享）、表情反应明细（like/love/haha/wow/sad/angry/care）、话题标签和外链，以及媒体类型。适用于用户想要抓取 Facebook 帖子、提取 Facebook 主页内容、获取 Facebook 帖子数据、收集 Facebook 互动数据、下载 Facebook 帖子、监控某个 Facebook 主页、抓取 Facebook 时间线、获取 Facebook 表情反应、获取 Facebook 的点赞数/评论数/分享数、Facebook 帖子批量导出，或做 Facebook 社交媒体分析。支持日期范围筛选（afterTime/beforeTime）和基于 cursor 的分页，便于批量采集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "domain-name-brainstormer"
-name_zh: "领域姓名 Brainstormer"
+name_zh: "域名创意生成"
 description: "Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual checking."
-description_zh: "为您的项目生成创意域名创意并检查多个 TLD（.com、.io、.dev、.ai 等）的可用性。节省数小时的集思广益和手动检查。"
+description_zh: "为项目生成有创意的域名候选，并在多个 TLD（.com、.io、.dev、.ai 等）上检查是否可用，省去大量头脑风暴和手动查询的时间。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

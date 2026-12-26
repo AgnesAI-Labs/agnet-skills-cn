@@ -1,8 +1,8 @@
 ---
 name: "implement-fog-of-war"
-name_zh: "实施雾战争"
+name_zh: "战争迷雾实现"
 description: "Implement, tune, debug, or validate soft wall-aware fog of war and gameplay perception in Three.js action games. Use for orthographic or isometric visibility masks, obstacle-aware line of sight, player and enemy vision ranges, hidden-enemy targeting rules, fog shader artifacts such as spokes or seams, mobile ray budgets, lifecycle and menu-state integration, and deterministic fog-of-war tests."
-description_zh: "在 Three.js 动作游戏中实施、调整、调试或验证软墙感知战争迷雾和游戏感知。用于正交或等距可见性遮罩、障碍物感知视线、玩家和敌人视野范围、隐藏敌人瞄准规则、雾着色器工件（例如辐条或接缝）、移动光线预算、生命周期和菜单状态集成以及确定性战争迷雾测试。"
+description_zh: "在 Three.js 动作游戏中实现、调优、调试或验证柔和的、感知墙壁的战争迷雾与玩法视野。适用于正交或等距可见性遮罩、感知障碍的视线、玩家与敌人的视野范围、隐藏敌人的锁定规则、雾效着色器的放射状或接缝瑕疵、移动端射线预算、生命周期与菜单状态集成，以及确定性的战争迷雾测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

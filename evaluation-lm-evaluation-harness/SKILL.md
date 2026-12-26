@@ -1,8 +1,8 @@
 ---
 name: "evaluation-lm-evaluation-harness"
-name_zh: "评价 LM 评价马具"
+name_zh: "《lm-evaluation-harness》模型评测"
 description: "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress. Industry standard used by EleutherAI, HuggingFace, and major labs. Supports HuggingFace, vLLM, APIs."
-description_zh: "通过 60 多个学术基准（MMLU、HumanEval、GSM8K、TruthfulQA、HellaSwag）评估法学硕士。在对模型质量进行基准测试、比较模型、报告学术成果或跟踪培训进度时使用。 EleutherAI、HuggingFace 和主要实验室使用的行业标准。支持 HuggingFace、vLLM、API。"
+description_zh: "在 60+ 学术基准（MMLU、HumanEval、GSM8K、TruthfulQA、HellaSwag）上评估 LLM。适用于基准测试模型质量、比较模型、报告学术结果或跟踪训练进度。这是 EleutherAI、HuggingFace 及各大实验室使用的行业标准。支持 HuggingFace、vLLM 和各类 API。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

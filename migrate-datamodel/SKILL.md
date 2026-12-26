@@ -1,8 +1,8 @@
 ---
 name: "migrate-datamodel"
-name_zh: "迁移 Datamodel"
+name_zh: "《Power Pages》数据模型升级"
 description: "This skill should be used when the user asks to \"migrate to enhanced data model\", \"migrate from standard to enhanced\", \"switch to EDM\", \"migrate SDM to EDM\", \"upgrade data model\", \"migrate site data model\", or wants to migrate an existing Power Pages site from the Standard Data Model (SDM) to the Enhanced Data Model (EDM) using PAC CLI."
-description_zh: "当用户要求“迁移到增强型数据模型”、“从标准迁移到增强型”、“切换到 EDM”、“将 SDM 迁移到 EDM”、“升级数据模型”、“迁移站点数据模型”，或者想要使用 PAC CLI 将现有 Power Pages 站点从标准数据模型 (SDM) 迁移到增强型数据模型 (EDM) 时，应使用此技能。"
+description_zh: "当用户要求 \"migrate to enhanced data model\"、\"migrate from standard to enhanced\"、\"switch to EDM\"、\"migrate SDM to EDM\"、\"upgrade data model\"、\"migrate site data model\"，或想用 PAC CLI 将现有 Power Pages 站点从标准数据模型（SDM）迁移到增强数据模型（EDM）时使用本技能。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

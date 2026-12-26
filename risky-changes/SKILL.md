@@ -1,8 +1,8 @@
 ---
 name: "risky-changes"
-name_zh: "有风险的变更"
+name_zh: "高风险变更核查"
 description: "Verify assumptions before implementing large or risky changes to APIs, provider data, billing, pricing, quotas, or defaults. Use when a mistake could affect customers or the user asks if a change is safe to ship. Checks real-world impact beyond passing tests."
-description_zh: "在对 API、提供商数据、计费、定价、配额或默认值实施重大或有风险的更改之前验证假设。当错误可能影响客户或用户询问更改是否可以安全发送时使用。检查通过测试之外的现实世界影响。"
+description_zh: "在实施对 API、provider 数据、计费、定价、配额或默认值的重大或高风险变更前，先验证假设。适用于出错可能影响客户，或用户询问某项变更是否可安全上线的场景。除测试是否通过之外，还检查对现实世界的影响。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

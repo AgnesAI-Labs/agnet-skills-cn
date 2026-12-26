@@ -1,8 +1,8 @@
 ---
 name: "heygen-best-practices"
-name_zh: "Heygen 最佳 Practices"
+name_zh: "《HeyGen》最佳实践"
 description: "Best practices for HeyGen - AI avatar video creation API"
-description_zh: "HeyGen-AI头像视频制作API最佳实践"
+description_zh: "HeyGen 最佳实践——AI 数字人头像视频生成 API"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-audio"
-name_zh: "Scenario 音频"
+name_zh: "《Scenario》音频生成"
 description: "Use when generating or handling audio on Scenario via MCP. Triggers include music tracks, full-length songs with vocals written from lyrics, background scores, soundtracks, game sound effects, SFX, foley, ambience, looping audio, voiceover, narration, speech, TTS, text-to-speech, dialogue, voice cloning, re-voicing a recording, scoring or adding sound to a video, transcription, or requests to create, wait on, play, or download audio files (MP3, WAV) with Scenario tools."
-description_zh: "通过 MCP 在场景中生成或处理音频时使用。触发器包括音乐曲目、由歌词编写的完整长度歌曲、背景乐谱、配乐、游戏音效、SFX、拟音、氛围、循环音频、画外音、旁白、语音、TTS、文本转语音、对话、语音克隆、重新录制录音、评分或向视频添加声音、转录或使用场景工具创建、等待、播放或下载音频文件（MP3、WAV）的请求。"
+description_zh: "适用于通过 MCP 在 Scenario 上生成或处理音频。触发包括音乐曲目、按歌词创作的带人声完整歌曲、背景配乐、原声带、游戏音效、SFX、拟音（foley）、环境音、循环音频、旁白、解说、语音、TTS、text-to-speech、对白、声音克隆、为录音重新配音、为视频配乐或添加音效、转写，以及用 Scenario 工具创建、等待、播放或下载音频文件（MP3、WAV）的请求。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

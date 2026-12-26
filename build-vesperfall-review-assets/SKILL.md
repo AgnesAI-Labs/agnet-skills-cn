@@ -1,8 +1,8 @@
 ---
 name: "build-vesperfall-review-assets"
-name_zh: "构建 Vesperfall 审查资产"
+name_zh: "《Vesperfall》评审资产构建"
 description: "Build truthful Vesperfall asset-library review pairs from transparent PNG references and live Three.js, FBX, or img2threejs models. Use when adding a character, enemy, prop, or equipment asset to the Vesperfall catalog; creating a card-PNG plus inspector-model treatment; exposing an isolated model or moveset route; or standardizing provenance, grounding, tests, and Codex-browser validation for game art review."
-description_zh: "从透明的 PNG 参考和实时 Three.js、FBX 或 img2 Threejs 模型构建真实的 Vesperfall 资产库评论对。将角色、敌人、道具或装备资产添加到 Vesperfall 目录时使用；创建卡片 PNG 加上检查员模型处理；暴露一个孤立的模型或移动路线；或标准化游戏艺术审查的出处、基础、测试和 Codex 浏览器验证。"
+description_zh: "用透明 PNG 参考和实时 Three.js、FBX 或 img2threejs 模型，构建真实可信的 Vesperfall 资产库审阅配对。适用于向 Vesperfall 资产目录添加角色、敌人、道具或装备资产；制作卡片 PNG 加检查器模型的呈现方式；提供隔离的模型或动作集路由；或为游戏美术审阅统一来源追溯、落地校准、测试与 Codex 浏览器验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

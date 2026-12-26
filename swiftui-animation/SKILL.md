@@ -1,8 +1,8 @@
 ---
 name: "swiftui-animation"
-name_zh: "SwiftUI 动画"
+name_zh: "《SwiftUI》动画实现"
 description: "This skill provides comprehensive guidance for implementing advanced SwiftUI animations, transitions, matched geometry effects, and Metal shader integration. Use when building animations, view transitions, hero animations, or GPU-accelerated effects in SwiftUI apps for iOS and macOS."
-description_zh: "此技能为实现高级 SwiftUI 动画、过渡、匹配的几何效果和金属着色器集成提供全面的指导。在适用于 iOS 和 macOS 的 SwiftUI 应用程序中构建动画、视图过渡、英雄动画或 GPU 加速效果时使用。"
+description_zh: "为实现高级 SwiftUI 动画、转场、matched geometry 效果和 Metal 着色器集成提供全面指导。适用于在 iOS 和 macOS 的 SwiftUI 应用中构建动画、视图转场、hero 动画或 GPU 加速效果时。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

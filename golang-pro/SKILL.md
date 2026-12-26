@@ -1,8 +1,8 @@
 ---
 name: "golang-pro"
-name_zh: "Go 亲"
+name_zh: "《Go》语言专家"
 description: "Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservices."
-description_zh: "掌握具有现代模式、高级并发、性能优化和生产就绪微服务的 Go 1.21+。"
+description_zh: "掌握 Go 1.21+，运用现代模式、高级并发、性能优化和可用于生产的微服务。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

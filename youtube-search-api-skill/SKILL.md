@@ -1,8 +1,8 @@
 ---
 name: "youtube-search-api-skill"
-name_zh: "YouTube 搜索 API 技能"
+name_zh: "《YouTube》搜索结果提取"
 description: "This skill helps users automatically extract structured data from YouTube search results using the BrowserAct API. The Agent should proactively apply this skill when users express needs like searching for YouTube videos by keywords, finding the latest YouTube Shorts for a specific topic, gathering YouTube channel data for competitor analysis, monitoring trending YouTube playlists, extracting YouTube search results for market research, tracking view counts for specific YouTube keywords, compiling a list of YouTube videos on a subject, discovering new YouTube content creators in a niche, searching YouTube for tutorial videos automatically, and retrieving structured YouTube search data without opening video pages."
-description_zh: "此技能可帮助用户使用 BrowserAct API 自动从 YouTube 搜索结果中提取结构化数据。当用户表达以下需求时，代理应主动应用此技能：通过关键字搜索 YouTube 视频、查找特定主题的最新 YouTube Shorts、收集 YouTube 频道数据以进行竞争对手分析、监控热门 YouTube 播放列表、提取 YouTube 搜索结果以进行市场研究、跟踪特定 YouTube 关键字的观看次数、编制有关某个主题的 YouTube 视频列表、发现特定领域的新 YouTube 内容创作者、自动在 YouTube 中搜索教程视频以及在不打开视频页面的情况下检索结构化 YouTube 搜索数据。"
+description_zh: "该技能帮助用户通过 BrowserAct API 自动从 YouTube 搜索结果中提取结构化数据。当用户提出以下需求时，Agent 应主动应用：按关键词搜索 YouTube 视频、查找特定主题最新的 YouTube Shorts、收集 YouTube 频道数据用于竞品分析、监控热门的 YouTube 播放列表、提取 YouTube 搜索结果用于市场研究、追踪特定 YouTube 关键词的播放量、汇总某主题的 YouTube 视频列表、发现细分领域新的 YouTube 内容创作者、自动搜索 YouTube 教程视频，或无需打开视频页面即可获取结构化 YouTube 搜索数据。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

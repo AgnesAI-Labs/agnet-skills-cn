@@ -1,8 +1,8 @@
 ---
 name: "improve-skill-quality"
-name_zh: "改善技能质量"
+name_zh: "改进技能质量"
 description: "Diagnoses and fixes skills in the dotnet/skills repository that lose to their own baseline, fail to activate, time out, or return \"no credible improvement\". Use when an evaluation verdict is a regression or underpowered, when a skill regressed after a change, when /evaluate reports no results, or when deciding whether a weak skill should be strengthened or retired. Do not use for scaffolding a brand-new skill (use create-skill) or a brand-new eval (use create-skill-test)."
-description_zh: "诊断并修复 dotnet/skills 存储库中的技能，这些技能低于自己的基线、无法激活、超时或返回“无可信改进”。当评估结论是倒退或动力不足时、当技能在更改后倒退时、当 /evaluate 报告没有结果时或当决定是否应加强或淘汰较弱的技能时使用。不要使用全新的技能（使用 create-skill）或全新的评估（使用 create-skill-test）来搭建脚手架。"
+description_zh: "诊断并修复 dotnet/skills 仓库中输给自己基线、无法激活、超时或返回 “no credible improvement” 的技能。适用于评测结论为回归或统计功效不足、技能在某次改动后退化、/evaluate 无结果，或需要判断薄弱技能应当加强还是退役的情形。不适用于为全新技能搭脚手架（改用 create-skill）或编写全新评测（改用 create-skill-test）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "google-search-serp"
-name_zh: "Google 搜索 Serp"
+name_zh: "《Google》搜索结果页提取"
 description: "Extracts Google Search results page (SERP) data including organic results, paid ads, related searches, People Also Ask questions, AI Overview text, and total result count from google.com. Use when user mentions Google search results, SERP scraping, google search data, search engine results page, organic rankings, keyword SERP, Google SERP extraction, scrape Google search, Google search API alternative, SEO ranking data, paid search ads, PPC ads on Google, Google search monitoring, keyword research, search results export, check Google rankings, what shows up on Google, search engine scraper, google results checker."
-description_zh: "提取 Google 搜索结果页 (SERP) 数据，包括自然结果、付费广告、相关搜索、人们也提出问题、AI 概述文本以及来自 google.com 的结果总数。当用户提到 Google 搜索结果、SERP 抓取、Google 搜索数据、搜索引擎结果页面、有机排名、关键字 SERP、Google SERP 提取、抓取 Google 搜索、Google 搜索 API 替代方案、SEO 排名数据、付费搜索广告、Google 上的 PPC 广告、Google 搜索监控、关键字研究、搜索结果导出、检查 Google 排名、Google 上显示的内容、搜索引擎抓取、Google 结果检查器时使用。"
+description_zh: "从 google.com 提取 Google 搜索结果页（SERP）数据，包括自然结果、付费广告、相关搜索、People Also Ask 问题、AI Overview 文本和结果总数。适用于用户提到 Google search results、SERP scraping、google search data、search engine results page、organic rankings、keyword SERP、Google SERP extraction、scrape Google search、Google search API alternative、SEO ranking data、paid search ads、PPC ads on Google、Google search monitoring、keyword research、search results export、check Google rankings、what shows up on Google、search engine scraper、google results checker 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

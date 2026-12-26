@@ -1,8 +1,8 @@
 ---
 name: "level-design"
-name_zh: "水平设计"
+name_zh: "关卡设计"
 description: "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door. Not for generation (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning (`platformer`)."
-description_zh: "带有 Godot 检查的引擎中立关卡设计：来自真实控制器的玩家指标、带有软锁检查的按键和能力门控以及节奏。当布置关卡或银河恶魔城大门、玩家迷路或钥匙位于自己的门后时使用。不适用于生成（`procedural-gen`）、绘制图块（`godot-tilemap`、`unity-tilemap-2d`）或跳跃调整（`platformer`）。"
+description_zh: "与引擎无关的关卡设计，并带 Godot 检查：基于真实控制器的玩家度量、钥匙与能力门禁（附软锁检查）以及节奏设计。适用于布局关卡或类银河战士关卡门禁，或玩家迷路、钥匙被锁在自己的门后等情况。不适用于程序化生成（`procedural-gen`）、绘制图块（`godot-tilemap`、`unity-tilemap-2d`）或跳跃调校（`platformer`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

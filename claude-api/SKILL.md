@@ -1,8 +1,8 @@
 ---
 name: "claude-api"
-name_zh: "Claude API"
+name_zh: "《Claude API》应用开发"
 description: "Build, debug, and optimize Claude API / Anthropic SDK apps. Apps built with this skill should include prompt caching. Also handles migrating existing Claude API code between Claude model versions (4.5 → 4.6, 4.6 → 4.7, retired-model replacements). TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`; user asks for the Claude API, Anthropic SDK, or Managed Agents; user adds/modifies/tunes a Claude feature (caching, thinking, compaction, tool use, batch, files, citations, memory) or model (Opus/Sonnet/Haiku) in a file; questions about prompt caching / cache hit rate in an Anthropic SDK project. SKIP: file imports `openai`/other-provider SDK, filename like `*-openai.py`/`*-generic.py`, provider-neutral code, general programming/ML."
-description_zh: "构建、调试和优化 Claude API / Anthropic SDK 应用程序。使用此技能构建的应用程序应包含提示缓存。还处理在 Claude 模型版本（4.5 → 4.6、4.6 → 4.7、退役模型替换）之间迁移现有 Claude API 代码。触发时间：代码导入 `anthropic`/`@anthropic-ai/sdk`；用户请求 Claude API、Anthropic SDK 或托管代理；用户在文件中添加/修改/调整 Claude 功能（缓存、思考、压缩、工具使用、批处理、文件、引文、内存）或模型（Opus/Sonnet/Haiku）；关于 Anthropic SDK 项目中的提示缓存/缓存命中率的问题。跳过：文件导入“openai”/其他提供商 SDK，文件名如“*-openai.py”/“*-generic.py”、提供商中立代码、通用编程/ML。"
+description_zh: "构建、调试并优化 Claude API / Anthropic SDK 应用。用本技能构建的应用应包含 prompt caching。还处理现有的 Claude API 代码在 Claude 模型版本间的迁移（4.5 → 4.6、4.6 → 4.7，以及退役模型的替换）。触发条件：代码 import 了 `anthropic`/`@anthropic-ai/sdk`；用户询问 Claude API、Anthropic SDK 或 Managed Agents；用户在文件中添加/修改/调优 Claude 特性（caching、thinking、compaction、tool use、batch、files、citations、memory）或模型（Opus/Sonnet/Haiku）；或在 Anthropic SDK 项目中询问 prompt caching / cache 命中率。跳过：文件 import 了 `openai` 或其他供应商 SDK、文件名类似 `*-openai.py`/`*-generic.py`、或供应商无关的代码/通用编程/ML。"
 author: "davila7"
 version: "1.0.0"
 license: Apache-2.0

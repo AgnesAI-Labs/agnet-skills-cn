@@ -1,8 +1,8 @@
 ---
 name: "competitive-ads-extractor"
-name_zh: "有竞争力的广告提取器"
+name_zh: "竞品广告提取"
 description: "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns."
-description_zh: "从广告库（Facebook、LinkedIn 等）中提取并分析竞争对手的广告，以了解哪些消息、问题和创意方法有效。帮助激发和改进您自己的广告活动。"
+description_zh: "从广告库（Facebook、LinkedIn 等）中提取并分析竞争对手的广告，了解哪些信息、痛点和创意方式在起作用。帮助你为自己的广告活动获取灵感并加以改进。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

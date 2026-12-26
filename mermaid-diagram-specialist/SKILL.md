@@ -1,8 +1,8 @@
 ---
 name: "mermaid-diagram-specialist"
-name_zh: "美人鱼图表专家"
+name_zh: "《Mermaid》图表专家"
 description: "documentation, architecture visualization, and process mapping"
-description_zh: "文档、架构可视化和流程图"
+description_zh: "文档编写、架构可视化和流程映射"
 author: "davila7"
 version: "1.0.0"
 license: MIT

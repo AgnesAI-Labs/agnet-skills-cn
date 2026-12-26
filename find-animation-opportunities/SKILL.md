@@ -1,8 +1,8 @@
 ---
 name: "find-animation-opportunities"
-name_zh: "查找动画 Opportunities"
+name_zh: "寻找动画机会"
 description: "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead."
-description_zh: "在代码库或 UI 中搜索不应该动画但应该动画的地方，并拒绝所有不应该动画的地方。只读；它提出了具有精确值的动议，但没有实施它。当用户询问“这里可以制作什么动画？”时使用或者想要“让这感觉更有活力”。要修复现有动画，请改用 Improve-animations 或 review-animations。"
+description_zh: "在代码库或 UI 中寻找该有动画却没有动画的地方，并排除一切不该有动画的地方。只读；会给出带精确参数的动效建议，但不负责实现。适用于用户问「what could be animated here?」或想「make this feel more alive」时。若要修复已有动画，请改用 improve-animations 或 review-animations。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

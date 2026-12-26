@@ -1,8 +1,8 @@
 ---
 name: "kanchi-dividend-review-monitor"
-name_zh: "Kanchi 股息审查监控"
+name_zh: "《Kanchi》股息复查监控"
 description: "Monitor dividend portfolios with Kanchi-style forced-review triggers (T1-T6) and convert anomalies into OK/INSUFFICIENT_DATA/WARN/REVIEW states without auto-selling. Use when users ask for 減配検知, 8-Kガバナンス監視, 配当安全性モニタリング, REVIEWキュー自動化, or periodic dividend risk checks."
-description_zh: "使用 Kanchi 式强制审查触发器 (T1-T6) 监控股息投资组合，并将异常情况转换为 OK/INSUFFICIENT_DATA/WARN/REVIEW 状态，而无需自动出售。当用户要求减配検知、8-Kガバナンsu监视、配当安全性モニタringu、REVIEWキュー自动化或定期股息风险检查时使用。"
+description_zh: "以 Kanchi 式强制复查触发器（T1-T6）监控股息组合，把异常转换为 OK/INSUFFICIENT_DATA/WARN/REVIEW 状态，不自动卖出。适用于用户需要 減配検知、8-Kガバナンス監視、配当安全性モニタリング、REVIEWキュー自動化 或定期股息风险检查时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

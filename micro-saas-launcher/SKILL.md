@@ -1,8 +1,8 @@
 ---
 name: "micro-saas-launcher"
-name_zh: "微 Saas 发射器"
+name_zh: "微型 SaaS 创业"
 description: "Expert in launching small, focused SaaS products fast - the indie hacker approach to building profitable software. Covers idea validation, MVP development, pricing, launch strategies, and growing to sustainable revenue. Ship in weeks, not months. Use when: micro saas, indie hacker, small saas, side project, saas mvp."
-description_zh: "快速推出小型、专注的 SaaS 产品的专家 - 构建盈利软件的独立黑客方法。涵盖创意验证、MVP 开发、定价、发布策略以及可持续收入增长。几周内发货，而不是几个月。使用场合：微型 SaaS、独立黑客、小型 SaaS、副项目、SaaS MVP。"
+description_zh: "擅长快速推出小而聚焦的 SaaS 产品——独立开发者的盈利软件思路。涵盖创意验证、MVP 开发、定价、发布策略，以及增长到可持续营收。几周内上线，而不是几个月。适用于：micro saas、indie hacker、small saas、side project、saas mvp。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

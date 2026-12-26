@@ -1,8 +1,8 @@
 ---
 name: "linkedin-jobs-search"
-name_zh: "LinkedIn 工作搜索"
+name_zh: "《LinkedIn》职位搜索"
 description: "Search LinkedIn job listings and extract full job details. Supports filtering by work type (remote/on-site/hybrid), contract type (full-time/part-time/contract/internship), experience level, date posted, and company. Returns job title, company, location, work type, contract type, experience level, posted date, applicant count, job description, salary, and direct job URLs. Use when user mentions linkedin jobs, linkedin job search, scrape linkedin jobs, extract linkedin job listings, find jobs on linkedin, job openings, job postings linkedin, linkedin career search, job hunting linkedin, linkedin vacancy, jobs remote linkedin, work from home jobs linkedin, linkedin scraper jobs, linkedin job data, linkedin hiring, collect job leads linkedin."
-description_zh: "搜索 LinkedIn 职位列表并提取完整的职位详细信息。支持按工作类型（远程/现场/混合）、合同类型（全职/兼职/合同/实习）、经验级别、发布日期和公司进行过滤。返回职位名称、公司、地点、工作类型、合同类型、经验级别、发布日期、申请人数、职位描述、工资和直接职位 URL。当用户提及 linkedin 职位、linkedin 职位搜索、抓取 linkedin 职位、提取 linkedin 职位列表、在 linkedin 上查找职位、职位空缺、职位发布 linkedin、linkedin 职业搜索、求职 linkedin、linkedin 空缺、职位远程 linkedin、在家工作的职位 linkedin、linkedin 抓取职位、linkedin 职位数据、linkedin 招聘、收集职位线索 linkedin 时使用。"
+description_zh: "搜索 LinkedIn 职位列表并提取完整职位详情。支持按工作类型（远程/现场/混合）、合同类型（全职/兼职/合同/实习）、经验级别、发布日期和公司筛选。返回职位名称、公司、地点、工作类型、合同类型、经验级别、发布日期、申请人数、职位描述、薪资和职位直达 URL。适用于用户提到 linkedin jobs、linkedin job search、scrape linkedin jobs、extract linkedin job listings、find jobs on linkedin、job openings、job postings linkedin、linkedin career search、job hunting linkedin、linkedin vacancy、jobs remote linkedin、work from home jobs linkedin、linkedin scraper jobs、linkedin job data、linkedin hiring、collect job leads linkedin 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

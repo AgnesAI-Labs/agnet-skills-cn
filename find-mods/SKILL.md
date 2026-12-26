@@ -1,8 +1,8 @@
 ---
 name: "find-mods"
-name_zh: "查找 Mods"
+name_zh: "查找模组"
 description: "Search the Agent-Native Store and inspect source compatibility. Use when someone asks whether a mod exists, which mods fit an app, or what a mod changes."
-description_zh: "搜索 Agent-Native Store 并检查源兼容性。当有人询问某个 mod 是否存在、哪些 mod 适合某个应用程序或某个 mod 更改了哪些内容时使用。"
+description_zh: "搜索 Agent-Native Store 并检查源码兼容性。适用于有人问是否存在某个 mod、哪些 mod 适合某个应用，或某个 mod 会改什么时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

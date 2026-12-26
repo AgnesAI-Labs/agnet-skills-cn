@@ -1,8 +1,8 @@
 ---
 name: "edit-offline-profile"
-name_zh: "编辑离线配置"
+name_zh: "编辑离线配置文件"
 description: "Internal mobile-app workflow read and executed only by mobile orchestrators to change one table's scope, columns, or sync settings in a Mobile Offline Profile."
-description_zh: "内部移动应用程序工作流程仅由移动协调器读取和执行，以更改移动离线配置文件中的表范围、列或同步设置。"
+description_zh: "内部移动应用工作流，仅由移动应用编排器读取和执行，用于修改 Mobile Offline Profile 中某张表的范围、列或同步设置。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "force-link-environment"
-name_zh: "力链接环境"
+name_zh: "《Power Platform》环境强制关联"
 description: "Force-links a development or target environment to a Power Platform Pipelines host, overriding any existing association with a previous host. Use when creating a deploymentenvironments record fails with \"this environment is already associated with another pipelines host\", or when intentionally migrating an environment from one host to another (e.g., Platform Host → Custom Host, or between two Custom Hosts). Calls the documented `ManageEnvironmentStamp` Dataverse action (the API behind the \"Force Link\" button in the Deployment Pipeline Configuration app). DESTRUCTIVE to the previous host: makers lose access to any pipelines in that host that used this environment. Reversible by running Force Link from the previous host. Use when asked to: \"force link environment\", \"force-link to new host\", \"switch pipelines host\", \"environment already associated with another host\", \"take over pipelines association\", \"relink environment to host\"."
-description_zh: "将开发或目标环境强制链接到 Power Platform Pipelines 主机，覆盖与先前主机的任何现有关联。当创建部署环境记录失败并显示“此环境已与另一个管道主机关联”时，或者有意将环境从一台主机迁移到另一台主机（例如，平台主机 → 自定义主机，或在两个自定义主机之间）时使用。调用记录的“ManageEnvironmentStamp”Dataverse 操作（部署管道配置应用程序中“强制链接”按钮后面的 API）。对前一个主机具有破坏性：创建者无法访问使用此环境的该主机中的任何管道。通过从前一个主机运行 Force Link 可逆转。当询问时使用：“强制链接环境”、“强制链接到新主机”、“切换管道主机”、“环境已与另一个主机关联”、“接管管道关联”、“将环境重新链接到主机”。"
+description_zh: "将开发或目标环境强制关联到 Power Platform Pipelines 宿主，覆盖其与先前宿主的现有绑定。适用于创建 deploymentenvironments 记录失败并提示 \"this environment is already associated with another pipelines host\" 时，或有意将环境从一个宿主迁移到另一个宿主（例如 Platform Host → Custom Host，或两个 Custom Host 之间）时。调用有文档的 `ManageEnvironmentStamp` Dataverse 操作（即 Deployment Pipeline Configuration 应用中 \"Force Link\" 按钮背后的 API）。对先前宿主具有破坏性：制作者将失去该宿主中使用此环境的任何流水线的访问权。可从先前宿主再次执行 Force Link 恢复。适用于用户要求：\"force link environment\"、\"force-link to new host\"、\"switch pipelines host\"、\"environment already associated with another host\"、\"take over pipelines association\"、\"relink environment to host\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

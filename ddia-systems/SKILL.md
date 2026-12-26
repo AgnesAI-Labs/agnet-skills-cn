@@ -1,8 +1,8 @@
 ---
 name: "ddia-systems"
-name_zh: "Ddia Systems"
+name_zh: "《Designing Data-Intensive Applications》数据系统设计"
 description: "Load before you choose a database, split a huge table, sync data between systems, fix stale reads and double bookings or review a data design, even if the user gives all the facts. Use for \"which database should I use\" or \"SQL or NoSQL\". Sizing the whole architecture: system-design."
-description_zh: "在选择数据库、拆分大表、在系统之间同步数据、修复陈旧读取和重复预订或审查数据设计之前加载，即使用户提供了所有事实。用于“我应该使用哪个数据库”或“SQL 或 NoSQL”。调整整个架构的规模：系统设计。"
+description_zh: "在选择数据库、拆分巨大的表、在系统之间同步数据、修复读到过期数据与重复预订的问题，或评审数据设计之前加载，即使用户给出全部事实也应加载。适用于「我该用哪个数据库」「SQL 还是 NoSQL」。整体架构的容量评估请参考 system-design。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

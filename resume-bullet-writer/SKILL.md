@@ -1,8 +1,8 @@
 ---
 name: "resume-bullet-writer"
-name_zh: "简历子弹写作"
+name_zh: "简历要点撰写"
 description: "Transform weak resume bullets into achievement-focused statements with metrics and impact. Use when the user wants to rewrite bullets, strengthen accomplishments, or add action verbs and impact to their resume."
-description_zh: "将薄弱的简历要点转变为具有指标和影响力的以成就为中心的陈述。当用户想要重写项目符号、强化成就或在简历中添加动作动词和影响时使用。"
+description_zh: "把平淡的简历要点改写为以成果为导向、带量化指标和影响力的陈述。适用于用户想重写要点、强化业绩描述，或给简历加入动作动词与影响力时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

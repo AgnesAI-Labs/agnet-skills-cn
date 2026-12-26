@@ -1,8 +1,8 @@
 ---
 name: "safety-stock-review"
-name_zh: "安全股票审查"
+name_zh: "安全库存评估"
 description: "Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of what it actually delivers (cycle service vs fill rate) per variability class. Use when the user mentions safety stock, emniyet stoku, emniyet stoğu, reorder point, service level, stok seviyesi belirleme. Differentiator - refuses to hand back a number without validating the demand-distribution assumptions behind it."
-description_zh: "通过假设检查确定或审核安全库存 - z*sigma*sqrt(LT) 公式加上每个可变性类别实际提供的内容（周期服务与填充率）的经验压力测试。当用户提及安全库存、emniyet stoku、emniyet stoğu、再订购点、服务级别、stok seviyesi belirleme 时使用。微分器 - 拒绝在未验证数字背后的需求分布假设的情况下交还数字。"
+description_zh: "通过假设检查来确定或审计安全库存——z*sigma*sqrt(LT) 公式，外加对各类波动性实际交付效果（周期服务水平 vs 满足率）的实证压力测试。当用户提到安全库存、再订货点、服务水平或库存水平设定时使用。差异点——在没有验证背后需求分布假设之前，拒绝直接给出数字。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

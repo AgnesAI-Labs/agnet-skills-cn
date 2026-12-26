@@ -1,8 +1,8 @@
 ---
 name: "refract-liquid-glass"
-name_zh: "折射液体玻璃"
+name_zh: "液态玻璃折射"
 description: "Build sharp, draggable liquid-glass panels that bend a live backdrop through a rounded glass lip. Use for scene-aware refraction, responsive rim reflections, and elastic panel motion."
-description_zh: "构建锋利、可拖动的液体玻璃面板，通过圆形玻璃唇弯曲实时背景。用于场景感知折射、响应式边缘反射和弹性面板运动。"
+description_zh: "构建锐利、可拖拽的液态玻璃面板，通过圆润的玻璃边缘弯折实时背景。适用于场景感知的折射、响应式边缘反光和弹性面板动效。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "airbnb-listing-detail"
-name_zh: "Airbnb 上市细节"
+name_zh: "《Airbnb》房源详情"
 description: "Fetches complete Airbnb listing details for a given numeric listing ID via the internal GraphQL API, returning title, room type, description, amenities, photos, coordinates, city, house rules, highlights, ratings, review count, bedroom configuration, and property overview. Use when user mentions Airbnb listing details, Airbnb property info, Airbnb room details, get Airbnb listing data, Airbnb amenities list, Airbnb house rules, Airbnb property description, Airbnb detail page scraper, Airbnb rooms detail, Airbnb property page data, Airbnb listing info, fetch Airbnb room details, pull Airbnb listing."
-description_zh: "通过内部 GraphQL API 获取给定数字列表 ID 的完整 Airbnb 列表详细信息，返回标题、房间类型、描述、便利设施、照片、坐标、城市、房屋规则、亮点、评分、评论计数、卧室配置和房产概述。当用户提及 Airbnb 房源详细信息、Airbnb 房产信息、Airbnb 房间详细信息、获取 Airbnb 房源数据、Airbnb 便利设施列表、Airbnb 房屋规则、Airbnb 房产描述、Airbnb 详细信息页面抓取器、Airbnb 房间详细信息、Airbnb 房源页面数据、Airbnb 房源信息、获取 Airbnb 房间详细信息、拉取 Airbnb 房源时使用。"
+description_zh: "通过内部 GraphQL API 按数字房源 ID 获取完整的 Airbnb 房源详情，返回标题、房型、描述、设施、照片、坐标、城市、房屋守则、亮点、评分、评价数、卧室配置与房源概览。当用户提到 Airbnb listing details、Airbnb property info、Airbnb room details、get Airbnb listing data、Airbnb amenities list、Airbnb house rules、Airbnb property description、Airbnb detail page scraper、Airbnb rooms detail、Airbnb property page data、Airbnb listing info、fetch Airbnb room details、pull Airbnb listing 时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

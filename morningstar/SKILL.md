@@ -1,8 +1,8 @@
 ---
 name: "morningstar"
-name_zh: "Morningstar"
+name_zh: "《Morningstar》筛选器数据"
 description: "Morningstar Screener via API JSON publica: descarga masiva de 53 universes (102K+ listings, 39 paises, NYSE/Nasdaq/BCBA/etc) con 33 campos (precio, market cap, ratios, retornos 1d/1w/1m/3m/6m/12m/36m/60m/120m, deuda, dividend yield, sector, industria). Sin API key, sin auth."
-description_zh: "Morningstar Screener via API JSON publica：描述 53 个宇宙（102K+ 上市、39 派、NYSE/Nasdaq/BCBA/等）和 33 个campos（价格、市值、比率、回报 1d/1w/1m/3m/6m/12m/36m/60m/120m、deuda、股息收益率、行业、工业）。 Sin API 密钥、sin 身份验证。"
+description_zh: "通过 Morningstar 的公开 JSON API 批量下载 53 个筛选范围（10.2 万+ 标的、39 个国家、NYSE/Nasdaq/BCBA 等）的 33 个字段（价格、市值、比率、1d/1w/1m/3m/6m/12m/36m/60m/120m 回报、债务、股息率、板块、行业）。无需 API key、无需认证。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

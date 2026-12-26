@@ -1,8 +1,8 @@
 ---
 name: "decisions"
-name_zh: "Decisions"
+name_zh: "决策自查"
 description: "Ask the agent to list all choices it made during the current work that it is not confident of. Manual-only; the user must ask for it by name."
-description_zh: "要求代理人列出其在当前工作中做出的所有不自信的选择。仅手动；用户必须按姓名询问。"
+description_zh: "让智能体列出它在本次工作中做过、但自己并不确定的所有选择。仅限手动使用；用户必须按名称提出。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

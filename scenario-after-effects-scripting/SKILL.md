@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-scripting"
-name_zh: "Scenario After Effects Scripting"
+name_zh: "《Scenario》After Effects 脚本自动化"
 description: "Use when an After Effects task needs a script or a pipeline: versions from a CSV, JSON or sheet, localized end cards in many ratios, a comp built from a data file, batch renders with named outputs, aerender or a render farm, a batch that crashed or filled the disk, MOGRT export by script, undo groups, ExtendScript errors, or choosing between a custom script, Templater, a hosted render service and nexrender."
-description_zh: "当 After Effects 任务需要脚本或管道时使用：来自 CSV、JSON 或工作表的版本、多种比例的本地化端卡、从数据文件构建的合成、使用命名输出的批量渲染、aerender 或渲染场、崩溃或填满磁盘的批处理、按脚本导出 MOGRT、撤消组、ExtendScript 错误，或者在自定义脚本、Templer、托管渲染服务和 nexrender 之间进行选择。"
+description_zh: "当 After Effects 任务需要脚本或管线时使用：根据 CSV、JSON 或表格生成版本、多比例的本地化结束卡、用数据文件搭建合成、带命名输出的批量渲染、aerender 或渲染农场、早期崩溃或写满磁盘的批处理、通过脚本导出 MOGRT、撤销组、ExtendScript 报错，或在自定义脚本、Templater、托管渲染服务和 nexrender 之间选择。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

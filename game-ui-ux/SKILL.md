@@ -1,8 +1,8 @@
 ---
 name: "game-ui-ux"
-name_zh: "游戏 UI/UX"
+name_zh: "游戏 UI/UX 设计"
 description: "Designs a game's HUD and menu flow. Use for scaling between screens, readable health bars, accessible controller navigation through submenus, event-driven HUDs and safe areas across devices. For one engine's widgets, layout properties, styling or focus APIs start with `godot-ui-control` or `roblox-ui`. Not for rebinding (`input-systems`) or button feedback (`game-feel`)."
-description_zh: "设计游戏的 HUD 和菜单流程。用于在屏幕、可读健康栏、通过子菜单的可访问控制器导航、事件驱动的 HUD 和跨设备的安全区域之间进行缩放。对于一个引擎的小部件，布局属性、样式或焦点 API 以“godot-ui-control”或“roblox-ui”开头。不适用于重新绑定（“输入系统”）或按钮反馈（“游戏感觉”）。"
+description_zh: "设计游戏的 HUD 与菜单流。适用于不同屏幕间缩放、易读的血条、可通过手柄无障碍浏览子菜单、事件驱动的 HUD 以及跨设备安全区。若需某一引擎的控件、布局属性、样式或焦点 API，先从 `godot-ui-control` 或 `roblox-ui` 入手。不适用于按键重绑定（`input-systems`）或按钮反馈（`game-feel`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

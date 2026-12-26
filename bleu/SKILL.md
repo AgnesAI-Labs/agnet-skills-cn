@@ -1,8 +1,8 @@
 ---
 name: "bleu"
-name_zh: "Bleu"
+name_zh: "Bleu 系统规划"
 description: "Use this skill whenever a developer wants to turn an idea into a complete, production-ready, end-to-end system plan BEFORE writing any code. Trigger on 'plan this system', 'design the architecture for', 'help me blueprint', 'deep plan for X', 'break this idea into components', 'expand into action points', 'full implementation plan', or when the user pastes a project idea wanting architecture, components, pipelines, and file-level execution mapped out. Casual phrasing also triggers: 'help me think this through end-to-end', 'plan before coding'. Also covers living-workspace patterns: self-improving knowledge bases, reflection loops with auditor agents, four-agent teams, schema-as-code, wiki health scoring. **Resume triggers**: 'where did we leave off', 'continue this plan', 'resume my blueprint' - rehydrates state from disk via SESSION.md/NEXT.md/decisions/. Web research is mandatory every invocation."
-description_zh: "每当开发人员想要在编写任何代码之前将想法转变为完整的、可用于生产的、端到端的系统计划时，请使用此技能。在“规划这个系统”、“设计架构”、“帮助我制定蓝图”、“深入规划 X”、“将此想法分解为组件”、“扩展为行动点”、“完整实施计划”时触发，或者当用户粘贴想要映射架构、组件、管道和文件级执行的项目想法时触发。随意的措辞也会触发：“帮助我从头到尾地思考这个问题”、“编码前做好计划”。还涵盖生活工作空间模式：自我改进的知识库、审计代理的反思循环、四代理团队、模式即代码、维基健康评分。 **恢复触发器**：“我们在哪里停止”、“继续这个计划”、“恢复我的蓝图” - 通过 SESSION.md/NEXT.md/decisions/ 从磁盘重新水化状态。每次调用都必须进行网络研究。"
+description_zh: "当开发者想在写任何代码之前把想法转化为完整、可用于生产的端到端系统规划时使用本技能。触发语句包括“plan this system”“design the architecture for”“help me blueprint”“deep plan for X”“break this idea into components”“expand into action points”“full implementation plan”，或用户贴出项目想法并希望得到架构、组件、流水线和文件级执行计划时。口语化说法同样会触发：“help me think this through end-to-end”“plan before coding”。还涵盖活工作区模式：自我改进的知识库、带审计智能体的反思循环、四智能体团队、schema-as-code、wiki 健康度评分。续做触发：“where did we leave off”“continue this plan”“resume my blueprint”——通过 SESSION.md/NEXT.md/decisions/ 从磁盘恢复状态。每次调用都必须进行网络调研。"
 author: "Nirvaan Lagishetty"
 version: "1.0.0"
 license: MIT

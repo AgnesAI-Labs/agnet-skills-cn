@@ -1,8 +1,8 @@
 ---
 name: "paper-plan"
-name_zh: "论文计划"
+name_zh: "论文大纲规划"
 description: "Generate a structured paper outline from review conclusions and experiment results. Use when user says \"写大纲\", \"paper outline\", \"plan the paper\", \"论文规划\", or wants to create a paper plan before writing."
-description_zh: "根据评论结论和实验结果生成结构化论文大纲。当用户说“写大纲”、“论文大纲”、“计划论文”、“论文规划”或想要在写作前创建论文计划时使用。"
+description_zh: "根据评审结论和实验结果生成结构化的论文大纲。当用户说 \"写大纲\"、\"paper outline\"、\"plan the paper\"、\"论文规划\"，或在写作前想先做论文规划时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

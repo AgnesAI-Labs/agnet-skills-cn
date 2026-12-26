@@ -1,8 +1,8 @@
 ---
 name: "trade-hypothesis-ideator"
-name_zh: "交易假设 Ideator"
+name_zh: "交易假设构思器"
 description: "Rank trading hypotheses from evidence, design a strategy from a goal, or check a research blueprint. Use trade logs, journal snippets or market observations for ranked experiments and kill criteria. For requests to combine trading ideas, design entry and exit rules or plan a backtest, draw on 116 sourced recipes and 66 typed components. Offer an engine-independent research handoff."
-description_zh: "根据证据对交易假设进行排序，根据目标设计策略，或检查研究蓝图。使用交易日志、日志片段或市场观察来进行排名实验和淘汰标准。对于结合交易理念、设计进入和退出规则或计划回溯测试的请求，请利用 116 个来源配方和 66 个类型组件。提供独立于引擎的研究移交。"
+description_zh: "根据证据给交易假设排序、从目标出发设计策略，或检查研究蓝图。可使用交易日志、日志片段或市场观察来得到排序的实验与终止标准。当请求组合交易想法、设计入场和离场规则或规划回测时，可调用 116 个有出处的配方和 66 个带类型的组件。提供与具体引擎无关的研究交接产物。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

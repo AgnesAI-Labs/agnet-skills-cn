@@ -1,8 +1,8 @@
 ---
 name: "texture-3d-game-landscapes"
-name_zh: "纹理 3D 游戏 Landscapes"
+name_zh: "3D 地形贴图"
 description: "Texture navigable 3D landscapes with grounded transitions between meadow, gravel, rock, water margins and snow. Use when terrain tiles repeat visibly, biome edges look painted on or shader and gameplay terrain drift apart."
-description_zh: "纹理可导航 3D 景观，具有草地、砾石、岩石、水缘和雪之间的接地过渡。当地形图块明显重复、生物群系边缘看起来被绘制或着色器和游戏地形漂移分开时使用。"
+description_zh: "为可通行的 3D 地形铺设贴图，让草地、砾石、岩石、水岸边缘和雪地之间自然过渡。适用于地形贴图明显重复、生物群系边缘看起来像画上去的，或有着色器与玩法地形逐渐脱节的情况。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

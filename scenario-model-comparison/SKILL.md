@@ -1,8 +1,8 @@
 ---
 name: "scenario-model-comparison"
-name_zh: "Scenario 模型比较"
+name_zh: "《Scenario》模型对比"
 description: "Use when comparing Scenario models on the same brief through MCP: a bake-off with shared prompts and inputs, cost, generation time and quality measured side by side, choosing a default model, testing a new release against the incumbent, or finding which model handles a style, edit, or reference image best. Keywords: model comparison, benchmark, bake-off, A/B test, contact sheet, cost per asset, latency."
-description_zh: "通过 MCP 比较同一简报的场景模型时使用：通过并排测量共享提示和输入、成本、生成时间和质量进行烘烤，选择默认模型，针对现有模型测试新版本，或者查找哪个模型最能处理样式、编辑或参考图像。关键词：模型比较、基准测试、烘烤、A/B 测试、联系表、每项资产成本、延迟。"
+description_zh: "当需要通过 MCP 用同一份需求对比 Scenario 模型时使用：用相同的提示词和输入做评测对比，并排比较成本、生成时间与质量，挑选默认模型，用新版本挑战现有模型，或判断哪个模型最擅长某种风格、编辑或参考图。关键词：模型对比、基准评测、模型对决、A/B 测试、缩略图拼版、单资产成本、延迟。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

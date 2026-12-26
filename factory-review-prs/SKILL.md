@@ -1,8 +1,8 @@
 ---
 name: "factory-review-prs"
-name_zh: "工厂审查 PRS"
+name_zh: "《Factory》PR 评审"
 description: "Experimental workflow for reviewing configured repositories' pull requests. Use for manual or scheduled PR triage, approval, or merge decisions."
-description_zh: "用于检查配置存储库的拉取请求的实验工作流程。用于手动或计划的 PR 分类、批准或合并决策。"
+description_zh: "用于评审已配置仓库的 pull request 的实验性工作流。适用于手动或定时的 PR 分诊、批准或合并决策。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

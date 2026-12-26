@@ -1,8 +1,8 @@
 ---
 name: "android-tombstone-symbolication"
-name_zh: "Android 墓碑 Symbolication"
+name_zh: "《Android》tombstone 符号化"
 description: "Symbolicate the .NET runtime frames in an Android tombstone file. Extracts BuildIds and PC offsets from the native backtrace, downloads debug symbols from the Microsoft symbol server, and runs llvm-symbolizer to produce function names with source file and line numbers. USE FOR triaging a .NET MAUI or Mono Android app crash from a tombstone, resolving native backtrace frames in libmonosgen-2.0.so or libcoreclr.so to .NET runtime source code, or investigating SIGABRT, SIGSEGV, or other native signals originating from the .NET runtime on Android. DO NOT USE FOR pure Java/Kotlin crashes, managed .NET exceptions that are already captured in logcat, or iOS crash logs. INVOKES Symbolicate-Tombstone.ps1 script, llvm-symbolizer, Microsoft symbol server."
-description_zh: "在 Android 逻辑删除文件中对 .NET 运行时框架进行符号化。从本机回溯中提取 BuildId 和 PC 偏移量，从 Microsoft 符号服务器下载调试符号，并运行 llvm-symbolizer 以生成带有源文件和行号的函数名称。用于从逻辑删除中对 .NET MAUI 或 Mono Android 应用程序崩溃进行分类，将 libmonosgen-2.0.so 或 libcoreclr.so 中的本机回溯帧解析为 .NET 运行时源代码，或调查 SIGABRT、SIGSEGV 或源自 Android 上 .NET 运行时的其他本机信号。请勿用于纯 Java/Kotlin 崩溃、已在 logcat 中捕获的托管 .NET 异常或 iOS 崩溃日志。调用 Symbolicate-Tombstone.ps1 脚本、llvm-symbolizer、Microsoft 符号服务器。"
+description_zh: "对 Android tombstone 文件中的 .NET 运行时栈帧进行符号化。从原生回溯中提取 BuildId 与 PC 偏移，从 Microsoft 符号服务器下载调试符号，并运行 llvm-symbolizer 得到带源文件与行号的函数名。适用：根据 tombstone 排查 .NET MAUI 或 Mono Android 应用崩溃、把 libmonosgen-2.0.so 或 libcoreclr.so 中的原生回溯帧解析到 .NET 运行时源码，或调查 Android 上来自 .NET 运行时的 SIGABRT、SIGSEGV 等原生信号。不适用于纯 Java/Kotlin 崩溃、已被 logcat 捕获的托管 .NET 异常，或 iOS 崩溃日志。调用：Symbolicate-Tombstone.ps1 脚本、llvm-symbolizer、Microsoft symbol server。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "computer-use-agents"
-name_zh: "电脑使用智能体"
+name_zh: "电脑操作智能体"
 description: "Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. Covers Anthropic's Computer Use, OpenAI's Operator/CUA, and open-source alternatives. Critical focus on sandboxing, security, and handling the unique challenges of vision-based control. Use when: computer use, desktop automation agent, screen control AI, vision-based agent, GUI automation."
-description_zh: "构建像人类一样与计算机交互的人工智能代理 - 查看屏幕、移动光标、单击按钮和输入文本。涵盖 Anthropic 的计算机使用、OpenAI 的 Operator/CUA 以及开源替代方案。重点关注沙盒、安全性以及处理基于视觉的控制的独特挑战。使用时：计算机使用、桌面自动化代理、屏幕控制AI、基于视觉的代理、GUI自动化。"
+description_zh: "构建像人一样操作电脑的 AI 智能体——查看屏幕、移动光标、点击按钮和输入文字。涵盖 Anthropic 的 Computer Use、OpenAI 的 Operator/CUA 以及开源替代方案。重点关注沙箱、安全，以及视觉控制带来的特殊挑战。适用于：computer use、desktop automation agent、screen control AI、vision-based agent、GUI automation。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

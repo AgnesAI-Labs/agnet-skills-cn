@@ -1,8 +1,8 @@
 ---
 name: "cot-contrarian-detector"
-name_zh: "婴儿床 Contrarian 检测器"
+name_zh: "COT 逆向持仓检测"
 description: "Detect crowded speculative positioning in CFTC futures markets (COT report analysis) to find contrarian setups using Jason Shapiro's methodology. Screens large-speculator (\"non-commercial\") net positioning across 65 futures markets (indices, rates, FX, metals, energy, crypto) via the FMP Commitment of Traders API, computes a 3-year and 26-week COT Index per market, and classifies extremes as CROWDED_LONG / CROWDED_SHORT. Use when the user asks about COT report analysis, crowded positioning, \"who is trapped\", speculative positioning extremes, contrarian futures setups, or wants to run Jason Shapiro-style analysis. This skill automates crowding DETECTION only (step 1 of 5) — it does not generate trade signals by itself."
-description_zh: "使用 Jason Shapiro 的方法检测 CFTC 期货市场中拥挤的投机头寸（COT 报告分析）以找到逆势设置。通过 FMP 交易者承诺 API 筛选 65 个期货市场（指数、利率、外汇、金属、能源、加密货币）的大型投机者（“非商业”）净头寸，计算每个市场的 3 年期和 26 周 COT 指数，并将极端情况分类为 CROWDED_LONG / CROWDED_SHORT。当用户询问 COT 报告分析、拥挤定位、“谁被困”、投机性定位极端、反向期货设置或想要运行 Jason Shapiro 式分析时使用。该技能仅自动执行拥挤检测（第 1 步，共 5 步）——它本身不会生成交易信号。"
+description_zh: "检测 CFTC 期货市场中的拥挤投机持仓（COT 报告分析），以 Jason Shapiro 的方法论找出逆向机会。通过 FMP Commitment of Traders API 筛选 65 个期货市场（股指、利率、外汇、金属、能源、加密）的大型投机者（\"non-commercial\"）净持仓，为每个市场计算 3 年和 26 周的 COT Index，并把极端值分类为 CROWDED_LONG / CROWDED_SHORT。当用户询问 COT 报告分析、拥挤持仓、\"who is trapped\"、投机持仓极端值、逆向期货机会，或想运行 Jason Shapiro 风格分析时使用。本技能只自动化拥挤度检测（5 步中的第 1 步）——本身不产生交易信号。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

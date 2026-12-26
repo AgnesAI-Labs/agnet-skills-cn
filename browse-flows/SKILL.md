@@ -1,8 +1,8 @@
 ---
 name: "browse-flows"
-name_zh: "浏览 Flows"
+name_zh: "《Power Automate》环境与流程浏览"
 description: "Browse Power Automate environments and flows interactively. Use when the user wants to browse, list, or explore their flows and environments."
-description_zh: "以交互方式浏览 Power Automate 环境和流程。当用户想要浏览、列出或探索他们的流程和环境时使用。"
+description_zh: "以交互方式浏览 Power Automate 环境和流程。适用于用户想浏览、列出或查看其流程和环境时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

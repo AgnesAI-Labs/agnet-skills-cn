@@ -1,8 +1,8 @@
 ---
 name: "tiktok-profile-videos"
-name_zh: "TikTok 配置视频"
+name_zh: "《TikTok》用户主页视频抓取"
 description: "TikTok user profile video scraper: input a TikTok username → output the user's profile info plus paginated video list with full metadata (engagement stats, music, video meta). Use when user mentions TikTok profile scraping, scrape TikTok user videos, get TikTok creator videos, extract TikTok profile data, TikTok user posts, TikTok account video collection, collect TikTok profile page videos, TikTok creator video list, TikTok creator data, TikTok profile scraper, tiktok user scraper, tiktok creator scraper. Also applies to influencer research, competitor analysis, content archiving for a specific TikTok creator, or extracting all posts from a TikTok account."
-description_zh: "TikTok 用户个人资料视频抓取工具：输入 TikTok 用户名 → 输出用户的个人资料信息以及带有完整元数据（参与统计、音乐、视频元）的分页视频列表。当用户提到 TikTok 个人资料抓取时使用，抓取 TikTok 用户视频，获取 TikTok 创建者视频，提取 TikTok 个人资料数据，TikTok 用户帖子，TikTok 帐户视频收集，收集 TikTok 个人资料页面视频，TikTok 创建者视频列表，TikTok 创建者数据，TikTok 个人资料抓取，tiktok 用户抓取，tiktok 创建者抓取。也适用于影响者研究、竞争对手分析、特定 TikTok 创建者的内容存档，或从 TikTok 帐户中提取所有帖子。"
+description_zh: "TikTok 用户主页视频抓取器：输入 TikTok 用户名 → 输出该用户的主页信息以及分页视频列表和完整元数据（互动数据、音乐、视频元数据）。适用于用户提到 TikTok profile scraping、scrape TikTok user videos、get TikTok creator videos、extract TikTok profile data、TikTok user posts、TikTok account video collection、collect TikTok profile page videos、TikTok creator video list、TikTok creator data、TikTok profile scraper、tiktok user scraper、tiktok creator scraper 等场景。也适用于网红调研、竞品分析、为特定 TikTok 创作者归档内容，或提取某个 TikTok 账号的全部帖子。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

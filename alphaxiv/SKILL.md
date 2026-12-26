@@ -1,8 +1,8 @@
 ---
 name: "alphaxiv"
-name_zh: "Alphaxiv"
+name_zh: "《AlphaXiv》论文速读"
 description: "Quick single-paper lookup via AlphaXiv LLM-optimized summaries with tiered source fallback. Use when user says \"explain this paper\", \"summarize paper\", pastes an arXiv/AlphaXiv URL, or provides a bare arXiv ID for quick understanding - not for broad literature search."
-description_zh: "通过 AlphaXiv LLM 优化的摘要和分层源回退快速查找单篇论文。当用户说“解释本文”、“总结论文”、粘贴 arXiv/AlphaXiv URL 或提供裸露的 arXiv ID 以便快速理解时使用 - 不适用于广泛的文献搜索。"
+description_zh: "通过 AlphaXiv 的 LLM 优化摘要做单篇论文快速查询，并带分级来源回退。当用户说 \"explain this paper\"、\"summarize paper\"、粘贴 arXiv/AlphaXiv 链接或给出纯 arXiv ID 以求快速理解时使用；不适用于大范围文献检索。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

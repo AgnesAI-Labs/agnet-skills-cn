@@ -1,8 +1,8 @@
 ---
 name: "shodan-reconnaissance"
-name_zh: "Shodan 侦察"
+name_zh: "《Shodan》信息侦察与渗透"
 description: "This skill should be used when the user asks to \"search for exposed devices on the internet,\" \"perform Shodan reconnaissance,\" \"find vulnerable services using Shodan,\" \"scan IP ranges with Shodan,\" or \"discover IoT devices and open ports.\" It provides comprehensive guidance for using Shodan's search engine, CLI, and API for penetration testing reconnaissance."
-description_zh: "当用户要求“搜索互联网上暴露的设备”、“执行 Shodan 侦察”、“使用 Shodan 查找易受攻击的服务”、“使用 Shodan 扫描 IP 范围”或“发现 IoT 设备和开放端口”时，应使用此技能。它为使用 Shodan 的搜索引擎、CLI 和 API 进行渗透测试侦察提供了全面的指导。"
+description_zh: "当用户提出 “search for exposed devices on the internet”、“perform Shodan reconnaissance”、“find vulnerable services using Shodan”、“scan IP ranges with Shodan” 或 “discover IoT devices and open ports” 时使用。本技能提供使用 Shodan 搜索引擎、CLI 和 API 进行渗透测试信息收集的全面指导。"
 author: "zebbern"
 version: "1.1"
 license: MIT

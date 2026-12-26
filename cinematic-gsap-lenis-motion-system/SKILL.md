@@ -1,8 +1,8 @@
 ---
 name: "cinematic-gsap-lenis-motion-system"
-name_zh: "电影感 Gsap 莱尼斯动效系统"
+name_zh: "《GSAP》Lenis 电影感动效"
 description: "Create premium cinematic web motion systems with GSAP, ScrollTrigger, and Lenis. Use for luxury editorial websites, creative studio portfolios, Awwwards-style interactions, smooth scroll reveals, staggered text, parallax, pinned sections, magnetic hover states, custom cursors, and mouse-reactive layered movement."
-description_zh: "使用 GSAP、ScrollTrigger 和 Lenis 创建优质的电影网络运动系统。用于豪华编辑网站、创意工作室作品集、Awwwards 式交互、平滑滚动显示、交错文本、视差、固定部分、磁性悬停状态、自定义光标和鼠标反应分层移动。"
+description_zh: "用 GSAP、ScrollTrigger 和 Lenis 创建高端电影感 Web 动效系统。适用于奢华编辑风网站、创意工作室作品集、Awwwards 风格交互、平滑滚动显现、错落文字、视差、固定分区、磁吸悬停状态、自定义光标和随鼠标反应的层叠运动。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

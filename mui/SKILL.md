@@ -1,8 +1,8 @@
 ---
 name: "mui"
-name_zh: "Material UI"
+name_zh: "《MUI》v7 组件模式"
 description: "Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-specific hooks. Use when working with MUI components, styling with sx prop, theme customization, or MUI utilities."
-description_zh: "Material-UI v7 组件库模式包括 sx prop 样式、主题集成、响应式设计和 MUI 特定的挂钩。在使用 MUI 组件、使用 sx prop 进行样式设置、主题自定义或 MUI 实用程序时使用。"
+description_zh: "Material-UI v7 组件库模式，包括 sx 属性样式、主题集成、响应式设计和 MUI 专用 hook。适用于处理 MUI 组件、用 sx 属性设置样式、自定义主题或使用 MUI 工具时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

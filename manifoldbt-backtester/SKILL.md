@@ -1,8 +1,8 @@
 ---
 name: "manifoldbt-backtester"
-name_zh: "Manifoldbt Backtester"
+name_zh: "《manifoldbt》回测器"
 description: "Runs a declarative strategy spec over OHLCV bars with the manifoldbt Rust engine, pairs the fill log into round trips, and emits the eight inputs the backtest-expert skill scores. Use when the user wants to execute a backtest, measure a rule they have described, obtain win rate / average win / average loss / max drawdown from real bars, or feed backtest-expert with measured numbers instead of estimates."
-description_zh: "使用manifoldbt Rust 引擎在 OHLCV 条上运行声明性策略规范，将填充日志配对到往返中，并发出回测专家技能分数的八个输入。当用户想要执行回测、测量他们所描述的规则、从真实柱中获取赢率/平均赢利/平均损失/最大回撤，或用测量的数字而不是估计值反馈回测专家时使用。"
+description_zh: "使用 manifoldbt 的 Rust 引擎在 OHLCV K 线上运行声明式策略规格，把成交记录配对成往返交易，并输出 backtest-expert 技能评分所需的八项输入。适用于用户想执行回测、衡量其描述的规则、从真实 K 线获取胜率/平均盈利/平均亏损/最大回撤，或向 backtest-expert 提供实测数据而非估算值时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

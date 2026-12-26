@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-animation"
-name_zh: "Scenario Unreal 动画"
+name_zh: "《Scenario》Unreal 动画"
 description: "Use when a UE5 task involves characters in motion: \"import FBX from Maya\" with a skeleton, \"retarget animations\", IK Rig, IK Retargeter, feet sinking or floating after retarget, mocap cleanup, Motion Matching, Pose Search, Choosers, GASP, state machine vs motion matching, root motion, offset root bone, foot IK, Control Rig, Animation Blueprint cost, \"animation is expensive\", budget allocator, URO, MetaHuman LODs, ML Deformer, cloth."
-description_zh: "当 UE5 任务涉及运动中的角色时使用：带有骨架的“从 Maya 导入 FBX”、“重定向动画”、IK Rig、IK 重定向器、重定向后脚下沉或浮动、动作捕捉清理、运动匹配、姿势搜索、选择器、GASP、状态机与运动匹配、根运动、偏移根骨骼、脚 IK、控制装备、动画蓝图成本、“动画很昂贵”、预算分配器、URO、MetaHuman LOD、ML 变形器、布料。"
+description_zh: "UE5 任务涉及角色运动时使用：「import FBX from Maya」并带骨架、「retarget animations」、IK Rig、IK Retargeter、重定向后脚部下陷或悬空、动作捕捉清理、Motion Matching、Pose Search、Choosers、GASP、状态机与 Motion Matching 的取舍、root motion、offset root bone、foot IK、Control Rig、Animation Blueprint 开销、「animation is expensive」、budget allocator、URO、MetaHuman LOD、ML Deformer、布料。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "llm-ops"
-name_zh: "LLM Ops"
+name_zh: "LLM 运维"
 description: "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao."
-description_zh: "LLM 运营——RAG、嵌入、矢量数据库、微调、快速工程 avancado、LLM 管理、产品质量评估和 IA 架构。"
+description_zh: "LLM 运维——RAG、嵌入、向量数据库、微调、高级提示工程、LLM 成本、质量评估以及面向生产的 AI 架构。"
 author: "renat"
 version: "1.0.0"
 license: MIT

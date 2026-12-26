@@ -1,8 +1,8 @@
 ---
 name: "scenario-seedream"
-name_zh: "Scenario Seedream"
+name_zh: "《Scenario》Seedream 图像生成"
 description: "Use when generating or editing images with Seedream models on Scenario via MCP: text-to-image, reference-image editing, posters or packaging with exact in-image text, transparent PNG output, keeping a cutout's alpha through an edit, sets of related images in one run, splitting an image into transparent PNG layers with Layerize, or replacing a retired Seedream version. Keywords: Seedream 5.5, 5.0 Pro, Lite, Flash, 4.5, 4.0, Layerize, ByteDance, txt2img, img2img, layer extraction."
-description_zh: "通过 MCP 在场景上使用 Seedream 模型生成或编辑图像时使用：文本到图像、参考图像编辑、具有精确图像内文本的海报或包装、透明 PNG 输出、通过编辑保留剪切图的 Alpha、一次运行中的相关图像集、使用 Layerize 将图像分割为透明 PNG 层，或替换已停用的 Seedream 版本。关键词：Seedream 5.5、5.0 Pro、Lite、Flash、4.5、4.0、Layerize、字节跳动、txt2img、img2img、图层提取。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Seedream 模型生成或编辑图像时使用：文生图、参考图编辑、需要图内文字完全准确的海报或包装、透明 PNG 输出、在编辑中保留抠图的 alpha 通道、一次生成一组相关图片、用 Layerize 把图片拆成透明 PNG 图层，或替换已下线的 Seedream 版本。关键词：Seedream 5.5、5.0 Pro、Lite、Flash、4.5、4.0、Layerize、ByteDance、txt2img、img2img、图层提取。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

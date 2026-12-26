@@ -1,8 +1,8 @@
 ---
 name: "visual-novel"
-name_zh: "视觉小说"
+name_zh: "视觉小说制作"
 description: "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, or loads at the wrong line, skip running through unread text or an unreachable ending. Not for dialogue in a larger game or Ink and Yarn (`dialogue-systems`) or text box widgets (`godot-ui-control`)."
-description_zh: "在 Ren'Py 或任何引擎中构建视觉小说和选择驱动的故事：路线和结局、随处保存、积压、跳过只读和打字机文本。用于 VN 或约会模拟游戏，或在错误的行加载，跳过未读文本或无法到达的结局。不适用于大型游戏或 Ink and Yarn（“对话系统”）或文本框小部件（“godot-ui-control”）中的对话。"
+description_zh: "在 Ren'Py 或任意引擎中制作视觉小说与选择驱动型故事：路线与结局、任意位置存档、回想、仅跳过已读文本与打字机文字效果。适用于 VN 或恋爱模拟游戏，或读档行号错误、跳过已读时穿过未读文本、结局无法到达的情况。不适用于较大型游戏中的对话、Ink 与 Yarn（`dialogue-systems`）或文本框控件（`godot-ui-control`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

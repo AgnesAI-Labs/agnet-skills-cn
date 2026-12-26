@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-export"
-name_zh: "Scenario Blender 出口"
+name_zh: "《Scenario》Blender 导出"
 description: "Use when exporting a model, character or animation from Blender to a game engine, the web or a 3D printer: FBX, glTF/GLB, USD/USDZ or STL for Unity, Unreal Engine, Godot, Roblox, three.js or Apple AR Quick Look. Also when an export arrives at the wrong scale (100x, 0.01), rotated 90 degrees, facing backwards, with extra leaf bones, without its animation, blend shapes or textures; when an FBX loses its metallic or roughness map; when a generated model needs its real size and its pivot on the floor; when making LODs or collision meshes (UCX_, -colonly) for an engine; when converting a folder of models in batch; or when checking an exported file by re-importing it."
-description_zh: "将模型、角色或动画从 Blender 导出到游戏引擎、网络或 3D 打印机时使用：FBX、glTF/GLB、USD/USDZ 或适用于 Unity、Unreal Engine、Godot、Roblox、 Three.js 或 Apple AR Quick Look 的 STL。此外，当导出达到错误的比例（100x，0.01）、旋转 90 度、面向后、带有额外的叶骨、没有动画、混合形状或纹理时；当 FBX 丢失其金属或粗糙度贴图时；当生成的模型需要其实际尺寸及其在地板上的枢轴时；为引擎制作 LOD 或碰撞网格体（UCX_、-colonly）时；批量转换模型文件夹时；或者通过重新导入来检查导出的文件时。"
+description_zh: "当要从 Blender 把模型、角色或动画导出到游戏引擎、网页或 3D 打印机时使用：导出 FBX、glTF/GLB、USD/USDZ 或 STL，供 Unity、Unreal Engine、Godot、Roblox、three.js 或 Apple AR Quick Look 使用。也适用于导出结果尺度不对（100 倍、0.01）、旋转了 90 度、朝后、多出末端骨骼、丢失动画/形态键/贴图；FBX 丢失金属度或粗糙度贴图；生成的模型需要真实尺寸并把轴心放在地面；为引擎制作 LOD 或碰撞体网格（UCX_、-colonly）；批量转换一个文件夹的模型；或通过重新导入来检查导出的文件。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

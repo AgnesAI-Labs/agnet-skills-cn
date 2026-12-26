@@ -2,7 +2,7 @@
 name: "create-plan"
 name_zh: "创建计划"
 description: "Create a concise plan. Use when a user explicitly asks for a plan related to a coding task."
-description_zh: "制定一个简洁的计划。当用户明确要求提供与编码任务相关的计划时使用。"
+description_zh: "创建一份简明的计划。当用户明确要求针对某个编码任务制定计划时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

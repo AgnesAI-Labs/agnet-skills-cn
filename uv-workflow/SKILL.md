@@ -1,8 +1,8 @@
 ---
 name: "uv-workflow"
-name_zh: "Uv 工作流"
+name_zh: "UV 展开"
 description: "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP."
-description_zh: "用于接缝放置、UV 打包、纹素密度、UDIM、光照贴图 UV 和模块化 UV 布局的生产 UV 展开。在通过 MCP 在 Blender 中准备纹理网格和引擎导出时使用。"
+description_zh: "生产级 UV 展开，涵盖接缝布置、UV 排版打包、像素密度（texel density）、UDIM、光照贴图 UV 与模块化 UV 布局。适用于通过 MCP 在 Blender 中为贴图和引擎导出准备网格。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

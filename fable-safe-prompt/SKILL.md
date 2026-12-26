@@ -1,8 +1,8 @@
 ---
 name: "fable-safe-prompt"
-name_zh: "寓言安全提示词"
+name_zh: "《Fable》提示词防拒答"
 description: "Make minimal prompt edits to reduce false-positive refusals from Fable. Use only when the user explicitly invokes /fable-safe-prompt."
-description_zh: "进行最少的提示编辑，以减少《神鬼寓言》的误报拒绝。仅当用户显式调用 /fable-safe-prompt 时使用。"
+description_zh: "对提示词做最小改动，以减少 Fable 的误报式拒答。仅在用户明确调用 /fable-safe-prompt 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

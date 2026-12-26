@@ -1,8 +1,8 @@
 ---
 name: "workorai"
-name_zh: "Workorai"
+name_zh: "《WorkorAI》人才市场"
 description: "WorkorAI talent marketplace skill: candidate job search and employer hiring with white-box match explanations via the WorkorAI MCP server (https://workorai.com/mcp). Use when the user asks to find a job, apply to jobs, respond to employer invitations, or when an employer wants to post jobs, search and evaluate candidates, invite them, and review applicants."
-description_zh: "WorkorAI 人才市场技能：通过 WorkorAI MCP 服务器 (https://workorai.com/mcp) 进行候选人求职和雇主招聘，并提供白盒匹配说明。当用户要求找工作、申请工作、回复雇主邀请时，或者当雇主想要发布工作、搜索和评估候选人、邀请他们以及审查申请人时使用。"
+description_zh: "WorkorAI 人才市场技能：通过 WorkorAI MCP server（https://workorai.com/mcp）实现求职者职位搜索和雇主招聘，并提供白盒化的匹配解释。适用于用户要求找工作、投递职位、回应雇主邀请，或雇主想要发布职位、搜索并评估候选人、发送邀请和审核申请者时。"
 author: "WorkorAI"
 version: "0.4.2"
 license: MIT

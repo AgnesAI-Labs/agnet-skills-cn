@@ -1,8 +1,8 @@
 ---
 name: "clean-code"
-name_zh: "干净代码"
+name_zh: "简洁代码规范"
 description: "Pragmatic coding standards - concise, direct, no over-engineering, no unnecessary comments"
-description_zh: "务实的编码标准——简洁、直接、没有过度工程、没有不必要的注释"
+description_zh: "务实的编码规范——简洁、直接，不过度设计，不写多余注释"
 author: "davila7"
 version: "2.0"
 license: MIT

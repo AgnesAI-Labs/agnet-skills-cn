@@ -1,8 +1,8 @@
 ---
 name: "analyze-performance"
-name_zh: "分析性能"
+name_zh: "《Power Pages》性能分析"
 description: "Statically scans the entire local Power Pages codebase for performance anti-patterns — unpaginated Power Pages lists, webpages/web templates used as custom data APIs, FetchXML over-fetching / N+1 / advanced query hints / cache bypassing, unbounded Web API queries, disabled header/footer output caching, sign-in and page tracking, main-thread-blocking JS, CSS @import, frequent Web API polling, and oversized assets — then enriches findings with AI-driven suggestions and mitigations grounded in the affected customer-code snippets, reports them, and offers safe auto-fixes with per-fix approval. Use when the user wants to: \"check performance\", \"perf check\", \"find performance issues\", \"why is my site slow\", \"optimize my Power Pages site\", \"find anti-patterns\", \"review FetchXML performance\", \"is my site over-fetching data\", or \"audit site performance\"."
-description_zh: "静态扫描整个本地 Power Pages 代码库以查找性能反模式 - 未分页的 Power Pages 列表、用作自定义数据 API 的网页/Web 模板、FetchXML 过度获取/N+1/高级查询提示/缓存绕过、无限制的 Web API 查询、禁用的页眉/页脚输出缓存、登录和页面跟踪、主线程阻塞 JS、CSS @import、频繁的 Web API 轮询和超大资产 - 然后通过 AI 驱动丰富发现结果基于受影响的客户代码片段的建议和缓解措施，报告它们，并提供安全的自动修复和每次修复批准。当用户想要执行以下操作时使用：“检查性能”、“性能检查”、“查找性能问题”、“为什么我的网站速度很慢”、“优化我的 Power Pages 网站”、“查找反模式”、“检查 FetchXML 性能”、“我的网站是否过度获取数据”或“审核网站性能”。"
+description_zh: "静态扫描整个本地 Power Pages 代码库中的性能反模式——未分页的 Power Pages 列表、把网页/网页模板当作自定义数据 API 使用、FetchXML 过度抓取 / N+1 / 高级查询提示 / 绕过缓存、无上限的 Web API 查询、禁用页眉/页脚输出缓存、登录与页面追踪、阻塞主线程的 JS、CSS @import、频繁轮询 Web API 以及过大的资源文件——然后结合受影响客户代码片段，为发现的问题补充 AI 驱动的建议与缓解措施，生成报告，并提供需逐项批准的安全自动修复。适用于用户说 \"check performance\"、\"perf check\"、\"find performance issues\"、\"why is my site slow\"、\"optimize my Power Pages site\"、\"find anti-patterns\"、\"review FetchXML performance\"、\"is my site over-fetching data\" 或 \"audit site performance\" 时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

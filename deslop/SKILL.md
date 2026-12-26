@@ -1,8 +1,8 @@
 ---
 name: "deslop"
-name_zh: "Deslop"
+name_zh: "清理 AI 代码冗余"
 description: "Remove AI-generated code slop from a branch. Use when cleaning up AI-generated code, removing unnecessary comments, defensive checks, or type casts. Checks diff against main and fixes style inconsistencies."
-description_zh: "从分支中删除 AI 生成的代码溢出。在清理 AI 生成的代码、删除不必要的注释、防御性检查或类型转换时使用。检查与 main 的差异并修复样式不一致的问题。"
+description_zh: "清除分支中 AI 生成的多余代码。适用于清理 AI 生成代码、删除多余注释、防御性检查或类型断言，会对照 main 的 diff 并修复风格不一致。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

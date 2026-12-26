@@ -1,8 +1,8 @@
 ---
 name: "claude-d3js-skill"
-name_zh: "Claude D3JS 技能"
+name_zh: "《D3.js》交互式可视化"
 description: "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transitions, or interactions. Use this for bespoke visualisations beyond standard charting libraries, whether in React, Vue, Svelte, vanilla JavaScript, or any other environment."
-description_zh: "使用 d3.js 创建交互式数据可视化。在创建自定义图表、图表、网络图、地理可视化或任何需要对视觉元素、过渡或交互进行细粒度控制的复杂的基于 SVG 的数据可视化时，应使用此技能。使用它来实现标准图表库之外的定制可视化，无论是在 React、Vue、Svelte、vanilla JavaScript 还是任何其他环境中。"
+description_zh: "使用 d3.js 创建交互式数据可视化。适用于创建自定义图表、图形、网络图、地理可视化，或任何需要对视觉元素、过渡效果或交互进行精细控制的复杂 SVG 数据可视化。当标准图表库无法满足定制化可视化需求时使用，适用于 React、Vue、Svelte、原生 JavaScript 或其他任何环境。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

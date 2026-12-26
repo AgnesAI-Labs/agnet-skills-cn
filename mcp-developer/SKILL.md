@@ -1,8 +1,8 @@
 ---
 name: "mcp-developer"
-name_zh: "MCP 开发者"
+name_zh: "MCP 开发专家"
 description: "Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. Invoke to implement tool handlers, configure resource providers, set up stdio/HTTP/SSE transport layers, validate schemas with Zod or Pydantic, debug protocol compliance issues, or scaffold complete MCP server/client projects using TypeScript or Python SDKs."
-description_zh: "在构建、调试或扩展将 AI 系统与外部工具和数据源连接的 MCP 服务器或客户端时使用。调用以实现工具处理程序、配置资源提供程序、设置 stdio/HTTP/SSE 传输层、使用 Zod 或 Pydantic 验证架构、调试协议合规性问题或使用 TypeScript 或 Python SDK 构建完整的 MCP 服务器/客户端项目。"
+description_zh: "适用于构建、调试或扩展把 AI 系统连接到外部工具和数据源的 MCP server 或 client 时。可用于实现 tool handler、配置 resource provider、搭建 stdio/HTTP/SSE 传输层、用 Zod 或 Pydantic 校验 schema、排查协议合规问题，或使用 TypeScript 或 Python SDK 搭建完整的 MCP server/client 项目。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

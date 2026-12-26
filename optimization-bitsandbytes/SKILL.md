@@ -1,8 +1,8 @@
 ---
 name: "optimization-bitsandbytes"
-name_zh: "优化 Bitsandbytes"
+name_zh: "《bitsandbytes》量化"
 description: "Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal accuracy loss. Use when GPU memory is limited, need to fit larger models, or want faster inference. Supports INT8, NF4, FP4 formats, QLoRA training, and 8-bit optimizers. Works with HuggingFace Transformers."
-description_zh: "将 LLM 量化为 8 位或 4 位，可减少 50-75% 的内存，同时将精度损失降至最低。当 GPU 内存有限、需要适应更大的模型或想要更快的推理时使用。支持 INT8、NF4、FP4 格式、QLoRA 训练和 8 位优化器。与 HuggingFace 变形金刚一起使用。"
+description_zh: "将 LLM 量化为 8-bit 或 4-bit，显存降低 50-75% 且精度损失极小。适用于显存有限、需要装下更大模型，或希望更快推理时。支持 INT8、NF4、FP4 格式、QLoRA 训练和 8-bit 优化器，可与 HuggingFace Transformers 配合使用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

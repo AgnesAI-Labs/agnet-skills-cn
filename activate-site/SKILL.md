@@ -1,8 +1,8 @@
 ---
 name: "activate-site"
-name_zh: "激活站点"
+name_zh: "《Power Pages》站点激活"
 description: "Activates and provisions a Power Pages website in a Power Platform environment via the Power Platform REST API. Use when the user wants to activate, provision, turn on, or enable a Power Pages website or portal."
-description_zh: "通过 Power Platform REST API 在 Power Platform 环境中激活并配置 Power Pages 网站。当用户想要激活、配置、打开或启用 Power Pages 网站或门户时使用。"
+description_zh: "通过 Power Platform REST API 在 Power Platform 环境中激活并预配 Power Pages 网站。适用于用户想激活、预配、开启或启用 Power Pages 网站或门户时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

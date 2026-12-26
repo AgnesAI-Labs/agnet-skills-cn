@@ -1,8 +1,8 @@
 ---
 name: "elevenlabs-tts"
-name_zh: "ElevenLabs TTS"
+name_zh: "《ElevenLabs》文本转语音"
 description: "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from local config outside the skill."
-description_zh: "使用本地语音配置文件从脚本或内嵌文本生成 ElevenLabs 文本转语音音频。当用户请求 ElevenLabs、文本转语音、TTS、旁白、画外音、语音音频或语音生成时使用；仅从技能外部的本地配置加载语音名称、语音 ID、电子邮件、所有者和特定于帐户的默认值。"
+description_zh: "使用本地语音配置，从脚本或内联文本生成 ElevenLabs 文本转语音音频。适用于用户提到 ElevenLabs、text-to-speech、TTS、旁白、配音、语音音频或语音生成；语音名称、语音 id、邮箱、归属方以及账号级默认值只能从技能外部的本地配置读取。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

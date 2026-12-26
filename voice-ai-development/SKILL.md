@@ -1,8 +1,8 @@
 ---
 name: "voice-ai-development"
-name_zh: "声音 AI 开发"
+name_zh: "语音 AI 开发"
 description: "Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers OpenAI Realtime API, Vapi for voice agents, Deepgram for transcription, ElevenLabs for synthesis, LiveKit for real-time infrastructure, and WebRTC fundamentals. Knows how to build low-latency, production-ready voice experiences. Use when: voice ai, voice agent, speech to text, text to speech, realtime voice."
-description_zh: "构建语音 AI 应用程序的专家 - 从实时语音代理到支持语音的应用程序。涵盖 OpenAI Realtime API、用于语音代理的 Vapi、用于转录的 Deepgram、用于合成的 ElevenLabs、用于实时基础设施的 LiveKit 以及 WebRTC 基础知识。知道如何构建低延迟、可用于生产的语音体验。使用场合：语音ai、语音代理、语音转文本、文本转语音、实时语音。"
+description_zh: "擅长构建语音 AI 应用——从实时语音智能体到支持语音的应用。涵盖 OpenAI Realtime API、用于语音智能体的 Vapi、用于转录的 Deepgram、用于合成的 ElevenLabs、用于实时基础设施的 LiveKit，以及 WebRTC 基础。懂得如何打造低延迟、可用于生产的语音体验。适用于：voice ai、voice agent、speech to text、text to speech、realtime voice。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

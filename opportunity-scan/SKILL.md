@@ -1,8 +1,8 @@
 ---
 name: "opportunity-scan"
-name_zh: "机会扫描"
+name_zh: "改进机会扫描"
 description: "Scan how you actually work with your coding agent and surface what to encode next. Point it at ONE run's artifacts to find what would have prevented a specific failure (the reactive loop — 'that went wrong, what should change in the AI layer?'), or at a window of session logs to find recurring patterns worth building (the proactive scan). Agent-agnostic. Outputs a shape-only HTML report. Use to evolve your system from real usage."
-description_zh: "扫描您实际如何使用编码代理并显示下一步要编码的内容。将其指向一次运行的工件，以查找可以防止特定故障的因素（反应性循环 - “出了问题，AI 层应该更改什么？”），或者指向会话日志窗口，以查找值得构建的重复模式（主动扫描）。与代理无关。输出仅形状的 HTML 报告。用于根据实际使用情况改进您的系统。"
+description_zh: "扫描你与编码智能体实际协作的方式，找出下一步该沉淀成什么。可以把一次运行的产物作为输入，找出本可避免某个具体失败的改进点（反应式循环——“这里出错了，AI 层该改什么？”）；也可以输入一段时段的会话日志，找出值得构建的重复模式（主动扫描）。与具体智能体无关。输出一份只保留结构形态的 HTML 报告。适用于依据真实使用情况演进你的系统。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

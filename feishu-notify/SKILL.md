@@ -1,8 +1,8 @@
 ---
 name: "feishu-notify"
-name_zh: "Feishu 通知"
+name_zh: "飞书通知"
 description: "Send notifications to Feishu/Lark. Internal utility used by other skills, or manually via /feishu-notify. Use when user says \"发飞书\", \"notify feishu\", or other skills need to send status updates."
-description_zh: "向飞书/飞书发送通知。其他技能使用的内部实用程序，或通过 /feishu-notify 手动使用。当用户说“发飞书”、“通知飞书”或其他技能需要发送状态更新时使用。"
+description_zh: "向 Feishu/Lark 发送通知。是其他技能内部使用的工具，也可手动通过 /feishu-notify 调用。当用户说 \"发飞书\"、\"notify feishu\"，或其他技能需要发送状态更新时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "diagnose-deployment"
-name_zh: "诊断部署"
+name_zh: "《Power Pages》部署诊断"
 description: "Surfaces PAC CLI upload errors and Dataverse async operation errors, pattern-matches against a known failure catalog, and optionally auto-fixes identified issues. Use when asked to: \"diagnose deployment\", \"debug deployment\", \"deployment failed\", \"show deployment errors\", \"fix deployment issues\", \"show upload logs\", \"why did my deploy fail\", or \"troubleshoot upload\"."
-description_zh: "显示 PAC CLI 上传错误和 Dataverse 异步操作错误，与已知故障目录进行模式匹配，并可选择自动修复已识别的问题。当被要求执行以下操作时使用：“诊断部署”、“调试部署”、“部署失败”、“显示部署错误”、“修复部署问题”、“显示上传日志”、“为什么我的部署失败”或“排除上传问题”。"
+description_zh: "暴露 PAC CLI 上传错误和 Dataverse 异步操作错误，与已知故障目录做模式匹配，并可选自动修复已识别的问题。适用于用户要求：\"diagnose deployment\"、\"debug deployment\"、\"deployment failed\"、\"show deployment errors\"、\"fix deployment issues\"、\"show upload logs\"、\"why did my deploy fail\" 或 \"troubleshoot upload\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

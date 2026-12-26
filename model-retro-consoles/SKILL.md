@@ -1,8 +1,8 @@
 ---
 name: "model-retro-consoles"
-name_zh: "模型 Retro Consoles"
+name_zh: "复古游戏机建模"
 description: "Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded plastic, readable hardware labels and believable shelf contact."
-description_zh: "在 Three.js 中对老式控制台、有线控制器和米色 CRT 计算机的显示器进行建模。用于仔细检查模制塑料、可读的硬件标签和可信的货架接触。"
+description_zh: "在 Three.js 中建模一组复古游戏机展陈：有线的控制器和一台米色 CRT 电脑。适用于近景检视注塑塑料、清晰可读的硬件标签和可信的货架接触阴影。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

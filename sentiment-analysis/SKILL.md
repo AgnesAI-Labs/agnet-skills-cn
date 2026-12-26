@@ -1,8 +1,8 @@
 ---
 name: "sentiment-analysis"
-name_zh: "情绪分析"
+name_zh: "用户反馈情绪分析"
 description: "Analyze user feedback data to identify segments with sentiment scores, JTBD, and product satisfaction insights. Use when analyzing user feedback at scale, running sentiment analysis on reviews or surveys, or identifying satisfaction patterns."
-description_zh: "分析用户反馈数据，通过情绪评分、JTBD 和产品满意度洞察来识别细分。在大规模分析用户反馈、对评论或调查进行情绪分析或识别满意度模式时使用。"
+description_zh: "分析用户反馈数据，识别用户分群并给出情绪得分、JTBD 和产品满意度洞察。适用于大规模分析用户反馈、对评论或问卷做情绪分析，或找出满意度规律。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

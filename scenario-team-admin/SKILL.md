@@ -1,8 +1,8 @@
 ---
 name: "scenario-team-admin"
-name_zh: "Scenario 团队管理员"
+name_zh: "《Scenario》团队管理"
 description: "Use when administering a Scenario team from an agent through MCP: restricting which models a team or project can run (model access control, allowlist, blocklist), inviting or removing team and project members, changing roles, capping a member's Creative Unit spend, creating or deleting projects, auditing API keys and their roles or scopes, or attributing consumption per user or model. Keywords: governance, model control, consumption cap, spend limit, API key hygiene, team admin, enterprise."
-description_zh: "在通过 MCP 从代理管理场景团队时使用：限制团队或项目可以运行哪些模型（模型访问控制、允许列表、阻止列表）、邀请或删除团队和项目成员、更改角色、限制成员的创意单元支出、创建或删除项目、审核 API 密钥及其角色或范围，或归因每个用户或模型的消耗。关键词：治理、模型控制、消费上限、支出限制、API 密钥卫生、团队管理、企业。"
+description_zh: "当需要通过 MCP 从智能体管理 Scenario 团队时使用：限制团队或项目可运行的模型（模型访问控制、允许列表、阻止列表）、邀请或移除团队与项目成员、变更角色、限制成员 Creative Unit 消费、创建或删除项目、审计 API key 及其角色或权限范围，或按用户或按模型归因消耗。关键词：治理、模型管控、消费上限、支出限额、API key 安全规范、团队管理、企业版。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

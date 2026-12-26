@@ -1,8 +1,8 @@
 ---
 name: "godot-tilemap"
-name_zh: "Godot Tilemap"
+name_zh: "《Godot》TileMap 图块地图"
 description: "Godot 4 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. Use for 2D tile levels in Godot, tiles with no collision, a click on the wrong cell or porting a deprecated TileMap. Not for Unity (`unity-tilemap-2d`), tile art (`create-game-assets`) or generation (`procedural-gen`)."
-description_zh: "使用 TileMapLayer 和 TileSet 的 Godot 4 平铺地图：地图集源、数据层、地形自动平铺以及运行时的 set_cell 或 local_to_map。用于 Godot 中的 2D 平铺关卡，平铺不会发生碰撞、单击错误的单元格或移植已弃用的 TileMap。不适用于 Unity (`unity-tilemap-2d`)、图块艺术 (`create-game-assets`) 或生成 (`procedural-gen`)。"
+description_zh: "用 TileMapLayer 与 TileSet 处理 Godot 4 图块地图：图集源、数据层、地形自动铺设，以及运行时的 set_cell 或 local_to_map。适用于 Godot 中的 2D 图块关卡、图块无碰撞、点击到错误的格子，或迁移已弃用的 TileMap。不适用于 Unity（`unity-tilemap-2d`）、图块美术（`create-game-assets`）或程序化生成（`procedural-gen`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

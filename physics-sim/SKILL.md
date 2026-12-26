@@ -2,7 +2,7 @@
 name: "physics-sim"
 name_zh: "物理模拟"
 description: "Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP."
-description_zh: "Blender 中的刚体、软体和破坏设置，包括约束、单元断裂碎片和通过 MCP 烘焙的缓存。"
+description_zh: "通过 MCP 在 Blender 中设置刚体、柔体与破坏效果，包括约束、Cell Fracture 碎裂碎片与烘焙缓存。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

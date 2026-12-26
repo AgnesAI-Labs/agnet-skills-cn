@@ -1,8 +1,8 @@
 ---
 name: "animation-vocabulary"
-name_zh: "动画词汇"
+name_zh: "动画术语反查"
 description: "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one."
-description_zh: "反向查找术语表，将网页动画或运动效果的模糊描述转化为其准确的术语（“弹出窗口打开时有弹性的东西”→ 弹出；“iOS 橡皮筋滚动”→ 橡皮筋）。当用户询问“当......时它叫什么”，或者在不知道其名称的情况下描述运动效果并希望使用正确的单词来提示 AI 或设计师时使用。用于命名效果，而不是设计或构建效果。"
+description_zh: "反向查阅的术语表，把对网页动画或动效的模糊描述转换成准确术语（「the bouncy thing when a popover opens」→ Pop in；「the iOS rubber-band scroll」→ Rubber-banding）。适用于用户问「what's it called when…」，或描述了某种动效但不知道名称、想找到合适的词来提示 AI 或设计师时。只用于给效果命名，不用于设计或实现。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

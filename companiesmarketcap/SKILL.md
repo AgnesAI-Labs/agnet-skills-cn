@@ -1,8 +1,8 @@
 ---
 name: "companiesmarketcap"
-name_zh: "Companiesmarketcap"
+name_zh: "《CompaniesMarketCap》榜单数据"
 description: "Scraper de CompaniesMarketCap: rankings (marketcap, earnings, revenue, employees, ratios), stock history y ETF holdings. Sin API key."
-description_zh: "Scraper de CompaniesMarketCap：排名（市值、收益、收入、员工、比率）、股票历史 y ETF 持有量。 Sin API 密钥。"
+description_zh: "抓取 CompaniesMarketCap：各类榜单（市值、盈利、营收、员工数、比率）、股票历史与 ETF 持仓。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

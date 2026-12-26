@@ -1,8 +1,8 @@
 ---
 name: "screenshot-feature-extractor"
-name_zh: "截图特征提取器"
+name_zh: "截图功能提取"
 description: "Analyze product screenshots to extract feature lists and generate development task checklists. Use when: (1) Analyzing competitor product screenshots for feature extraction, (2) Generating PRD/task lists from UI designs, (3) Batch analyzing multiple app screens, (4) Conducting competitive analysis from visual references."
-description_zh: "分析产品屏幕截图以提取功能列表并生成开发任务清单。在以下情况下使用：(1) 分析竞争对手产品屏幕截图以提取特征，(2) 从 UI 设计生成 PRD/任务列表，(3) 批量分析多个应用程序屏幕，(4) 根据视觉参考进行竞争分析。"
+description_zh: "分析产品截图以提取功能清单并生成开发任务检查表。适用于：(1) 分析竞品产品截图提取功能；(2) 根据 UI 设计生成 PRD/任务清单；(3) 批量分析多个应用界面；(4) 基于视觉参考做竞品分析。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

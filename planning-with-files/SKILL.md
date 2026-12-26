@@ -1,8 +1,8 @@
 ---
 name: "planning-with-files"
-name_zh: "规划文件"
+name_zh: "文件化规划"
 description: "Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use when starting complex multi-step tasks, research projects, or any task requiring >5 tool calls."
-description_zh: "针对复杂任务实施 Manus 风格的基于文件的规划。创建task_plan.md、findings.md 和progress.md。在启动复杂的多步骤任务、研究项目或任何需要超过 5 次工具调用的任务时使用。"
+description_zh: "为复杂任务实现 Manus 风格的基于文件的规划。创建 task_plan.md、findings.md 和 progress.md。适用于开始复杂的多步骤任务、研究项目，或任何需要超过 5 次工具调用的任务。"
 author: "davila7"
 version: "2.1.2"
 license: MIT

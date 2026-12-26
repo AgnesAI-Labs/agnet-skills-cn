@@ -1,8 +1,8 @@
 ---
 name: "jira-automation"
-name_zh: "Jira 自动化"
+name_zh: "《Jira》自动化（Rube MCP）"
 description: "Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas."
-description_zh: "通过 Rube MCP (Composio) 自动执行 Jira 任务：问题、项目、冲刺、看板、评论、用户。始终首先在工具中搜索当前模式。"
+description_zh: "通过 Rube MCP（Composio）自动化 Jira 任务：issue、项目、sprint、看板、评论、用户。请始终先搜索工具以获取当前 schema。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

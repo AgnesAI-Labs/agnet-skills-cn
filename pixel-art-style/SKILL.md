@@ -2,7 +2,7 @@
 name: "pixel-art-style"
 name_zh: "像素艺术风格"
 description: "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads."
-description_zh: "用于像素渲染、低分辨率纹理或 HD-2D 相邻像素读取的 Blender 资源的像素艺术和纹理元素约束艺术指导。"
+description_zh: "面向像素渲染、低分辨率贴图或接近 HD-2D 像素观感的 Blender 资产，提供像素艺术与像素密度（texel）受限的美术指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

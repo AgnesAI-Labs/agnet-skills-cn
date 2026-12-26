@@ -1,8 +1,8 @@
 ---
 name: "geometry-nodes"
-name_zh: "几何学 Nodes"
+name_zh: "几何节点"
 description: "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP."
-description_zh: "用于程序建模、散射系统、植被、建筑物、管道、电缆和可重复使用的节点组的 Blender 几何节点。用于通过 MCP 生成程序资产和实例化管道。"
+description_zh: "使用 Blender Geometry Nodes 进行程序化建模、散布系统、植被、建筑、管道、线缆与可复用节点组。适用于通过 MCP 实现程序化资产生成与实例化管线。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

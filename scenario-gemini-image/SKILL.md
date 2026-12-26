@@ -1,8 +1,8 @@
 ---
 name: "scenario-gemini-image"
-name_zh: "Scenario Gemini 图像"
+name_zh: "《Scenario》Gemini 图像生成"
 description: "Use when generating or editing images with Google's Gemini image models (Nano Banana) on Scenario via MCP: text-to-image, natural-language instruction editing, identity locking or style transfer from reference images, multi-image fusion, pulling stills from a video clip, Google Search grounding, thinking level tuning, 512 to 4K output, or choosing between Flash, Pro, and Lite. Keywords: Gemini 3.1 Flash, Gemini 3.0 Pro, Gemini 3.1 Lite, Nano Banana 2, Nano Banana Pro, txt2img, img2img."
-description_zh: "通过 MCP 在场景上使用 Google Gemini 图像模型 (Nano Banana) 生成或编辑图像时使用：文本到图像、自然语言指令编辑、参考图像的身份锁定或风格转移、多图像融合、从视频剪辑中提取静态图像、Google 搜索基础、思维水平调整、512 到 4K 输出，或在 Flash、Pro 和 Lite 之间进行选择。关键词：Gemini 3.1 Flash、Gemini 3.0 Pro、Gemini 3.1 Lite、Nano Banana 2、Nano Banana Pro、txt2img、img2img。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Google 的 Gemini 图像模型（Nano Banana）生成或编辑图像：text-to-image、自然语言指令编辑、依据参考图像做身份锁定或风格迁移、多图融合、从视频片段中抽取静帧、Google Search grounding、thinking level 调优、512 至 4K 输出，或在 Flash、Pro 与 Lite 之间选择。关键词：Gemini 3.1 Flash、Gemini 3.0 Pro、Gemini 3.1 Lite、Nano Banana 2、Nano Banana Pro、txt2img、img2img。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

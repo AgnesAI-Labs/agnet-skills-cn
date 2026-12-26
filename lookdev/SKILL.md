@@ -1,8 +1,8 @@
 ---
 name: "lookdev"
-name_zh: "Lookdev"
+name_zh: "外观开发"
 description: "Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP."
-description_zh: "查看 Blender 资源的开发循环，结合材质、照明、相机和屏幕截图比较，直到通过 MCP 正确读取着色。"
+description_zh: "面向 Blender 资产的外观开发闭环，结合材质、灯光、相机与截图对比，直到着色效果正确，通过 MCP 执行。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

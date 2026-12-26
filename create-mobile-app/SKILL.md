@@ -1,8 +1,8 @@
 ---
 name: "create-mobile-app"
-name_zh: "创建移动应用"
+name_zh: "创建 Power Apps 移动应用"
 description: "Use when the user wants to start a new Power Apps mobile app (Expo / React Native / TypeScript, targeting iOS and Android) from scratch."
-description_zh: "当用户想要从头开始启动新的 Power Apps 移动应用（Expo / React Native / TypeScript，针对 iOS 和 Android）时使用。"
+description_zh: "当用户想从零开始创建新的 Power Apps 移动应用（Expo / React Native / TypeScript，面向 iOS 和 Android）时使用。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

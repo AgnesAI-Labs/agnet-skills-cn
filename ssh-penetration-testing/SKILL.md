@@ -2,7 +2,7 @@
 name: "ssh-penetration-testing"
 name_zh: "SSH 渗透测试"
 description: "This skill should be used when the user asks to \"pentest SSH services\", \"enumerate SSH configurations\", \"brute force SSH credentials\", \"exploit SSH vulnerabilities\", \"perform SSH tunneling\", or \"audit SSH security\". It provides comprehensive SSH penetration testing methodologies and techniques."
-description_zh: "当用户要求“渗透测试 SSH 服务”、“枚举 SSH 配置”、“暴力破解 SSH 凭据”、“利用 SSH 漏洞”、“执行 SSH 隧道”或“审核 SSH 安全”时，应使用此技能。它提供了全面的 SSH 渗透测试方法和技术。"
+description_zh: "当用户提出 “pentest SSH services”、“enumerate SSH configurations”、“brute force SSH credentials”、“exploit SSH vulnerabilities”、“perform SSH tunneling” 或 “audit SSH security” 时使用。本技能提供全面的 SSH 渗透测试方法论与技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

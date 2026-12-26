@@ -1,8 +1,8 @@
 ---
 name: "sector-analyst"
-name_zh: "部门分析师"
+name_zh: "板块轮动分析"
 description: "This skill should be used when analyzing sector rotation patterns and market cycle positioning. It fetches sector uptrend data from CSV (no API key required) and optionally accepts chart images for supplementary analysis. Use this skill when the user requests sector rotation analysis, cyclical vs defensive assessment, overbought/oversold identification, or market cycle phase estimation. All analysis and output are conducted in English."
-description_zh: "在分析行业轮动模式和市场周期定位时应使用此技能。它从 CSV 中获取行业上升趋势数据（无需 API 密钥），并可选择接受图表图像以进行补充分析。当用户请求行业轮动分析、周期性与防御性评估、超买/超卖识别或市场周期阶段估计时，请使用此技能。所有分析和输出均以英语进行。"
+description_zh: "本技能适用于分析板块轮动形态和市场周期定位。它从 CSV 读取板块上升趋势数据（无需 API 密钥），并可选择接受图表图片作为补充分析。当用户请求板块轮动分析、周期股与防御股评估、超买/超卖识别或市场周期阶段判断时使用。全部分析与输出均使用英文。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

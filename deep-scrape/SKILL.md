@@ -1,8 +1,8 @@
 ---
 name: "deep-scrape"
-name_zh: "深度抓取"
+name_zh: "Deep Scrape 深度采集"
 description: "Build sourced JSON dossiers on people, companies, or topics with DeepAPI. Use for profiles, prospects, vendor due diligence, or customer research across sources; use deep-research for recommendations."
-description_zh: "使用 DeepAPI 构建有关人员、公司或主题的源 JSON 达析报告。用于资料、潜在客户、供应商尽职调查或跨来源的客户研究；通过深入研究来获取建议。"
+description_zh: "使用 DeepAPI 构建关于人物、公司或主题、带来源引用的 JSON 档案。适用于人物画像、潜在客户挖掘、供应商尽职调查或跨来源的客户调研；需要建议请改用 deep-research。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

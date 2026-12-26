@@ -1,8 +1,8 @@
 ---
 name: "remind"
-name_zh: "提醒"
+name_zh: "回复精简提醒"
 description: "Rewrite the last response simpler and shorter in plain English, prefixed with a 3-5 sentence TLDR of the conversation so far. Manual-only, invoked as /remind."
-description_zh: "用简单的英语重写最后一个更简单、更短的回复，并以到目前为止对话的 3-5 句话 TLDR 为前缀。仅手动，作为 /remind 调用。"
+description_zh: "用更简单、更短的平实英文重写上一条回复，并在开头附上对迄今对话的 3-5 句 TLDR。仅限手动使用，通过 /remind 调用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

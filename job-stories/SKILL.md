@@ -1,8 +1,8 @@
 ---
 name: "job-stories"
-name_zh: "工作 Stories"
+name_zh: "Job Stories 撰写"
 description: "Create job stories using the 'When [situation], I want to [motivation], so I can [outcome]' format with detailed acceptance criteria. Use when writing job stories, creating JTBD-style backlog items, or expressing user situations and motivations."
-description_zh: "使用“当[情况]时，我想要[动机]，这样我可以[结果]”格式创建工作故事，并附有详细的接受标准。在编写工作故事、创建 JTBD 风格的待办事项或表达用户情况和动机时使用。"
+description_zh: "按「When [situation], I want to [motivation], so I can [outcome]」格式撰写 job story，并附详细的验收标准。适用于编写 job story、创建 JTBD 风格的待办条目，或表达用户所处的场景与动机。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

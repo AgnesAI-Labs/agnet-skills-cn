@@ -1,8 +1,8 @@
 ---
 name: "scenario-delete-restore"
-name_zh: "Scenario 删除恢复"
+name_zh: "《Scenario》删除与恢复"
 description: "Use when deleting Scenario assets, models, or collections through MCP, or undoing a deletion: restoring images, videos, or LoRAs deleted by mistake, finding something a user says they deleted, listing what was deleted recently, or cleaning up a project before a bulk delete. Keywords: delete, undelete, restore, recover, undo, trash, bin, recently deleted, 30 days, deleted model, deleted asset, cleanup."
-description_zh: "通过 MCP 删除场景资产、模型或集合或撤消删除时使用：恢复错误删除的图像、视频或 LoRA，查找用户所说的删除内容，列出最近删除的内容，或在批量删除之前清理项目。关键词：删除、取消删除、恢复、恢复、撤消、垃圾箱、垃圾箱、最近删除、30 天、删除的模型、删除的资产、清理。"
+description_zh: "适用于通过 MCP 删除 Scenario 资产、模型或集合，或撤销删除：恢复误删的图像、视频或 LoRA，找回用户声称已删除的内容，列出最近删除的项目，或在批量删除前清理项目。关键词：delete、undelete、restore、recover、undo、trash、bin、recently deleted、30 days、deleted model、deleted asset、cleanup。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

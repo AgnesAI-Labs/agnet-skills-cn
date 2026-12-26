@@ -1,8 +1,8 @@
 ---
 name: "animate-a-station-sign"
-name_zh: "动画车站标志"
+name_zh: "车站标牌动画"
 description: "Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality. Use for the lightbox or room moniker above a door or bed."
-description_zh: "在 Three.js 房间中构建一个带有日文标题的发光车站标志、全面的文本更改、缓存的天气和空气质量。用于门或床上方的灯箱或房间名称。"
+description_zh: "在 Three.js 房间中构建带发光效果的站点标牌，带日文标题、扫动式文字切换、缓存的天气与空气质量信息。适用于门上方或床头上方的灯箱或空间铭牌。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

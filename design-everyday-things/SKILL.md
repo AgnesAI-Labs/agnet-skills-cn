@@ -1,8 +1,8 @@
 ---
 name: "design-everyday-things"
-name_zh: "设计每天 Things"
+name_zh: "《Design of Everyday Things》可用性设计"
 description: "Load before you explain why a button confuses people, redesign a form or device, make a feature easy to find or review a control, even when the user supplies all the facts. Use for \"this is unintuitive\" or \"they press the wrong button\". Scoring a whole interface: ux-heuristics."
-description_zh: "在解释为什么按钮会让人困惑、重新设计表单或设备、使某个功能易于查找或查看控件之前加载，即使用户提供了所有事实。用于“这不直观”或“他们按错了按钮”。对整个界面进行评分：用户体验启发式。"
+description_zh: "在解释某个按钮为什么会让人困惑、重新设计表单或设备、让功能更容易被发现，或审查某个控件之前加载，即使用户已给出全部事实也应加载。适用于「这个不直观」「他们总是按错按钮」。要给整套界面打分，请参考 ux-heuristics。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

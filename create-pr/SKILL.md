@@ -1,8 +1,8 @@
 ---
 name: "create-pr"
-name_zh: "创建 PR"
+name_zh: "创建 Pull Request"
 description: "Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes for review. Follows Sentry's code review guidelines."
-description_zh: "遵循 Sentry 约定创建拉取请求。在打开 PR、编写 PR 描述或准备更改以供审核时使用。遵循 Sentry 的代码审查指南。"
+description_zh: "按 Sentry 规范创建 pull request。适用于发起 PR、撰写 PR 描述或准备改动以供审查，遵循 Sentry 的代码审查指南。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

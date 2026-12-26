@@ -1,8 +1,8 @@
 ---
 name: "top-design"
-name_zh: "精选设计"
+name_zh: "获奖级网站设计"
 description: "Load before you design, fix or review a showpiece website or portfolio, add or speed up scroll animation or 3D, or judge if a striking site works, even with all the facts given. Use for \"make it look like an Awwwards site\" or \"it needs a wow factor\". Everyday product UI: refactoring-ui."
-description_zh: "在设计、修复或审查展示网站或作品集、添加或加速滚动动画或 3D 或判断引人注目的网站是否有效之前加载，即使给出了所有事实。用于“让它看起来像一个 Awwwards 网站”或“它需要一个令人惊叹的因素”。日常产品 UI：refactoring-ui。"
+description_zh: "在设计、修复或评审一个展示型网站或作品集，添加或优化滚动动画与 3D 效果，或判断一个吸睛网站是否真的能用之前加载，即使已给出全部事实也应加载。适用于「做成 Awwwards 那种网站」「需要一个让人惊艳的效果」。日常产品 UI 请参考 refactoring-ui。"
 author: "wondelai"
 version: "1.8.0"
 license: MIT

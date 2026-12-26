@@ -2,7 +2,7 @@
 name: "database-design"
 name_zh: "数据库设计"
 description: "Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases."
-description_zh: "数据库设计原则和决策。架构设计、索引策略、ORM 选择、无服务器数据库。"
+description_zh: "数据库设计原则与决策。模式设计、索引策略、ORM 选型和无服务器数据库。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

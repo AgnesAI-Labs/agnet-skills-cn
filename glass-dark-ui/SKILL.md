@@ -1,8 +1,8 @@
 ---
 name: "glass-dark-ui"
-name_zh: "玻璃黑暗 UI"
+name_zh: "深色玻璃拟态 UI"
 description: "Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-element mask. Use when asked for glass cards, frosted dark hero sections, blur panels, or dark UI systems with gradient/glow borders."
-description_zh: "使用伪元素蒙版构建具有可读对比度、磨砂表面和渐变边框的暗模式玻璃形态界面。当需要玻璃卡、磨砂深色英雄部分、模糊面板或带有渐变/发光边框的深色 UI 系统时使用。"
+description_zh: "构建深色模式玻璃拟态界面，具备可读的对比度、磨砂表面，并用伪元素遮罩实现渐变边框。适用于要求玻璃卡片、磨砂深色主视觉区块、模糊面板，或带渐变/辉光边框的深色 UI 系统时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "linear-automation"
-name_zh: "线性自动化"
+name_zh: "《Linear》自动化（Rube MCP）"
 description: "Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas."
-description_zh: "通过 Rube MCP (Composio) 自动执行线性任务：问题、项目、周期、团队、标签。始终首先在工具中搜索当前模式。"
+description_zh: "通过 Rube MCP（Composio）自动化 Linear 任务：issue、项目、cycle、团队、标签。请始终先搜索工具以获取当前 schema。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

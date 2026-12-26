@@ -1,8 +1,8 @@
 ---
 name: "busybox-on-windows"
-name_zh: "Busybox Windows"
+name_zh: "Windows 上使用 BusyBox"
 description: "How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows."
-description_zh: "如何使用 BusyBox 的 Win32 版本在 Windows 上运行许多标准 UNIX 命令行工具。"
+description_zh: "如何在 Windows 上使用 BusyBox 的 Win32 构建版本运行众多标准 UNIX 命令行工具。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

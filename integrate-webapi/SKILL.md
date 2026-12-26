@@ -1,8 +1,8 @@
 ---
 name: "integrate-webapi"
-name_zh: "整合 Web API"
+name_zh: "《Power Pages》Web API 集成"
 description: "Integrates Power Pages Web API into a site's frontend code with proper permissions and deployment. Orchestrates the full integration lifecycle: code integration, table permissions setup, and deployment for Dataverse CRUD operations. Also supports PAC-downloaded non-SPA sites by preferring native Forms, Lists, and Liquid before custom Web API JavaScript. Use when the user wants to add Web API calls, connect to Dataverse, add data fetching to their frontend, or integrate a non-SPA page with Dataverse."
-description_zh: "通过适当的权限和部署将 Power Pages Web API 集成到站点的前端代码中。协调完整的集成生命周期：代码集成、表权限设置以及 Dataverse CRUD 操作的部署。还通过在自定义 Web API JavaScript 之前优先选择本机表单、列表和 Liquid 来支持 PAC 下载的非 SPA 站点。当用户想要添加 Web API 调用、连接到 Dataverse、向其前端添加数据获取或将非 SPA 页面与 Dataverse 集成时使用。"
+description_zh: "将 Power Pages Web API 集成到站点前端代码中，包含正确的权限与部署。编排完整的集成生命周期：代码集成、表权限设置，以及面向 Dataverse CRUD 操作的部署。也支持 PAC 下载的非 SPA 站点，优先使用原生的 Forms、Lists 和 Liquid，再考虑自定义 Web API JavaScript。适用于用户想添加 Web API 调用、连接 Dataverse、为前端添加数据获取，或让非 SPA 页面与 Dataverse 集成时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

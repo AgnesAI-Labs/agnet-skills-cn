@@ -1,8 +1,8 @@
 ---
 name: "build-rigged-game-assets"
-name_zh: "构建 Rigged 游戏资产"
+name_zh: "绑定游戏资产制作"
 description: "Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation library, sockets, collision contracts, separate character equipment, optimized runtime files, catalog media, and an interactive moveset inspector. Use when generating or importing FBX/GLB game actors; defining character-versus-monster asset requirements; separating swords, shields, helmets, armor, or stowed gear; adding idle, walk, run, attack, hit, dodge, block, cast, or death clips; wiring an asset into gameplay; or adding action and equipment controls plus deterministic tests to a game asset catalog."
-description_zh: "使用主模型、骨架、动画库、套接字、碰撞契约、单独的角色设备、优化的运行时文件、目录媒体和交互式移动检查器来创建、集成或审核可用于生产的装配 3D 角色和怪物。生成或导入 FBX/GLB 游戏 actor 时使用；定义角色与怪物的资产要求；分开剑、盾牌、头盔、盔甲或存放的装备；添加闲置、行走、奔跑、攻击、命中、闪避、格挡、施法或死亡片段；将资产连接到游戏中；或者将动作和设备控制以及确定性测试添加到游戏资产目录中。"
+description_zh: "创建、集成或审查可上线的绑定 3D 角色与怪物，包含主模型、骨架、动画库、插槽、碰撞契约、独立的角色装备、优化后的运行时文件、目录展示媒体，以及可交互的动作集检查器。适用于生成或导入 FBX/GLB 游戏角色；定义角色与怪物各自的资产要求；拆分剑、盾、头盔、盔甲或收纳装备；添加待机、行走、奔跑、攻击、受击、闪避、格挡、施法或死亡动画片段；把资产接入玩法；或为游戏资产目录添加动作与装备控制及确定性测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "github-project-contributor-finder-api-skill"
-name_zh: "GitHub 项目贡献者查找器 API 技能"
+name_zh: "《GitHub》项目与贡献者查找"
 description: "This skill helps users extract GitHub repository project details and contributor contact information using keywords, stars, and update dates. Agent should proactively apply this skill when users express needs like search for GitHub projects by keywords, find top open-source contributors in specific domains, extract developer contacts from GitHub repositories, discover trending repositories with high stars, gather contributor profiles and social links for tech recruiting, retrieve GitHub project descriptions and metrics, build developer communities by finding active contributors, search for repositories updated recently, collect personal website and Twitter links of developers, generate targeted leads for developer tools, or track active open-source contributors for collaboration."
-description_zh: "此技能可帮助用户使用关键字、星号和更新日期提取 GitHub 存储库项目详细信息和贡献者联系信息。当用户表达诸如通过关键字搜索 GitHub 项目、查找特定领域的顶级开源贡献者、从 GitHub 存储库中提取开发人员联系人、发现具有高星级的趋势存储库、收集技术招聘的贡献者资料和社交链接、检索 GitHub 项目描述和指标、通过查找活跃贡献者构建开发人员社区、搜索最近更新的存储库、收集开发人员的个人网站和 Twitter 链接、为开发人员工具生成有针对性的潜在客户或跟踪活跃的开源贡献者进行协作等需求时，代理应主动应用此技能。"
+description_zh: "本 skill 帮助用户根据关键词、star 数和更新日期，提取 GitHub 仓库项目详情与贡献者联系信息。当用户提出以下需求时，Agent 应主动应用本 skill：按关键词搜索 GitHub 项目、查找特定领域的热门开源贡献者、从 GitHub 仓库提取开发者联系方式、发现有高 star 的热门仓库、为技术招聘收集贡献者资料与社交链接、获取 GitHub 项目描述与指标、通过寻找活跃贡献者建设开发者社区、搜索近期更新的仓库、收集开发者的个人网站和 Twitter 链接、为开发者工具生成精准线索，或追踪活跃的开源贡献者以寻求合作。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

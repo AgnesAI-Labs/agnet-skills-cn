@@ -1,8 +1,8 @@
 ---
 name: "us-market-bubble-detector"
-name_zh: "Us 市场气泡检测器"
+name_zh: "美股泡沫检测器"
 description: "Evaluates market bubble risk through quantitative data-driven analysis using the revised Minsky/Kindleberger framework v2.1. Prioritizes objective metrics (Put/Call, VIX, margin debt, breadth, IPO data) over subjective impressions. Features strict qualitative adjustment criteria with confirmation bias prevention. Supports practical investment decisions with mandatory data collection and mechanical scoring. Use when user asks about bubble risk, valuation concerns, or profit-taking timing."
-description_zh: "使用修订后的 Minsky/Kindleberger 框架 v2.1 通过定量数据驱动分析来评估市场泡沫风险。优先考虑客观指标（看跌/看涨期权、VIX、保证金债务、广度、IPO 数据）而不是主观印象。具有严格的定性调整标准和预防确认偏差的特点。通过强制数据收集和机械评分支持实际投资决策。当用户询问泡沫风险、估值问题或获利了结时机时使用。"
+description_zh: "使用修订版 Minsky/Kindleberger 框架 v2.1，通过量化、数据驱动的分析评估市场泡沫风险。优先采用客观指标（Put/Call、VIX、融资余额、市场宽度、IPO 数据）而非主观印象。具备严格的主观调整标准并防止确认偏误。通过强制数据采集和机械化评分支持实际投资决策。适用于用户询问泡沫风险、估值担忧或获利了结时机时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

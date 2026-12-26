@@ -1,8 +1,8 @@
 ---
 name: "genre-narrative-vn"
-name_zh: "流派叙述性的 VN"
+name_zh: "叙事与视觉小说品类"
 description: "Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender."
-description_zh: "Blender 中视觉小说、互动电影、步行模拟器和故事驱动演示空间的艺术指导。"
+description_zh: "为视觉小说、互动电影、步行模拟器（walking simulator）与剧情驱动的展示空间提供 Blender 美术指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

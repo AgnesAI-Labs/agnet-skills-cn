@@ -1,8 +1,8 @@
 ---
 name: "3d-harbour-water"
-name_zh: "3D Harbour 水"
+name_zh: "3D 港湾水面"
 description: "Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride the swell, and wakes that follow turns. Use for night harbours, canals, urban quays, or a game boat whose reflection slides away from the hull."
-description_zh: "在 Three.js 中构建受庇护的海滨，利用码头和标志、雨环、乘浪而行的船只以及转弯后的尾流的深度感知反射。用于夜间港口、运河、城市码头或反射从船体滑落的游船。"
+description_zh: "在 Three.js 中构建有遮蔽的水岸：具备考虑深度的码头与招牌倒影、雨滴涟漪、随浪起伏的船只，以及随转向变化的尾迹。适用于夜间港口、运河、城市码头，或反射会随船体滑离的游戏船只。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "lighting"
-name_zh: "照明"
+name_zh: "灯光照明"
 description: "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP."
-description_zh: "Blender 中的电影和游戏照明包括三点照明、HDRI、恐怖照明、体积、边缘照明和情绪驱动照明。通过 MCP 用于外观开发和场景氛围。"
+description_zh: "Blender 中的影视级与游戏灯光，包括三点布光、HDRI、恐怖感布光、体积光、轮廓光与氛围驱动的照明。适用于通过 MCP 进行外观开发与场景氛围营造。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

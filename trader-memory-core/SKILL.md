@@ -1,8 +1,8 @@
 ---
 name: "trader-memory-core"
-name_zh: "交易员记忆核心"
+name_zh: "交易记忆核心"
 description: "Track investment theses across their lifecycle — from screening idea to closed position with postmortem. Register theses from screener outputs, manage state transitions, attach position sizing, review due dates, and generate postmortem reports with P&L and MAE/MFE analysis. Trigger when user says \"register thesis\", \"track this idea\", \"thesis status\", \"review due\", \"close position\", \"postmortem\", or \"trading journal\"."
-description_zh: "跟踪投资论文的整个生命周期——从筛选创意到通过事后分析结清头寸。从筛选器输出中注册论文、管理状态转换、附加头寸规模、审查截止日期并通过损益和 MAE/MFE 分析生成事后分析报告。当用户说“注册论文”、“跟踪这个想法”、“论文状态”、“到期审查”、“平仓”、“事后剖析”或“交易日志”时触发。"
+description_zh: "端到端跟踪投资论点的生命周期——从筛选想法到平仓后的复盘。可登记筛选器输出的论点、管理状态转换、关联仓位规模、复查到期日期，并生成包含盈亏与 MAE/MFE 分析的复盘报告。当用户说 \"register thesis\"、\"track this idea\"、\"thesis status\"、\"review due\"、\"close position\"、\"postmortem\" 或 \"trading journal\" 时触发。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

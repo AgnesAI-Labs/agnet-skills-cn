@@ -1,8 +1,8 @@
 ---
 name: "invoice-organizer"
-name_zh: "发票组织者"
+name_zh: "发票整理"
 description: "Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical folders. Turns hours of manual bookkeeping into minutes of automated organization."
-description_zh: "通过读取杂乱的文件、提取关键信息、一致地重命名并将其分类到逻辑文件夹中，自动组织发票和收据以进行税务准备。将数小时的手动记账变成数分钟的自动化组织。"
+description_zh: "自动整理发票和收据以备报税：读取杂乱文件、提取关键信息、统一重命名，并整理到合理的文件夹结构中。把数小时的手工记账化为几分钟的自动整理。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

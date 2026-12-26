@@ -1,8 +1,8 @@
 ---
 name: "repo-sync"
-name_zh: "仓库同步"
+name_zh: "repo-sync 自动同步"
 description: "Manage automatic Git syncing on macOS with repo-sync. Use only when the user explicitly invokes /repo-sync."
-description_zh: "使用 repo-sync 管理 macOS 上的自动 Git 同步。仅当用户显式调用 /repo-sync 时使用。"
+description_zh: "使用 repo-sync 管理 macOS 上的 Git 自动同步。仅在用户明确调用 /repo-sync 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "harness-audit"
-name_zh: "马具审计"
+name_zh: "智能体环境审计"
 description: "Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for \"my agent hangs or breaks tests\" or \"review our CLAUDE.md\". Code quality itself: improve-code-quality."
-description_zh: "在编写或修复 AGENTS.md、CLAUDE.md、钩子、MCP 或权限之前加载，审核 AI 编码代理的存储库或让它们在无人值守的情况下运行，即使给出了所有事实。用于“我的代理挂起或破坏测试”或“查看我们的 CLAUDE.md”。代码质量本身：提高代码质量。"
+description_zh: "在编写或修复 AGENTS.md、CLAUDE.md、hooks、MCP 或权限设置，为 AI 编码智能体审计仓库，或让智能体无人值守运行之前加载，即使已给出全部事实也应加载。适用于「我的智能体卡住或者把测试搞挂了」「看看我们的 CLAUDE.md」。代码质量本身请参考 improve-code-quality。"
 author: "wondelai"
 version: "1.3.0"
 license: MIT

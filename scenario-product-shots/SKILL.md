@@ -1,8 +1,8 @@
 ---
 name: "scenario-product-shots"
-name_zh: "Scenario 产品 Shots"
+name_zh: "《Scenario》商品摄影"
 description: "Use when producing product photography with Scenario from a real product photo: e-commerce packshots on white, transparent, or brand backgrounds, lifestyle scenes placing the product in an environment, hero shots for a landing page or marketplace listing, angle and colorway sets, relighting or shadow fixes, or any shot where the label, logo, and shape must stay exact. Keywords: product photo, packshot, e-commerce, lifestyle shot, compositing, relight, label fidelity, catalog."
-description_zh: "在使用真实产品照片的场景制作产品摄影时使用：白色、透明或品牌背景的电子商务包装照片、将产品放置在环境中的生活方式场景、登陆页面或市场列表的英雄照片、角度和色彩设置、重新照明或阴影修复，或者标签、徽标和形状必须保持准确的任何照片。关键词：产品照片、Packshot、电子商务、生活方式拍摄、合成、重新照明、标签保真度、目录。"
+description_zh: "当需要用 Scenario 以真实产品照片为基础产出商品摄影时使用：白底、透明底或品牌背景的电商主图、把产品置入环境的生活场景图、落地页或商城详情页的主视觉、多角度与多配色组图、重新打光或修补阴影，以及任何要求标签、logo 和外形完全不变的镜头。关键词：产品照片、商品主图、电商、场景图、合成、重新打光、标签保真、商品目录。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

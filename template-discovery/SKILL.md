@@ -1,8 +1,8 @@
 ---
 name: "template-discovery"
-name_zh: "模板发现"
+name_zh: "dotnet new 模板发现"
 description: "Helps find, inspect, and compare (at a high level) .NET project templates. Resolves natural-language project descriptions to ranked template matches with pre-filled parameters. USE FOR: finding the right dotnet new template for a task, inspecting a template's parameters and constraints, understanding what a template produces before creating a project, resolving intent like \"web API with auth\" to concrete template + parameters. DO NOT USE FOR: actually creating projects (use template-instantiation), authoring custom templates (use template-authoring), producing a detailed side-by-side comparison (use template-comparison), choosing cross-parameter defaults during creation (use template-smart-defaults), MSBuild or build issues (use dotnet-msbuild plugin), NuGet package management unrelated to template packages."
-description_zh: "帮助查找、检查和比较（高级）.NET 项目模板。将自然语言项目描述解析为具有预填充参数的排名模板匹配。用途：为任务找到正确的 dotnet new 模板，检查模板的参数和约束，在创建项目之前了解模板生成的内容，将“带有身份验证的 Web API”等意图解析为具体模板 + 参数。请勿用于：实际创建项目（使用模板实例化）、创作自定义模板（使用模板创作）、生成详细的并排比较（使用模板比较）、在创建过程中选择跨参数默认值（使用模板智能默认值）、MSBuild 或构建问题（使用 dotnet-msbuild 插件）、与模板包无关的 NuGet 包管理。"
+description_zh: "帮助查找、检查并（在高层级上）比较 .NET 项目模板。把自然语言的项目描述解析为带预填参数的排序模板匹配。适用：为任务找到合适的 dotnet new 模板、检查模板的参数与约束、创建项目前了解模板会产出什么、把 “web API with auth” 这类意图解析为具体模板加参数。不适用于：实际创建项目（改用 template-instantiation）、编写自定义模板（改用 template-authoring）、生成详细的并排对比（改用 template-comparison）、创建时选择跨参数默认值（改用 template-smart-defaults）、MSBuild 或构建问题（改用 dotnet-msbuild 插件）、与模板包无关的 NuGet 包管理。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

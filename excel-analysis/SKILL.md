@@ -1,8 +1,8 @@
 ---
 name: "excel-analysis"
-name_zh: "Excel 分析"
+name_zh: "《Excel》数据分析"
 description: "Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. Use when analyzing Excel files, spreadsheets, tabular data, or .xlsx files."
-description_zh: "分析 Excel 电子表格、创建数据透视表、生成图表并执行数据分析。在分析 Excel 文件、电子表格、表格数据或 .xlsx 文件时使用。"
+description_zh: "分析 Excel 表格、创建数据透视表、生成图表并做数据分析。适用于分析 Excel 文件、表格数据或 .xlsx 文件时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

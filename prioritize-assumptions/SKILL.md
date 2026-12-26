@@ -1,8 +1,8 @@
 ---
 name: "prioritize-assumptions"
-name_zh: "Prioritize Assumptions"
+name_zh: "假设优先级排序"
 description: "Prioritize assumptions using an Impact × Risk matrix and suggest experiments for each. Use when triaging a list of assumptions, deciding what to test first, or applying the assumption prioritization canvas."
-description_zh: "使用影响×风险矩阵对假设进行优先级排序，并为每个假设提出实验建议。在对假设列表进行分类、决定首先测试什么或应用假设优先级画布时使用。"
+description_zh: "使用 Impact × Risk 矩阵为假设排定优先级，并为每条假设建议相应的实验。适用于对假设清单做分诊、决定先测试哪一条，或应用假设优先级画布。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

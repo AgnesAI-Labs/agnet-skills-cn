@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-hard-surface"
-name_zh: "Scenario Zbrush 硬表面"
+name_zh: "《Scenario》ZBrush 硬表面建模"
 description: "Use when modeling hard surface in ZBrush 2026 (sci-fi helmet, weapon, prop, armor plates, mechanical parts, kitbash, vents, panel lines, bolts, concept to game asset), when using ZModeler, Dynamic Subdivision and creasing, Live Boolean, Knife, Clip, Slice or Trim curves, IMM, ArrayMesh, NanoMesh or Panel Loops, or when edges look razor sharp, a Make Boolean Mesh fails or leaves holes, planes look wobbly, Mirror And Weld erased an edit, or ZRemesher ruins a hard-surface part."
-description_zh: "在 ZBrush 2026 中对硬表面（科幻头盔、武器、道具、装甲板、机械零件、kitbash、通风口、面板线、螺栓、游戏资产概念）进行建模时使用，在使用 ZModeler、动态细分和折痕、实时布尔、刀、剪辑、切片或修剪曲线、IMM、ArrayMesh、NanoMesh 或面板循环时使用，或者当边缘看起来非常锋利时，生成布尔网格会失败或留下孔洞，飞机看起来摇摇晃晃，Mirror And Weld 删除了编辑，或者 ZRemesher 破坏了硬表面零件。"
+description_zh: "在 ZBrush 2026 中做硬表面建模时使用（科幻头盔、武器、道具、装甲板、机械零件、kitbash、通风口、面板线、螺栓、从概念到游戏资产），也适用于使用 ZModeler、Dynamic Subdivision 与 creasing、Live Boolean、Knife、Clip、Slice 或 Trim 曲线、IMM、ArrayMesh、NanoMesh 或 Panel Loops；或边缘过于锐利、Make Boolean Mesh 失败或留下孔洞、平面看起来不平整、Mirror And Weld 抹掉了编辑、ZRemesher 毁掉硬表面部件时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

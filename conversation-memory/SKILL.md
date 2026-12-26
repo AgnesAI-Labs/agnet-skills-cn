@@ -1,8 +1,8 @@
 ---
 name: "conversation-memory"
-name_zh: "谈话记忆"
+name_zh: "对话记忆"
 description: "Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persistence, long-term memory, chat history."
-description_zh: "用于 LLM 对话的持久记忆系统，包括短期、长期和基于实体的记忆 使用场合：对话记忆、记住、记忆持久性、长期记忆、聊天历史。"
+description_zh: "面向 LLM 对话的持久化记忆系统，包括短期、长期和基于实体的记忆。适用于：conversation memory、remember、memory persistence、long-term memory、chat history。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

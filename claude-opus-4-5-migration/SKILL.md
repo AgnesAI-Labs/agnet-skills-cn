@@ -1,8 +1,8 @@
 ---
 name: "claude-opus-4-5-migration"
-name_zh: "Claude 作品 4 5 迁移"
+name_zh: "《Opus 4.5》迁移指南"
 description: "Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handles model string updates and prompt adjustments for known Opus 4.5 behavioral differences. Does NOT migrate Haiku 4.5."
-description_zh: "将提示和代码从 Claude Sonnet 4.0、Sonnet 4.5 或 Opus 4.1 迁移到 Opus 4.5。当用户想要更新其代码库、提示或 API 调用以使用 Opus 4.5 时使用。处理模型字符串更新并针对已知的 Opus 4.5 行为差异进行提示调整。不迁移 Haiku 4.5。"
+description_zh: "将提示词和代码从 Claude Sonnet 4.0、Sonnet 4.5 或 Opus 4.1 迁移到 Opus 4.5。当用户想把代码库、提示词或 API 调用升级到 Opus 4.5 时使用。处理模型字符串更新，以及针对已知 Opus 4.5 行为差异的提示词调整。不会迁移 Haiku 4.5。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

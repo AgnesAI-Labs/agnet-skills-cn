@@ -1,8 +1,8 @@
 ---
 name: "scenario-runway"
-name_zh: "Scenario 跑道"
+name_zh: "《Scenario》Runway 视频生成"
 description: "Use when generating or editing video with Runway models on Scenario via MCP: text-to-video or image-to-video from a first frame with Gen4.5 (cinematic motion, sequenced actions, camera choreography), or video-to-video editing of real footage with Aleph 2 (remove objects, swap products, restyle or relight shots, keyframe-pinned reference images, motion and audio preserved). Keywords: Runway ML, Gen4.5, Gen-4.5, Aleph, T2V, I2V, V2V, first frame."
-description_zh: "通过 MCP 在场景上使用 Runway 模型生成或编辑视频时使用：使用 Gen4.5 从第一​​帧进行文本到视频或图像到视频（电影运动、序列动作、摄像机编排），或使用 Aleph 2 对真实素材进行视频到视频编辑（删除对象、交换产品、重新设计或重新点亮镜头、固定关键帧的参考图像、保留运动和音频）。关键词：Runway ML、Gen4.5、Gen-4.5、Aleph、T2V、I2V、V2V、第一帧。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Runway 模型生成或编辑视频时使用：用 Gen4.5 从首帧做文生视频或图生视频（电影感运动、连续动作、镜头编排），或用 Aleph 2 对真实素材做视频到视频编辑（移除物体、替换产品、改变风格或重新打光、关键帧固定的参考图，并保留运动和音频）。关键词：Runway ML、Gen4.5、Gen-4.5、Aleph、T2V、I2V、V2V、首帧。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

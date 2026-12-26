@@ -1,8 +1,8 @@
 ---
 name: "diagnose-flow"
-name_zh: "诊断流量"
+name_zh: "《Power Automate》失败运行深度诊断"
 description: "Deep autonomous diagnosis of a failed flow run. Provide environment, flow, and run IDs. Use when the user asks to diagnose or deeply investigate a specific failed flow run."
-description_zh: "对失败的流程运行进行深度自主诊断。提供环境、流程和运行 ID。当用户要求诊断或深入调查特定失败的流程运行时使用。"
+description_zh: "对失败的流程运行进行深度自主诊断，需要提供环境、流程和运行 ID。适用于用户要求诊断或深入调查某次具体的失败流程运行时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

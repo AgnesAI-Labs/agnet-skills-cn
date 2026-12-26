@@ -1,8 +1,8 @@
 ---
 name: "anthropic-prompt-engineer"
-name_zh: "Anthropic 提示词工程师"
+name_zh: "《Anthropic》提示词工程"
 description: "Master Anthropic's prompt engineering techniques to generate new prompts or improve existing ones using best practices for Claude AI models."
-description_zh: "掌握 Anthropic 的提示工程技术，使用 Claude AI 模型的最佳实践生成新提示或改进现有提示。"
+description_zh: "掌握 Anthropic 的提示词工程技巧，运用 Claude AI 模型的最佳实践生成新提示词或改进现有提示词。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

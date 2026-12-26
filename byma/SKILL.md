@@ -1,8 +1,8 @@
 ---
 name: "byma"
-name_zh: "Byma"
+name_zh: "《BYMA》阿根廷市场数据"
 description: "Datos de mercado de BYMA (Bolsas y Mercados Argentinos) via API publica: paneles de acciones lideres, CEDEARs, bonos soberanos, LECAPs/BONCAPs, ONs corporativas, cauciones, opciones y SENEBI. Historicos OHLCV de instrumentos e indices (MERVAL, BURCAP). Ficha tecnica de bonos con cronograma de amortizacion. Sin API key."
-description_zh: "通过 API publica 获取 Mercado de BYMA（Bolsas y Mercados Argentinos）：panes de acciones lideres、CEDEARs、bonos soberanos、LECAPs/BONCAPs、ONs corporativas、cauciones、opciones 和 SENEBI。 Historicos OHLCV de Instrumentos e 指数（MERVAL、BURCAP）。 Ficha tecnica de Bonos con cronograma de amortizacion。 Sin API 密钥。"
+description_zh: "通过公开 API 获取 BYMA（Bolsas y Mercados Argentinos）的市场数据：龙头股、CEDEAR、主权债、LECAP/BONCAP、公司债（ON）、cauciones、期权与 SENEBI 面板。提供工具与指数（MERVAL、BURCAP）的历史 OHLCV。含带摊销日程的债券技术资料。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

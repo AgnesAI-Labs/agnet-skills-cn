@@ -1,8 +1,8 @@
 ---
 name: "build-daily-inspiration-sites"
-name_zh: "构建每日灵感 Sites"
+name_zh: "每日灵感站点搭建"
 description: "Turn a completed daily UI inspiration capture into exactly five original landing-page builds, one per separate Codex task, using Sites. Use when the user asks to turn the daily inspiration references, a five-item UI prompt pack, or a dated `*-ui-inspiration-capture` article into distinct HTML landing pages while changing the source brands, names, copy, people, numbers, pricing, claims, and imagery."
-description_zh: "使用站点将完成的每日 UI 灵感捕获转化为五个原始登陆页面构建，每个单独的 Codex 任务一个。当用户要求将每日灵感参考、包含五个项目的 UI 提示包或过时的“*-ui-inspiration-capture”文章转换为不同的 HTML 登陆页面，同时更改源品牌、名称、副本、人员、数字、定价、声明和图像时使用。"
+description_zh: "把一份完成的每日 UI 灵感采集转换成恰好五个原创落地页构建，每个都在独立的 Codex 任务中用 Sites 完成。适用于用户要求把每日灵感参考、五条式 UI 提示词包，或某篇带日期的 `*-ui-inspiration-capture` 文章变成各不相同的 HTML 落地页，同时更替原素材的品牌、名称、文案、人物、数字、价格、宣称和图像。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

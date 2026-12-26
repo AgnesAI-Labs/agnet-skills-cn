@@ -1,8 +1,8 @@
 ---
 name: "observability-langsmith"
-name_zh: "可观测性 Langsmith"
+name_zh: "《LangSmith》可观测性"
 description: "LLM observability platform for tracing, evaluation, and monitoring. Use when debugging LLM applications, evaluating model outputs against datasets, monitoring production systems, or building systematic testing pipelines for AI applications."
-description_zh: "用于追踪、评估和监控的 LLM 可观察性平台。在调试 LLM 应用程序、根据数据集评估模型输出、监控生产系统或为 AI 应用程序构建系统测试管道时使用。"
+description_zh: "用于追踪、评估和监控的 LLM 可观测性平台。适用于调试 LLM 应用、依据数据集评估模型输出、监控生产系统，或为 AI 应用构建系统化测试流水线。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

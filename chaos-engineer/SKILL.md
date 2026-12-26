@@ -1,8 +1,8 @@
 ---
 name: "chaos-engineer"
-name_zh: "混乱工程师"
+name_zh: "混沌工程"
 description: "Designs chaos experiments, creates failure injection frameworks, and facilitates game day exercises for distributed systems — producing runbooks, experiment manifests, rollback procedures, and post-mortem templates. Use when designing chaos experiments, implementing failure injection frameworks, or conducting game day exercises. Invoke for chaos experiments, resilience testing, blast radius control, game days, antifragile systems, fault injection, Chaos Monkey, Litmus Chaos."
-description_zh: "设计混沌实验，创建故障注入框架，并促进分布式系统的游戏日练习 - 生成运行手册、实验清单、回滚程序和事后分析模板。在设计混沌实验、实施故障注入框架或进行比赛日练习时使用。调用混沌实验、弹性测试、爆炸半径控制、游戏日、反脆弱系统、故障注入、Chaos Monkey、Litmus Chaos。"
+description_zh: "为分布式系统设计混沌实验、创建故障注入框架并主持 game day 演练——产出运行手册、实验清单、回滚流程和事后复盘模板。适用于设计混沌实验、实现故障注入框架或开展 game day 演练时。可用于混沌实验、韧性测试、爆炸半径控制、game day、反脆弱系统、故障注入、Chaos Monkey、Litmus Chaos 等场景。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

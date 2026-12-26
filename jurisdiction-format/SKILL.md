@@ -1,8 +1,8 @@
 ---
 name: "jurisdiction-format"
-name_zh: "管辖权格式化"
+name_zh: "专利文件国家格式转换"
 description: "Compile patent application into jurisdiction-specific filing format. Use when user says \"格式转换\", \"jurisdiction format\", \"国家格式\", \"compile patent\", or wants formatted patent documents for CN/US/EP filing."
-description_zh: "将专利申请编译成特定司法管辖区的提交格式。当用户说“格式转换”、“司法管辖区格式”、“国家格式”、“编译专利”或想要格式化专利文件以进行 CN/US/EP 备案时使用。"
+description_zh: "把专利申请整理成特定法域要求的提交格式。当用户说 \"格式转换\"、\"jurisdiction format\"、\"国家格式\"、\"compile patent\"，或想要 CN/US/EP 提交用的格式化专利文档时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "deep-research-notebooklm"
-name_zh: "深度研究 Notebooklm"
+name_zh: "《NotebookLM》深度研究"
 description: "Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitive intel, trend analysis, prospect research) using Google NotebookLM as the research engine, then delivers formatted briefs and optional studio artifacts (slides, audio podcasts, videos, infographics, reports, mind maps)."
-description_zh: "由 NotebookLM MCP 提供支持的深入研究技能。使用 Google NotebookLM 作为研究引擎进行结构化多源研究（市场分析、竞争情报、趋势分析、前景研究），然后提供格式化的简报和可选的工作室工件（幻灯片、音频播客、视频、信息图表、报告、思维导图）。"
+description_zh: "由 NotebookLM MCP 驱动的深度研究技能。以 Google NotebookLM 为研究引擎，开展结构化的多来源研究（市场分析、竞品情报、趋势分析、潜在客户调研），随后输出格式化简报以及可选的 studio 产物（幻灯片、音频播客、视频、信息图、报告、思维导图）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "biomni"
-name_zh: "Biomni"
+name_zh: "《Biomni》生物医学智能体"
 description: "Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biomedical research including CRISPR screening design, single-cell RNA-seq analysis, ADMET prediction, GWAS interpretation, rare disease diagnosis, or lab protocol optimization. Leverages LLM reasoning with code execution and integrated biomedical databases."
-description_zh: "自主生物医学人工智能代理框架，用于执行基因组学、药物发现、分子生物学和临床分析等复杂的研究任务。在进行多步骤生物医学研究时使用此技能，包括 CRISPR 筛选设计、单细胞 RNA-seq 分析、ADMET 预测、GWAS 解释、罕见疾病诊断或实验室方案优化。利用法学硕士推理与代码执行和集成生物医学数据库。"
+description_zh: "用于执行基因组学、药物研发、分子生物学和临床分析等复杂研究任务的自主式生物医学 AI 智能体框架。适用于多步骤生物医学研究，包括 CRISPR 筛选设计、单细胞 RNA-seq 分析、ADMET 预测、GWAS 解读、罕见病诊断或实验室方案优化。结合 LLM 推理、代码执行和集成的生物医学数据库。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

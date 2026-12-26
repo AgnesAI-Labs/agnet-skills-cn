@@ -1,8 +1,8 @@
 ---
 name: "datadog-cli"
-name_zh: "Datadog CLI"
+name_zh: "Datadog CLI 日志监控"
 description: "Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability."
-description_zh: "Datadog CLI 用于搜索日志、查询指标、跟踪请求和管理仪表板。在调试生产问题或使用 Datadog 可观察性时使用此功能。"
+description_zh: "用于搜索日志、查询指标、追踪请求和管理仪表盘的 Datadog CLI。在调试生产问题或处理 Datadog 可观测性数据时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

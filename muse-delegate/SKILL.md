@@ -1,8 +1,8 @@
 ---
 name: "muse-delegate"
-name_zh: "缪斯代表"
+name_zh: "《Muse Code》代码委派"
 description: "Delegate a coding task to Muse Code (`muse`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Muse — phrasings like \"have Muse do X\", \"delegate this to Muse\", \"run it through Muse\", or \"use Muse to implement/fix/refactor\" — or wants to run a queue of coding tasks through Muse while staying the reviewer. Prefer it when the user will review the diff and commit it themselves. It applies only when the user wants that separate `muse exec` implementer run: if you are Muse yourself and the user simply asks you to write the code, do it directly. DO NOT USE for tasks small enough to do inline."
-description_zh: "将编码任务委托给 Muse Code (`muse`) 作为后台实现者，然后检查其差异并自行着陆。每当用户想要将实现工作交给 Muse 时（例如“让 Muse 执行 X”、“将其委托给 Muse”、“通过 Muse 运行它”或“使用 Muse 来实现/修复/重构”等措辞）或者想要通过 Muse 运行一系列编码任务同时保持审阅者身份，请使用此选项。当用户自己查看差异并提交时更喜欢它。它仅适用于当用户希望单独的“muse exec”实现器运行时：如果您自己是 Muse 并且用户只是要求您编写代码，请直接执行。不要用于小到足以内联执行的任务。"
+description_zh: "把编码任务委派给 Muse Code（`muse`）作为后台实现者，然后自己审查其 diff 并落地。适用于用户想把实现工作交给 Muse 时——例如「have Muse do X」「delegate this to Muse」「run it through Muse」「use Muse to implement/fix/refactor」——或想通过 Muse 跑一批编码任务、自己保持审查者角色时。当用户会自己审查 diff 并提交时优先使用。仅适用于用户希望运行那个独立的 `muse exec` 实现者时：如果你自己就是 Muse，用户只是让你写代码，那就直接写。不适用于小到可以直接内联完成的任务。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "claude-code-guide"
-name_zh: "Claude 代码指南"
+name_zh: "《Claude Code》使用指南"
 description: "Master guide for using Claude Code effectively. Includes configuration templates, prompting strategies \"Thinking\" keywords, debugging techniques, and best practices for interacting with the agent."
-description_zh: "有效使用克劳德代码的大师指南。包括配置模板、提示策略“思考”关键字、调试技巧以及与代理交互的最佳实践。"
+description_zh: "高效使用 Claude Code 的权威指南。包含配置模板、提示策略（“Thinking” 关键词）、调试技巧，以及与智能体交互的最佳实践。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

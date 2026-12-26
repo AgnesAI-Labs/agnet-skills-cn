@@ -1,8 +1,8 @@
 ---
 name: "keep-track"
-name_zh: "保留轨道"
+name_zh: "话题决策追踪"
 description: "Keep track of open topics and decisions. Use when the user says \"keep-track\" or asks to keep a running list of remaining items."
-description_zh: "跟踪开放的主题和决策。当用户说“保持跟踪”或要求保留剩余项目的运行列表时使用。"
+description_zh: "追踪未决话题和决策。适用于用户说 “keep-track” 或要求维护一份剩余事项的持续清单时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

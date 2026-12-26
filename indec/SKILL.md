@@ -1,8 +1,8 @@
 ---
 name: "indec"
-name_zh: "Indec"
+name_zh: "《INDEC》官方时间序列"
 description: "Datos macro y sociales de Argentina via la API oficial Series de Tiempo del Estado (apis.datos.gob.ar/series). ~4250 series del INDEC + BCRA + Min Economia + Sec Trabajo. Sin auth, sin API key. IPC nacional, EMAE, IPI, ISAC, EPH (desempleo), pobreza, comercio exterior, salarios (RIPTE, SMVM), tipo de cambio, reservas, REM expectativas. Transformaciones builtin (% YoY, % YTD, change) y agregacion temporal (daily→monthly→yearly) server-side. La API mas estable y mejor documentada del repo."
-description_zh: "通过 API 官方系列 de Tiempo del Estado (apis.datos.gob.ar/series) 获取阿根廷宏观和社会数据。 ~4250 系列 del INDEC + BCRA + Min Economia + Sec Trabajo。 Sin 身份验证，Sin API 密钥。 IPC nacional、EMAE、IPI、ISAC、EPH（desempleo）、pobreza、comercio external、salarios（RIPTE、SMVM）、tipo de cambio、reservas、REM Expectativas。内置转换（% YoY、% YTD、变化）和时间聚合（每日→每月→每年）服务器端。 API 是稳定的，并且有重要的存储库文档。"
+description_zh: "通过官方 Series de Tiempo API（apis.datos.gob.ar/series）获取阿根廷宏观与社会数据。约 4250 个来自 INDEC + BCRA + 经济部 + 劳动部的序列。无需认证、无需 API key。涵盖全国 IPC、EMAE、IPI、ISAC、EPH（失业率）、贫困、对外贸易、工资（RIPTE、SMVM）、汇率、储备、REM 预期。服务端支持内置变换（% YoY、% YTD、change）与时间聚合（日→月→年）。是本仓库最稳定且文档最完善的 API。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

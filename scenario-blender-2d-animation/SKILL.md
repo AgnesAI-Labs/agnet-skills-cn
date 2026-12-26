@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-2d-animation"
-name_zh: "Scenario Blender 2D 动画"
+name_zh: "《Scenario》Blender 2D 动画"
 description: "Use when a 2D side-scroller shot, platformer cutscene, game trailer or parallax animation has to be built in Blender from Scenario-generated pictures (flat image cards, an orthographic camera, keyed jumps, rigid-body props), or when a finished shot needs a new theme or look without re-animating. Also use when image planes in Blender float above the ground, a tiled parallax layer shows a seam, or physics props leave the picture plane."
-description_zh: "当必须使用场景生成的图片（平面图像卡、正交相机、键控跳跃、刚体道具）在 Blender 中构建 2D 横向卷轴游戏镜头、平台游戏过场动画、游戏预告片或视差动画时，或者当完成的镜头需要新主题或外观而无需重新制作动画时，可使用此功能。当 Blender 中的图像平面漂浮在地面上方、平铺视差层显示接缝或物理道具离开图像平面时也可使用。"
+description_zh: "适用于需要用 Scenario 生成的图片在 Blender 中制作 2D 横版卷轴镜头、平台跳跃游戏过场、游戏预告片或视差动画时（平面图片卡片、正交相机、关键帧跳跃、刚体道具），或已完成镜头需要换新主题或风格而无需重新做动画时。也适用于 Blender 中的图片平面悬浮在地面上方、平铺视差层出现接缝，或物理道具越出画面平面的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

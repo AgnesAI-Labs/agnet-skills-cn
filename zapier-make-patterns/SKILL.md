@@ -1,8 +1,8 @@
 ---
 name: "zapier-make-patterns"
-name_zh: "Zapier 使 Patterns"
+name_zh: "《Zapier》与 Make 自动化模式"
 description: "No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes without writing code. But no-code doesn't mean no-complexity - these platforms have their own patterns, pitfalls, and breaking points. This skill covers when to use which platform, how to build reliable automations, and when to graduate to code-based solutions. Key insight: Zapier optimizes for simplicity and integrations (7000+ apps), Make optimizes for power"
-description_zh: "无代码自动化使工作流程构建民主化。 Zapier 和 Make（以前称为 Integromat）让非开发人员无需编写代码即可实现业务流程自动化。但无代码并不意味着没有复杂性——这些平台有自己的模式、陷阱和突破点。这项技能涵盖何时使用哪个平台、如何构建可靠的自动化以及何时升级到基于代码的解决方案。关键见解：Zapier 针对简单性和集成进行了优化（7000 多个应用程序），Make 针对功能进行了优化"
+description_zh: "无代码自动化让工作流搭建大众化。Zapier 和 Make（原 Integromat）让非开发者无需写代码即可自动化业务流程。但无代码不等于无复杂度——这些平台有自己的模式、陷阱和瓶颈。本技能涵盖何时选用哪个平台、如何构建可靠的自动化，以及何时应升级到基于代码的方案。关键洞察：Zapier 侧重简单与集成数量（7000+ 应用），Make 侧重强大能力。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

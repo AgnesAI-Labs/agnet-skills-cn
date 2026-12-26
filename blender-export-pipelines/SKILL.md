@@ -1,8 +1,8 @@
 ---
 name: "blender-export-pipelines"
-name_zh: "Blender 出口流水线"
+name_zh: "《Blender》导出验证"
 description: "Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, glTF/GLB and USD. Choose axes, clips and scale. Re-import the delivery to compare dimensions, UVs, materials, skin, morph targets and animated vertex positions. Diagnose broken deformation or round-trip losses."
-description_zh: "将资源以 FBX、glTF/GLB 和 USD 格式导出到 Unity、Unreal、Roblox、Godot 或网络。选择轴、剪辑和比例。重新导入交付以比较尺寸、UV、材质、皮肤、变形目标和动画顶点位置。诊断破损变形或往返损失。"
+description_zh: "以 FBX、glTF/GLB 和 USD 格式把资产导出到 Unity、Unreal、Roblox、Godot 或网页端，选择坐标轴、动画片段与缩放。重新导入交付物以比对尺寸、UV、材质、蒙皮、形态目标与动画顶点位置。诊断变形破损或往返转换损失。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

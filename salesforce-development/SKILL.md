@@ -1,8 +1,8 @@
 ---
 name: "salesforce-development"
-name_zh: "Salesforce 开发"
+name_zh: "《Salesforce》平台开发"
 description: "Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes, REST/Bulk APIs, Connected Apps, and Salesforce DX with scratch orgs and 2nd generation packages (2GP). Use when: salesforce, sfdc, apex, lwc, lightning web components."
-description_zh: "Salesforce 平台开发的专家模式，包括 Lightning Web 组件 (LWC)、Apex 触发器和类、REST/批量 API、连接应用程序以及具有临时组织和第二代包 (2GP) 的 Salesforce DX。使用场合：salesforce、sfdc、apex、lwc、lightning web 组件。"
+description_zh: "Salesforce 平台开发的专业模式，包括 Lightning Web Components（LWC）、Apex 触发器与类、REST/Bulk API、Connected Apps，以及使用 scratch org 和第二代包（2GP）的 Salesforce DX。触发关键词：salesforce、sfdc、apex、lwc、lightning web components。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

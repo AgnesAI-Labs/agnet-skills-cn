@@ -1,8 +1,8 @@
 ---
 name: "writing-rules"
-name_zh: "写作 Rules"
+name_zh: "《Hookify》规则编写"
 description: "This skill should be used when the user asks to \"create a hookify rule\", \"write a hook rule\", \"configure hookify\", \"add a hookify rule\", or needs guidance on hookify rule syntax and patterns."
-description_zh: "当用户要求“创建 hookify 规则”、“编写 hookify 规则”、“配置 hookify”、“添加 hookify 规则”或需要 hookify 规则语法和模式的指导时，应使用此技能。"
+description_zh: "当用户要求 \"create a hookify rule\"、\"write a hook rule\"、\"configure hookify\"、\"add a hookify rule\"，或需要 hookify 规则语法与模式方面的指导时使用。"
 author: "davila7"
 version: "0.1.0"
 license: MIT

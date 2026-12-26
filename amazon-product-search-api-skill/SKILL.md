@@ -1,8 +1,8 @@
 ---
 name: "amazon-product-search-api-skill"
-name_zh: "Amazon 产品搜索 API 技能"
+name_zh: "《Amazon》商品搜索自动化"
 description: "This skill is designed to help users automatically extract product data from Amazon search results. The Agent should proactively apply this skill when users request searching for products related to keywords, finding best-selling items from specific brands, monitoring product prices and availability on Amazon, extracting product listings for market research, collecting product ratings and review counts for competitive analysis, finding specific products with a maximum count, searching Amazon in different languages for localized results, tracking monthly sales estimates for brand products, gathering product URLs and titles for a product catalog, scanning Amazon for Best Seller tags in a specific category, monitoring shipping and delivery information for brand items, building a structured dataset of Amazon search results."
-description_zh: "该技能旨在帮助用户自动从亚马逊搜索结果中提取产品数据。当用户请求搜索与关键字相关的产品、查找特定品牌的畅销商品、监控亚马逊上的产品价格和可用性、提取产品清单以进行市场研究、收集产品评级和评论计数以进行竞争分析、查找最大数量的特定产品、以不同语言搜索亚马逊以获得本地化结果、跟踪品牌产品的每月销售估算、收集产品目录的产品 URL 和标题、扫描亚马逊特定类别中的畅销标签、监控品牌商品的运输和交付信息、构建结构化的结构化产品时，代理应主动应用此技能。亚马逊搜索结果数据集。"
+description_zh: "本技能用于帮助用户自动从 Amazon 搜索结果中提取商品数据。当用户提出以下需求时，智能体应主动应用本技能：搜索与关键词相关的商品、查找指定品牌的畅销商品、监控 Amazon 商品价格与库存、提取商品列表用于市场调研、收集商品评分与评价数用于竞品分析、按最大数量限制查找指定商品、在不同语言站点搜索 Amazon 以获得本地化结果、跟踪品牌商品的月销量估算、收集商品 URL 与标题以建立商品目录、扫描 Amazon 特定品类的 Best Seller 标签、监控品牌商品的配送信息、构建 Amazon 搜索结果的结构化数据集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

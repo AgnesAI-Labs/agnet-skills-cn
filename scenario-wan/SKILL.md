@@ -1,8 +1,8 @@
 ---
 name: "scenario-wan"
-name_zh: "Scenario 万"
+name_zh: "《Scenario》Wan 视频生成"
 description: "Use when generating or editing video with Wan models on Scenario via MCP: text-to-video, image-to-video with first and last frames, reference-to-video from images, clips, and audio, video from a document or web page, instruction-based video editing, character motion transfer or person replacement (Animate), native audio, or replacing a deprecated Wan member. Keywords: Wan 3.0, 3.0 Prime, 2.7, 2.6, 2.5, 2.2, 2.1, Alibaba, T2V, I2V, R2V, V2V."
-description_zh: "通过 MCP 在场景上使用 Wan 模型生成或编辑视频时使用：文本到视频、带有第一帧和最后一帧的图像到视频、图像、剪辑和音频的视频参考、文档或网页的视频、基于指令的视频编辑、角色动作传输或人员替换 (Animate)、本机音频或替换已弃用的 Wan 成员。关键词：万3.0、3.0 Prime、2.7、2.6、2.5、2.2、2.1、阿里巴巴、T2V、I2V、R2V、V2V。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Wan 模型生成或编辑视频时使用：文生视频、带首尾帧的图生视频、基于图片/片段/音频的参考转视频、从文档或网页生成视频、基于指令的视频编辑、角色动作迁移或人物替换（Animate）、原生音频，或替换已弃用的 Wan 成员。关键词：Wan 3.0、3.0 Prime、2.7、2.6、2.5、2.2、2.1、Alibaba、T2V、I2V、R2V、V2V。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "staggered-word-reveal"
-name_zh: "Staggered Word 揭示"
+name_zh: "错落词级文字显现"
 description: "Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy, section intros, and short marketing text that needs a cinematic staggered reveal with IntersectionObserver or in-view detection."
-description_zh: "创建微妙的逐字编辑文本，显示动画，其中每个单词进入视口后会淡出并升起到位。用于需要通过 IntersectionObserver 或视图内检测进行电影交错显示的高级组合标题、英雄文案、章节介绍和简短的营销文本。"
+description_zh: "创建细腻的编辑风逐词文字显现动画：每个词进入视口后淡入并上移到位。适用于高端作品集标题、主视觉文案、分区引言和短的营销文字，需要借助 IntersectionObserver 或视口内检测实现电影感错落显现时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

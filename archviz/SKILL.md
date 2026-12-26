@@ -1,8 +1,8 @@
 ---
 name: "archviz"
-name_zh: "Archviz"
+name_zh: "建筑可视化"
 description: "Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP."
-description_zh: "Blender 中的室内/室外建筑可视化，具有真实世界比例、摄像机构图、PBR 材料以及通过 MCP 交付的静态/动画。"
+description_zh: "在 Blender 中进行室内/室外建筑可视化，包含真实世界尺度、镜头构图、PBR 材质，以及静帧/动画交付，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

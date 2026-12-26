@@ -1,8 +1,8 @@
 ---
 name: "3d-wood-material"
-name_zh: "3D 木头材料"
+name_zh: "3D 木质材质"
 description: "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood boards, benches, carved panels, tool handles, joinery, floors, and any request to make 3D wood look real, detailed, or less like a tiled photo or plastic."
-description_zh: "为 Three.js 构建令人信服的木材作为一种程序性 MeshPhysicalMaterial，具有年轮、大教堂形状、孔隙、髓质射线、格子、工具痕迹、末端纹理以及油、蜡或漆饰面，因此纹理会遵循形状并在没有图像纹理的情况下保留宏观特写镜头。用于木板、长凳、雕刻面板、工具手柄、细木工制品、地板以及任何使 3D 木材看起来真实、细致或不像平铺照片或塑料的要求。"
+description_zh: "用单个程序化 MeshPhysicalMaterial 为 Three.js 构建逼真的木材：年轮、山纹、木孔、木射线、开裂、刀痕、端面纹理，以及油、蜡或漆面的涂装，让木纹随形体走向并在微距特写下依然真实，无需图像贴图。适用于木板、长凳、雕刻面板、工具手柄、榫卯、地板，以及任何想让 3D 木材看起来真实、细腻、不像平铺贴图或塑料的需求。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

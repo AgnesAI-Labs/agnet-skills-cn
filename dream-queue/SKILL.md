@@ -1,8 +1,8 @@
 ---
 name: "dream-queue"
-name_zh: "梦想队列"
+name_zh: "《Dream Queue》日终规划"
 description: "End-of-day review that turns the project's real state into a short, prioritized plan for tomorrow morning. Invoke it before writing any end-of-day summary, wrap-up, handoff or next-day plan, when the user is done for the night (\"before bed\", \"done for today\", \"wrap up\", \"what should I start with tomorrow\", \"buenas noches\", \"cierro por hoy\", \"me voy a dormir\"). Also use the next morning (\"good morning\", \"where was I\", \"what's first today\") to reload the last plan and check it still holds."
-description_zh: "日终审查将项目的真实状态转化为明天早上的简短、优先的计划。当用户完成晚上的工作（“睡前”、“今天完成”、“总结”、“明天我应该开始做什么”、“buenas noches”、“cierro por hoy”、“me voy a dormir”）时，在编写任何日终总结、总结、交接或第二天计划之前调用它。还可以使用第二天早上（“早上好”、“我在哪里”、“今天第一件事是什么”）来重新加载上一个计划并检查它是否仍然有效。"
+description_zh: "日终复盘，把项目的真实状态转化为明天早晨简短、按优先级排序的计划。在撰写任何日终总结、收尾、交接或次日计划之前调用，或在用户结束当晚工作时调用（\"before bed\"、\"done for today\"、\"wrap up\"、\"what should I start with tomorrow\"、\"buenas noches\"、\"cierro por hoy\"、\"me voy a dormir\"）。次日早晨也使用（\"good morning\"、\"where was I\"、\"what's first today\"）来重新加载上一份计划并检查是否仍然成立。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

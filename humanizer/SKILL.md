@@ -1,8 +1,8 @@
 ---
 name: "humanizer"
-name_zh: "人性化者"
+name_zh: "《Humanizer》去除 AI 写作痕迹"
 description: "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Based on Wikipedia's comprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including: inflated symbolism, promotional language, superficial -ing analyses, vague attributions, em dash overuse, rule of three, AI vocabulary words, negative parallelisms, and excessive conjunctive phrases. Credits: Original skill by @blader - https://github.com/blader/humanizer"
-description_zh: "从文本中删除人工智能生成的文字痕迹。在编辑或审阅文本时使用，使其听起来更自然、更人性化。基于维基百科的综合“人工智能写作的标志”指南。检测并修复模式，包括：夸大的象征意义、促销语言、肤浅的分析、模糊的归因、破折号过度使用、三法则、人工智能词汇、负面平行和过多的连词短语。学分：@blader 的原创技能 - https://github.com/blader/ humanizer"
+description_zh: "去除文本中的 AI 生成写作痕迹。适用于编辑或审阅文本以使其听起来更自然、更像人写的时候。基于 Wikipedia 全面的《Signs of AI writing》指南，可检测并修复这些模式：夸大的象征性表达、推销式语言、浮于表面的 -ing 分析、含糊的引用归属、破折号滥用、三点式排比、AI 惯用词、否定式平行结构与过度使用连接短语。致谢：原始 skill 来自 @blader - https://github.com/blader/humanizer"
 author: "davila7"
 version: "2.1.1"
 license: MIT

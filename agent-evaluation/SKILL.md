@@ -1,8 +1,8 @@
 ---
 name: "agent-evaluation"
-name_zh: "智能体评价"
+name_zh: "智能体评估"
 description: "Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% on real-world benchmarks Use when: agent testing, agent evaluation, benchmark agents, agent reliability, test agent."
-description_zh: "对 LLM 代理进行测试和基准测试，包括行为测试、能力评估、可靠性指标和生产监控，即使顶级代理在实际基准测试中的成绩也低于 50% 使用场合：代理测试、代理评估、基准代理、代理可靠性、测试代理。"
+description_zh: "测试和基准评测 LLM 智能体，包括行为测试、能力评估、可靠性指标和生产监控——即使顶尖智能体在真实场景基准上的成绩也不足 50%。适用于：agent testing、agent evaluation、benchmark agents、agent reliability、test agent。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

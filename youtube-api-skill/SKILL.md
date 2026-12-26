@@ -1,8 +1,8 @@
 ---
 name: "youtube-api-skill"
-name_zh: "YouTube API 技能"
+name_zh: "《YouTube》视频数据提取"
 description: "This skill helps users automatically extract detailed video metrics and channel information from YouTube based on keyword searches using the BrowserAct API. The Agent should proactively apply this skill when users express needs such as extract specific keyword YouTube video detailed data, monitor the latest video performance of competitor channels, collect comment and like counts for videos on a specific topic, find AI agent tutorials published this week and extract metrics, evaluate total views and subscriber info for specific videos, scrape detailed metrics of marketing campaign videos, track video trends for a tech topic periodically, get high quality video list data for specified keywords on YouTube, mine detailed information of the latest YouTube videos, collect video duration and engagement data for specific industries, or monitor YouTube content creator performance metrics."
-description_zh: "此技能可帮助用户使用 BrowserAct API 根据关键字搜索自动从 YouTube 提取详细的视频指标和频道信息。当用户表达以下需求时，代理应主动应用此技能，例如提取特定关键字 YouTube 视频详细数据、监控竞争对手频道的最新视频表现、收集特定主题视频的评论和点赞计数、查找本周发布的 AI 代理教程并提取指标、评估特定视频的总观看次数和订阅者信息、抓取营销活动视频的详细指标、定期跟踪技术主题的视频趋势、获取 YouTube 上指定关键字的高质量视频列表数据、挖掘最新 YouTube 视频的详细信息、收集特定行业的视频时长和参与度数据或监控YouTube 内容创建者绩效指标。"
+description_zh: "该技能帮助用户通过 BrowserAct API，按关键词搜索自动提取 YouTube 视频的详细指标与频道信息。当用户提出以下需求时，Agent 应主动应用：提取特定关键词 YouTube 视频的详细数据、监控竞品频道最新视频表现、收集特定主题视频的评论数与点赞数、查找本周发布的 AI agent 教程并提取指标、评估特定视频的总播放量与订阅者信息、抓取营销活动视频的详细指标、定期追踪某技术主题的视频趋势、获取指定关键词的 YouTube 高质量视频列表数据、挖掘最新 YouTube 视频的详细信息、收集特定行业视频的时长与互动数据，或监控 YouTube 内容创作者的表现指标。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

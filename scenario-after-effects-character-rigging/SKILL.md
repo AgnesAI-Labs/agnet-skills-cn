@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-character-rigging"
-name_zh: "Scenario After Effects 性格索具"
+name_zh: "《Scenario》After Effects 角色绑定"
 description: "Use when rigging or animating a 2D cut-out character in After Effects: layered art, anchor points, parenting, IK, controllers, walk cycles that loop or stop, foot roll, waves, overlap, a hanging prop, Puppet pins, lip sync from a voice file, blinks, on twos. Triggers: the elbow bends the wrong way, the foot slides, the walk loop jumps, the character is too small in the shot, Duik, Rubberhose."
-description_zh: "在 After Effects 中对 2D 剪切角色进行装配或动画制作时使用：分层艺术、锚点、父子关系、IK、控制器、循环或停止的步行周期、脚滚动、波浪、重叠、悬挂道具、木偶针、来自语音文件的口型同步、眨眼、两两。触发因素：肘部弯曲错误、脚部滑动、行走循环跳跃、镜头中角色太小、Duik、Rubberhose。"
+description_zh: "当要在 After Effects 中为 2D 剪纸角色绑定或做动画时使用：分层美术、锚点、父子关系、IK、控制器、可循环或可停下的行走循环、脚部滚动、挥手、重叠、悬挂道具、Puppet 图钉、根据语音文件对口型、眨眼、on twos。触发词：手肘弯错方向、脚打滑、行走循环跳帧、角色在镜头中太小、Duik、Rubberhose。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

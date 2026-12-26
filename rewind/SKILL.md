@@ -1,8 +1,8 @@
 ---
 name: "rewind"
-name_zh: "倒回"
+name_zh: "《Clips Rewind》上下文回顾"
 description: "Retrieve recent local Clips Rewind context when the user says \"Look at Rewind,\" asks what just happened, or refers to something they recently said or saw."
-description_zh: "当用户说“查看快退”、询问刚刚发生的事情或提及他们最近说过或看到的内容时，检索最近的本地剪辑快退上下文。"
+description_zh: "当用户说 “Look at Rewind”、问刚刚发生了什么，或提到他们最近说过或看到的内容时，获取近期的本地 Clips Rewind 上下文。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

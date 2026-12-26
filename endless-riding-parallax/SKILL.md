@@ -1,8 +1,8 @@
 ---
 name: "endless-riding-parallax"
-name_zh: "无尽的骑马视差"
+name_zh: "无尽骑行视差场景"
 description: "Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range moves slowly."
-description_zh: "用于摩托车骑行和无尽的跑步者，需要附近的地面快速通过，而远处的城堡或山脉缓慢移动。"
+description_zh: "适用于摩托车骑行和无尽跑酷类场景：近处地面快速掠过，而远处的城堡或山脉缓慢移动。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

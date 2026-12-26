@@ -1,8 +1,8 @@
 ---
 name: "scrape"
-name_zh: "抓取"
+name_zh: "《Bright Data》网页抓取"
 description: "Scrape any webpage as clean markdown via Bright Data Web Unlocker API. Bypasses bot detection and CAPTCHA. Requires BRIGHTDATA_API_KEY and BRIGHTDATA_UNLOCKER_ZONE environment variables."
-description_zh: "通过 Bright Data Web Unlocker API 将任何网页抓取为干净的降价。绕过机器人检测和验证码。需要 BRIGHTDATA_API_KEY 和 BRIGHTDATA_UNLOCKER_ZONE 环境变量。"
+description_zh: "通过 Bright Data Web Unlocker API 将任意网页抓取为干净的 Markdown，可绕过机器人检测和 CAPTCHA。需要 BRIGHTDATA_API_KEY 和 BRIGHTDATA_UNLOCKER_ZONE 环境变量。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

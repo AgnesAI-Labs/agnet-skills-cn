@@ -1,8 +1,8 @@
 ---
 name: "user-stories"
-name_zh: "用户 Stories"
+name_zh: "用户故事编写"
 description: "Create user stories following the 3 C's (Card, Conversation, Confirmation) and INVEST criteria with descriptions, design links, and acceptance criteria. Use when writing user stories, breaking down features into backlog items, or defining acceptance criteria."
-description_zh: "按照 3C（卡片、对话、确认）和 INVEST 标准创建用户故事，并提供描述、设计链接和验收标准。在编写用户故事、将功能分解为积压项目或定义验收标准时使用。"
+description_zh: "按 3C（Card、Conversation、Confirmation）和 INVEST 准则编写用户故事，包含描述、设计链接和验收标准。适用于编写用户故事、把功能拆成待办条目，或定义验收标准。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

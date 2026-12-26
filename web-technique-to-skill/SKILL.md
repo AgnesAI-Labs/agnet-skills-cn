@@ -1,8 +1,8 @@
 ---
 name: "web-technique-to-skill"
-name_zh: "网页技术技能"
+name_zh: "Web 技术转技能"
 description: "Turn a visual or interaction technique you already built into a reusable web-design skill, by isolating the one mechanism that makes it work while reproducing its approved reference exactly around that focus, and packaging it with a demo that proves both the mechanism and the visual fidelity. Covers finding the mechanism, naming the technique plainly, disclosing the verified runtime and renderer, auditing reference layers, carrying real numbers instead of adjectives, preserving owned staging, keeping expensive gotchas, declaring the boundary against neighbouring skills, and browser-verifying before claiming it works. Use when a page, canvas scene, shader, scroll effect, layout system, or hover interaction turned out well and should become a skill rather than staying in one project."
-description_zh: "将您已经构建的视觉或交互技术转变为可重用的网页设计技能，方法是隔离使其工作的一种机制，同时精确地围绕该焦点复制其批准的参考，并将其与证明机制和视觉保真度的演示一起打包。涵盖寻找机制、明确命名技术、公开经过验证的运行时和渲染器、审核参考层、携带实数而不是形容词、保留拥有的暂存、保留昂贵的陷阱、声明与相邻技能的边界以及在声明其有效之前进行浏览器验证。当页面、画布场景、着色器、滚动效果、布局系统或悬停交互效果良好并且应该成为一项技能而不是停留在一个项目中时使用。"
+description_zh: "把已经做出来的视觉或交互技术转化成可复用的 Web 设计技能：抽离出让它奏效的那一个机制，围绕该重点精确复现已验收的参考效果，并配套一个能同时证明机制与视觉保真度的演示。涵盖找机制、用直白语言给技术命名、披露已验证的运行时与渲染器、审查参考图层、用真实数字而非形容词、保留自有布景、保留高成本的坑点、划清与相邻技能的边界，以及在宣称可用前用浏览器验证。适用于页面、canvas 场景、着色器、滚动效果、布局系统或悬停交互效果不错，值得沉淀为技能而不该只留在某个项目里的情形。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

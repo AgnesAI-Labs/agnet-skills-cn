@@ -2,7 +2,7 @@
 name: "workflow-automation"
 name_zh: "工作流自动化"
 description: "Workflow automation is the infrastructure that makes AI agents reliable. Without durable execution, a network hiccup during a 10-step payment flow means lost money and angry customers. With it, workflows resume exactly where they left off. This skill covers the platforms (n8n, Temporal, Inngest) and patterns (sequential, parallel, orchestrator-worker) that turn brittle scripts into production-grade automation. Key insight: The platforms make different tradeoffs. n8n optimizes for accessibility"
-description_zh: "工作流自动化是使人工智能代理变得可靠的基础设施。如果没有持久的执行力，10 步支付流程中的网络故障就意味着金钱损失和客户愤怒。有了它，工作流程就可以从中断的地方准确恢复。这项技能涵盖了将脆弱的脚本转变为生产级自动化的平台（n8n、Temporal、Inngest）和模式（顺序、并行、协调器-工作者）。关键见解：这些平台做出了不同的权衡。 n8n 优化了可访问性"
+description_zh: "工作流自动化是让 AI 智能体可靠运行的基础设施。没有持久化执行，一个 10 步支付流程中遇到网络抖动就意味着资金损失和愤怒的客户；有了它，工作流能从中断处精确恢复。本技能覆盖相关平台（n8n、Temporal、Inngest）与模式（串行、并行、编排者-工作者），把脆弱的脚本变成生产级自动化。关键洞察：各平台的取舍不同，n8n 侧重易用性。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

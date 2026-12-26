@@ -1,8 +1,8 @@
 ---
 name: "piv-implement"
-name_zh: "Piv 实施"
+name_zh: "按计划实施"
 description: "Executes an implementation plan task-by-task with validation at every step. Use when you have a completed feature plan and want to implement it in one pass."
-description_zh: "逐项执行实施计划，并在每一步进行验证。当您拥有完整的功能计划并希望一次性实施它时使用。"
+description_zh: "按照实施计划逐项执行任务，每一步都进行验证。适用于你已有一份完成的功能计划，并希望一次性完成实施时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

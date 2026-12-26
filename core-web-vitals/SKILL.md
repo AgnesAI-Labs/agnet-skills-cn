@@ -1,8 +1,8 @@
 ---
 name: "core-web-vitals"
-name_zh: "核心网页生命体征"
+name_zh: "《Core Web Vitals》优化"
 description: "Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to \"improve Core Web Vitals\", \"fix LCP\", \"reduce CLS\", \"optimize INP\", \"page experience optimization\", or \"fix layout shifts\"."
-description_zh: "优化核心 Web Vitals（LCP、INP、CLS）以获得更好的页面体验和搜索排名。当被要求“改善 Core Web Vitals”、“修复 LCP”、“减少 CLS”、“优化 INP”、“页面体验优化”或“修复布局变化”时使用。"
+description_zh: "优化 Core Web Vitals（LCP、INP、CLS）以获得更好的页面体验和搜索排名。当用户要求“improve Core Web Vitals”“fix LCP”“reduce CLS”“optimize INP”“page experience optimization”或“fix layout shifts”时使用。"
 author: "web-quality-skills"
 version: "1.0"
 license: MIT

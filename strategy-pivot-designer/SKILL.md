@@ -1,8 +1,8 @@
 ---
 name: "strategy-pivot-designer"
-name_zh: "策略转折设计师"
+name_zh: "策略转向设计器"
 description: "Detect backtest iteration stagnation and generate structurally different strategy pivot proposals when parameter tuning reaches a local optimum."
-description_zh: "当参数调整达到局部最优时，检测回测迭代停滞并生成结构不同的策略枢轴提案。"
+description_zh: "检测回测迭代是否停滞，并在参数调优到达局部最优时，生成结构上不同的策略转向方案。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

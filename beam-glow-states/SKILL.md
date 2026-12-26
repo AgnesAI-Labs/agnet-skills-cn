@@ -1,8 +1,8 @@
 ---
 name: "beam-glow-states"
-name_zh: "梁发光 States"
+name_zh: "光束辉光状态"
 description: "Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated edge glow. Use when a card, button, input, tab, option, task panel, or agent surface needs a restrained traveling or breathing beam; includes installation, imports, prop selection, state wiring, reduced motion, accessibility, and performance and layout guardrails."
-description_zh: "使用 border-beam 包的动画边缘发光创建 React 加载、处理、选择、当前、焦点和按下状态。当卡、按钮、输入、选项卡、选项、任务面板或代理表面需要受限行进或呼吸光束时使用；包括安装、进口、道具选择、状态布线、减少运动、可达性以及性能和布局护栏。"
+description_zh: "用 border-beam 包的动画边缘辉光，创建 React 的加载、处理中、选中、当前、聚焦和按下状态。适用于卡片、按钮、输入框、标签页、选项、任务面板或智能体界面需要克制、流动或呼吸的光束时；包含安装、导入、属性选择、状态接线、减少动效、无障碍，以及性能和布局守则。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "blender-game-optimization"
-name_zh: "Blender 游戏优化"
+name_zh: "《Blender》游戏资产优化"
 description: "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing."
-description_zh: "减少 Blender 游戏资源的三角形数量、绘制调用和纹理内存。测量移动、网络、VR 或桌面预算、清理网格、制作 LOD 或规划碰撞代理和实例化。"
+description_zh: "为 Blender 游戏资产减少三角面数、draw call 与贴图内存。衡量移动端、网页端、VR 或桌面端预算，清理网格，制作 LOD，或规划碰撞代理与实例化。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

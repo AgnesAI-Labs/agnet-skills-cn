@@ -1,8 +1,8 @@
 ---
 name: "clinpgx-database"
-name_zh: "Clinpgx 数据库"
+name_zh: "《ClinPGx》药物基因组数据库"
 description: "Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele functions, for precision medicine and genotype-guided dosing decisions."
-description_zh: "访问 ClinPGx 药物基因组学数据（PharmGKB 的后继者）。查询基因-药物相互作用、CPIC 指南、等位基因功能，以进行精准医疗和基因型指导的剂量决策。"
+description_zh: "访问 ClinPGx 药物基因组学数据（PharmGKB 的继任者）。查询基因-药物相互作用、CPIC 指南、等位基因功能，用于精准医疗和基于基因型的给药决策。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

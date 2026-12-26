@@ -1,8 +1,8 @@
 ---
 name: "playwright-e2e-builder"
-name_zh: "剧作家 E2E 构建器"
+name_zh: "《Playwright》E2E 测试构建"
 description: "Plan and build comprehensive Playwright E2E test suites with Page Object Model, authentication state persistence, custom fixtures, visual regression, and CI integration. Uses interview-driven planning to clarify critical user flows, auth strategy, test data approach, and parallelization before writing any tests."
-description_zh: "使用页面对象模型、身份验证状态持久性、自定义装置、视觉回归和 CI 集成来规划和构建全面的 Playwright E2E 测试套件。在编写任何测试之前，使用访谈驱动的计划来阐明关键用户流程、身份验证策略、测试数据方法和并行化。"
+description_zh: "规划并构建全面的 Playwright E2E 测试套件，包括 Page Object Model、认证状态持久化、自定义 fixture、视觉回归和 CI 集成。在编写任何测试之前，通过访谈式规划澄清关键用户流程、认证策略、测试数据方案和并行化。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

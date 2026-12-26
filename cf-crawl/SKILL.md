@@ -1,8 +1,8 @@
 ---
 name: "cf-crawl"
-name_zh: "CF 爬取"
+name_zh: "《Cloudflare》整站抓取"
 description: "Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion, and saves results as markdown files. Useful for ingesting documentation sites, knowledge bases, or any web content into your project context. Requires CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN environment variables."
-description_zh: "使用 Cloudflare 浏览器渲染 /crawl API 抓取整个网站。启动异步爬网作业，轮询完成情况，并将结果保存为 Markdown 文件。对于将文档站点、知识库或任何 Web 内容摄取到项目上下文中非常有用。需要 CLOUDFLARE_ACCOUNT_ID 和 CLOUDFLARE_API_TOKEN 环境变量。"
+description_zh: "使用 Cloudflare Browser Rendering 的 /crawl API 抓取整个网站：发起异步抓取任务、轮询直至完成，并把结果保存为 Markdown 文件。适合把文档站点、知识库或任意网页内容导入项目上下文。需要 CLOUDFLARE_ACCOUNT_ID 和 CLOUDFLARE_API_TOKEN 环境变量。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "agent-tool-builder"
-name_zh: "智能体工具构建器"
+name_zh: "智能体工具构建"
 description: "Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tokens than necessary. This skill covers tool design from schema to error handling. JSON Schema best practices, description writing that actually helps the LLM, validation, and the emerging MCP standard that's becoming the lingua franca for AI tools. Key insight: Tool descriptions are more important than tool implementa"
-description_zh: "工具是人工智能代理与世界互动的方式。一个设计良好的工具是一个有效的代理与一个产生幻觉、默默失败或花费比必要的代币多 10 倍的代理之间的区别。该技能涵盖从模式到错误处理的工具设计。 JSON Schema 最佳实践、实际上有助于 LLM 的描述编写、验证以及正在成为 AI 工具通用语言的新兴 MCP 标准。关键见解：工具描述比工具实现更重要"
+description_zh: "工具是 AI 智能体与世界交互的方式。设计良好的工具决定了智能体是可靠工作，还是产生幻觉、静默失败，或消耗十倍于必要的 token。本技能涵盖从 schema 到错误处理的工具设计：JSON Schema 最佳实践、真正能帮到 LLM 的描述撰写、校验，以及正成为 AI 工具通用语言的 MCP 标准。核心观点：工具描述比工具实现更重要。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

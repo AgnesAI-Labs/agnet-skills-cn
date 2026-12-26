@@ -1,8 +1,8 @@
 ---
 name: "new"
-name_zh: "新"
+name_zh: "《Railway》新建项目与服务"
 description: "Create Railway projects, services, and databases with proper configuration. Use when user says \"setup\", \"deploy to railway\", \"initialize\", \"create project\", \"create service\", or wants to deploy from GitHub. Handles initial setup AND adding services to existing projects. For databases, use railway-railway-database skill instead."
-description_zh: "使用正确的配置创建铁路项目、服务和数据库。当用户说“设置”、“部署到铁路”、“初始化”、“创建项目”、“创建服务”或想要从 GitHub 部署时使用。处理初始设置并向现有项目添加服务。对于数据库，请使用铁路-铁路-数据库技能。"
+description_zh: "创建 Railway 项目、服务和数据库并做好正确配置。当用户说 “setup”、“deploy to railway”、“initialize”、“create project”、“create service”，或希望从 GitHub 部署时使用。既处理初次搭建，也支持向已有项目添加服务。数据库请改用 railway-railway-database 技能。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

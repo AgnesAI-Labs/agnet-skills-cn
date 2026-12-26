@@ -1,8 +1,8 @@
 ---
 name: "game-visuals"
-name_zh: "游戏视觉"
+name_zh: "游戏视觉效果"
 description: "Turns everyday requests for a game's look into lighting, materials, particles and rendering choices. Use for \"make it feel rainy\", \"sparkles in the air\", \"wet streets that reflect the signs\", light bouncing off walls, cinematic atmosphere, global illumination or ray-traced reflections on a target device. Not for drawing new assets (create-game-assets), shader math (shader-programming), or a known engine API fix such as a broken Niagara emitter (unreal-niagara)."
-description_zh: "将日常对游戏外观的要求转化为照明、材质、粒子和渲染选择。用于“营造下雨的感觉”、“空气中闪闪发光”、“反射标志的潮湿街道”、墙壁反射的光、电影氛围、全局照明或目标设备上的光线追踪反射。不适用于绘制新资产 (create-game-assets)、着色器数学 (shader-programming) 或已知的引擎 API 修复，例如损坏的 Niagara 发射器 (unreal-niagara)。"
+description_zh: "把对游戏观感的日常需求转化为光照、材质、粒子与渲染方案。适用于「make it feel rainy」「sparkles in the air」「wet streets that reflect the signs」、墙面反弹光、电影感氛围、全局光照或目标设备上的光线追踪反射。不适用于绘制新资产（create-game-assets）、着色器数学（shader-programming），或已知的引擎 API 修复如损坏的 Niagara 发射器（unreal-niagara）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "gepetto"
-name_zh: "Gepetto"
+name_zh: "《Gepetto》实施计划"
 description: "Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. Use when planning features that need thorough pre-implementation analysis."
-description_zh: "通过研究、利益相关者访谈和多位法学硕士审查，制定详细、分段的实施计划。在规划需要彻底的实施前分析的功能时使用。"
+description_zh: "通过调研、相关方访谈和多 LLM 评审，生成详尽、分章节的实施计划。适用于规划需要充分实施前分析的功能。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

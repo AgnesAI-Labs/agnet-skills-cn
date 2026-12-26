@@ -1,8 +1,8 @@
 ---
 name: "fastapi-expert"
-name_zh: "Fastapi 专家"
+name_zh: "《FastAPI》开发专家"
 description: "Use when building high-performance async Python APIs with FastAPI and Pydantic V2. Invoke to create REST endpoints, define Pydantic models, implement authentication flows, set up async SQLAlchemy database operations, add JWT authentication, build WebSocket endpoints, or generate OpenAPI documentation. Trigger terms: FastAPI, Pydantic, async Python, Python API, REST API Python, SQLAlchemy async, JWT authentication, OpenAPI, Swagger Python."
-description_zh: "使用 FastAPI 和 Pydantic V2 构建高性能异步 Python API 时使用。调用以创建 REST 端点、定义 Pydantic 模型、实施身份验证流程、设置异步 SQLAlchemy 数据库操作、添加 JWT 身份验证、构建 WebSocket 端点或生成 OpenAPI 文档。触发术语：FastAPI、Pydantic、异步 Python、Python API、REST API Python、SQLAlchemy 异步、JWT 身份验证、OpenAPI、Swagger Python。"
+description_zh: "适用于使用 FastAPI 和 Pydantic V2 构建高性能异步 Python API 时。可用于创建 REST 端点、定义 Pydantic 模型、实现认证流程、配置异步 SQLAlchemy 数据库操作、添加 JWT 认证、构建 WebSocket 端点或生成 OpenAPI 文档。触发词：FastAPI、Pydantic、async Python、Python API、REST API Python、SQLAlchemy async、JWT authentication、OpenAPI、Swagger Python。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

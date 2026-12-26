@@ -1,8 +1,8 @@
 ---
 name: "export-solution"
-name_zh: "出口解决方案"
+name_zh: "《Power Pages》解决方案导出"
 description: "Exports a Dataverse solution containing Power Pages site components as a zip file, ready for deployment to another environment. Use when asked to: \"export solution\", \"download solution\", \"export managed\", \"export unmanaged\", \"package for deployment\", \"create solution zip\", \"export site package\", or \"build deployment artifact\"."
-description_zh: "将包含 Power Pages 站点组件的 Dataverse 解决方案导出为 zip 文件，准备部署到另一个环境。当询问时使用：“导出解决方案”、“下载解决方案”、“导出托管”、“导出非托管”、“部署包”、“创建解决方案 zip”、“导出站点包”或“构建部署工件”。"
+description_zh: "将包含 Power Pages 站点组件的 Dataverse 解决方案导出为 zip 文件，可直接部署到另一个环境。适用于用户要求：\"export solution\"、\"download solution\"、\"export managed\"、\"export unmanaged\"、\"package for deployment\"、\"create solution zip\"、\"export site package\" 或 \"build deployment artifact\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

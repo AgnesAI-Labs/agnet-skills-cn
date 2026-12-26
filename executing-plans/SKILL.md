@@ -1,8 +1,8 @@
 ---
 name: "executing-plans"
-name_zh: "Executing Plans"
+name_zh: "执行计划"
 description: "Use when you have a written implementation plan to execute in a separate session with review checkpoints"
-description_zh: "当您有书面实施计划并在带有审查检查点的单独会话中执行时使用"
+description_zh: "当你在另一个会话中带着审查检查点执行一份书面实施计划时使用"
 author: "davila7"
 version: "1.0.0"
 license: MIT

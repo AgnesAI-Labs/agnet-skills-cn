@@ -1,8 +1,8 @@
 ---
 name: "gke-basics"
-name_zh: "Gke Basics"
+name_zh: "《GKE》基础"
 description: "Plans, creates, and configures production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration. Covers networking, security, observability, scaling, cost optimization, and AI/ML inference on GKE."
-description_zh: "使用黄金路径 Autopilot 配置来规划、创建和配置生产就绪的 Google Kubernetes Engine (GKE) 集群。涵盖 GKE 上的网络、安全性、可观察性、扩展、成本优化和 AI/ML 推理。"
+description_zh: "使用 golden path 的 Autopilot 配置，规划、创建并配置可用于生产的 Google Kubernetes Engine（GKE）集群。涵盖网络、安全、可观测性、扩缩容、成本优化，以及在 GKE 上进行 AI/ML 推理。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

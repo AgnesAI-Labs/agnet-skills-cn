@@ -1,8 +1,8 @@
 ---
 name: "experiment-bridge"
-name_zh: "实验桥"
+name_zh: "实验衔接执行"
 description: "Workflow 1.5: Bridge between idea discovery and auto review. Reads EXPERIMENT_PLAN.md, implements experiment code, deploys to GPU, collects initial results. Use when user says \"实现实验\", \"implement experiments\", \"bridge\", \"从计划到跑实验\", \"deploy the plan\", or has an experiment plan ready to execute."
-description_zh: "工作流程 1.5：想法发现和自动审核之间的桥梁。读取 EXPERIMENT_PLAN.md，实现实验代码，部署到 GPU，收集初始结果。当用户说“实现实验”、“实施实验”、“桥梁”、“从计划到运行实验”、“部署计划”或准备好执行实验计划时使用。"
+description_zh: "Workflow 1.5：衔接 idea 发现与自动评审。读取 EXPERIMENT_PLAN.md，实现实验代码，部署到 GPU，收集初步结果。当用户说 \"实现实验\"、\"implement experiments\"、\"bridge\"、\"从计划到跑实验\"、\"deploy the plan\"，或已有待执行的实验计划时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

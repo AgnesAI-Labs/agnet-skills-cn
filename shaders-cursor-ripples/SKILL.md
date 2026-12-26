@@ -1,8 +1,8 @@
 ---
 name: "shaders-cursor-ripples"
-name_zh: "着色器 Cursor Ripples"
+name_zh: "光标水波着色器"
 description: "Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorRipples components. Use when a hero, gallery, or media panel needs a water-ripple mouse effect; when replacing a drifting CSS spotlight or flashlight reveal; or when a prompt says to borrow only the shader interaction from a Shaders.com reference while preserving the current brand, image, copy, and layout."
-description_zh: "使用 Shaders 库的 ImageTexture 和 CursorRipples 组件在现有图像上添加光标跟随流体 WebGPU 扭曲。当英雄、画廊或媒体面板需要水波纹鼠标效果时使用；更换漂移的 CSS 聚光灯或手电筒灯时；或者当提示仅借用 Shaders.com 参考中的着色器交互，同时保留当前品牌、图像、副本和布局时。"
+description_zh: "使用 Shaders 库的 ImageTexture 和 CursorRipples 组件，在现有图片上添加跟随光标的水波感 WebGPU 扭曲。适用于主视觉、图库或媒体面板需要水波鼠标效果时；替换漂移的 CSS 聚光灯或探照灯揭示时；或提示词要求只借用 Shaders.com 参考中的着色器交互、同时保留当前品牌、图片、文案和布局时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

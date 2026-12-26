@@ -1,8 +1,8 @@
 ---
 name: "image-to-code"
-name_zh: "图像代码"
+name_zh: "图像优先网站转代码"
 description: "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop."
-description_zh: "Codex 的精英网站图像到代码技能。对于视觉上重要的网络任务，它必须首先生成设计图像本身，对其进行深入分析，然后实现网站以尽可能匹配它们。在 Codex 中，它必须更喜欢大的、可读的、特定于部分的图像，而不是微小的压缩板，为部分或细节视图生成新鲜的独立图像，而不是裁剪旧的图像，避免懒惰的欠代，避免卡内卡内卡的 UI，并保持英雄干净、宽敞、可读且在小型笔记本电脑上可见。"
+description_zh: "面向 Codex 的顶级网站图像转代码技能。对视觉要求高的 Web 任务，它必须先生成设计图片，深入分析，再尽可能贴近地实现网站。在 Codex 中，必须优先使用大尺寸、可读、按分区拆分的图片，而不是微小压缩的拼版图；应为分区或细节视图生成全新的独立图片，而不是裁剪旧图；避免偷懒式欠生成；避免卡片套卡片再套卡片的 UI；并保持主视觉干净、宽敞、可读，且在小尺寸笔记本上可见。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

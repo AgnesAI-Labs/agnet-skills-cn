@@ -1,8 +1,8 @@
 ---
 name: "plugin-forge"
-name_zh: "插件锻造"
+name_zh: "《Claude Code》插件创建"
 description: "Create and manage Claude Code plugins with proper structure, manifests, and marketplace integration. Use when creating plugins for a marketplace, adding plugin components (commands, agents, hooks), bumping plugin versions, or working with plugin.json/marketplace.json manifests."
-description_zh: "创建和管理具有适当结构、清单和市场集成的 Claude Code 插件。在为市场创建插件、添加插件组件（命令、代理、挂钩）、更改插件版本或使用plugin.json/marketplace.json 清单时使用。"
+description_zh: "创建并管理 Claude Code 插件，具备正确的结构、清单和市场集成。适用于为市场创建插件、添加插件组件（命令、智能体、钩子）、升级插件版本，或处理 plugin.json/marketplace.json 清单时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

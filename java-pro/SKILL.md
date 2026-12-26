@@ -1,8 +1,8 @@
 ---
 name: "java-pro"
-name_zh: "Java 亲"
+name_zh: "《Java》开发专家"
 description: "Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project Loom, and cloud-native patterns."
-description_zh: "掌握 Java 21+ 以及虚拟线程、模式匹配和 Spring Boot 3.x 等现代功能。最新 Java 生态系统的专家，包括 GraalVM、Project Loom 和云原生模式。"
+description_zh: "掌握 Java 21+，运用虚拟线程、模式匹配和 Spring Boot 3.x 等现代特性。精通包括 GraalVM、Project Loom 和云原生模式在内的最新 Java 生态。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

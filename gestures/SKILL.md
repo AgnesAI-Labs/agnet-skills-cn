@@ -1,8 +1,8 @@
 ---
 name: "gestures"
-name_zh: "Gestures"
+name_zh: "手势驱动界面"
 description: "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\"."
-description_zh: "构建拖动、滑动和滑动交互，以 1:1 的方式跟踪手指并保持可中断。当构建或修复用户通过手势拖动、滑动、投掷、按住或消除的任何内容（抽屉、床单、滑动消除 Toast 和卡片、拖动重新排序、拉动刷新、按住确认）时，或者当手势感觉迟缓、与手指断开连接、释放时跳跃或无法在动画中捕获时使用。触发 - 手势、拖动、滑动、猛击、片材、捕捉点、基本 UI 抽屉、Vaul、运动拖动道具、橡皮筋、拉动刷新、按住删除、触摸操作、“不跟随我的手指”、“放开时跳跃”、“无法在动画中抓住它”。"
+description_zh: "构建与手指 1:1 跟随且可中断的拖拽、滑动和抽屉交互。适用于构建或修复任何用拖拽、滑动、甩动、按住或手势关闭的东西——抽屉、抽屉式面板、滑动关闭的 toast 与卡片、拖拽排序、下拉刷新、长按确认——或手势感觉迟滞、与手指脱节、松手时跳变、动画中途无法抓住时。触发词——gesture、drag、swipe、fling、sheet、snap points、Base UI Drawer、Vaul、Motion drag props、rubber-band、pull to refresh、hold to delete、touch-action、「doesn't follow my finger」、「jumps when I let go」、「can't grab it mid-animation」。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

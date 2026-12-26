@@ -1,8 +1,8 @@
 ---
 name: "illustration-isometric-mono"
-name_zh: "插画等距单声道"
+name_zh: "单色等距插画"
 description: "Draws true-isometric diorama illustrations of developer and design workspaces in one green ramp, generated as SVG with a bundled scene kit. Traits: one rounded off-white slab with a faceted bevelled edge; every face filled by the way it faces (top lightest, right darkest) from five greens; 0.9 deep-green outlines on every edge; dense fine repeated detail (rack units, ribs, vents, keys, code lines); soft green shadows and glows on the slab. Covers projection, shading, line weights, object vocabulary, layout and the iso.mjs kit (racks, databases, laptops, containers, cards, badges, books, plants, cables, status tower). Use when someone asks for isometric illustration, an iso scene, 2.5D tech art, monochrome or green isometric art, a server room, dev stack or cloud picture, or art for empty states, onboarding, 404 pages, blog headers, feature spots or marketing cards in this style."
-description_zh: "在一个绿色坡道中绘制开发人员和设计工作区的真实等距立体模型插图，并使用捆绑的场景套件生成为 SVG。特征：一块圆形灰白色板，带有多面斜边；每一张脸都按其面对的方式填充（顶部最亮，右侧最暗），由五个绿色组成；每个边缘 0.9 深绿色轮廓；密集的精细重复细节（机架单元、肋材、通风口、按键、代码线）；平板上柔和的绿色阴影和光芒。涵盖投影、阴影、线宽、对象词汇、布局和 iso.mjs 套件（机架、数据库、笔记本电脑、容器、卡片、徽章、书籍、植物、电缆、状态塔）。当有人要求等距插图、iso 场景、2.5D 技术艺术、单色或绿色等距艺术、服务器机房、开发堆栈或云图片，或这种风格的空状态艺术、入门、404 页面、博客标题、特色点或营销卡时使用。"
+description_zh: "以单一绿色渐层绘制开发者与设计工作空间的真正等距微缩场景插画，作为 SVG 生成，附带一套场景工具包。特征：一块带切面斜边的圆角灰白底板；每个面按朝向填充（顶面最亮、右侧最暗），取自五种绿；每条边都有 0.9 的深绿描边；密集细密的重复细节（机架单元、肋条、散热口、按键、代码行）；底板上有柔和的绿色阴影和光晕。涵盖投影、着色、线宽、物件词汇、布局以及 iso.mjs 工具包（机架、数据库、笔记本电脑、容器、卡片、徽章、书、植物、线缆、状态塔）。适用于用户需要等距插画、等距场景、2.5D 科技美术、单色或绿色等距美术、机房、开发技术栈或云端图景，或用于该风格的空状态、引导、404 页、博客头图、功能点睛图或营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "data-engineer"
 name_zh: "数据工程师"
 description: "Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms."
-description_zh: "构建可扩展的数据管道、现代数据仓库和实时流架构。实现 Apache Spark、dbt、Airflow 和云原生数据平台。"
+description_zh: "构建可扩展的数据管道、现代数据仓库和实时流式架构。实现 Apache Spark、dbt、Airflow 及云原生数据平台。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

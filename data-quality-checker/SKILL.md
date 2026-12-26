@@ -1,8 +1,8 @@
 ---
 name: "data-quality-checker"
-name_zh: "数据质量检查器"
+name_zh: "数据质量检查"
 description: "Validate data quality in market analysis documents and blog articles before publication, and check point-in-time equity research panels before edge mining. Use when checking for price scale inconsistencies (ETF vs futures), instrument notation errors, date/day-of-week mismatches, allocation total errors, and unit mismatches. Supports English and Japanese content. Markdown mode is advisory. Research panel mode (check_research_panel.py) compares observations to a dated roster offline and blocks incomplete inputs with INSUFFICIENT_DATA instead of inferring no edge."
-description_zh: "在发布之前验证市场分析文件和博客文章中的数据质量，并在边缘挖掘之前检查时间点股票研究小组。在检查价格范围不一致（ETF 与期货）、工具符号错误、日期/星期不匹配、分配总错误和单位不匹配时使用。支持英语和日语内容。 Markdown 模式是建议性的。研究小组模式 (check_research_panel.py) 将观察结果与离线的日期名册进行比较，并使用 INSUFFICIENT_DATA 阻止不完整的输入，而不是推断没有边缘。"
+description_zh: "在发布前验证市场分析文档与博客文章中的数据质量，并在做 edge 挖掘之前检查时点化的股票研究 panel。用于检查价格尺度不一致（ETF 与期货）、合约代码书写错误、日期与星期不匹配、配置合计数错误以及单位不匹配。支持英文和日文内容。Markdown 模式为提示性建议；research panel 模式（check_research_panel.py）在离线状态下把观测值与带日期的名册比对，并以 INSUFFICIENT_DATA 阻断不完整输入，而不是推断为没有 edge。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

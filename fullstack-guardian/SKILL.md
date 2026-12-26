@@ -1,8 +1,8 @@
 ---
 name: "fullstack-guardian"
-name_zh: "全栈监护人"
+name_zh: "全栈安全卫士"
 description: "Builds security-focused full-stack web applications by implementing integrated frontend and backend components with layered security at every level. Covers the complete stack from database to UI, enforcing auth, input validation, output encoding, and parameterized queries across all layers. Use when implementing features across frontend and backend, building REST APIs with corresponding UI, connecting frontend components to backend endpoints, creating end-to-end data flows from database to UI, or implementing CRUD operations with UI forms. Distinct from frontend-only, backend-only, or API-only skills in that it simultaneously addresses all three perspectives—Frontend, Backend, and Security—within a single implementation workflow. Invoke for full-stack feature work, web app development, authenticated API routes with views, microservices, real-time features, monorepo architecture, or technology selection decisions."
-description_zh: "通过在每个级别实现集成的前端和后端组件以及分层安全性，构建以安全为中心的全栈 Web 应用程序。涵盖从数据库到 UI 的完整堆栈，在所有层中强制执行身份验证、输入验证、输出编码和参数化查询。在实现跨前端和后端的功能、使用相应的 UI 构建 REST API、将前端组件连接到后端端点、创建从数据库到 UI 的端到端数据流或使用 UI 表单实现 CRUD 操作时使用。与仅前端、仅后端或仅 API 技能的不同之处在于，它在单个实施工作流程中同时解决所有三个视角（前端、后端和安全性）。调用全栈功能工作、Web 应用程序开发、带有视图的经过身份验证的 API 路由、微服务、实时功能、monorepo 架构或技术选择决策。"
+description_zh: "通过实现前后端一体的组件并在每一层施加分层安全防护，构建以安全为核心的全栈 Web 应用。覆盖从数据库到 UI 的完整技术栈，在所有层强制认证、输入校验、输出编码和参数化查询。适用于跨前后端实现功能、构建带对应 UI 的 REST API、把前端组件连接到后端端点、创建从数据库到 UI 的端到端数据流，或用 UI 表单实现 CRUD 操作时。与仅前端、仅后端或仅 API 的技能不同，它在同一套实现流程中同时兼顾前端、后端和安全三个视角。可用于全栈功能开发、Web 应用开发、带视图的认证 API 路由、微服务、实时功能、monorepo 架构或技术选型决策。"
 author: "https://github.com/Jeffallan"
 version: "1.1.1"
 license: MIT

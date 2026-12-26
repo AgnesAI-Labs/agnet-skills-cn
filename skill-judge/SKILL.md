@@ -1,8 +1,8 @@
 ---
 name: "skill-judge"
-name_zh: "技能法官"
+name_zh: "技能质量评审"
 description: "Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, or improving SKILL.md files and skill packages. Provides multi-dimensional scoring and actionable improvement suggestions."
-description_zh: "根据官方规范和最佳实践评估代理技能设计质量。在审阅、审核或改进 SKILL.md 文件和技能包时使用。提供多维度评分和可操作的改进建议。"
+description_zh: "对照官方规范与最佳实践评估 Agent Skill 的设计质量。适用于审查、审计或改进 SKILL.md 文件和 skill 包时。提供多维度打分与可执行的改进建议。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

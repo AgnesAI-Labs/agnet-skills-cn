@@ -1,8 +1,8 @@
 ---
 name: "command-creator"
-name_zh: "命令创建器"
+name_zh: "斜杠命令创建"
 description: "This skill should be used when creating a Claude Code slash command. Use when users ask to \"create a command\", \"make a slash command\", \"add a command\", or want to document a workflow as a reusable command. Essential for creating optimized, agent-executable slash commands with proper structure and best practices."
-description_zh: "创建 Claude Code 斜线命令时应使用此技能。当用户要求“创建命令”、“创建斜线命令”、“添加命令”或想要将工作流程记录为可重用命令时使用。对于创建具有正确结构和最佳实践的优化的、代理可执行的斜线命令至关重要。"
+description_zh: "在创建 Claude Code 斜杠命令时使用本技能。当用户要求“create a command”“make a slash command”“add a command”，或想把某个工作流记录为可复用命令时使用。对于创建结构规范、符合最佳实践、可由智能体执行的优化斜杠命令至关重要。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

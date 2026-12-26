@@ -1,8 +1,8 @@
 ---
 name: "curviate"
-name_zh: "Curviate"
+name_zh: "《Curviate》使用入口"
 description: "Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curviate` binary, the retrieval-mode concept and the flags only four commands accept, and the rule that an agent branches on the exit code rather than on the message text. Use whenever a task involves LinkedIn profiles, companies, search, messages, posts, comments, reactions, connections, follows, job postings, Sales Navigator or Recruiter, or whenever a `curviate` command is about to run and it is not obvious which area covers it."
-description_zh: "通过 Curviate CLI 驱动 LinkedIn 工作的入口点：哪种技能回答哪个任务、如何解析“curviate”二进制文件、检索模式概念和仅四个命令接受的标志，以及代理在退出代码而不是消息文本上分支的规则。当任务涉及 LinkedIn 个人资料、公司、搜索、消息、帖子、评论、反应、联系、关注、职位发布、销售导航或招聘人员时，或者每当“curviate”命令即将运行且不清楚哪个区域覆盖它时，请使用。"
+description_zh: "通过 Curviate CLI 处理 LinkedIn 工作的入口：哪个技能对应哪类任务、如何解析 `curviate` 二进制、检索模式（retrieval mode）的概念以及只有四个命令接受的参数，还有智能体应依据退出码而非消息文本分支的规则。只要任务涉及 LinkedIn 个人档案、公司、搜索、消息、帖子、评论、reaction、人脉、关注、职位发布、Sales Navigator 或 Recruiter，或在即将运行 `curviate` 命令而不清楚该归哪个领域处理时使用。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

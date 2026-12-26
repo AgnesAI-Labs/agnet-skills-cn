@@ -1,8 +1,8 @@
 ---
 name: "github-automation"
-name_zh: "GitHub 自动化"
+name_zh: "《GitHub》自动化（Rube MCP）"
 description: "Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage code workflows, review PRs, search code, and handle deployments programmatically."
-description_zh: "通过 Rube MCP (Composio) 自动化 GitHub 存储库、问题、拉取请求、分支、CI/CD 和权限。管理代码工作流程、审查 PR、搜索代码并以编程方式处理部署。"
+description_zh: "通过 Rube MCP（Composio）自动化 GitHub 仓库、issue、pull request、分支、CI/CD 与权限管理。以编程方式管理代码工作流、审查 PR、搜索代码并处理部署。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

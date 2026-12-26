@@ -1,8 +1,8 @@
 ---
 name: "active-directory-attacks"
-name_zh: "活跃的目录 Attacks"
+name_zh: "《Active Directory》攻击"
 description: "This skill should be used when the user asks to \"attack Active Directory\", \"exploit AD\", \"Kerberoasting\", \"DCSync\", \"pass-the-hash\", \"BloodHound enumeration\", \"Golden Ticket\", \"Silver Ticket\", \"AS-REP roasting\", \"NTLM relay\", or needs guidance on Windows domain penetration testing."
-description_zh: "当用户要求“攻击 Active Directory”、“利用 AD”、“Kerberoasting”、“DCSync”、“传递哈希”、“BloodHound 枚举”、“Golden Ticket”、“Silver Ticket”、“AS-REP 烘焙”、“NTLM 中继”或需要 Windows 域渗透测试指导时，应使用此技能。"
+description_zh: "当用户提出 “attack Active Directory”、“exploit AD”、“Kerberoasting”、“DCSync”、“pass-the-hash”、“BloodHound enumeration”、“Golden Ticket”、“Silver Ticket”、“AS-REP roasting”、“NTLM relay”，或需要 Windows 域渗透测试指导时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

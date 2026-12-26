@@ -1,8 +1,8 @@
 ---
 name: "xiaohongshu-note-detail"
-name_zh: "小红书笔记细节"
+name_zh: "小红书笔记详情与评论"
 description: "Fetch Xiaohongshu (RedNote / xhs) note detail and comments by note ID, returning title, description, author info, engagement stats, tags, and paginated comment list. Use when user mentions note detail xiaohongshu, get rednote post, xhs note content, xiaohongshu comment scrape, fetch post comments, scrape xhs comments, rednote note details, xiaohongshu post engagement, xiaohongshu note content, rednote post data, xhs post detail, get xiaohongshu comments, rednote comment list, xiaohongshu note metadata, xhs note scrape, fetch rednote note."
-description_zh: "通过笔记 ID 获取小红书（RedNote / xhs）笔记详细信息和评论，返回标题、描述、作者信息、参与度统计、标签和分页评论列表。当用户提及笔记详细信息小红书时使用，获取rednote帖子，xhs笔记内容，小红书评论抓取，获取帖子评论，抓取xhs评论，rednote笔记详细信息，小红书帖子参与度，小红书笔记内容，rednote帖子数据，xhs帖子详细信息，获取小红书评论，rednote评论列表，小红书笔记元数据，xhs笔记抓取，获取rednote笔记。"
+description_zh: "按笔记 ID 获取小红书（RedNote / xhs）笔记详情和评论，返回标题、描述、作者信息、互动数据、标签和分页评论列表。适用于用户提到 note detail xiaohongshu、get rednote post、xhs note content、xiaohongshu comment scrape、fetch post comments、scrape xhs comments、rednote note details、xiaohongshu post engagement、xiaohongshu note content、rednote post data、xhs post detail、get xiaohongshu comments、rednote comment list、xiaohongshu note metadata、xhs note scrape、fetch rednote note 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

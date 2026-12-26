@@ -1,8 +1,8 @@
 ---
 name: "alpaca-data"
-name_zh: "羊驼毛数据"
+name_zh: "《Alpaca》市场数据"
 description: "Market Data API de Alpaca: acciones, crypto, opciones. Historical y real-time data para 5000+ stocks."
-description_zh: "Alpaca 市场数据 API：acciones、crypto、opciones。 5000+个股票的历史实时数据。"
+description_zh: "Alpaca 的市场数据 API：股票、crypto、期权。提供 5000+ 只股票的历史与实时数据。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

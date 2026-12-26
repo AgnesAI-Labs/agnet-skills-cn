@@ -1,8 +1,8 @@
 ---
 name: "scene-assembly"
-name_zh: "场景组装"
+name_zh: "场景装配"
 description: "Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP."
-description_zh: "Blender 中的大型场景布局，具有集合、链接、覆盖、流友好组织以及通过 MCP 进行集合组装。"
+description_zh: "通过 MCP 在 Blender 中搭建大型场景布局，包括集合（collections）、链接、覆盖（overrides）、便于流式加载的组织方式与布景装配。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

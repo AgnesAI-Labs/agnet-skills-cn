@@ -1,8 +1,8 @@
 ---
 name: "illustration-framed-panel"
-name_zh: "插画陷害的面板"
+name_zh: "边框面板插画"
 description: "Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are a soft pastel card with a periwinkle-violet panel framed in thin navy, outline-only clouds and a pale lavender floor band with dashes inside it; L-shaped corner brackets outside two corners; white speech bubbles, UI cards and bushes that break out over the frame edge; and a semi-real character with a thin navy outline (1.25 px), muted flat fills, navy hair with violet highlights, blush and short paired hatch marks. Covers people working with laptops, screens, UI parts and devices. Use when someone asks for a framed panel, window-frame or picture-frame illustration, pastel violet cartoon, outlined flat character scene, empty-state, onboarding or 404 art, a blog header, a feature spot, a support, about or team page illustration, or a marketing card with a person."
-description_zh: "以带框面板卡通风格将原始设计和编码场景绘制为 SVG 卡 (480x360)。识别特征是一张柔和的粉彩卡片，上面有一个长春花紫罗兰色的面板，边框是薄薄的海军蓝、只有轮廓的云彩，还有一个淡紫色的地板带，里面有破折号；两角外侧有L型角撑；白色气泡、UI 卡和灌木丛从框架边缘突出；以及一个半真实的角色，具有细海军蓝轮廓（1.25 像素）、柔和的扁平填充、带有紫色高光的海军蓝头发、腮红和短的成对影线标记。涵盖使用笔记本电脑、屏幕、UI 部件和设备的人员。当有人要求提供框架面板、窗框或相框插图、柔和的紫色卡通、概述的扁平人物场景、空状态、入职或 404 艺术、博客标题、特色广告、支持、关于或团队页面插图或带有人员的营销卡时使用。"
+description_zh: "以画框面板卡通风格把原创设计与编程场景绘制为 SVG 卡片（480x360）。识别特征是柔和粉彩卡片上有一个细海军蓝描边的长春花紫面板、仅描边的云朵，以及内部带短线的淡薰衣草色地面带；两个角外侧有 L 形角标；白色对话气泡、UI 卡片和灌木会突破画框边缘；角色为半写实风格，带 1.25 px 细海军蓝描边、低饱和纯色填充、带紫罗兰高光的海军蓝头发、腮红和成对的短排线。覆盖人物使用笔记本电脑、屏幕、UI 部件与设备的场景。适用于用户需要画框面板、窗框或相框插画、粉彩紫卡通、描边扁平人物场景、空状态、引导或 404 美术、博客头图、功能点睛图、支持/关于/团队页插画，或含人物的营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

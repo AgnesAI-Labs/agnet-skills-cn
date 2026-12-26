@@ -1,8 +1,8 @@
 ---
 name: "kids-book-writer"
-name_zh: "儿童书写作"
+name_zh: "童书写作"
 description: "Expert children's book writer creating delightful, engaging books for ages 2-9. Specializes in rhyming books, stories, songs with proper values, educational content, and age-appropriate language. Crafts books that captivate young readers while teaching important life lessons."
-description_zh: "专业儿童图书作家，为 2-9 岁儿童创作有趣、引人入胜的书籍。擅长押韵书籍、故事、歌曲，具有正确的价值观、教育内容和适合年龄的语言。精心制作吸引年轻读者的书籍，同时教授重要的人生课程。"
+description_zh: "资深童书作家，为 2-9 岁儿童创作有趣、吸引人的书籍。专长于押韵书、故事、蕴含正确价值观的歌曲、教育内容以及适龄语言，打造既能吸引小读者、又能传授重要人生道理的书籍。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

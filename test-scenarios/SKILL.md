@@ -1,8 +1,8 @@
 ---
 name: "test-scenarios"
-name_zh: "测试 Scenarios"
+name_zh: "测试场景编写"
 description: "Create comprehensive test scenarios from user stories with test objectives, starting conditions, user roles, step-by-step actions, and expected outcomes. Use when writing QA test cases, creating test plans, defining acceptance tests, or preparing for feature validation."
-description_zh: "根据用户故事创建全面的测试场景，包括测试目标、起始条件、用户角色、分步操作和预期结果。在编写 QA 测试用例、创建测试计划、定义验收测试或准备功能验证时使用。"
+description_zh: "根据 user story 编写完整的测试场景，包含测试目标、前置条件、用户角色、逐步操作和预期结果。适用于编写 QA 测试用例、制定测试计划、定义验收测试，或为功能验证做准备。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

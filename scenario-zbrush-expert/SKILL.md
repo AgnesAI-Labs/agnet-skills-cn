@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-expert"
-name_zh: "Scenario Zbrush 专家"
+name_zh: "《Scenario》ZBrush 专家"
 description: "Use when an agent drives Maxon ZBrush 2026 for any task (sculpt in ZBrush, DynaMesh, ZRemesher, UVs, export, polypaint, posing, 3D print, clean up an AI mesh in ZBrush), when writing ZBrush Python (zbrush.commands) or ZScript, when the ZBrush bridge is not answering, a palette path or set() does nothing, a scripted stroke does not sculpt or a dialog blocks a script, or when a ZBrush result has to be judged the way a professional artist would."
-description_zh: "当代理驱动 Maxon ZBrush 2026 执行任何任务时使用（在 ZBrush、DynaMesh、ZRemesher、UV、导出、polypaint、摆姿势、3D 打印、在 ZBrush 中清理 AI 网格）、编写 ZBrush Python (zbrush.commands) 或 ZScript 时、当 ZBrush 桥不响应、调色板路径或 set() 不执行任何操作、脚本化笔划不进行雕刻或对话框阻止脚本，或者必须像专业艺术家那样判断 ZBrush 结果时。"
+description_zh: "智能体用 Maxon ZBrush 2026 执行任何任务时使用（ZBrush 雕刻、DynaMesh、ZRemesher、UV、导出、polypaint、摆姿、3D 打印、在 ZBrush 中整理 AI 网格），也适用于编写 ZBrush Python（zbrush.commands）或 ZScript、ZBrush 桥接无响应、调板路径或 set() 不起作用、脚本化笔触没有雕刻效果、对话框阻塞脚本，或需要以专业艺术家标准评判 ZBrush 产出。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

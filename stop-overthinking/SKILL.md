@@ -1,8 +1,8 @@
 ---
 name: "stop-overthinking"
-name_zh: "停止 Overthinking"
+name_zh: "停止过度思考"
 description: "Manually-invoked skill that stops overthinking and forces a short, practical decision. Use only when the user explicitly invokes stop-overthinking."
-description_zh: "手动调用的技能可以停止过度思考并强制做出简短而实用的决定。仅当用户明确调用停止过度思考时才使用。"
+description_zh: "手动调用的技能：停止过度思考，强制给出一个简短、务实的决定。仅在用户明确调用 stop-overthinking 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

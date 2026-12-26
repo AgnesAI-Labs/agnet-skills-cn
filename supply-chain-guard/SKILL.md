@@ -1,8 +1,8 @@
 ---
 name: "supply-chain-guard"
-name_zh: "供应链链守卫"
+name_zh: "软件供应链防护"
 description: "Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scanning for known compromised packages, malicious versions, filesystem IOCs, C2 indicators, and CI/CD misconfigurations."
-description_zh: "通过扫描已知受损的软件包、恶意版本、文件系统 IOC、C2 指示器和 CI/CD 错误配置，检测并修复 npm、PyPI、crates.io、GitHub Actions 和 CI/CD 管道中的软件供应链攻击。"
+description_zh: "通过扫描已知被入侵的包、恶意版本、文件系统 IOC、C2 指标和 CI/CD 错误配置，检测并修复 npm、PyPI、crates.io、GitHub Actions 与 CI/CD 流水线中的软件供应链攻击。"
 author: "dan-avila"
 version: "1.0"
 license: MIT

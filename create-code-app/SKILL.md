@@ -1,8 +1,8 @@
 ---
 name: "create-code-app"
-name_zh: "创建代码应用"
+name_zh: "创建 Power Apps 代码应用"
 description: "Creates Power Apps code apps using React and Vite. Use when building code apps, scaffolding projects, or deploying to Power Platform."
-description_zh: "使用 React 和 Vite 创建 Power Apps 代码应用。在构建代码应用、脚手架项目或部署到 Power Platform 时使用。"
+description_zh: "使用 React 和 Vite 创建 Power Apps code app。用于构建 code app、搭建项目脚手架或部署到 Power Platform。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

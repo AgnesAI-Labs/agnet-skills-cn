@@ -1,8 +1,8 @@
 ---
 name: "html-to-interaction-prompts"
-name_zh: "HTML 交互提示词"
+name_zh: "HTML 转交互提示词"
 description: "Convert a supplied HTML page or generated HTML reference into a screenshot-backed article containing multiple reusable interaction prompts. Use when the user provides an HTML file, exported page, generated-page.html, or local/live reference and asks to extract animation/interactions, create prompts, capture screenshots for each prompt, add them to an article, or commit the resulting article/assets."
-description_zh: "将提供的 HTML 页面或生成的 HTML 参考转换为包含多个可重用交互提示的屏幕截图支持的文章。当用户提供 HTML 文件、导出的页面、生成的 page.html 或本地/实时引用并要求提取动画/交互、创建提示、捕获每个提示的屏幕截图、将它们添加到文章或提交生成的文章/资产时使用。"
+description_zh: "把提供的 HTML 页面或生成的 HTML 参考转换成带截图佐证的文章，其中包含多条可复用的交互提示词。适用于用户提供 HTML 文件、导出的页面、generated-page.html 或本地/在线参考，并要求提取动画与交互、创建提示词、为每条提示词截图、添加到文章，或提交生成的文章与素材。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

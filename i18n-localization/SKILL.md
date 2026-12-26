@@ -1,8 +1,8 @@
 ---
 name: "i18n-localization"
-name_zh: "国际化本地化"
+name_zh: "国际化与本地化"
 description: "Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support."
-description_zh: "国际化和本地化模式。检测硬编码字符串、管理翻译、区域设置文件、RTL 支持。"
+description_zh: "国际化与本地化模式。检测硬编码字符串、管理译文、语言区域文件、RTL 支持。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

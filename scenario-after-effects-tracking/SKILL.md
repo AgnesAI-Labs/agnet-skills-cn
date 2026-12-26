@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-tracking"
-name_zh: "Scenario After Effects 追踪"
+name_zh: "《Scenario》After Effects 跟踪与稳定"
 description: "Use when footage in After Effects must be tracked, stabilized or matchmoved: the track slips or drifts, the insert swims, replace a screen, corner pin a sign, stabilize handheld footage, Warp Stabilizer looks warped or crops too much, a 3D Camera Tracker solve, Mocha AE data, tracked text does not stick, no motion blur on a corner pinned insert, or outside tracking data must become keyframes."
-description_zh: "当 After Effects 中的素材必须进行跟踪、稳定或匹配移动时使用：轨道滑动或漂移、插入游动、更换屏幕、角落固定标志、稳定手持素材、变形稳定器看起来扭曲或裁剪太多、3D 相机跟踪器解决、Mocha AE 数据、跟踪的文本不粘连、角落固定插入上没有运动模糊或外部跟踪数据必须成为关键帧。"
+description_zh: "当 After Effects 中的素材需要跟踪、稳定或匹配移动时使用：跟踪滑移或漂移、插入物浮动、替换屏幕、角点固定招牌、稳定手持素材、Warp Stabilizer 变形或裁切过多、3D Camera Tracker 求解、Mocha AE 数据、跟踪文字不贴合、角点固定的插入物没有运动模糊，或外部跟踪数据需要转成关键帧。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

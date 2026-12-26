@@ -1,8 +1,8 @@
 ---
 name: "interview-script"
-name_zh: "面试脚本"
+name_zh: "客户访谈提纲"
 description: "Create a structured customer interview script with JTBD probing questions, warm-up, core exploration, and wrap-up sections. Follows The Mom Test principles — no leading questions, no pitching, focus on past behavior. Use when preparing for user interviews, creating interview guides, or planning discovery research."
-description_zh: "创建一个结构化的客户访谈脚本，其中包含 JTBD 探究性问题、热身、核心探索和总结部分。遵循妈妈测试原则——没有引导性问题，没有推销，关注过去的行为。在准备用户访谈、创建访谈指南或计划发现研究时使用。"
+description_zh: "编写结构化的客户访谈提纲，包含 JTBD 探询问题、暖场、核心探索与收尾环节；遵循《The Mom Test》的原则——不提引导性问题、不做推销、聚焦过去的行为。适用于准备用户访谈、编写访谈提纲，或规划发现阶段调研。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

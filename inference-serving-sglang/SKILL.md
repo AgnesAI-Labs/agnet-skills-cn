@@ -1,8 +1,8 @@
 ---
 name: "inference-serving-sglang"
-name_zh: "推理服务 Sglang"
+name_zh: "《SGLang》推理服务"
 description: "Fast structured generation and serving for LLMs with RadixAttention prefix caching. Use for JSON/regex outputs, constrained decoding, agentic workflows with tool calls, or when you need 5× faster inference than vLLM with prefix sharing. Powers 300,000+ GPUs at xAI, AMD, NVIDIA, and LinkedIn."
-description_zh: "快速结构化生成并为具有 RadixAttention 前缀缓存的法学硕士提供服务。用于 JSON/正则表达式输出、受限解码、带有工具调用的代理工作流程，或者当您需要比带有前缀共享的 vLLM 快 5 倍的推理时。为 xAI、AMD、NVIDIA 和 LinkedIn 的 300,000 多个 GPU 提供支持。"
+description_zh: "借助 RadixAttention 前缀缓存，为 LLM 提供快速的结构化生成与服务。适用于 JSON/regex 输出、受限解码、带工具调用的智能体工作流，或需要在有前缀共享时比 vLLM 快 5× 的推理。xAI、AMD、NVIDIA 和 LinkedIn 超过 30 万块 GPU 在用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

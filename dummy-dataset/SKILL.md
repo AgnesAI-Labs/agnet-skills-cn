@@ -1,8 +1,8 @@
 ---
 name: "dummy-dataset"
-name_zh: "假人数据集"
+name_zh: "测试数据集生成"
 description: "Generate realistic dummy datasets for testing with customizable columns, constraints, and output formats (CSV, JSON, SQL, Python script). Use when creating test data, building mock datasets, or generating sample data for development and demos."
-description_zh: "使用可自定义的列、约束和输出格式（CSV、JSON、SQL、Python 脚本）生成用于测试的真实虚拟数据集。在创建测试数据、构建模拟数据集或生成用于开发和演示的示例数据时使用。"
+description_zh: "生成贴近真实的测试用虚拟数据集，列、约束和输出格式均可自定义（CSV、JSON、SQL、Python 脚本）。适用于创建测试数据、构造模拟数据集，或为开发和演示生成示例数据。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

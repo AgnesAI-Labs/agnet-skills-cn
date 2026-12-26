@@ -1,8 +1,8 @@
 ---
 name: "distributed-training-ray-train"
-name_zh: "分布式训练雷火车"
+name_zh: "《Ray》Train 分布式训练编排"
 description: "Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter sweeps."
-description_zh: "跨集群的分布式训练编排。将 PyTorch/TensorFlow/HuggingFace 从笔记本电脑扩展到 1000 个节点。内置 Ray Tune 超参数调整、容错、弹性缩放。在跨多台机器训练大规模模型或运行分布式超参数扫描时使用。"
+description_zh: "跨集群的分布式训练编排。可将 PyTorch/TensorFlow/HuggingFace 从笔记本扩展到数千节点。内置 Ray Tune 超参数调优、容错、弹性扩缩。适用于跨多机训练大模型或运行分布式超参数搜索。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

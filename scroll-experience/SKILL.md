@@ -1,8 +1,8 @@
 ---
 name: "scroll-experience"
-name_zh: "滚动经验"
+name_zh: "滚动驱动体验"
 description: "Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. Like NY Times interactives, Apple product pages, and award-winning web experiences. Makes websites feel like experiences, not just pages. Use when: scroll animation, parallax, scroll storytelling, interactive story, cinematic website."
-description_zh: "构建沉浸式滚动驱动体验的专家 - 视差故事讲述、滚动动画、交互式叙事和电影式网络体验。例如《纽约时报》互动、Apple 产品页面和屡获殊荣的网络体验。让网站感觉像是一种体验，而不仅仅是页面。使用场合：滚动动画、视差、滚动讲故事、互动故事、电影网站。"
+description_zh: "构建沉浸式滚动驱动体验的专家——视差叙事、滚动动画、交互式叙事和电影感 Web 体验，类似 NY Times 互动报道、Apple 产品页和获奖 Web 体验。让网站不只是页面，而是体验。适用场景：scroll animation、parallax、scroll storytelling、interactive story、cinematic website。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

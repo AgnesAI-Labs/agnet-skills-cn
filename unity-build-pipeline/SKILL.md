@@ -1,8 +1,8 @@
 ---
 name: "unity-build-pipeline"
-name_zh: "Unity 构建流水线"
+name_zh: "《Unity》构建管线"
 description: "Builds and ships Unity 6.7 and 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a Unity build or MissingMethodException appears only in the player. Not for a build that is too big (`unity-build-size`) or store uploads (`steam-publish`, `itch-publish`)."
-description_zh: "构建和发布 Unity 6.7 和 6.3 LTS 播放器：构建配置文件、IL2CPP 与 Mono、使用 link.xml 进行托管剥离、脚本化 BuildPlayer、Addressables 和 CI 或无头构建。当自动化 Unity 构建或 MissingMethodException 仅出现在播放器中时使用。不适用于太大的构建（“unity-build-size”）或存储上传（“steam-publish”、“itch-publish”）。"
+description_zh: "构建并发布 Unity 6.7 与 6.3 LTS 的播放器程序：Build Profile、IL2CPP 与 Mono 的取舍、用 link.xml 做托管代码裁剪、脚本化 BuildPlayer、Addressables 以及 CI 或无头构建。适用于自动化 Unity 构建，或仅在播放器中出现的 MissingMethodException。不适用于构建包体过大（`unity-build-size`）或商店上传（`steam-publish`、`itch-publish`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

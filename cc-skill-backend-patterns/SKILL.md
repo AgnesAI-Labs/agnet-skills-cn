@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-backend-patterns"
-name_zh: "CC 技能后端 Patterns"
+name_zh: "后端开发模式"
 description: "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes."
-description_zh: "Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务器端最佳实践。"
+description_zh: "面向 Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务端最佳实践。"
 author: "affaan-m"
 version: "1.0"
 license: MIT

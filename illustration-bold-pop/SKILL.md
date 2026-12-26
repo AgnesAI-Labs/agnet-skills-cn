@@ -1,8 +1,8 @@
 ---
 name: "illustration-bold-pop"
-name_zh: "插画粗体流行音乐"
+name_zh: "粗线波普插画"
 description: "Draws hand-authored SVG spot illustrations in a bold pop-geometric style for design and coding scenes. Identifying traits: a thick navy outline on every shape, solid navy extrusions that always step down-right, saturated flat fills (hot pink, lemon, aqua, violet, mint, lime) textured with navy hatching and dots, and a dense overlapping cluster of chunky props (browser windows, pinwheel tiles, iso cubes, lightning bolts) around one slim cartoon character. Covers palette, line weights, extrusion and union-outline techniques, a JS helper for the repeated marks, characters and hands, composition and a render-and-critique loop. Use when someone asks for bold pop, pop geometric, retro pop, memphis-style, navy-outline, chunky outlined or loud colourful illustrations, or for empty states, onboarding, 404 or error pages, blog headers, feature spots and marketing cards in that look."
-description_zh: "以大胆的流行几何风格绘制手工创作的 SVG 点插图，用于设计和编码场景。识别特征：每个形状上都有厚厚的海军蓝轮廓，始终向右下方延伸的实心海军蓝挤压件，饱和的扁平填充物（亮粉色，柠檬色，水绿色，紫罗兰色，薄荷色，青柠色），带有海军蓝阴影和圆点纹理，以及围绕一个细长的卡通人物的密集重叠的厚实道具簇（浏览器窗口，风车瓷砖，iso立方体，闪电）。涵盖调色板、线宽、挤压和联合轮廓技术、用于重复标记、角色和手部的 JS 助手、构图以及渲染和评论循环。当有人要求使用大胆的流行、流行几何、复古流行、孟菲斯风格、海军蓝轮廓、厚实轮廓或响亮的彩色插图，或者需要空状态、入门、404 或错误页面、博客标题、特色点和营销卡时使用。"
+description_zh: "以粗犷波普几何风格绘制手工编写的 SVG 点缀插画，用于设计与编程场景。识别特征：每个形状都有粗海军蓝描边，实心海军蓝立体挤出始终朝右下方延伸，饱和纯色填充（亮粉、柠檬黄、水蓝、紫罗兰、薄荷绿、青柠绿）叠加海军蓝排线与圆点纹理，以及在一名纤细卡通人物周围密集重叠堆放的粗壮道具（浏览器窗口、风车瓷砖、等距方块、闪电）。涵盖配色、线宽、挤出与合并轮廓技法、用于重复纹样、人物和手部的 JS 辅助函数、构图以及渲染—批评循环。适用于用户需要粗犷波普、波普几何、复古波普、孟菲斯风格、海军蓝描边、粗描边或浓烈色彩的插画，或用于该风格的空状态、新手引导、404 或错误页、博客头图、功能点睛图和营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

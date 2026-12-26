@@ -1,8 +1,8 @@
 ---
 name: "playwright"
-name_zh: "剧作家"
+name_zh: "《Playwright》浏览器自动化"
 description: "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script."
-description_zh: "当任务需要通过“playwright-cli”或捆绑的包装脚本从终端自动化真实浏览器（导航、表单填写、快照、屏幕截图、数据提取、UI 流调试）时使用。"
+description_zh: "当任务需要通过 `playwright-cli` 或随附的包装脚本从终端自动化真实浏览器（导航、填写表单、快照、截图、数据提取、UI 流程调试）时使用。"
 author: "openai"
 version: "1.0.0"
 license: Apache-2.0

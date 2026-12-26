@@ -1,8 +1,8 @@
 ---
 name: "prompt-engineering-instructor"
-name_zh: "提示词工程 导师"
+name_zh: "《Instructor》结构化输出"
 description: "Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse complex JSON with type safety, and stream partial results with Instructor - battle-tested structured output library"
-description_zh: "使用 Pydantic 验证从 LLM 响应中提取结构化数据，自动重试失败的提取，通过类型安全解析复杂的 JSON，并使用 Instructor（经过实战考验的结构化输出库）流式传输部分结果"
+description_zh: "使用 Instructor（经实战检验的结构化输出库）从 LLM 回复中提取结构化数据，借助 Pydantic 校验，自动重试失败的提取，以类型安全的方式解析复杂 JSON，并流式返回部分结果。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

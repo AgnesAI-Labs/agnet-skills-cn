@@ -1,8 +1,8 @@
 ---
 name: "design-brief-generator"
-name_zh: "设计简要生成器"
+name_zh: "设计简报生成"
 description: "Generate comprehensive design briefs for design projects. Use this skill when designers ask to \"create a design brief\", \"structure a design project\", \"define design requirements\", or need help planning design work."
-description_zh: "为设计项目生成全面的设计概要。当设计师要求“创建设计概要”、“构建设计项目”、“定义设计要求”或需要帮助规划设计工作时，请使用此技能。"
+description_zh: "为设计项目生成全面的设计简报。适用于设计师要求「create a design brief」「structure a design project」「define design requirements」，或需要协助规划设计工作时。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

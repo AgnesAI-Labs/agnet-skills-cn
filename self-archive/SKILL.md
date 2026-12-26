@@ -1,8 +1,8 @@
 ---
 name: "self-archive"
-name_zh: "自我存档"
+name_zh: "线程自归档"
 description: "Archive the current Cloudroom thread and release its runtime. Use only when the user explicitly asks to self-archive, archive yourself, or archive this thread."
-description_zh: "归档当前的 Cloudroom 线程并释放其运行时。仅当用户明确要求自存档、存档自己或存档此线程时才使用。"
+description_zh: "归档当前 Cloudroom thread 并释放其运行时。仅在用户明确要求自行归档、归档自己或归档该 thread 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

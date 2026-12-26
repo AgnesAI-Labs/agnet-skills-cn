@@ -2,7 +2,7 @@
 name: "threat-modeling-expert"
 name_zh: "威胁建模专家"
 description: "Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVELY for security architecture reviews, threat identification, or building secure-by-design systems."
-description_zh: "威胁建模方法、安全架构审查和风险评估方面的专家。掌握 STRIDE、PASTA、攻击树和安全需求提取。主动用于安全架构审查、威胁识别或构建设计安全的系统。"
+description_zh: "威胁建模方法论、安全架构审查与风险评估方面的专家。精通 STRIDE、PASTA、攻击树和安全需求提取。主动用于安全架构审查、威胁识别，或构建「安全设计优先」的系统。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "typescript-expert"
-name_zh: "TypeScript 专家"
+name_zh: "《TypeScript》专家"
 description: "TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling. Use PROACTIVELY for any TypeScript/JavaScript issues including complex type gymnastics, build performance, debugging, and architectural decisions. If a specialized expert is a better fit, I will recommend switching and stop."
-description_zh: "TypeScript 和 JavaScript 专家，对类型级编程、性能优化、单一存储库管理、迁移策略和现代工具有深入的了解。主动解决任何 TypeScript/JavaScript 问题，包括复杂的类型体操、构建性能、调试和架构决策。如果专业专家更适合，我会建议切换并停止。"
+description_zh: "TypeScript 与 JavaScript 专家，深入掌握类型级编程、性能优化、monorepo 管理、迁移策略与现代工具链。遇到任何 TypeScript/JavaScript 问题都应主动使用，包括复杂的类型体操、构建性能、调试与架构决策。如果有更合适的专业专家，我会建议切换并停止。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

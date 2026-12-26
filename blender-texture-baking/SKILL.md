@@ -1,8 +1,8 @@
 ---
 name: "blender-texture-baking"
-name_zh: "Blender 纹理烘焙"
+name_zh: "《Blender》纹理烘焙"
 description: "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export."
-description_zh: "烘焙 Blender Cycles 中设置的法线贴图、AO、曲率、厚度、ID 或 PBR 纹理。将高多边形雕刻细节转移到低多边形网格或压平程序材质以供导出。"
+description_zh: "在 Blender Cycles 中烘焙法线贴图、AO、曲率、厚度、ID 或 PBR 贴图集。将高模雕刻细节传递到低模网格，或展平程序化材质以便导出。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "edge-candidate-agent"
-name_zh: "边缘候选人智能体"
+name_zh: "交易优势候选智能体"
 description: "Generate and prioritize US equity long-side edge research tickets from EOD observations, then export pipeline-ready candidate specs for trade-strategy-pipeline Phase I. Use when users ask to turn hypotheses/anomalies into reproducible research tickets, convert validated ideas into `strategy.yaml` + `metadata.json`, or preflight-check interface compatibility (`edge-finder-candidate/v1`) before running pipeline backtests."
-description_zh: "根据 EOD 观察生成并优先考虑美国股票多头边缘研究票据，然后导出贸易策略管道第一阶段的管道就绪候选规格。当用户要求将假设/异常转化为可重复的研究票据、将经过验证的想法转换为“strategy.yaml”+“metadata.json”或在运行管道回测之前预检接口兼容性（“edge-finder-candidate/v1”）时使用。"
+description_zh: "根据每日收盘（EOD）观察生成美股多头交易优势研究工单并排定优先级，再导出可直接进入 trade-strategy-pipeline 第一阶段（Phase I）的候选规格。适用于用户希望把假设或异动转成可复现的研究工单、把已验证的想法转换为 `strategy.yaml` + `metadata.json`，或在运行流水线回测前预检接口兼容性（`edge-finder-candidate/v1`）时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

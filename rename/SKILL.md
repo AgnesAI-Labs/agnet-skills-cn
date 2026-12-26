@@ -1,8 +1,8 @@
 ---
 name: "rename"
-name_zh: "重命名"
+name_zh: "会话重命名"
 description: "Manually-invoked skill that renames the current thread or session to 2-5 lowercase descriptive words. Use when the user says \"rename\", \"rename this\", \"rename thread\", or \"rename session\"."
-description_zh: "手动调用的技能，将当前线程或会话重命名为 2-5 个小写描述性单词。当用户说“重命名”、“重命名此”、“重命名线程”或“重命名会话”时使用。"
+description_zh: "手动调用的技能：把当前 thread 或会话重命名为 2-5 个描述性小写单词。适用于用户说 “rename”、“rename this”、“rename thread” 或 “rename session” 时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

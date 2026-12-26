@@ -1,8 +1,8 @@
 ---
 name: "read-the-damn-docs"
-name_zh: "读取该死的文档"
+name_zh: "官方文档速查"
 description: "Use when implementing, integrating, upgrading, debugging, or answering anything involving third-party APIs, libraries, frameworks, CLIs, cloud services, model/provider SDKs, fast-moving product behavior, user requests for latest/current/official behavior, unfamiliar repo docs/specs, errors that may indicate API drift, or high-stakes auth, security, billing, data, migration, deployment, compliance, or privacy behavior. Forces Codex to web-search for current official docs and read primary docs before assuming from memory."
-description_zh: "在实施、集成、升级、调试或回答涉及第三方 API、库、框架、CLI、云服务、模型/提供商 SDK、快速变化的产品行为、用户对最新/当前/官方行为的请求、不熟悉的存储库文档/规范、可能表明 API 漂移或高风险身份验证、安全、计费、数据、迁移、部署、合规性或隐私行为的错误时使用。强制 Codex 在凭记忆进行假设之前先在网络上搜索当前的官方文档并阅读主要文档。"
+description_zh: "适用于任何涉及第三方 API、库、框架、CLI、云服务、模型/provider SDK、快速变化的产品行为，或用户要求最新/当前/官方行为、陌生仓库的文档/规范、可能表明 API 漂移的错误、高风险认证/安全/计费/数据/迁移/部署/合规/隐私行为的实现、集成、升级、调试或解答时。强制 Codex 先联网搜索当前的官方文档并阅读一手文档，而不是凭记忆推测。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

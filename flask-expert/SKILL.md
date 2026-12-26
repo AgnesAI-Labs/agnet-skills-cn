@@ -1,8 +1,8 @@
 ---
 name: "flask-expert"
-name_zh: "烧瓶专家"
+name_zh: "《Flask》开发专家"
 description: "Builds, modernizes and audits Flask 3.x applications: application factories and blueprints, Flask-SQLAlchemy 3.1 with SQLAlchemy 2.x typed models and Flask-Migrate, JSON APIs validated with Pydantic or marshmallow and JSON errors, Jinja templates with Flask-WTF CSRF, Flask-Login and Flask-JWT-Extended auth, pytest fixtures over the factory, and gunicorn or waitress deployment with Celery, RQ or APScheduler jobs. Use when code imports from flask or flask_* extensions (create_app, Blueprint, app.route, flask_sqlalchemy, flask_login, flask_wtf), when adding login, an API endpoint, forms, tests, background jobs or production deployment to a Flask app, when reviewing or upgrading an existing Flask project, or when diagnosing Flask errors such as 'Working outside of application context' or a 500 that only appears under gunicorn. Not for Django or FastAPI projects."
-description_zh: "构建、现代化和审核 Flask 3.x 应用程序：应用程序工厂和蓝图、带有 SQLAlchemy 2.x 类型模型和 Flask-Migrate 的 Flask-SQLAlchemy 3.1、使用 Pydantic 或 marshmallow 和 JSON 错误验证的 JSON API、带有 Flask-WTF CSRF、Flask-Login 和 Flask-JWT-Extended auth 的 Jinja 模板、工厂中的 pytest 固定装置以及 Gunicorn 或使用 Celery、RQ 或 APScheduler 作业进行女服务员部署。当从 Flask 或 Flask_* 扩展（create_app、Blueprint、app.…"
+description_zh: "构建、现代化改造并审计 Flask 3.x 应用：应用工厂与 blueprint、Flask-SQLAlchemy 3.1 搭配 SQLAlchemy 2.x 类型化模型和 Flask-Migrate、用 Pydantic 或 marshmallow 校验的 JSON API 与 JSON 错误处理、带 Flask-WTF CSRF 的 Jinja 模板、Flask-Login 与 Flask-JWT-Extended 认证、基于应用工厂的 pytest fixture，以及配合 Celery、RQ 或 APScheduler 任务的 gunicorn 或 waitress 部署。适用于代码导入 flask 或 flask_* 扩展（create_app、Blueprint、app.route、flask_sqlalchemy、flask_login、flask_wtf），为 Flask 应用添加登录、API 端点、表单、测试、后台任务或生产部署，评审或升级现有 Flask 项目，或诊断 Flask 错误（如 'Working outside of application context'，或仅在 gunicorn 下出现的 500）时。不适用于 Django 或 FastAPI 项目。"
 author: "https://github.com/Saifullah1999Pk"
 version: "1.0.0"
 license: MIT

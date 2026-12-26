@@ -1,8 +1,8 @@
 ---
 name: "genre-card-party-idle"
-name_zh: "流派卡聚会空闲"
+name_zh: "卡牌派对放置品类"
 description: "Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender."
-description_zh: "Blender 中纸牌游戏、牌组构建器、派对游戏、闲置/增量、教育和节奏游戏演示空间的艺术指导。"
+description_zh: "为卡牌游戏、构筑牌组（deck builder）、派对游戏、放置/增量游戏、教育游戏与节奏游戏的展示空间提供 Blender 美术指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

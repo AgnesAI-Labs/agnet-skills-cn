@@ -1,8 +1,8 @@
 ---
 name: "scan-site"
-name_zh: "扫描站点"
+name_zh: "《Power Pages》站点安全扫描"
 description: "Runs a security scan on a deployed Power Pages site, fetches the latest scan report, and produces a plain-language summary. Scans the live site's public surface for vulnerabilities and surfaces issues by severity. Use when the user wants to scan, check, test, audit, or assess a published site, find vulnerabilities on production, view the latest scan report, see previous scan results, run a security audit, or asks \"how safe is my live site?\", \"is my site vulnerable?\", \"audit my production site\" — even if they say \"find issues\" or \"check for problems\" without mentioning \"scan\" or \"security\"."
-description_zh: "在已部署的 Power Pages 站点上运行安全扫描，获取最新的扫描报告，并生成简单语言摘要。扫描实时站点的公共表面是否存在漏洞并按严重程度显示问题。当用户想要扫描、检查、测试、审核或评估已发布的网站、查找生产中的漏洞、查看最新的扫描报告、查看以前的扫描结果、运行安全审核或询问“我的实时网站有多安全？”、“我的网站是否容易受到攻击？”、“审核我的生产网站”时使用 - 即使他们说“查找问题”或“检查问题”而没有提及“扫描”或“安全”。"
+description_zh: "对已部署的 Power Pages 站点运行安全扫描，获取最新扫描报告，并生成通俗易懂的摘要。扫描线上站点的公开面以发现漏洞，并按严重程度呈现问题。适用于用户想对已发布站点进行扫描、检查、测试、审计或评估，发现生产环境漏洞，查看最新或历史扫描报告，运行安全审计，或询问 \"how safe is my live site?\"、\"is my site vulnerable?\"、\"audit my production site\"——即使只说 \"find issues\" 或 \"check for problems\" 而未提及 \"scan\" 或 \"security\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

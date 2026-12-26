@@ -1,8 +1,8 @@
 ---
 name: "edge-concept-synthesizer"
-name_zh: "边缘概念合成器"
+name_zh: "交易优势概念综合器"
 description: "Abstract detector tickets and hints into reusable edge concepts with thesis, invalidation signals, and strategy playbooks before strategy design/export."
-description_zh: "在策略设计/导出之前，通过论文、失效信号和策略手册将检测器票证和提示抽象为可重用边缘概念。"
+description_zh: "在策略设计或导出之前，把检测器工单与线索抽象为可复用的交易优势概念，包含交易论点、失效信号和策略玩法手册。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "doordash-order-playbooks"
-name_zh: "Doordash 订单 Playbooks"
+name_zh: "《DoorDash》订单剧本"
 description: "Named, context-bound saved DoorDash orders (\"post-gym\", \"late-night deploy\") recalled through the DoorDash CLI (dd-cli) with a mandatory cart-diff before any checkout link is handed over. Use when the user names a saved order (\"order my post-gym bowl\", \"the usual\", \"my Friday ramen\"), wants to save the order they just placed as a playbook, or asks to list/remove saved orders. Persists name→order-uuid playbooks across sessions, catches silent menu/price drift on every recall, and self-heals stale playbooks when a restaurant's menu changes. Requires dd-cli (macOS Apple Silicon, waitlist-gated)."
-description_zh: "命名的、上下文绑定的已保存 DoorDash 订单（“健身房后”、“深夜部署”）通过 DoorDash CLI (dd-cli) 进行调用，在移交任何结帐链接之前使用强制购物车差异。当用户命名已保存的订单（“订购我的健身后碗”、“平常的”、“我的周五拉面”）、想要将他们刚刚下的订单保存为剧本或要求列出/删除已保存的订单时使用。在整个会话中保留名称→订单 uuid 剧本，在每次调用时捕捉无声菜单/价格漂移，并在餐厅菜单发生变化时自我修复过时的剧本。需要 dd-cli（macOS Apple Silicon，等待名单限制）。"
+description_zh: "命名的、绑定上下文的已保存 DoorDash 订单（\"post-gym\"、\"late-night deploy\"），通过 DoorDash CLI（dd-cli）召回，并在交付任何结账链接前强制执行购物车差异比对。当用户说出某个已保存订单（\"order my post-gym bowl\"、\"the usual\"、\"my Friday ramen\"）、想把刚下的订单保存为剧本，或要求列出/删除已保存订单时使用。跨会话持久化 name→order-uuid 剧本，每次召回都会捕获静默的菜单/价格漂移，并在餐厅菜单变更时自动修复过时剧本。需要 dd-cli（macOS Apple Silicon，需等待名单开放）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

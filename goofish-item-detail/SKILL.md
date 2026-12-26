@@ -1,8 +1,8 @@
 ---
 name: "goofish-item-detail"
-name_zh: "Goofish 项目细节"
+name_zh: "闲鱼商品详情提取"
 description: "Extracts full detail data from a single Goofish (闲鱼/xianyu, goofish.com) second-hand item page. Input: item URL or item ID. Output: title, price, seller info (name, labels), full description, image gallery, item tags/attributes, want-count. Use when user mentions goofish item detail, 闲鱼商品详情, xianyu item page, 二手商品详情, get goofish product info, 采集闲鱼单品数据, 抓取闲鱼商品, scrape goofish item, xianyu product detail, 获取闲鱼卖家信息, seller info goofish, item description goofish, 闲鱼详情页, 想要人数, 闲鱼图片. Also applies to: verifying a specific listing before purchase, extracting seller contact/rating information, bulk item detail enrichment from a list of item IDs."
-description_zh: "从单个 Goofish（闲鱼/闲鱼、goofish.com）二手商品页面提取完整的详细数据。输入：项目 URL 或项目 ID。输出：标题、价格、卖家信息（名称、标签）、完整描述、图片库、商品标签/属性、需求数量。当用户提及 goofish 商品详情、闲鱼商品详情、闲鱼商品详情、二手商品详情、获取 goofish 商品信息、采集闲鱼单品数据、抓取闲鱼商品、抓取 goofish 商品、闲鱼商品详情、获取闲鱼卖家信息、卖家信息 goofish、商品描述 goofish、闲鱼详情页、想要迈阿密、闲鱼图片。还适用于：购买前验证特定列表、提取卖家联系/评级信息、从商品 ID 列表中丰富批量商品详细信息。"
+description_zh: "从单个 Goofish（闲鱼/xianyu，goofish.com）二手商品页提取完整详情数据。输入：商品 URL 或商品 ID。输出：标题、价格、卖家信息（名称、标签）、完整描述、图片图集、商品标签/属性、想要人数。当用户提到 goofish item detail、闲鱼商品详情、xianyu item page、二手商品详情、get goofish product info、采集闲鱼单品数据、抓取闲鱼商品、scrape goofish item、xianyu product detail、获取闲鱼卖家信息、seller info goofish、item description goofish、闲鱼详情页、想要人数、闲鱼图片 时使用。也适用于：购买前核验特定商品、提取卖家联系方式/评分信息、按商品 ID 列表批量补充商品详情。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

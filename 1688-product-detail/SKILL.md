@@ -1,8 +1,8 @@
 ---
 name: "1688-product-detail"
-name_zh: "1688 产品细节"
+name_zh: "1688 商品详情提取"
 description: "Extracts comprehensive wholesale product data from 1688.com product detail pages: title, tiered pricing, SKU variants with dimensions/weight, product images, seller info, shop scores, buyer protection, cross-border flags, product attributes, coupon/promotion data, and review stats. Use when user mentions 1688, 1688.com, wholesale China, alibaba wholesale, B2B China sourcing, Chinese wholesale scraper, 1688 product scrape, 1688 offer, 1688 detail, extract 1688 data, pull 1688 listings, get wholesale price, 1688 supplier info, factory stats 1688, 1688 SKU variants, 1688 product attributes, 1688 shop score, DSR score 1688, 1688 buyer protection, 1688 cross-border, 1688 dropship. Also applies to: scraping bulk product data from 1688 by offer ID list, monitoring 1688 supplier metrics, extracting 1688 pricing tiers for resale analysis."
-description_zh: "从 1688.com 产品详细信息页面提取全面的批发产品数据：标题、分级定价、带尺寸/重量的 SKU 变体、产品图片、卖家信息、商店评分、买家保护、跨境标志、产品属性、优惠券/促销数据和评论统计数据。当用户提到1688、1688.com、批发中国、阿里巴巴批发、B2B中国采购、中国批发刮刀、1688产品刮、1688报价、1688详细信息、提取1688数据、拉取1688列表、获取批发价格、1688供应商信息、工厂统计1688、1688 SKU变体、1688产品属性时使用店铺评分1688、DSR评分1688、买家保障1688、跨境1688、一件代发1688。还适用于：通过报价 ID 列表从 1688 中抓取批量产品数据、监控 1688 供应商指标、提取 1688 定价层以进行转售分析。"
+description_zh: "从 1688.com 商品详情页提取全面的批发电商数据：标题、阶梯价格、带尺寸/重量的 SKU 变体、商品图片、卖家信息、店铺评分、买家保障、跨境标识、商品属性、优惠券/促销数据与评价统计。当用户提到 1688、1688.com、中国批发、alibaba wholesale、B2B China sourcing、Chinese wholesale scraper、1688 product scrape、1688 offer、1688 detail、extract 1688 data、pull 1688 listings、get wholesale price、1688 supplier info、factory stats 1688、1688 SKU variants、1688 product attributes、1688 shop score、DSR score 1688、1688 buyer protection、1688 cross-border、1688 dropship 时使用。也适用于：按 offer ID 列表从 1688 批量抓取商品数据、监控 1688 供应商指标、提取 1688 阶梯价格以做转售分析。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

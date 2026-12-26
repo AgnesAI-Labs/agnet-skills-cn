@@ -1,8 +1,8 @@
 ---
 name: "context7-auto-research"
-name_zh: "Context7 自动研究"
+name_zh: "《Context7》文档自动检索"
 description: "Automatically fetch latest library/framework documentation for Claude Code via Context7 API"
-description_zh: "通过 Context7 API 自动获取 Claude Code 的最新库/框架文档"
+description_zh: "通过 Context7 API 为 Claude Code 自动获取最新的库/框架文档。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

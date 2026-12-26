@@ -1,8 +1,8 @@
 ---
 name: "economic-calendar"
-name_zh: "经济的日历"
+name_zh: "经济日历"
 description: "Build a calendar of upcoming high- and medium-impact economic releases and central bank events (CPI, jobs, GDP, FOMC, ECB, BoJ and similar), with previous values and consensus estimates, using the Financial Modeling Prep (FMP) connector. Use when the user asks what economic data or central bank events are coming up this week or next week, or wants to plan around macro events."
-description_zh: "使用金融建模准备 (FMP) 连接器，根据之前的值和共识估计，构建即将发布的高影响和中等影响的经济发布和央行事件（CPI、就业、GDP、FOMC、欧洲央行、日本央行等）的日历。当用户询问本周或下周将出现哪些经济数据或央行事件，或者想要围绕宏观事件进行计划时使用。"
+description_zh: "使用 Financial Modeling Prep（FMP）连接器，构建即将到来的高影响力和中等影响力经济数据发布及央行事件日历（CPI、就业、GDP、FOMC、ECB、BoJ 等），包含前值和一致预期。适用于用户询问本周或下周有哪些经济数据或央行事件，或希望围绕宏观事件做规划时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

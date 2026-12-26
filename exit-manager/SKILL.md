@@ -1,8 +1,8 @@
 ---
 name: "exit-manager"
-name_zh: "退出管理器"
+name_zh: "离场管理器"
 description: "Evaluate exit rules for saved long positions without placing broker orders. Evaluates stop loss, take profit, trailing stop, timeout, regime-based exit, drawdown exit, and cooldown after stop loss. Outputs sell/hold decisions per position with rationale. Use when monitoring open positions, checking if a position should be closed, or managing risk on existing trades."
-description_zh: "在不下经纪人订单的情况下评估已保存多头头寸的退出规则。评估止损、止盈、追踪止损、超时、基于机制的退出、回撤退出和止损后的冷却。输出每个头寸的卖出/持有决策及其理由。在监控未平仓头寸、检查是否应平仓或管理现有交易的风险时使用。"
+description_zh: "对已保存的多头持仓评估离场规则，不向券商下单。评估止损、止盈、移动止损、超时离场、基于市场状态的离场、回撤离场以及止损后的冷却期。为每个持仓输出卖出或持有决策及理由。适用于监控未平仓持仓、判断是否需要平仓，或管理现有交易的风险。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

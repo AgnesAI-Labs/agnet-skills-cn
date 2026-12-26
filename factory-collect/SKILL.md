@@ -1,8 +1,8 @@
 ---
 name: "factory-collect"
-name_zh: "工厂收集"
+name_zh: "《Factory》反馈收集"
 description: "Experimental workflow for collecting and triaging product feedback, product telemetry, runtime errors, and issue reports. Use when scanning configured signal sources and applying separate fix, reply, or close rules."
-description_zh: "用于收集和分类产品反馈、产品遥测、运行时错误和问题报告的实验工作流程。在扫描配置的信号源并应用单独的修复、回复或关闭规则时使用。"
+description_zh: "用于收集并分诊产品反馈、产品遥测、运行时错误与 issue 报告的实验性工作流。适用于扫描已配置的信号来源，并应用彼此独立的修复、回复或关闭规则。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

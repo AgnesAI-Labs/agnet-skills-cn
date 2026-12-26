@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-motion-production"
-name_zh: "Scenario After Effects 动效生产"
+name_zh: "《Scenario》After Effects 动效制作"
 description: "Use when an After Effects job is a commercial piece with a brief: a game UA ad, social cut, trailer, promo, store preview or end card. Triggers: variants for A/B tests, hooks and calls to action, cut to the beat, sound design, LUFS, safe zones for TikTok, Reels or Shorts, 9:16 to 1:1 and 16:9, a shorter cut, review this ad, is this ready to ship."
-description_zh: "当 After Effects 作业是带有简介的商业作品时使用：游戏 UA 广告、社交剪辑、预告片、宣传片、商店预览或片尾卡。触发器：A/B 测试的变体、挂钩和号召性用语、节奏剪辑、声音设计、LUFS、TikTok 的安全区、Reels 或 Shorts、9:16 到 1:1 和 16:9、较短的剪辑，查看此广告，准备好发货了吗？"
+description_zh: "当 After Effects 活儿是有明确简报的商业项目时使用：游戏买量广告、社交平台剪辑、预告片、宣传片、商店预览或结束卡。触发场景：用于 A/B 测试的变体、钩子与行动号召、卡点剪辑、音效设计、LUFS、TikTok/Reels/Shorts 安全框、9:16 转 1:1 和 16:9、更短的剪辑、review this ad、is this ready to ship。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

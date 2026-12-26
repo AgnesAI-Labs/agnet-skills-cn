@@ -1,8 +1,8 @@
 ---
 name: "scenario-ace-step"
-name_zh: "Scenario 王牌步骤"
+name_zh: "《Scenario》ACE-Step 音乐生成"
 description: "Use when creating or editing music with ACE-Step models on Scenario via MCP: text-to-music songs with sung vocals from a lyric sheet, instrumental tracks, covering or restyling an existing song, repainting one section in place, changing sung lyrics, adding an instrument layer, completing a partial recording into a full arrangement, extracting stems, or choosing between Turbo and Quality lanes. Keywords: ACE-Step 1.5, cover strength, repaint, Vocal2BGM, stem separation, karaoke, BPM."
-description_zh: "通过 MCP 在 Scenario 上使用 ACE-Step 模型创建或编辑音乐时使用：将歌词中的人声文本转为音乐歌曲、器乐曲目、覆盖或重新设计现有歌曲、重新绘制某个部分、更改演唱歌词、添加乐器层、将部分录音完成为完整编曲、提取主干或在 Turbo 和 Quality 通道之间进行选择。关键词：ACE-Step 1.5、封面强度、重绘、Vocal2BGM、主干分离、卡拉 OK、BPM。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 ACE-Step 模型创作或编辑音乐：根据歌词生成带人声演唱的 text-to-music 歌曲、纯伴奏曲目、翻唱或重新风格化现有歌曲、就地重绘某一段、修改演唱歌词、添加乐器声部、把未完成的录音补全为完整编曲、分离音轨，或在 Turbo 和 Quality 档之间选择。关键词：ACE-Step 1.5、cover strength、repaint、Vocal2BGM、stem separation、karaoke、BPM。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

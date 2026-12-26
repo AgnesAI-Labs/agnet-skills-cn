@@ -1,8 +1,8 @@
 ---
 name: "pre-trade-discipline-gate"
-name_zh: "Pre 交易纪律门"
+name_zh: "交易前纪律把关"
 description: "Evaluate a local pre-trade checklist before manual order entry, blocking planless, oversized, revenge-risk, market-regime-blocked, or circuit-breaker-blocked entries while journaling the decision for trader-memory-core review."
-description_zh: "在手动订单输入之前评估本地交易前清单，阻止无计划、超大、报复风险、市场机制阻止或熔断机制阻止的条目，同时记录交易者记忆核心审查的决定。"
+description_zh: "在手动下单前评估本地交易前检查清单，拦截无计划、仓位过大、报复性交易风险、被市场状态阻止或被熔断机制阻止的入场，同时记录该决策供 trader-memory-core 复核。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

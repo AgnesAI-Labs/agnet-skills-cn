@@ -1,8 +1,8 @@
 ---
 name: "build-signal-engine"
-name_zh: "构建信号发动机"
+name_zh: "个人信号引擎搭建"
 description: "Build a personal signal engine from scratch - a system that reads every source someone cares about each day (changelogs and release notes, communities, feeds, videos, papers), makes a quick decision on every item, lets an LLM read only what survives, and delivers one short digest. Interviews the user first to pin down what they need to keep up with, the sources where it actually shows up, and the one question that decides what is worth their time, then builds it one stage at a time into their own repo, proving each stage on real data. Agnostic about the coding agent, the decision model and where the data comes from. Use when the user wants to keep up with AI or their field without doomscrolling, build an AI news digest, a daily briefing, a content engine, a research or competitor monitor, a changelog watcher, or \"something that reads everything and tells me what matters\"; and when they mention signal vs noise, an information diet, or falling behind."
-description_zh: "从头开始构建一个个人信号引擎 - 一个可以读取人们每天关心的每个来源（变更日志和发行说明、社区、提要、视频、论文）的系统，对每个项目做出快速决策，让法学硕士只阅读幸存的内容，并提供一个简短的摘要。首先采访用户，确定他们需要跟上的内容、实际显示的来源，以及决定什么值得他们花时间的一个问题，然后一次一个阶段地将其构建到他们自己的存储库中，用真实数据证明每个阶段。与编码代理、决策模型和数据来源无关。当用户想要跟上人工智能或他们的领域而不是末日滚动时使用，构建人工智能新闻摘要、每日简报、内容引擎、研究或竞争对手监视器、变更日志观察器或“读取所有内容并告诉我重要的东西”；当他们提到信号与噪音、信息饮食或落后时。"
+description_zh: "从零搭建个人信号引擎：一个每天读取你关心的所有来源（changelog 与发布说明、社区、信息流、视频、论文），对每条内容做快速判定，只让 LLM 阅读筛选后留下的内容，并交付一份简短摘要的系统。它先访谈用户，以确定需要跟进什么、这些内容实际出现在哪些来源，以及那个用来判断什么值得花时间的关键问题；然后分阶段构建到用户自己的仓库中，并在每个阶段用真实数据加以验证。对所使用的编码智能体、决策模型和数据来源均不限定。适用于用户想跟进 AI 或自己的领域又不想无尽刷屏、想搭建 AI 新闻摘要、每日简报、内容引擎、研究或竞品监控、changelog 监视器，或“读遍所有东西并告诉我什么重要”这类需求；也适用于提到信号与噪声、信息饮食、害怕落伍等场景。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "model-architecture-litgpt"
-name_zh: "模型建筑学 Litgpt"
+name_zh: "《LitGPT》模型实现"
 description: "Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures (Llama, Gemma, Phi, Qwen, Mistral). Use when need clean model implementations, educational understanding of architectures, or production fine-tuning with LoRA/QLoRA. Single-file implementations, no abstraction layers."
-description_zh: "使用 Lightning AI 的 LitGPT 和 20 多个预训练架构（Llama、Gemma、Phi、Qwen、Mistral）实施和训练法学硕士。当需要干净的模型实现、架构的教育理解或使用 LoRA/QLoRA 进行生产微调时使用。单文件实现，无抽象层。"
+description_zh: "使用 Lightning AI 的 LitGPT 实现并训练 LLM，支持 20+ 预训练架构（Llama、Gemma、Phi、Qwen、Mistral）。适用于需要简洁的模型实现、教学式理解架构，或用 LoRA/QLoRA 进行生产微调时。单文件实现，没有抽象层。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

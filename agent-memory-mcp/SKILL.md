@@ -1,8 +1,8 @@
 ---
 name: "agent-memory-mcp"
-name_zh: "智能体记忆 MCP"
+name_zh: "智能体记忆管理"
 description: "A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions)."
-description_zh: "一种混合内存系统，为人工智能代理提供持久的、可搜索的知识管理（架构、模式、决策）。"
+description_zh: "混合式记忆系统，为 AI 智能体提供持久、可检索的知识管理（架构、模式、决策）。"
 author: "Amit Rathiesh"
 version: "1.0.0"
 license: MIT

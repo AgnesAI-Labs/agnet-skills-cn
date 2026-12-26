@@ -1,8 +1,8 @@
 ---
 name: "stockbee-exhaustion-hammer-screener"
-name_zh: "Stockbee 精疲力尽锤子筛选器"
+name_zh: "《Stockbee》衰竭锤头筛选"
 description: "Screen US stocks for Stockbee-style selling-exhaustion hammer setups using prior momentum, pullback depth, undercut/reclaim, long lower-wick geometry, close-location, volume confirmation, quality/liquidity gates, and risk-distance scoring. Use when the user asks for Stockbee, Pradeep Bonde, exhaustion setup, selling exhaustion, hammer reversal, undercut reclaim, near-close reversal candidates, or pullback entries in high-quality funds-owned stocks."
-description_zh: "使用先前动量、回调深度、底切/回收、长下影线几何形状、平仓位置、交易量确认、质量/流动性门和风险距离评分，筛选美国股票的 Stockbee 式卖出耗尽锤设置。当用户请求 Stockbee、Pradeep Bonde、耗尽设置、卖出耗尽、锤子反转、底切回收、接近收盘反转候选或高质量基金拥有股票的回调入场时使用。"
+description_zh: "筛选 Stockbee 风格的美股卖压衰竭锤头线形态：考查前期动量、回调深度、下破后收回、长下影线结构、收盘位置、成交量确认、质量/流动性门槛以及风险距离评分。适用于用户要求 Stockbee、Pradeep Bonde、衰竭形态、卖压衰竭、锤头反转、下破收回、尾盘反转候选，或在高质量、机构持仓的股票中寻找回调入场时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

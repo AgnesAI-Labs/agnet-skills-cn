@@ -1,8 +1,8 @@
 ---
 name: "meme-factory"
-name_zh: "梗图工厂"
+name_zh: "表情包生成"
 description: "Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual aids for social media. Supports 100+ popular templates with custom text and styling."
-description_zh: "使用 memegen.link API 生成模因。当用户请求模因、想要为内容添加幽默或需要社交媒体的视觉辅助时使用。支持 100 多个带有自定义文本和样式的流行模板。"
+description_zh: "使用 memegen.link API 生成表情包。当用户需要表情包、想为内容增加幽默感，或需要社交媒体视觉素材时使用。支持 100+ 热门模板，可自定义文字和样式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

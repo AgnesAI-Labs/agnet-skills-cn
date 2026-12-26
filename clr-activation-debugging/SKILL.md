@@ -1,8 +1,8 @@
 ---
 name: "clr-activation-debugging"
-name_zh: "CLR 激活调试"
+name_zh: "CLR 激活问题调试"
 description: "Diagnoses .NET Framework CLR activation issues using CLR activation logs (CLRLoad logs) produced by mscoree.dll. Use when: the shim picks the wrong runtime, fails to load any runtime, shows unexpected .NET 3.5 Feature-on-Demand (FOD) dialogs, unexpectedly does NOT show FOD dialogs, loads both v2 and v4 into the same process causing failures, or any time someone is wondering \"what is happening with .NET Framework activation?\""
-description_zh: "使用 mscoree.dll 生成的 CLR 激活日志（CLRLoad 日志）诊断 .NET Framework CLR 激活问题。在以下情况下使用：填充程序选择了错误的运行时、无法加载任何运行时、显示意外的 .NET 3.5 按需功能 (FOD) 对话框、意外地不显示 FOD 对话框、将 v2 和 v4 加载到同一进程中导致失败，或者任何时候有人想知道“.NET Framework 激活发生了什么？”"
+description_zh: "使用 mscoree.dll 生成的 CLR 激活日志（CLRLoad 日志）诊断 .NET Framework CLR 激活问题。适用：shim 选错运行时、无法加载任何运行时、出现意外的 .NET 3.5 按需功能（FOD）对话框、意外地不出现 FOD 对话框、同一进程同时加载 v2 与 v4 导致失败，或任何时候想弄清 “what is happening with .NET Framework activation?”"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

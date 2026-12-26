@@ -2,7 +2,7 @@
 name: "collision-proxy"
 name_zh: "碰撞代理"
 description: "Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP."
-description_zh: "通过 MCP 在 Blender 中进行游戏的碰撞代理创作，包括 UCX/UHX 命名、凸包、胶囊和简单的碰撞网格。"
+description_zh: "用于游戏的碰撞代理制作，包括 UCX/UHX 命名、凸包、胶囊体和简单碰撞网格，在 Blender 中经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

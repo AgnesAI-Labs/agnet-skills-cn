@@ -1,8 +1,8 @@
 ---
 name: "portfolio"
-name_zh: "投资组合"
+name_zh: "投资组合量化优化"
 description: "Construcción y optimización cuantitativa de portafolios: Markowitz (scipy.optimize + Monte Carlo), Black-Litterman (prior CAPM, views absolutas/relativas, posterior bayesiano), HRP/HERC/NCO (clustering jerárquico, risk parity, NCO con restricciones). Todo flat numpy + scipy, sin Riskfolio-Lib ni PyPortfolioOpt."
-description_zh: "端口的构建和优化：Markowitz（scipy.optimize + Monte Carlo）、Black-Litterman（之前的 CAPM、绝对/相对视图、后贝叶斯）、HRP/HERC/NCO（聚类 jerárquico、风险平价、NCO con retricciones）。 Todo 平坦的 numpy + scipy，在 PyPortfolioOpt 中使用 Riskfolio-Lib。"
+description_zh: "投资组合的构建与量化优化：Markowitz（scipy.optimize + Monte Carlo）、Black-Litterman（CAPM 先验、绝对/相对观点、贝叶斯后验）、HRP/HERC/NCO（层次聚类、risk parity、带约束的 NCO）。全部基于纯 numpy + scipy，不依赖 Riskfolio-Lib 或 PyPortfolioOpt。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

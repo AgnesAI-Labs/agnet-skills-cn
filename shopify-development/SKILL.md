@@ -1,8 +1,8 @@
 ---
 name: "shopify-development"
-name_zh: "Shopify 开发"
+name_zh: "《Shopify》主题与应用开发"
 description: "Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: \"shopify\", \"shopify app\", \"checkout extension\", \"admin extension\", \"POS extension\", \"shopify theme\", \"liquid template\", \"polaris\", \"shopify graphql\", \"shopify webhook\", \"shopify billing\", \"app subscription\", \"metafields\", \"shopify functions\""
-description_zh: "使用 GraphQL 管理 API、Shopify CLI、Polaris UI 和 Liquid 构建 Shopify 应用、扩展程序、主题。触发器：“shopify”、“shopify 应用程序”、“结帐扩展程序”、“管理扩展程序”、“POS 扩展程序”、“shopify 主题”、“液体模板”、“北极星”、“shopify graphql”、“shopify webhook”、“shopify 计费”、“应用程序订阅”、“元字段”、“shopify 函数”"
+description_zh: "使用 GraphQL Admin API、Shopify CLI、Polaris UI 和 Liquid 构建 Shopify 应用、扩展和主题。触发词：“shopify”、“shopify app”、“checkout extension”、“admin extension”、“POS extension”、“shopify theme”、“liquid template”、“polaris”、“shopify graphql”、“shopify webhook”、“shopify billing”、“app subscription”、“metafields”、“shopify functions”。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

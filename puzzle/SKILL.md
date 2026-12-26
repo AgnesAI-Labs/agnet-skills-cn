@@ -1,8 +1,8 @@
 ---
 name: "puzzle"
-name_zh: "拼图"
+name_zh: "解谜游戏设计"
 description: "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`)."
-description_zh: "在任何引擎中设计网格和逻辑益智游戏：三消级联、推箱子、独特解决方案网格（非图、数独）、精确撤消和解算器检查级别。用于类似糖果粉碎传奇、推箱子或绘图方块、破碎的级联、漂移撤消或无法解决的关卡。不适用于物理益智游戏（“平台游戏”、“物理调整”）或纸牌游戏（“纸牌游戏”）。"
+description_zh: "在任意引擎中设计网格与逻辑解谜游戏：三消连锁、推箱子推动、唯一解网格（nonogram、Sudoku）、精确撤销与经求解器验证的关卡。适用于类《Candy Crush》游戏、推箱子或 Picross，或连锁逻辑出错、撤销漂移、关卡无解的情况。不适用于物理类解谜（`platformer`、`physics-tuning`）或卡牌游戏（`card-game`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

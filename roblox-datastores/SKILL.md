@@ -1,8 +1,8 @@
 ---
 name: "roblox-datastores"
-name_zh: "Roblox Datastores"
+name_zh: "《Roblox》DataStore 持久化"
 description: "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards. Use for lost player data, items duplicating after teleport, or \"too many requests\" errors. Not for engine-neutral saves (`save-systems`), Luau basics (`roblox-luau`) or economy numbers (`roblox-simulator-economy`)."
-description_zh: "Roblox DataStoreService 持久性：加入时加载、离开时保存和 BindToClose、UpdateAsync 与 SetAsync、会话锁定和 OrderedDataStore 排行榜。用于丢失玩家数据、传送后物品重复或“请求过多”错误。不适用于与引擎无关的保存（`save-systems`）、Luau 基础知识（`roblox-luau`）或经济数字（`roblox-simulator-economy`）。"
+description_zh: "Roblox DataStoreService 持久化：加入时加载、离开与 BindToClose 时保存、UpdateAsync 与 SetAsync 的取舍、会话锁定以及 OrderedDataStore 排行榜。适用于玩家数据丢失、传送后物品重复，或「too many requests」错误。不适用于与引擎无关的存档（`save-systems`）、Luau 基础（`roblox-luau`）或经济数值（`roblox-simulator-economy`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

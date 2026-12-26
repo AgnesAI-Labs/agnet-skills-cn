@@ -1,8 +1,8 @@
 ---
 name: "test-playable-web-games"
-name_zh: "测试可玩的网页游戏"
+name_zh: "可玩 Web 游戏测试"
 description: "Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, regression testing, controls, accessibility, responsive/mobile testing, save flows, console checks, performance smoke tests, and release verification."
-description_zh: "使用确定性的装置和真实的浏览器证据来端到端测试可玩的浏览器游戏。用于游戏质量检查、回归测试、控件、可访问性、响应式/移动测试、保存流程、控制台检查、性能冒烟测试和发布验证。"
+description_zh: "用确定性夹具和真实浏览器证据对可玩的浏览器游戏做端到端测试。适用于玩法 QA、回归测试、操控、无障碍、响应式/移动端测试、存档流程、控制台检查、性能冒烟测试以及发布验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

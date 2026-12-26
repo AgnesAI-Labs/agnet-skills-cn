@@ -1,8 +1,8 @@
 ---
 name: "canslim-screener"
-name_zh: "Canslim 筛选器"
+name_zh: "《CANSLIM》选股"
 description: "Screen US stocks using William O'Neil's CANSLIM growth stock methodology. Use when user requests CANSLIM stock screening, growth stock analysis, momentum stock identification, or wants to find stocks with strong earnings and price momentum following O'Neil's investment system."
-description_zh: "使用 William O'Neil 的 CANSLIM 成长股方法筛选美国股票。当用户要求CANSLIM股票筛选、成长股分析、动量股识别，或想要按照O'Neil的投资系统寻找盈利和价格动能强劲的股票时使用。"
+description_zh: "使用 William O'Neil 的 CANSLIM 成长股方法论筛选美股。当用户要求 CANSLIM 选股、成长股分析、动量股识别，或想按 O'Neil 的投资体系找出盈利与价格动能强劲的股票时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

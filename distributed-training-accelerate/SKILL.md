@@ -1,8 +1,8 @@
 ---
 name: "distributed-training-accelerate"
-name_zh: "分布式训练加速"
+name_zh: "《HuggingFace》Accelerate 分布式训练"
 description: "Simplest distributed training API. 4 lines to add distributed support to any PyTorch script. Unified API for DeepSpeed/FSDP/Megatron/DDP. Automatic device placement, mixed precision (FP16/BF16/FP8). Interactive config, single launch command. HuggingFace ecosystem standard."
-description_zh: "最简单的分布式训练 API。 4 行即可为任何 PyTorch 脚本添加分布式支持。 DeepSpeed/FSDP/Megatron/DDP 的统一 API。自动器件贴装，混合精度（FP16/BF16/FP8）。交互式配置，单一启动命令。 HuggingFace 生态系统标准。"
+description_zh: "最简单的分布式训练 API：只需 4 行代码即可为任意 PyTorch 脚本添加分布式支持。统一 API 覆盖 DeepSpeed/FSDP/Megatron/DDP，支持自动设备分配、混合精度（FP16/BF16/FP8）、交互式配置和单条启动命令。HuggingFace 生态的标准方案。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

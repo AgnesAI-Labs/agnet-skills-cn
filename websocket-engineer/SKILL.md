@@ -1,8 +1,8 @@
 ---
 name: "websocket-engineer"
-name_zh: "Websocket 工程师"
+name_zh: "《WebSocket》实时通信"
 description: "Use when building real-time communication systems with WebSockets or Socket.IO. Invoke for bidirectional messaging, horizontal scaling with Redis, presence tracking, room management."
-description_zh: "在使用 WebSockets 或 Socket.IO 构建实时通信系统时使用。调用双向消息传递、Redis 水平扩展、状态跟踪、房间管理。"
+description_zh: "在构建基于 WebSocket 或 Socket.IO 的实时通信系统时使用。调用场景：双向消息通信、借助 Redis 做水平扩展、在线状态（presence）跟踪、房间管理。"
 author: "https://github.com/Jeffallan"
 version: "1.1.1"
 license: MIT

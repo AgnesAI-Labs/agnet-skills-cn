@@ -1,8 +1,8 @@
 ---
 name: "incremental-build"
-name_zh: "增量式构建"
+name_zh: "《MSBuild》增量构建修复"
 description: "Fix MSBuild incremental/no-op builds: 'nothing changed but it rebuilds anyway'. USE FOR: targets re-executing on subsequent builds, missing Inputs/Outputs or FileWrites, volatile output paths, untracked writes, glob changes, Visual Studio Fast Up-to-Date Check (FUTDC); 'Building target completely' vs 'Skipping target' in binlog. DO NOT USE FOR: within-build duplicates (find-repeated-work-within-one-build), first-build slowness (build-perf-baseline), parallelism (build-parallelism), slow evaluation (eval-performance), non-MSBuild systems."
-description_zh: "修复 MSBuild 增量/无操作构建：“没有任何改变，但无论如何都会重建”。用于：在后续构建中重新执行的目标、缺少输入/输出或文件写入、易失性输出路径、未跟踪的写入、全局更改、Visual Studio 快速最新检查 (FUTDC)； binlog 中的“完全构建目标”与“跳过目标”。请勿用于：构建内重复项 (find-repeated-work-within-one-build)、首次构建缓慢 (build-perf-baseline)、并行性 (build-parallelism)、缓慢评估 (eval-performance)、非 MSBuild 系统。"
+description_zh: "修复 MSBuild 增量/无变更构建问题：“nothing changed but it rebuilds anyway”。适用：后续构建中 target 被重新执行、缺失 Inputs/Outputs 或 FileWrites、易变的输出路径、未被跟踪的写入、glob 变化、Visual Studio Fast Up-to-Date Check（FUTDC）；binlog 中 “Building target completely” 与 “Skipping target” 的对比。不适用于：单次构建内的重复（find-repeated-work-within-one-build）、首次构建缓慢（build-perf-baseline）、并行度（build-parallelism）、求值缓慢（eval-performance）、非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

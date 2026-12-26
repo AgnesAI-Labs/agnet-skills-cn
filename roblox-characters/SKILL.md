@@ -1,8 +1,8 @@
 ---
 name: "roblox-characters"
-name_zh: "Roblox Characters"
+name_zh: "《Roblox》角色"
 description: "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do not play or replicate, or sprint code fights the Humanoid. Not for hit validation (`roblox-networking`), forces and raycasts (`roblox-physics`) or cameras (`camera-systems`)."
-description_zh: "Roblox 玩家角色：CharacterAdded 生命周期、Humanoid 和 HumanoidRootPart、R6、R15 和自定义装备、重生和工具。当角色脚本在重生后中断、动画无法播放或复制、或者冲刺代码与人形机器人战斗时使用。不适用于命中验证（“roblox-networking”）、力和光线投射（“roblox-physicals”）或相机（“camera-systems”）。"
+description_zh: "Roblox 玩家角色：CharacterAdded 生命周期、Humanoid 与 HumanoidRootPart、R6、R15 及自定义骨架、重生与 Tool。适用于角色脚本在重生后失效、动画不播放或不同步，或冲刺代码与 Humanoid 冲突时。不适用于命中校验（`roblox-networking`）、力与射线检测（`roblox-physics`）或相机（`camera-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

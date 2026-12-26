@@ -1,8 +1,8 @@
 ---
 name: "instagram-hashtag-posts"
-name_zh: "Instagram Hashtag 帖子"
+name_zh: "《Instagram》话题标签帖子抓取"
 description: "Scrapes Instagram posts by hashtag, returning media items with captions, like/comment counts, media URLs and user info from the hashtag explore feed. Use when user mentions Instagram hashtag scraping, get posts by hashtag, IG hashtag feed, scrape Instagram by tag, hashtag posts Instagram, search Instagram hashtag, pull posts from hashtag, Instagram topic posts, trending hashtag content, Instagram tag posts."
-description_zh: "按主题标签抓取 Instagram 帖子，返回带有标题的媒体项目、点赞/评论计数、媒体 URL 和来自主题标签探索提要的用户信息。当用户提及 Instagram 主题标签抓取、按主题标签获取帖子、IG 主题标签提要、按标签抓取 Instagram、主题标签帖子 Instagram、搜索 Instagram 主题标签、从主题标签提取帖子、Instagram 主题帖子、趋势主题标签内容、Instagram 标签帖子时使用。"
+description_zh: "按话题标签抓取 Instagram 帖子，从话题标签探索流中返回媒体条目，包括文案、点赞/评论数、媒体 URL 和用户信息。适用于用户提到 Instagram hashtag scraping、get posts by hashtag、IG hashtag feed、scrape Instagram by tag、hashtag posts Instagram、search Instagram hashtag、pull posts from hashtag、Instagram topic posts、trending hashtag content、Instagram tag posts 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "architecture"
-name_zh: "建筑学"
+name_zh: "架构决策框架"
 description: "Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing system design."
-description_zh: "架构决策框架。需求分析、权衡评估、ADR 文档。在做出架构决策或分析系统设计时使用。"
+description_zh: "架构决策框架。需求分析、权衡评估、ADR 文档。适用于做架构决策或分析系统设计时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

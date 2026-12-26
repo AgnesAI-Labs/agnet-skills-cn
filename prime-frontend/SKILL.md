@@ -1,8 +1,8 @@
 ---
 name: "prime-frontend"
-name_zh: "素数前端"
+name_zh: "前端上下文预热"
 description: "Primes the agent with focused understanding of the frontend portion of the codebase — components, routing, state management, and styling — without loading unrelated backend code. Use at the start of a session when the work is scoped to UI or client-side features. Optionally pulls external task context from Jira issues and Confluence pages first."
-description_zh: "让代理集中了解代码库的前端部分（组件、路由、状态管理和样式），而无需加载不相关的后端代码。当工作范围仅限于 UI 或客户端功能时，在会话开始时使用。 （可选）首先从 Jira 问题和 Confluence 页面中提取外部任务上下文。"
+description_zh: "让智能体聚焦理解代码库中的前端部分——组件、路由、状态管理与样式——而不加载无关的后端代码。适用于会话开始时工作范围限定在 UI 或客户端功能的场景。可选择先拉取 Jira issue 与 Confluence 页面中的外部任务上下文。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

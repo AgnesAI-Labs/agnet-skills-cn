@@ -1,8 +1,8 @@
 ---
 name: "react-expert"
-name_zh: "React 专家"
+name_zh: "《React》组件开发"
 description: "Use when building React 19+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, implements custom hooks, debugs rendering issues, migrates class components to functional, and implements state management. Invoke for Server Components, Suspense boundaries, useActionState forms, performance optimization, or React 19 features."
-description_zh: "在 .jsx 或 .tsx 文件、Next.js App Router 项目或 create-react-app 设置中构建 React 19+ 应用程序时使用。创建组件，实现自定义挂钩，调试渲染问题，将类组件迁移到功能性组件，并实现状态管理。调用服务器组件、Suspense 边界、useActionState 表单、性能优化或 React 19 功能。"
+description_zh: "在 .jsx 或 .tsx 文件中构建 React 19+ 应用、Next.js App Router 项目或 create-react-app 项目时使用。可创建组件、实现自定义 Hook、排查渲染问题、把类组件迁移为函数组件，以及实现状态管理。适用于处理 Server Components、Suspense 边界、useActionState 表单、性能优化或 React 19 特性。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "stockbee-momentum-burst-screener"
-name_zh: "Stockbee 动量爆发筛选器"
+name_zh: "《Stockbee》动量爆发筛选"
 description: "Screen US stocks for Stockbee-style short-term Momentum Burst setups using 4% breakout, dollar breakout, range expansion, volume expansion, prior range contraction, close-location, failure filters, and risk-distance scoring. Use when the user asks for Stockbee, Pradeep Bonde, momentum burst, 4% breakout, range expansion, dollar breakout, short-term swing momentum candidates, or 3-5 day burst setup review."
-description_zh: "使用 4% 突破、美元突破、区间扩张、成交量扩张、先前区间收缩、平仓、失败过滤器和风险距离评分来筛选美国股票，以寻找 Stockbee 式的短期动量爆发设置。当用户询问 Stockbee、Pradeep Bonde、动量爆发、4% 突破、范围扩大、美元突破、短期波动动量候选或 3-5 天突发设置审查时使用。"
+description_zh: "筛选 Stockbee 风格的美股短期动量爆发形态：考查 4% 突破、以美元计的突破、振幅扩张、成交量放大、前期振幅收缩、收盘位置、失败过滤条件以及风险距离评分。适用于用户要求 Stockbee、Pradeep Bonde、动量爆发、4% 突破、振幅扩张、美元突破、短期波段动量候选，或 3–5 天爆发形态复查时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

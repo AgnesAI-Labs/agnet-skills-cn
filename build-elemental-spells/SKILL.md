@@ -1,8 +1,8 @@
 ---
 name: "build-elemental-spells"
-name_zh: "构建元素的 Spells"
+name_zh: "元素法术实现"
 description: "Implement fireballs, chain lightning and frost bolts that hit enemies and react to the world. Use when a playable spell needs targeting, travel, contact, elemental effects and synchronized damage in a real-time 3D game."
-description_zh: "使用火球、连锁闪电和冰霜箭击中敌人并对世界做出反应。当可玩法术需要在实时 3D 游戏中定位、移动、接触、元素效果和同步伤害时使用。"
+description_zh: "实现火球、连锁闪电和寒冰箭等既能命中敌人又能与世界互动的法术。适用于实时 3D 游戏中需要瞄准、飞行、命中、元素效果和同步伤害的可玩法术。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

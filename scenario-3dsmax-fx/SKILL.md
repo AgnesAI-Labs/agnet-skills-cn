@@ -1,8 +1,8 @@
 ---
 name: "scenario-3dsmax-fx"
-name_zh: "Scenario 3ds Max FX"
+name_zh: "《Scenario》3ds Max 特效与模拟"
 description: "Use when doing FX or simulation in 3ds Max: tyFlow destruction, breaking a wall, fracture by impact, Voronoi debris, PhysX rigid bodies and glue binds, cloth drape on a bed or chair, cloth reveal, tearing, particles on a surface, scatter by texture, digging dirt or pouring sand, fire and smoke with tyFlow ZENITH or Inferno, tyCache or Alembic caches, rendering particles or volumes in Arnold or V-Ray, Hair and Fur that does not render, MassFX quick drops, or Phoenix questions. Also when a sim explodes, the wall falls on its own, debris looks like glass, cloth passes through the collider, the volume renders black, nothing renders, the cache will not load, or the sim is too slow."
-description_zh: "在 3ds Max 中进行 FX 或模拟时使用：tyFlow 破坏、打破墙壁、冲击断裂、Voronoi 碎片、PhysX 刚体和胶粘剂、床上或椅子上的布料悬垂、布料显露、撕裂、表面上的颗粒、按纹理分散、挖土或倒沙、使用 tyFlow ZENITH 或 Inferno、tyCache 或 Alembic 缓存、在 Arnold 或 V-Ray 中渲染粒子或体积、头发以及不渲染的毛皮、MassFX 快速掉落或 Phoenix 问题。此外，当模拟爆炸时，墙壁会自行掉落，碎片看起来像玻璃，布料穿过对撞机，体积呈现黑色，没有任何渲染，缓存不会加载，或者模拟太慢。"
+description_zh: "当要在 3ds Max 中做特效或模拟时使用：tyFlow 破碎、打破墙体、按撞击破碎、Voronoi 碎块、PhysX 刚体与 glue binds、布料搭在床或椅子上、布料揭开、撕裂、表面粒子、按纹理散布、挖土或倒沙、用 tyFlow ZENITH 或 Inferno 做火焰与烟雾、tyCache 或 Alembic 缓存、在 Arnold 或 V-Ray 中渲染粒子或体积、不渲染的 Hair and Fur、MassFX 快速下落，或 Phoenix 相关问题。也适用于模拟爆炸、墙体自己倒下、碎块看起来像玻璃、布料穿过碰撞体、体积渲染发黑、什么都渲染不出来、缓存无法加载，或模拟太慢的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

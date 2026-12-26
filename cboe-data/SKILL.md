@@ -1,8 +1,8 @@
 ---
 name: "cboe-data"
-name_zh: "Cboe 数据"
+name_zh: "《CBOE》市场数据"
 description: "Datos de CBOE via APIs publicas: cotizaciones delayed de indices, futuros VX, charts intraday, most-active, market summary (equities + opciones), symbol lookup, futures products. Sin API key."
-description_zh: "通过 API 公开获取 CBOE 数据：指数延迟、未来 VX、日内图表、最活跃、市场摘要（股票 + 期权）、代码查找、期货产品。 Sin API 密钥。"
+description_zh: "通过公开 API 获取 CBOE 数据：指数延迟报价、VX 期货、盘中图表、most-active、市场摘要（股票 + 期权）、代码查询、期货产品。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

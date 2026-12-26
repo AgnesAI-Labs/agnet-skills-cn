@@ -1,8 +1,8 @@
 ---
 name: "arxiv"
-name_zh: "arXiv"
+name_zh: "《arXiv》论文检索与下载"
 description: "Search, download, and summarize academic papers from arXiv. Use when user says \"search arxiv\", \"download paper\", \"fetch arxiv\", \"arxiv search\", \"get paper pdf\", or wants to find and save papers from arXiv to the local paper library."
-description_zh: "从 arXiv 搜索、下载和总结学术论文。当用户说“搜索 arxiv”、“下载论文”、“获取 arxiv”、“arxiv 搜索”、“获取论文 pdf”或想要从 arXiv 查找论文并将其保存到本地论文库时使用。"
+description_zh: "在 arXiv 上搜索、下载并总结学术论文。当用户说 \"search arxiv\"、\"download paper\"、\"fetch arxiv\"、\"arxiv search\"、\"get paper pdf\"，或想要查找 arXiv 论文并保存到本地论文库时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "positioning-ideas"
-name_zh: "Positioning Ideas"
+name_zh: "产品定位创意"
 description: "Brainstorm product positioning ideas differentiated from competitors. Identifies top competitors and generates positioning statements with rationale. Use when developing product positioning, differentiating from competitors, or crafting brand positioning strategy."
-description_zh: "集思广益，区别于竞争对手的产品定位思路。识别主要竞争对手并生成带有理由的定位声明。在制定产品定位、与竞争对手区分开来或制定品牌定位策略时使用。"
+description_zh: "头脑风暴与竞品形成差异化的产品定位创意：识别主要竞争对手，并生成带理由的定位陈述。适用于制定产品定位、与竞品拉开差异，或构思品牌定位策略。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

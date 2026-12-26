@@ -1,8 +1,8 @@
 ---
 name: "rust-cli-builder"
-name_zh: "Rust CLI 构建器"
+name_zh: "《Rust》CLI 工具构建"
 description: "Plan and build production-ready Rust CLI tools using clap for argument parsing, with subcommands, config file support, colored output, and proper error handling. Uses interview-driven planning to clarify commands, input/output formats, and distribution strategy before writing any code."
-description_zh: "使用 clap 进行参数解析、使用子命令、配置文件支持、彩色输出和正确的错误处理来规划和构建生产就绪的 Rust CLI 工具。在编写任何代码之前，使用访谈驱动的计划来阐明命令、输入/输出格式和分发策略。"
+description_zh: "使用 clap 解析参数来规划和构建生产级 Rust CLI 工具，支持子命令、配置文件、彩色输出和规范的错误处理。采用访谈式规划，在写任何代码之前先澄清命令、输入/输出格式与分发策略。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

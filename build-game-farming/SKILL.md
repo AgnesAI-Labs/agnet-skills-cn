@@ -1,8 +1,8 @@
 ---
 name: "build-game-farming"
-name_zh: "构建游戏农业"
+name_zh: "游戏耕作系统"
 description: "Build or improve farming in a village builder or life simulation game. Use for crop selection, vegetable plots, rice paddies, orchards, watering, seasonal growth, worker assignments, partial harvests and pantry yields."
-description_zh: "在村庄建设者或生活模拟游戏中建立或改善农业。用于作物选择、菜地、稻田、果园、浇水、季节性生长、工人分配、部分收获和食品储藏室产量。"
+description_zh: "为村庄建造或生活模拟游戏构建或改进耕作系统。适用于作物选择、菜畦、稻田、果园、浇水、季节性生长、工人分配、部分收获和储藏产出。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

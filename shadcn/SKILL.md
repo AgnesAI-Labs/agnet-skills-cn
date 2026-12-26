@@ -1,8 +1,8 @@
 ---
 name: "shadcn"
-name_zh: "Shadcn"
+name_zh: "《shadcn/ui》组件管理"
 description: "Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems."
-description_zh: "管理 shadcn/ui 组件和项目，为构建现代设计系统提供上下文、文档和使用模式。"
+description_zh: "管理 shadcn/ui 组件与项目，提供构建现代设计系统所需的上下文、文档和使用模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

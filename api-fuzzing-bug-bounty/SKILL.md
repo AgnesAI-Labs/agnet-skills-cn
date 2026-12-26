@@ -1,8 +1,8 @@
 ---
 name: "api-fuzzing-bug-bounty"
-name_zh: "API Fuzzing 错误赏金"
+name_zh: "API 漏洞赏金模糊测试"
 description: "This skill should be used when the user asks to \"test API security\", \"fuzz APIs\", \"find IDOR vulnerabilities\", \"test REST API\", \"test GraphQL\", \"API penetration testing\", \"bug bounty API testing\", or needs guidance on API security assessment techniques."
-description_zh: "当用户要求“测试 API 安全性”、“模糊 API”、“查找 IDOR 漏洞”、“测试 REST API”、“测试 GraphQL”、“API 渗透测试”、“错误赏金 API 测试”或需要 API 安全评估技术指导时，应使用此技能。"
+description_zh: "当用户提出 “test API security”、“fuzz APIs”、“find IDOR vulnerabilities”、“test REST API”、“test GraphQL”、“API penetration testing”、“bug bounty API testing”，或需要 API 安全评估技术指导时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "neon-postgres"
-name_zh: "霓虹灯 PostgreSQL"
+name_zh: "《Neon》Postgres 数据库"
 description: "Expert patterns for Neon serverless Postgres, branching, connection pooling, and Prisma/Drizzle integration Use when: neon database, serverless postgres, database branching, neon postgres, postgres serverless."
-description_zh: "Neon 无服务器 Postgres、分支、连接池和 Prisma/Drizzle 集成的专家模式 适用于：neon 数据库、无服务器 postgres、数据库分支、neon postgres、postgres 无服务器。"
+description_zh: "Neon 无服务器 Postgres、分支、连接池以及 Prisma/Drizzle 集成的专家模式。适用场景：neon database、serverless postgres、database branching、neon postgres、postgres serverless。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

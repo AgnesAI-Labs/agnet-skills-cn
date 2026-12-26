@@ -1,8 +1,8 @@
 ---
 name: "migrate-dotnet10-to-dotnet11"
-name_zh: "迁移 .NET 10 .NET 11"
+name_zh: ".NET 10 升级到 .NET 11"
 description: "Migrate a .NET 10 project or solution to .NET 11 and resolve all breaking changes. USE FOR: upgrading TargetFramework from net10.0 to net11.0, fixing build errors and new warnings after updating to the .NET 11 SDK (EditContext.Validate obsolete, BL0011-BL0016, NU1510, SYSLIB0063-SYSLIB0066, NETSDK1242), resolving source and behavioral changes in .NET 11 / C# 15 / ASP.NET Core 11 / EF Core 11, such as double-to-decimal conversion and Math.Round results, automatic CSRF protection on form posts, Cosmos sync calls that throw, and the x86-64-v2 minimum hardware requirement, and updating CI/CD pipelines and Dockerfiles for .NET 11. DO NOT USE FOR: .NET Framework migrations, upgrading from .NET 9 or earlier (use migrate-dotnet9-to-dotnet10 first), greenfield .NET 11 projects, or cosmetic modernization unrelated to the upgrade."
-description_zh: "将 .NET 10 项目或解决方案迁移到 .NET 11 并解决所有重大更改。用于：将 TargetFramework 从 net10.0 升级到 net11.0，修复更新到 .NET 11 SDK 后的构建错误和新警告（EditContext.Validate 已过时、BL0011-BL0016、NU1510、SYSLIB0063-SYSLIB0066、NETSDK1242），解决 .NET 11 / C# 15 / 中的源和行为更改ASP.NET Core 11 / EF Core 11，例如双精度到十进制转换和 Math.Round 结果、表单帖子上的自动 CSRF 保护、抛出的 Cosmos 同步调用以及 x86-64-v2 最低硬件要求，以及更新 .NET 11 的 CI/CD 管道和 Dockerfile。请勿用于：.NET Framework 迁移、从 .…"
+description_zh: "把 .NET 10 项目或解决方案迁移到 .NET 11，并解决所有破坏性变更。适用场景：将 TargetFramework 从 net10.0 升级到 net11.0；更新到 .NET 11 SDK 后修复编译错误与新警告（EditContext.Validate 已过时、BL0011-BL0016、NU1510、SYSLIB0063-SYSLIB0066、NETSDK1242）；解决 .NET 11 / C# 15 / ASP.NET Core 11 / EF Core 11 的源码与行为变更，例如 double 转 decimal 以及 Math.Round 结果、表单 POST 自动启用 CSRF 防护、Cosmos 同步调用抛异常、x86-64-v2 最低硬件要求；以及为 .NET 11 更新 CI/CD 管道和 Dockerfile。不适用：.NET Framework 迁移、从 .NET 9 或更早版本升级（先用 migrate-dotnet9-to-dotnet10）、全新的 .NET 11 项目，或与升级无关的外观现代化改造。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

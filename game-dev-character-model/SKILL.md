@@ -1,8 +1,8 @@
 ---
 name: "game-dev-character-model"
-name_zh: "游戏开发性格模型"
+name_zh: "游戏角色模型制作"
 description: "Create a realistic, AAA-looking 3D character model for a game or web scene, from a description or a reference video/image, as a textured, rigged GLB standing in a relaxed pose in a lit three.js viewer. Covers designing an original character, the photoreal A-pose concept image, image-to-3D with Meshy or Tripo through Fil, rigging, posing in code, hangar-style lighting, headless capture, and the checks before showing it, plus close-up eyes and skin, walk/run clips, finger bones and 4K stills. Use when the user asks for a character model, a hero/heroine/NPC, \"a model as good as X\", a realistic human for a game, or to rig or pose a generated character."
-description_zh: "根据描述或参考视频/图像，为游戏或网络场景创建逼真的 AAA 级 3D 角色模型，就像一个有纹理、已装配的 GLB 在点亮的 Three.js 查看器中以轻松的姿势站立。涵盖设计原创角色、逼真的 A 姿势概念图像、通过 Fil 使用 Meshy 或 Tripo 进行图像转 3D、绑定、用代码摆姿势、机库式照明、无头捕捉和展示前的检查，以及特写眼睛和皮肤、行走/跑步剪辑、手指骨骼和 4K 剧照。当用户请求角色模型、英雄/女主角/NPC、“与 X 一样好的模型”、游戏中的真实人物，或者为生成的角色进行装备或摆姿势时使用。"
+description_zh: "基于描述或参考视频/图像，为游戏或 Web 场景创建写实、AAA 水准的 3D 角色模型：带贴图、带绑定，以放松姿势站在有光照的 three.js 查看器中。涵盖设计原创角色、写实 A-pose 概念图、通过 Fil 调用 Meshy 或 Tripo 的图生 3D、绑定、用代码摆姿势、机库式灯光、无头捕获，以及展示前的各项检查；还包括眼部与皮肤的近景、行走/奔跑片段、手指骨骼和 4K 静帧。适用于用户需要角色模型、主角/女主角/NPC、「和 X 一样好的模型」、写实游戏角色，或要给生成的角色做绑定或摆姿势。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

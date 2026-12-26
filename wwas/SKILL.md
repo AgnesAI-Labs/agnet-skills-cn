@@ -1,8 +1,8 @@
 ---
 name: "wwas"
-name_zh: "Wwas"
+name_zh: "WWA 格式待办条目"
 description: "Create product backlog items in Why-What-Acceptance format — independent, valuable, testable items with strategic context. Use when writing structured backlog items, breaking features into work items, or using the WWA format."
-description_zh: "以“为什么-什么-接受”格式创建产品待办事项列表项——具有战略背景的独立、有价值、可测试的项。在编写结构化积压工作项、将功能分解为工作项或使用 WWA 格式时使用。"
+description_zh: "按 Why-What-Acceptance（WWA）格式创建产品待办条目——独立、有价值、可测试，并带有战略背景。适用于编写结构化的待办条目、把功能拆成工作项，或使用 WWA 格式。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

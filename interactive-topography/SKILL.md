@@ -1,8 +1,8 @@
 ---
 name: "interactive-topography"
-name_zh: "互动式地形"
+name_zh: "交互式地形"
 description: "Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for timeline atlases and topographic section backgrounds."
-description_zh: "通过交互式年份、局部悬停高光和按下触发的地震粒子波，为历史地图和凸起地形视图创建细高程轮廓。用于时间线地图集和地形剖面背景。"
+description_zh: "为历史地图创建纤细的高程等高线，以及可交互切换年份的凸起地形视图，带局部悬停高亮和按压触发的地震粒子波。适用于时间线地图集和地形剖面背景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

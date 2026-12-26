@@ -1,8 +1,8 @@
 ---
 name: "otif-analysis"
-name_zh: "Otif 分析"
+name_zh: "OTIF 交付分析"
 description: "Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where lateness concentrates, and quantify the gap between the reported KPI and what customers experience. Use when the user mentions OTIF, on-time delivery, delivery performance, late orders, teslimat performansı, zamanında teslimat, or asks why customers complain despite a high on-time score. Differentiator - exposes measurement choices before optimizing operations."
-description_zh: "根据订单级数据审核交付绩效 - 计算 OTIF 指标阶梯（从宽容到严格），找出延迟集中的地方，并量化报告的 KPI 与客户体验之间的差距。当用户提到 OTIF、准时交货、交货绩效、延迟订单、teslimat Performansı、zamanında teslimat 时使用，或询问为什么客户尽管按时得分很高但仍会抱怨。微分器 - 在优化操作之前公开测量选择。"
+description_zh: "基于订单级数据审计交付表现——计算 OTIF 指标阶梯（从宽容到严格），找出延迟集中的环节，并量化所报 KPI 与客户实际体验之间的差距。当用户提到 OTIF、按时交付、交付表现、延迟订单，或问为什么按时交付分数很高客户却仍在投诉时使用。差异点——先暴露度量口径的选择，再优化运营。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "technical-launch-planner"
-name_zh: "技术性的发射规划器"
+name_zh: "技术产品发布规划"
 description: "Plan and execute technical product launches for developer tools, APIs, and technical products. Use this skill when technical PMMs need to \"plan a launch\", \"create a launch strategy\", \"coordinate a product release\", or \"prepare for GA/beta launch\"."
-description_zh: "规划并执行开发人员工具、API 和技术产品的技术产品发布。当技术 PMM 需要“计划发布”、“创建发布策略”、“协调产品发布”或“准备 GA/beta 发布”时，请使用此技能。"
+description_zh: "为开发者工具、API 和技术产品规划并执行技术产品发布。适用于技术型 PMM 需要「plan a launch」「create a launch strategy」「coordinate a product release」或「prepare for GA/beta launch」时。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

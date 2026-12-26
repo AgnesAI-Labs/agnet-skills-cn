@@ -1,8 +1,8 @@
 ---
 name: "persistent-localhost"
-name_zh: "执着的 Localhost"
+name_zh: "macOS 常驻本地服务"
 description: "Manage persistent dev servers, APIs, and other local processes on a port using macOS LaunchAgents. Use when starting, stopping, restarting, inspecting, or troubleshooting local servers that should survive shell exit and restart after crashes."
-description_zh: "使用 macOS LaunchAgents 管理端口上的持久开发服务器、API 和其他本地进程。在启动、停止、重新启动、检查本地服务器或对其进行故障排除时使用，这些本地服务器应在 shell 退出后继续存在并在崩溃后重新启动。"
+description_zh: "使用 macOS LaunchAgents 管理某个端口上持久运行的开发服务器、API 及其他本地进程。适用于启动、停止、重启、查看或排查那些应当能在 shell 退出后存活、并在崩溃后自动重启的本地服务。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

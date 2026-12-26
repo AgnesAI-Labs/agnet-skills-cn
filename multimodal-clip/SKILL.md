@@ -1,8 +1,8 @@
 ---
 name: "multimodal-clip"
-name_zh: "多式联运剪辑"
+name_zh: "《CLIP》图文对比"
 description: "OpenAI's model connecting vision and language. Enables zero-shot image classification, image-text matching, and cross-modal retrieval. Trained on 400M image-text pairs. Use for image search, content moderation, or vision-language tasks without fine-tuning. Best for general-purpose image understanding."
-description_zh: "OpenAI 连接视觉和语言的模型。实现零样本图像分类、图像文本匹配和跨模式检索。使用 4 亿个图像-文本对进行训练。用于图像搜索、内容审核或视觉语言任务，无需微调。最适合通用图像理解。"
+description_zh: "OpenAI 连接视觉与语言的模型。可实现零样本图像分类、图文匹配和跨模态检索，在 4 亿图文对上训练。适用于无需微调即可进行图像搜索、内容审核或视觉语言任务，最适合通用图像理解。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

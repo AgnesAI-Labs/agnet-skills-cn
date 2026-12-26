@@ -1,8 +1,8 @@
 ---
 name: "aider-delegate"
-name_zh: "助手代表"
+name_zh: "《Aider》代码委派"
 description: "Delegate a coding task to Aider (`aider`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Aider - phrasings like \"have Aider do X\", \"delegate this to aider\", \"run it through Aider\", or \"use Aider to implement/fix/refactor\" - or wants to run a queue of coding tasks through Aider while staying the reviewer. This includes asking Aider to drive a local or self-hosted OpenAI-compatible endpoint (\"have Aider use my local model\", \"run Aider against llama.cpp / Ollama / vLLM / LM Studio\"), which Aider reaches via `--api-base`. DO NOT USE for local-model or coding requests that do not name Aider, for tasks small enough to do inline, or when the user wants the code written directly without delegating."
-description_zh: "将编码任务委托给 Aider (`aider`) 作为后台实现者，然后检查其差异并自行着陆。每当用户想要将实现工作交给 Aider 时（例如“让 Aider 做 X”、“将其委托给 aider”、“通过 Aider 运行它”或“使用 Aider 来实现/修复/重构”等措辞）或想要通过 Aider 运行编码任务队列并同时保持审阅者身份，请使用此选项。这包括要求 Aider 驱动本地或自托管 OpenAI 兼容端点（“让 Aider 使用我的本地模型”、“针对 llama.cpp / Ollama / vLLM / LM Studio 运行 Aider”），Aider 通过 `--api-base` 到达该端点。请勿用于未命名 Aider 的本地模型或编码请求、小到足以内联执行的任务，或者当用户希望直接编写代码而无需委派时。"
+description_zh: "把编码任务委派给 Aider（`aider`）作为后台实现者，然后自己审查其 diff 并落地。适用于用户想把实现工作交给 Aider 时——例如「have Aider do X」「delegate this to aider」「run it through Aider」「use Aider to implement/fix/refactor」——或想通过 Aider 跑一批编码任务、自己保持审查者角色时。也包括让 Aider 使用本地或自托管的 OpenAI 兼容端点（「have Aider use my local model」「run Aider against llama.cpp / Ollama / vLLM / LM Studio」），Aider 通过 `--api-base` 接入。不适用于未明确提到 Aider 的本地模型或编码请求、小到可以直接内联完成的任务，或用户要求直接写代码而不委派的场景。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

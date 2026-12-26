@@ -1,8 +1,8 @@
 ---
 name: "frontend-designer"
-name_zh: "前端设计师"
+name_zh: "前端组件设计"
 description: "Build accessible, responsive, and performant frontend components with design system best practices, modern CSS, and framework-agnostic patterns."
-description_zh: "使用设计系统最佳实践、现代 CSS 和与框架无关的模式构建可访问、响应灵敏且高性能的前端组件。"
+description_zh: "结合设计系统最佳实践、现代 CSS 与框架无关的模式，构建无障碍、响应式且高性能的前端组件。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

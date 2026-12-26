@@ -1,8 +1,8 @@
 ---
 name: "exceptional-web-design"
-name_zh: "异常的网页设计"
+name_zh: "站点设计评审"
 description: "Reviews the design of an existing non-SPA (classic) or SPA Power Pages site - a live URL or a local project folder - and recommends what to change, without modifying anything. Captures up to eight key pages at desktop and mobile, scores them against the plugin's design rubric (first impression, hierarchy, narrative, copy, trust, brand, responsive and accessible design, motion, detail), and returns prioritized, concrete recommendations. Use when the user wants a design review, critique, or audit of a site, asks how to make an existing site look better, more polished, or more impressive, or asks why it looks generic or dated."
-description_zh: "检查现有非 SPA（经典）或 SPA Power Pages 站点（实时 URL 或本地项目文件夹）的设计，并建议更改哪些内容，而无需修改任何内容。在桌面和移动设备上捕获最多八个关键页面，根据插件的设计标准（第一印象、层次结构、叙述、复制、信任、品牌、响应式和可访问的设计、动作、细节）对它们进行评分，并返回优先的具体建议。当用户想要对网站进行设计审查、批评或审核，询问如何使现有网站看起来更好、更精致或更令人印象深刻，或者询问为什么它看起来很普通或过时时，请使用。"
+description_zh: "评审现有非 SPA（经典）或 SPA Power Pages 站点的设计——可为线上 URL 或本地项目文件夹——并给出应做哪些改动，但不修改任何内容。在桌面和移动端截取最多八个关键页面，按插件设计评分标准打分（第一印象、层级、叙事、文案、信任感、品牌、响应式与可访问设计、动效、细节），返回有优先级的、具体的建议。适用于用户想要站点设计评审、批判或审计，询问如何让现有站点更好看、更精致、更出彩，或问它为什么显得平庸或过时时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

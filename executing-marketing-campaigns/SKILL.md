@@ -1,8 +1,8 @@
 ---
 name: "executing-marketing-campaigns"
-name_zh: "Executing 营销活动"
+name_zh: "营销活动执行"
 description: "Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. Helps develop go-to-market strategies, campaign messaging, and performance measurement."
-description_zh: "规划、创建和优化营销活动，包括内容策略、社交媒体、电子邮件和分析。帮助制定进入市场策略、营销活动信息和绩效衡量。"
+description_zh: "规划、创建并优化营销活动，涵盖内容策略、社交媒体、邮件和数据分析。帮助制定 go-to-market 策略、活动信息传递和效果衡量。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

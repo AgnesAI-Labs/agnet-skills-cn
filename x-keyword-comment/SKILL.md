@@ -1,8 +1,8 @@
 ---
 name: "x-keyword-comment"
-name_zh: "X Keyword 评论"
+name_zh: "《X》关键词评论"
 description: "X (Twitter) keyword-based reply posting: search tweets by keyword, read each tweet's content, generate contextual replies from a configured brand persona, and post replies to the reply area. Use when user wants to batch reply to X tweets by keyword, auto-comment on X topic tweets, drive traffic via X comments, X comment outreach, search X tweets and leave comments, bulk reply to Twitter search results, keyword comment on Twitter, post replies on X search page, Twitter keyword comment marketing, X reply campaign, engage with X discussions, or comment on tweets matching a topic."
-description_zh: "X (Twitter) 基于关键字的回复发布：按关键字搜索推文，阅读每条推文的内容，从配置的品牌角色生成上下文回复，并将回复发布到回复区域。当用户想要按关键字批量回复 X 条推文、自动评论 X 条主题推文、通过 X 条评论驱动流量、X 条评论外展、搜索 X 条推文并留下评论、批量回复 Twitter 搜索结果、Twitter 上的关键字评论、在 X 搜索页面上发布回复、Twitter 关键词评论营销、X 回复活动、参与 X 讨论或评论与主题匹配的推文时使用。"
+description_zh: "X（Twitter）关键词回复发布：按关键词搜索推文，读取每条推文的内容，根据已配置的品牌人设生成符合语境的回复，并发布到回复区。适用于用户想要按关键词批量回复 X 推文、自动评论 X 主题推文、通过 X 评论引流、X 评论外联、搜索 X 推文并留言、批量回复 Twitter 搜索结果、Twitter 关键词评论营销、X 回复活动、参与 X 讨论，或评论匹配某主题的推文。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

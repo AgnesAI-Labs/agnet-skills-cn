@@ -2,7 +2,7 @@
 name: "web-quality-audit"
 name_zh: "网页质量审计"
 description: "Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to \"audit my site\", \"review web quality\", \"run lighthouse audit\", \"check page quality\", or \"optimize my website\"."
-description_zh: "全面的网络质量审核，涵盖性能、可访问性、SEO 和最佳实践。当被要求“审核我的网站”、“检查网络质量”、“运行灯塔审核”、“检查页面质量”或“优化我的网站”时使用。"
+description_zh: "全面的网页质量审计，涵盖性能、无障碍、SEO 与最佳实践。当用户要求 \"audit my site\"、\"review web quality\"、\"run lighthouse audit\"、\"check page quality\" 或 \"optimize my website\" 时使用。"
 author: "web-quality-skills"
 version: "1.0"
 license: MIT

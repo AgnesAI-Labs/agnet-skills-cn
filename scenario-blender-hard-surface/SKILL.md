@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-hard-surface"
-name_zh: "Scenario Blender 硬表面"
+name_zh: "《Scenario》Blender 硬表面建模"
 description: "Use when modeling hard-surface objects in Blender (sci-fi panels, props, weapons, vehicles, robots, machined or product parts) with booleans and cutters, bevel modifiers, weighted normals, or subdivision with support loops or creases. Also when shading is broken (smears on flat faces, stretching near a cut, pinching), a bevel shrinks or vanishes after a boolean, a boolean empties the mesh or leaves holes, choosing n-gons vs quads, or making a game-ready mid-poly."
-description_zh: "在 Blender 中使用布尔值和刀具、斜角修改器、加权法线或带有支撑环或折痕的细分对硬表面对象（科幻面板、道具、武器、车辆、机器人、机械加工或产品零件）进行建模时使用。此外，当着色被破坏时（平面上的涂抹、切口附近拉伸、捏合）、斜角在布尔运算后收缩或消失、布尔运算清空网格或留下孔、选择多边形与四边形或制作游戏就绪的中间多边形。"
+description_zh: "当要在 Blender 中建模硬表面物体（科幻面板、道具、武器、载具、机器人、机加工件或产品零件）时使用：布尔与切割体、倒角修改器、加权法线，或带支撑环/折痕的细分。也适用于着色异常（平面出现涂抹、切线附近拉伸、夹紧）、布尔后倒角缩小或消失、布尔挖空网格或留下破洞、选择 n-gon 还是 quad，或制作游戏可用的中模。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

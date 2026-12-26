@@ -1,8 +1,8 @@
 ---
 name: "turn-into-app"
-name_zh: "转进入应用"
+name_zh: "转为 Agent-Native 应用"
 description: "Turns a thread, skill, spreadsheet, or Claude/ChatGPT project into a polished, visual Agent-Native app: populated domain screens with the in-app agent working behind contextual controls. Use when a user invokes `/turn-into-app`, or asks to turn a workflow, skill, spreadsheet, or project into an app, UI, workbench, or dashboard, including from Claude or ChatGPT on the web."
-description_zh: "将线程、技能、电子表格或 Claude/ChatGPT 项目转变为精美的可视化代理本机应用程序：填充域屏幕，应用程序内代理在上下文控件后面工作。当用户调用“/turn-into-app”，或要求将工作流程、技能、电子表格或项目转换为应用程序、UI、工作台或仪表板（包括来自网络上的 Claude 或 ChatGPT）时使用。"
+description_zh: "把一个 thread、技能、电子表格或 Claude/ChatGPT 项目转成精致、可视化的 Agent-Native 应用：带有内容填充的领域界面，并将应用内智能体置于上下文控件之后。适用于用户调用 `/turn-into-app`，或要求把某个工作流、技能、电子表格或项目转成应用、UI、工作台或看板（包括从网页版 Claude 或 ChatGPT）时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

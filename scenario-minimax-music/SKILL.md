@@ -1,8 +1,8 @@
 ---
 name: "scenario-minimax-music"
-name_zh: "Scenario Minimax 音乐"
+name_zh: "《Scenario》MiniMax 音乐生成"
 description: "Use when generating music with MiniMax models on Scenario via MCP: full songs with vocals from a lyric sheet, structure tags like [Verse] and [Chorus], auto-written lyrics from a plain-language brief, instrumental tracks from a style prompt, or covering an uploaded MP3 or WAV in a new genre while keeping the melody. Keywords: MiniMax Music 3.0, Music Cover, Hailuo, text-to-music, audio-to-audio, song generation, lyrics, vocals, instrumental, BPM, genre swap."
-description_zh: "通过 MCP 在 Scenario 上使用 MiniMax 模型生成音乐时使用：包含来自歌词表的人声的完整歌曲、[Verse] 和 [Chorus] 等结构标签、来自简单语言简介的自动编写歌词、来自风格提示的器乐曲目，或者以新流派覆盖上传的 MP3 或 WAV，同时保留旋律。关键词：MiniMax Music 3.0、音乐封面、海洛、文字转音乐、音频转音频、歌曲生成、歌词、人声、器乐、BPM、流派交换。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 MiniMax 模型生成音乐时使用：用歌词生成带人声的完整歌曲、使用 [Verse]、[Chorus] 等结构标签、根据一段自然语言简述自动写词、用风格提示生成纯音乐，或把上传的 MP3 或 WAV 翻唱成新曲风并保留旋律。关键词：MiniMax Music 3.0、Music Cover、Hailuo、文生音乐、音频转音频、歌曲生成、歌词、人声、纯音乐、BPM、曲风转换。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

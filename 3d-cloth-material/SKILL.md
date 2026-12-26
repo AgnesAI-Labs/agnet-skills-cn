@@ -1,8 +1,8 @@
 ---
 name: "3d-cloth-material"
-name_zh: "3D 布材料"
+name_zh: "3D 布料材质"
 description: "Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds that never stretch the texture, hems with thickness, stitches, seams, frayed edges, fold occlusion, dye and wear variation, and light passing through thin fabric. Use for linen, silk, wool, canvas, curtains, banners, cloaks, tablecloths, tapestries or any 3D drape that currently looks like a plastic sheet, a stretched texture, or a flat coloured plane."
-description_zh: "在 Three.js 中构建令人信服的编织布，具有线级编织法线贴图、光泽和各向异性高光、永远不会拉伸纹理的折叠、具有厚度的折边、缝线、接缝、磨损边缘、折叠遮挡、染色和磨损变化以及穿过薄织物的光线。用于亚麻、丝绸、羊毛、帆布、窗帘、横幅、斗篷、桌布、挂毯或任何目前看起来像塑料片、拉伸纹理或平面彩色平面的 3D 窗帘。"
+description_zh: "在 Three.js 中构建可信的编织布料：带有纱线级织纹法线贴图、光泽与各向异性高光、不会拉伸贴图的褶皱、带厚度的下摆、缝线、接缝、毛边、褶皱遮蔽、染色与磨损变化，以及光线透过薄布料的效果。适用于亚麻、丝绸、羊毛、帆布、窗帘、旗帜、斗篷、桌布、挂毯，或任何目前看起来像塑料布、贴图被拉伸、只是一块纯色平面的 3D 垂坠物。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

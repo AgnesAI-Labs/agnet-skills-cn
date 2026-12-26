@@ -1,8 +1,8 @@
 ---
 name: "releasing-macos-apps"
-name_zh: "Releasing macOS 应用"
+name_zh: "macOS 应用发布"
 description: "Create notarized macOS app releases with Sparkle auto-updates, DMG installers, and GitHub releases. Use when releasing macOS apps, creating DMG files, notarizing apps, or setting up Sparkle updates. Handles version updates, code signing, notarization, and distribution."
-description_zh: "使用 Sparkle 自动更新、DMG 安装程序和 GitHub 版本创建经过公证的 macOS 应用程序版本。在发布 macOS 应用程序、创建 DMG 文件、公证应用程序或设置 Sparkle 更新时使用。处理版本更新、代码签名、公证和分发。"
+description_zh: "制作经公证的 macOS 应用发布版本，包含 Sparkle 自动更新、DMG 安装包和 GitHub releases。适用于发布 macOS 应用、创建 DMG 文件、公证应用或配置 Sparkle 更新时。涵盖版本更新、代码签名、公证与分发。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

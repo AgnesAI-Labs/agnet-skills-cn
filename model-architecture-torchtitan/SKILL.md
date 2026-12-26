@@ -1,8 +1,8 @@
 ---
 name: "model-architecture-torchtitan"
-name_zh: "模型建筑学 Torchtitan"
+name_zh: "《TorchTitan》分布式预训练"
 description: "Provides PyTorch-native distributed LLM pretraining using torchtitan with 4D parallelism (FSDP2, TP, PP, CP). Use when pretraining Llama 3.1, DeepSeek V3, or custom models at scale from 8 to 512+ GPUs with Float8, torch.compile, and distributed checkpointing."
-description_zh: "使用具有 4D 并行性的 torchtitan（FSDP2、TP、PP、CP）提供 PyTorch 原生分布式 LLM 预训练。在使用 Float8、torch.compile 和分布式检查点预训练 Llama 3.1、DeepSeek V3 或自定义模型（8 到 512+ GPU）时使用。"
+description_zh: "使用 torchtitan 进行 PyTorch 原生分布式 LLM 预训练，支持 4D 并行（FSDP2、TP、PP、CP）。适用于在 8 到 512+ GPU 上大规模预训练 Llama 3.1、DeepSeek V3 或自定义模型，可使用 Float8、torch.compile 和分布式 checkpointing。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

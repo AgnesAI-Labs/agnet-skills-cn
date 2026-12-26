@@ -1,8 +1,8 @@
 ---
 name: "genre-action-combat"
-name_zh: "流派行动战斗"
+name_zh: "动作格斗品类"
 description: "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender."
-description_zh: "Blender 中动作、砍杀、格斗游戏以及格斗游戏可读战斗空间和道具语言的艺术指导。"
+description_zh: "为动作、砍杀、清版动作与格斗游戏的可读战斗空间和道具语言提供 Blender 美术指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

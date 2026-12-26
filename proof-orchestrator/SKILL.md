@@ -1,8 +1,8 @@
 ---
 name: "proof-orchestrator"
-name_zh: "证明编排器"
+name_zh: "证明项目编排"
 description: "Manage a stateful, run-directory-based proof project: continuation across runs, run-local source bookkeeping, manual GPT Pro handoff packages when a local attempt stalls, and an optional DeepSeek second opinion as additional evidence only. Use when the user asks for proof-run orchestration, a GPT Pro handoff, or cross-run proof continuation — use /proof-writer for ordinary proof drafting and /proof-checker for rigorous verification or submission acceptance."
-description_zh: "管理有状态的、基于运行目录的证明项目：跨运行的延续、运行本地源簿记、本地尝试停滞时手动 GPT Pro 切换包，以及可选的 DeepSeek 第二意见（仅作为附加证据）。当用户要求进行校样运行编排、GPT Pro 移交或交叉运行校样延续时使用 - 使用 /proof-writer 进行普通校样起草，使用 /proof-checker 进行严格验证或提交接受。"
+description_zh: "管理一个有状态、基于 run 目录的证明项目：跨 run 续作、run 内来源记账、本地尝试卡住时的手动 GPT Pro 交接包，以及可选的 DeepSeek 第二意见（仅作补充证据）。当用户要求证明运行编排、GPT Pro 交接或跨 run 证明续作时使用——普通证明起草请用 /proof-writer，严格验证或投稿验收请用 /proof-checker。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

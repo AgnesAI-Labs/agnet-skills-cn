@@ -1,8 +1,8 @@
 ---
 name: "3d-feature-objects"
-name_zh: "3D 特征 Objects"
+name_zh: "3D 特色物件网格"
 description: "Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed poses. Use for product instruments, tools, or other small interactive illustrations inside HTML cards."
-description_zh: "使用单独的发光 3D 对象构建响应式特征网格，这些对象打开悬停并轻松恢复到其组合姿势。用于 HTML 卡内的产品仪器、工具或其他小型交互式插图。"
+description_zh: "构建响应式特色网格，其中每个被照亮的 3D 物件在悬停时转动，再缓缓回到原来的构图姿态。适用于 HTML 卡片中的产品器件、工具或其他小型交互插画。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

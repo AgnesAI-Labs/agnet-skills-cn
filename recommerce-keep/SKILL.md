@@ -1,8 +1,8 @@
 ---
 name: "recommerce-keep"
-name_zh: "Recommerce 保留"
+name_zh: "二手交易留修换建议"
 description: "Compare keeping, repairing, or upgrading an owned item with a new or pre-owned replacement. Use when deciding whether an existing item still meets the owner's needs or whether a repair is worthwhile. Produces a conditional recommendation grounded in costs, suitability, and uncertainty; does not diagnose faults or arrange repairs or purchases."
-description_zh: "将保留、修理或升级自有物品与新的或二手的替换物品进行比较。在决定现有物品是否仍然满足所有者的需求或是否值得维修时使用。根据成本、适用性和不确定性提出有条件的建议；不诊断故障或安排维修或购买。"
+description_zh: "比较保留、维修或升级已有物品与购买新品/二手替代品之间的选择。适用于判断现有物品是否仍满足主人需求，或维修是否值得时。产出基于成本、适配性与不确定性的条件式建议；不诊断故障，也不安排维修或购买。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

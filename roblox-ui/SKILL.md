@@ -1,8 +1,8 @@
 ---
 name: "roblox-ui"
-name_zh: "Roblox UI"
+name_zh: "《Roblox》界面开发"
 description: "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls. Use for Roblox HUDs, shops or settings menus, or UI that clips on phones, resets on respawn or loses controller focus. Not for menu flow across screens (`game-ui-ux`), input mapping (`input-systems`) or purchase checks (`roblox-networking`)."
-description_zh: "带有 ScreenGui 和 PlayerGui 的 Roblox UI：ResetOnSpawn、UDim2 缩放和偏移、UIListLayout flex、安全区域、StyleSheet、游戏手柄选择和触摸控件。用于 Roblox HUD、商店或设置菜单，或夹在手机上、重生时重置或失去控制器焦点的 UI。不适用于跨屏幕的菜单流（`game-ui-ux`）、输入映射（`input-systems`）或购买检查（`roblox-networking`）。"
+description_zh: "基于 ScreenGui 与 PlayerGui 的 Roblox UI：ResetOnSpawn、UDim2 的 scale 与 offset、UIListLayout 弹性布局、安全区、StyleSheet、手柄选择与触控操作。适用于 Roblox 的 HUD、商店或设置菜单，或 UI 在手机上被裁切、重生后重置、失去手柄焦点的情况。不适用于跨屏菜单流（`game-ui-ux`）、输入映射（`input-systems`）或购买校验（`roblox-networking`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

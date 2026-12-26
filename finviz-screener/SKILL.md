@@ -1,8 +1,8 @@
 ---
 name: "finviz-screener"
-name_zh: "Finviz 筛选器"
+name_zh: "《FinViz》股票筛选器"
 description: "Build and open FinViz screener URLs from natural language requests. Use when user wants to screen stocks or ETFs, find stocks matching criteria, filter by fundamentals or technicals, or asks to open FinViz with specific conditions. Supports both Japanese and English input (e.g., \"高配当で成長している小型株を探したい\", \"Find oversold large caps with high ROE\")."
-description_zh: "根据自然语言请求构建并打开 FinViz 筛选器 URL。当用户想要筛选股票或 ETF、查找符合条件的股票、按基本面或技术面进行筛选或要求在特定条件下打开 FinViz 时使用。支持日文和英文输入（例如“高配当で成长している小型株を探したい”、“寻找具有高ROE的超卖大盘”）。"
+description_zh: "根据自然语言请求构建并打开 FinViz 筛选器 URL。当用户想筛选股票或 ETF、找出符合某条件的股票、按基本面或技术面过滤，或希望以指定条件打开 FinViz 时使用。同时支持日语和英语输入（例如「高配当で成長している小型株を探したい」「Find oversold large caps with high ROE」）。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

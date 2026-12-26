@@ -1,8 +1,8 @@
 ---
 name: "phaser-arcade-physics"
-name_zh: "Phaser 街机物理"
+name_zh: "《Phaser》Arcade 物理"
 description: "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. Use for a Phaser platformer or top-down controller, or a sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory (`physics-tuning`)."
-description_zh: "Phaser 4 Arcade 物理运动和碰撞：物体、速度、重力、碰撞器与重叠、组和子弹池。用于 Phaser 平台游戏或自上而下的控制器，或忽略物理的精灵， onFloor() 始终为 false 或物体穿过墙壁。不适用于场景和加载器（“phaser-core”）、土狼时间（“platformer”）或隧道理论（“physical-tuning”）。"
+description_zh: "Phaser 4 Arcade Physics 的移动与碰撞：body、速度、重力、collider 与 overlap 的区别、group 以及子弹对象池。适用于 Phaser 平台跳跃或俯视角控制器，或精灵不受物理影响、onFloor() 始终为 false、body 穿墙的情况。不适用于场景与加载器（`phaser-core`）、coyote time（`platformer`）或穿透原理（`physics-tuning`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

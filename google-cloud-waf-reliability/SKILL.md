@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-waf-reliability"
-name_zh: "Google 云瓦夫可靠性"
+name_zh: "《Google Cloud》WAF 可靠性"
 description: "Generates reliability-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework. Use to evaluate a workload, identify reliability requirements, and provide actionable recommendations for building resilient, highly available systems."
-description_zh: "基于 Google Cloud 架构完善的框架，为 Google Cloud 工作负载生成以可靠性为中心的指南。用于评估工作负载、确定可靠性要求并为构建弹性、高度可用的系统提供可行的建议。"
+description_zh: "基于 Google Cloud Well-Architected Framework 为 Google Cloud 工作负载生成以可靠性为中心的指导。用于评估工作负载、识别可靠性需求，并为构建有韧性、高可用的系统提供可执行建议。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

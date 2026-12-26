@@ -1,8 +1,8 @@
 ---
 name: "pcf"
-name_zh: "PCF"
+name_zh: "PCF 代码组件"
 description: "Builds, tests, diagnoses, upgrades, deploys and verifies Power Apps component framework (PCF) code components for model-driven apps and Power Pages — field and dataset controls, standard and virtual (React) — from Microsoft-maintained templates and recipes pinned to a tested version matrix. Runs quality gates (manifest and host lint, source checks, lint, unit tests, production build), deploys with pac pcf push, verifies registration and form bindings, and guides Power Pages enablement, with guided setup for canvas apps. Use when the user wants to build, fix, upgrade, deploy or check a PCF control or code component, or asks why one fails to build, import, update or render. For a whole page use /model-apps:genpage; for a whole app use /model-apps:app-builder."
-description_zh: "从 Microsoft 维护的模板和固定到测试版本矩阵的配方构建、测试、诊断、升级、部署和验证模型驱动应用程序和 Power Pages 的 Power Apps 组件框架 (PCF) 代码组件 — 字段和数据集控件、标准和虚拟 (React)。运行质量关卡（清单和主机 lint、源代码检查、lint、单元测试、生产构建），使用 pac pcf 推送进行部署，验证注册和表单绑定，并指导 Power Pages 启用，以及画布应用程序的引导设置。当用户想要构建、修复、升级、部署或检查 PCF 控件或代码组件，或者询问为什么无法构建、导入、更新或渲染时使用。对于整个页面，请使用 /model-apps:genpage;对于整个应用程序，请使用 /model-apps:app-builder。"
+description_zh: "基于 Microsoft 维护、锁定到经过测试的版本矩阵的模板和方案，构建、测试、诊断、升级、部署并验证面向模型驱动应用和 Power Pages 的 Power Apps component framework（PCF）代码组件——包括字段控件和数据集控件、标准和虚拟（React）控件。执行质量关卡（清单与宿主机 lint、源码检查、lint、单元测试、生产构建），用 pac pcf push 部署，验证注册和表单绑定，并指导 Power Pages 的启用方式，同时为 canvas app 提供引导式配置。当用户想构建、修复、升级、部署或检查 PCF 控件或代码组件，或询问其为何构建、导入、更新或渲染失败时使用。整个页面用 /model-apps:genpage；整个应用用 /model-apps:app-builder。"
 author: "Microsoft Corporation"
 version: "1.0.0"
 license: MIT

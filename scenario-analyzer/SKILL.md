@@ -1,8 +1,8 @@
 ---
 name: "scenario-analyzer"
-name_zh: "Scenario 分析器"
+name_zh: "情景分析器"
 description: "Skill that analyzes 18-month scenarios from a news headline. Runs the primary analysis with the scenario-analyst agent and obtains a second opinion with the strategy-reviewer agent. Generates a comprehensive English report covering 1st/2nd/3rd-order impacts, recommended stocks, and a critical review. Example: /scenario-analyzer \"Fed raises rates by 50bp\" Triggers: news analysis, scenario analysis, 18-month outlook, medium-to-long-term investment strategy"
-description_zh: "从新闻标题中分析 18 个月情景的技能。使用场景分析代理运行初步分析，并使用策略审核代理获取第二意见。生成一份全面的英文报告，涵盖一阶/二阶/三阶影响、推荐股票和严格审查。示例：/scenario-analyzer“美联储加息50个基点” 触发因素：新闻分析、情景分析、18个月展望、中长期投资策略"
+description_zh: "根据新闻标题分析 18 个月情景的技能。由 scenario-analyst 智能体完成主分析，并请 strategy-reviewer 智能体给出第二意见。生成一份英文综合报告，涵盖一阶/二阶/三阶影响、推荐股票和批判性评审。示例：/scenario-analyzer \"Fed raises rates by 50bp\"。触发场景：新闻分析、情景分析、18 个月展望、中长期投资策略。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

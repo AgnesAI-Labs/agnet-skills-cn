@@ -1,8 +1,8 @@
 ---
 name: "edge-pipeline-orchestrator"
-name_zh: "边缘流水线编排器"
+name_zh: "交易优势流水线编排器"
 description: "Orchestrate the full edge research pipeline from candidate detection through strategy design, review, revision, and export. Use when coordinating multi-stage edge research workflows end-to-end."
-description_zh: "协调从候选者检测到策略设计、审查、修订和导出的完整边缘研究流程。在端到端协调多阶段边缘研究工作流程时使用。"
+description_zh: "编排从候选检测到策略设计、评审、修订和导出的完整交易优势研究流水线。适用于端到端协调多阶段交易优势研究工作流。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

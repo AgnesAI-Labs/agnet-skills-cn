@@ -1,8 +1,8 @@
 ---
 name: "animation-on-scroll"
-name_zh: "动画滚动"
+name_zh: "滚动触发动画"
 description: "Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes. Use when asked for scroll-reveal, animate-on-scroll, or sequencing element animations when they enter the viewport."
-description_zh: "使用 IntersectionObserver 和 Tailwind 友好的动画类和关键帧创建滚动动画触发器。当要求在进入视口时进行滚动显示、滚动动画或排序元素动画时使用。"
+description_zh: "使用 IntersectionObserver 创建滚动动画触发器，配合对 Tailwind 友好的动画类和关键帧。适用于要求“scroll-reveal”（滚动显现）、“animate-on-scroll”（滚动动画），或在元素进入视口时按顺序播放动画时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

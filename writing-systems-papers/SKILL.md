@@ -1,8 +1,8 @@
 ---
 name: "writing-systems-papers"
-name_zh: "写作 Systems 论文"
+name_zh: "系统论文写作"
 description: "Paragraph-level structural blueprint for 10-12 page systems papers targeting OSDI, SOSP, ASPLOS, NSDI, and EuroSys. Provides page allocation, paragraph templates, and writing patterns. Use when user says \"写系统论文\", \"systems paper structure\", \"OSDI paper\", \"SOSP paper\", or wants fine-grained structural guidance for a systems conference submission."
-description_zh: "针对 OSDI、SOSP、ASPLOS、NSDI 和 EuroSys 的 10-12 页系统论文的段落级结构蓝图。提供页面分配、段落模板和写作模式。当用户说“写系统论文”、“系统论文结构”、“OSDI 论文”、“SOSP 论文”或想要系统会议提交的细粒度结构指导时使用。"
+description_zh: "面向 OSDI、SOSP、ASPLOS、NSDI、EuroSys 的 10-12 页系统论文的段落级结构蓝图。提供页面分配、段落模板与写作模式。当用户说 \"写系统论文\"、\"systems paper structure\"、\"OSDI paper\"、\"SOSP paper\"，或想要系统会议投稿的细粒度结构指导时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

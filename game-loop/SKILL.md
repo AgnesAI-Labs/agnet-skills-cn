@@ -1,8 +1,8 @@
 ---
 name: "game-loop"
-name_zh: "游戏循环"
+name_zh: "游戏主循环"
 description: "Builds a complete playable game from a short idea, or keeps playing and improving an existing game autonomously. Use for \"make me a game\", \"surprise me with a game\", Game Loop, or repeated build, playtest and polish requests in any engine. Not for coding an update/render loop, one focused fix, a throwaway prototype (prototype-fast), a jam deadline (game-jam) or browser QA alone (web-game-playtest)."
-description_zh: "从一个简短的想法构建一个完整的可玩游戏，或者继续自主地玩和改进现有的游戏。用于“为我制作一个游戏”、“用游戏给我带来惊喜”、游戏循环或在任何引擎中重复构建、游戏测试和完善请求。不适用于编码更新/渲染循环、集中修复、一次性原型（快速原型）、堵塞截止日期（游戏堵塞）或单独的浏览器 QA（网络游戏游戏测试）。"
+description_zh: "从简短想法出发构建一款完整可玩的游戏，或自主地持续试玩并改进现有游戏。适用于「make me a game」「surprise me with a game」、Game Loop，或在任意引擎中反复进行构建、试玩与打磨的需求。不适用于编写 update/render 循环、单个聚焦修复、一次性原型（prototype-fast）、jam 截止日期任务（game-jam）或仅做浏览器 QA（web-game-playtest）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

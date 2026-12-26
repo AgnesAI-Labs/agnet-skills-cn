@@ -1,8 +1,8 @@
 ---
 name: "game-feel"
-name_zh: "游戏感觉"
+name_zh: "游戏手感增强"
 description: "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`)."
-description_zh: "为工作机制添加与引擎无关的功能：基于创伤的屏幕抖动、点击停止、缓和补间、挤压和拉伸以及击退。当游戏感觉平坦、失重或没有冲击力时使用，或者击打和跳跃应该让人感到满意。不适用于郊狼时间（`platformer`）、输入缓冲（`input-systems`）、摄像机跟随（`camera-systems`）或 HUD 布局（`game-ui-ux`）。"
+description_zh: "为已可用的玩法机制添加与引擎无关的「juice」表现：基于 trauma 的屏幕震动、hit-stop、缓动补间、挤压拉伸与击退。适用于游戏手感平淡、轻飘、不够有力，或需要让打击和跳跃更爽快时。不适用于 coyote time（`platformer`）、输入缓冲（`input-systems`）、相机跟随（`camera-systems`）或 HUD 布局（`game-ui-ux`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "add-office365"
-name_zh: "添加 Office365"
+name_zh: "添加 Office 365 Outlook"
 description: "Adds Office 365 Outlook connector to a Power Apps code app. Use when accessing calendars, sending emails, reading inbox, or managing Outlook events."
-description_zh: "将 Office 365 Outlook 连接器添加到 Power Apps 代码应用。在访问日历、发送电子邮件、阅读收件箱或管理 Outlook 事件时使用。"
+description_zh: "向 Power Apps code app 添加 Office 365 Outlook 连接器。用于访问日历、发送邮件、读取收件箱或管理 Outlook 事件。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-animation"
-name_zh: "Scenario Blender 动画"
+name_zh: "《Scenario》Blender 角色与物体动画"
 description: "Use when animating characters or objects in Blender through Python, a bouncing ball, walk or run cycle, jump, acting shot, lip sync, eye darts or facial animation, blocking in stepped keys, splining, polish, timing and spacing, arcs, overlap, squash and stretch, graph editor handles, slotted actions or NLA layers, staging a playblast, or when animation looks floaty, stiff, slides, pops, chatters, the subject is too small in frame, or a knee pops and needs an expert review."
-description_zh: "当通过 Python 在 Blender 中制作角色或对象动画、弹跳球、行走或跑步循环、跳跃、表演镜头、口型同步、眼部飞镖或面部动画、步进关键帧中的遮挡、样条线、抛光、计时和间距、弧线、重叠、挤压和拉伸、图形编辑器手柄、开槽动作或 NLA 图层、上演播放预览时，或者当动画看起来浮动、僵硬、滑动、弹出、颤动、框架中的主题太小或膝盖弹出时使用并需要专家评审。"
+description_zh: "当要通过 Python 在 Blender 中为角色或物体做动画时使用：弹跳球、走或跑循环、跳跃、表演镜头、口型同步、眼球转动或面部动画、用阶梯关键帧做 blocking、spline 过渡、精修、时机与间距、弧线、重叠、挤压与拉伸、Graph Editor 手柄、slotted actions 或 NLA 图层、搭建 playblast，或动画显得飘、僵、打滑、突跳、抖动、主体在画面中太小、膝盖弹出需要专家复核时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "stockbee-20pct-study"
-name_zh: "Stockbee 20PCT 学习"
+name_zh: "《Stockbee》20% 异动研究"
 description: "Build and maintain a Stockbee-style daily 20% mover study for US equities by scanning +20%/-20% movers, classifying catalysts and setup context, updating forward outcomes, and summarizing cohort patterns. Use when the user asks to run a daily 20% study, backfill historical 20% movers, find recurring edge patterns, or build a model book of explosive market moves."
-description_zh: "通过扫描 +20%/-20% 变动因素、对催化剂和设置背景进行分类、更新前瞻性结果以及总结群组模式，构建并维护 Stockbee 式的美国股市每日 20% 变动因素研究。当用户要求进行每日 20% 研究、回填历史 20% 变动因素、查找重复出现的边缘模式或构建爆炸性市场变动的模型手册时使用。"
+description_zh: "构建并维护 Stockbee 风格的美股每日 20% 涨跌幅个股研究：扫描 +20%/-20% 的异动股，归类催化剂和形态背景，更新后续表现，并汇总同类样本的模式。适用于用户要求运行每日 20% 研究、回填历史 20% 异动股、寻找反复出现的优势模式，或建立爆发式行情的模型手册时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

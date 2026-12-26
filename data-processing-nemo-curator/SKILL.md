@@ -1,8 +1,8 @@
 ---
 name: "data-processing-nemo-curator"
-name_zh: "数据 Processing Nemo 策展人"
+name_zh: "NeMo Curator 数据整理"
 description: "GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplication, PII redaction, NSFW detection. Scales across GPUs with RAPIDS. Use for preparing high-quality training datasets, cleaning web data, or deduplicating large corpora."
-description_zh: "用于 LLM 培训的 GPU 加速数据管理。支持文本/图像/视频/音频。具有模糊重复数据删除（快 16 倍）、质量过滤（30 多种启发式）、语义重复数据删除、PII 编辑、NSFW 检测。使用 RAPIDS 跨 GPU 进行扩展。用于准备高质量的训练数据集、清理 Web 数据或对大型语料库进行重复数据删除。"
+description_zh: "面向 LLM 训练的 GPU 加速数据整理。支持文本/图像/视频/音频，具备模糊去重（快 16×）、质量过滤（30+ 启发式规则）、语义去重、PII 脱敏、NSFW 检测。借助 RAPIDS 可跨 GPU 扩展。适用于准备高质量训练数据集、清洗网络数据或对大规模语料去重。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

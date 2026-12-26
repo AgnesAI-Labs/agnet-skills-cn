@@ -1,8 +1,8 @@
 ---
 name: "theme-detector"
-name_zh: "主题检测器"
+name_zh: "市场主题检测"
 description: "Detect and analyze trending market themes across sectors. Use when user asks about current market themes, trending sectors, sector rotation, thematic investing, what themes are hot or cold, or wants to identify bullish and bearish market narratives with lifecycle analysis."
-description_zh: "检测和分析跨行业的趋势市场主题。当用户询问当前市场主题、趋势行业、行业轮动、主题投资、哪些主题热门或冷门，或者想要通过生命周期分析识别看涨和看跌市场叙述时使用。"
+description_zh: "检测并分析跨行业的热门市场主题。适用于用户询问当前市场主题、热门板块、板块轮动、主题投资、哪些主题热或冷，或希望结合生命周期分析识别看涨与看跌的市场叙事时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

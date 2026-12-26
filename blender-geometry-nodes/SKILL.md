@@ -1,8 +1,8 @@
 ---
 name: "blender-geometry-nodes"
-name_zh: "Blender 几何学 Nodes"
+name_zh: "《Blender》几何节点"
 description: "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones."
-description_zh: "构建或调试 Blender 几何节点工具、程序修改器、字段和属性。用于检查套接字、从 JSON、实例几何体连接节点树，或使用重复和模拟区域。"
+description_zh: "在 Blender 中构建或调试 Geometry Nodes 工具、程序化修改器、字段与属性。适用于检查接口、从 JSON 连线节点树、实例化几何体，或处理重复区与模拟区。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

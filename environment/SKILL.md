@@ -1,8 +1,8 @@
 ---
 name: "environment"
-name_zh: "环境"
+name_zh: "《Railway》环境配置"
 description: "Query, stage, and apply configuration changes for Railway environments. Use for ANY variable or env var operations, service configuration (source, build settings, deploy settings), lifecycle (delete service), and applying changes. Prefer over railway-status skill for any configuration or variable queries."
-description_zh: "查询、暂存和应用铁路环境的配置更改。用于任何变量或环境变量操作、服务配置（源、构建设置、部署设置）、生命周期（删除服务）和应用更改。对于任何配置或变量查询，优先考虑铁路状态技能。"
+description_zh: "查询、暂存并应用 Railway 环境的配置变更。适用于任何变量或环境变量操作、服务配置（来源、构建设置、部署设置）、生命周期（删除服务）以及应用变更。任何配置或变量查询都优先使用本 skill，而不是 railway-status skill。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

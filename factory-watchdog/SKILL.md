@@ -1,8 +1,8 @@
 ---
 name: "factory-watchdog"
-name_zh: "工厂看门狗"
+name_zh: "《Factory》交付监控"
 description: "Experimental workflow for monitoring explicitly authorized delivery tasks and reporting stalled work. Use for scheduled ship follow-through."
-description_zh: "用于监控明确授权的交付任务并报告停滞工作的实验工作流程。用于定期船舶跟踪。"
+description_zh: "用于监控被明确授权的交付任务并报告停滞工作的实验性工作流。适用于定时的发布后续跟进。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

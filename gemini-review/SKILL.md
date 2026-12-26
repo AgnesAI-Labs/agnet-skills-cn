@@ -1,8 +1,8 @@
 ---
 name: "gemini-review"
-name_zh: "Gemini 审查"
+name_zh: "《Gemini》代码审查"
 description: "Launch an independent Gemini 4 Neon code review through the Antigravity CLI first (Cursor CLI as backup) at Extra High reasoning and return it verbatim. Use for /gemini-review, or when the user or another agent asks for a Gemini review."
-description_zh: "首先通过 Antigravity CLI（光标 CLI 作为备份）在 Extra High 推理中启动独立的 Gemini 4 Neon 代码审查，并逐字返回。用于 /gemini-review，或者当用户或其他代理请求 Gemini 审核时。"
+description_zh: "优先通过 Antigravity CLI（Cursor CLI 作为备用）启动独立的 Gemini 4 Neon 代码审查，使用 Extra High 推理强度，并原样返回结果。适用于 /gemini-review，或用户/其他智能体要求进行 Gemini 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

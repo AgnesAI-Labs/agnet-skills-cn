@@ -1,8 +1,8 @@
 ---
 name: "moodle-external-api-development"
-name_zh: "穆德尔外部的 API 开发"
+name_zh: "《Moodle》外部 API 开发"
 description: "Create custom external web service APIs for Moodle LMS. Use when implementing web services for course management, user tracking, quiz operations, or custom plugin functionality. Covers parameter validation, database operations, error handling, service registration, and Moodle coding standards."
-description_zh: "为 Moodle LMS 创建自定义外部 Web 服务 API。在实现课程管理、用户跟踪、测验操作或自定义插件功能的 Web 服务时使用。涵盖参数验证、数据库操作、错误处理、服务注册和 Moodle 编码标准。"
+description_zh: "为 Moodle LMS 创建自定义外部 Web 服务 API。适用于实现课程管理、用户追踪、测验操作或自定义插件功能相关的 Web 服务时。涵盖参数校验、数据库操作、错误处理、服务注册和 Moodle 编码规范。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

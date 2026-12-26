@@ -1,8 +1,8 @@
 ---
 name: "python-pro"
-name_zh: "Python 亲"
+name_zh: "《Python》开发专家"
 description: "Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pydantic, and FastAPI."
-description_zh: "掌握 Python 3.12+ 的现代功能、异步编程、性能优化和生产就绪实践。最新 Python 生态系统的专家，包括 uv、ruff、pydantic 和 FastAPI。"
+description_zh: "精通 Python 3.12+，涵盖现代特性、异步编程、性能优化与生产级实践；熟悉最新 Python 生态，包括 uv、ruff、pydantic 和 FastAPI。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "context-architecture"
-name_zh: "上下文建筑学"
+name_zh: "上下文架构"
 description: "Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim stops being true, so it is legible to people and AI agents. Applies Context Architecture's nine principles: make structure say what the system does, place AGENTS.md at boundaries, codify conventions, and bind every claim the repo makes about itself to a mechanism (compiler, linter, automated tests, review) that fails when the claim stops being true. Works greenfield (a repo born legible) and brownfield (a repo restructured in steps). Use when an agent reimplements code that already exists, invents structure, follows stale or deleted docs, propagates a deprecated pattern, or resolves ambiguity at random, or when asked to make a repository \"agent-ready\", \"AI-legible\", or to add or fix AGENTS.md / CLAUDE.md files. Related terms: harness engineering, context files, instruction bloat, cognitive debt, agent readiness."
-description_zh: "审核代码库，并将其提出的每一个声明绑定到一个机制，当该声明不再真实时，该机制就会失败，因此人们和人工智能代理都可以理解它。应用上下文架构的九个原则：让结构说明系统的功能，将 AGENTS.md 放置在边界处，编纂约定，并将存储库对自身所做的每个声明绑定到一个机制（编译器、linter、自动化测试、审查），当声明不再为真时，该机制就会失败。工作绿地（一个天生清晰的回购协议）和棕地（一个逐步重组的回购协议）。当代理重新实现已存在的代码、发明结构、遵循过时或已删除的文档、传播已弃用的模式或随机解决歧义时，或者当要求使存储库“代理就绪”、“AI 可读”或添加或修复 AGENTS.md / CLAUDE.md 文件时使用。相关术语：利用工程、上下文文件、指令膨胀、认知债务、代理准备情况。"
+description_zh: "审计代码库，并把代码库对自身的每一项声明绑定到一个在声明不再成立时会失败的机制上，让人类和 AI 智能体都能读懂。应用 Context Architecture 的九条原则：让结构本身表达系统做什么、在边界放置 AGENTS.md、把约定编码化，并把仓库对自身的每一项声明绑定到一个机制（编译器、linter、自动化测试、评审）上，声明失效时该机制会失败。既适用于全新项目（天生可读的仓库），也适用于存量项目（分步重构的仓库）。适用于智能体重复实现已存在的代码、臆造结构、追随过期或已删除的文档、扩散已废弃的模式、随机消解歧义，或被要求让仓库“agent-ready”“AI-legible”、添加或修复 AGENTS.md / CLAUDE.md 文件时。相关术语：harness engineering、context files、instruction bloat、cognitive debt、agent readiness。"
 author: "Sergio Azócar"
 version: "0.3.0"
 license: MIT

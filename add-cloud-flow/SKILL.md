@@ -1,8 +1,8 @@
 ---
 name: "add-cloud-flow"
-name_zh: "添加云流量"
+name_zh: "《Power Pages》云流集成"
 description: "Integrates Power Automate cloud flows into a Power Pages site. Lists available flows, suggests relevant ones based on intent, identifies scenarios and web roles, creates metadata files, and generates client-side code to call flows. Handles both new flow registration and adding already-registered flows to additional pages without re-creating metadata. Use when the user wants to add, connect, register, or link a Power Automate cloud flow to their site."
-description_zh: "将 Power Automate 云流集成到 Power Pages 站点中。列出可用的流，根据意图建议相关流，识别场景和 Web 角色，创建元数据文件，并生成客户端代码来调用流。处理新的流注册以及将已注册的流添加到其他页面，而无需重新创建元数据。当用户想要添加、连接、注册 Power Automate 云流或将其链接到其站点时使用。"
+description_zh: "将 Power Automate 云流集成到 Power Pages 站点。列出可用流程，根据意图推荐相关流程，识别场景和 Web 角色，创建元数据文件，并生成调用流程的客户端代码。同时支持注册新流程，以及把已注册的流程添加到更多页面而无需重建元数据。适用于用户想为其站点添加、连接、注册或关联 Power Automate 云流时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

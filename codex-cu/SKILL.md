@@ -1,8 +1,8 @@
 ---
 name: "codex-cu"
-name_zh: "Codex Cu"
+name_zh: "《Codex》浏览器控制"
 description: "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken."
-description_zh: "通过 Codex Computer Use（codex-cu MCP 工具）从 Claude Code 控制用户登录的 Brave 浏览器和 Mac 应用程序。当 Claude Code 任务需要通过 codex-cu 进行真正的浏览器或桌面 UI 工作时，或者在 codex-cu 丢失或损坏时使用。"
+description_zh: "通过 Codex Computer Use（即 codex-cu MCP 工具）从 Claude Code 控制用户已登录的 Brave 浏览器和 Mac 应用。当 Claude Code 任务需要通过 codex-cu 进行真实的浏览器或桌面 UI 操作，或 codex-cu 缺失/故障时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "docker-expert"
-name_zh: "Docker 专家"
+name_zh: "《Docker》专家"
 description: "Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker Compose orchestration, and production deployment patterns. Use PROACTIVELY for Dockerfile optimization, container issues, image size problems, security hardening, networking, and orchestration challenges."
-description_zh: "Docker 容器化专家，对多阶段构建、镜像优化、容器安全、Docker Compose 编排和生产部署模式有深入的了解。主动使用 Dockerfile 优化、容器问题、图像大小问题、安全强化、网络和编排挑战。"
+description_zh: "Docker 容器化专家，深入掌握多阶段构建、镜像优化、容器安全、Docker Compose 编排和生产部署模式。遇到 Dockerfile 优化、容器问题、镜像体积问题、安全加固、网络和编排挑战时主动使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

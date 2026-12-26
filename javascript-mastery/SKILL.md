@@ -1,8 +1,8 @@
 ---
 name: "javascript-mastery"
-name_zh: "JavaScript 精通"
+name_zh: "《JavaScript》精通"
 description: "Comprehensive JavaScript reference covering 33+ essential concepts every developer should know. From fundamentals like primitives and closures to advanced patterns like async/await and functional programming. Use when explaining JS concepts, debugging JavaScript issues, or teaching JavaScript fundamentals."
-description_zh: "全面的 JavaScript 参考涵盖了每个开发人员都应该了解的 33 多个基本概念。从基元和闭包等基础知识到异步/等待和函数式编程等高级模式。在解释 JS 概念、调试 JavaScript 问题或教授 JavaScript 基础知识时使用。"
+description_zh: "全面的 JavaScript 参考，覆盖每位开发者都应掌握的 33+ 核心概念。从原始类型、闭包等基础，到 async/await、函数式编程等高级模式。适用于解释 JS 概念、调试 JavaScript 问题或讲授 JavaScript 基础时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "openalex-database"
-name_zh: "Openalex 数据库"
+name_zh: "《OpenAlex》学术文献数据库"
 description: "Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academic papers, analyzing research trends, finding works by authors or institutions, tracking citations, discovering open access publications, or conducting bibliometric analysis across 240M+ scholarly works. Use for literature searches, research output analysis, citation analysis, and academic database queries."
-description_zh: "使用 OpenAlex 数据库查询和分析学术文献。在搜索学术论文、分析研究趋势、查找作者或机构的作品、跟踪引用、发现开放获取出版物或对 2.4 亿多篇学术作品进行文献计量分析时，应该使用此技能。用于文献检索、研究成果分析、引文分析和学术数据库查询。"
+description_zh: "使用 OpenAlex 数据库查询和分析学术文献。适用于检索学术论文、分析研究趋势、查找作者或机构的成果、追踪引用、发现开放获取出版物，以及在 2.4 亿+ 学术成果范围内进行文献计量分析。可用于文献检索、科研产出分析、引用分析和学术数据库查询。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

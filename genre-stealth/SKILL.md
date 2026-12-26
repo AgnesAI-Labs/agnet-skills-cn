@@ -1,8 +1,8 @@
 ---
 name: "genre-stealth"
-name_zh: "流派隐身"
+name_zh: "潜行品类"
 description: "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials."
-description_zh: "Blender 中的隐形游戏空间的艺术指导，包括阴影体积、巡逻友好的布局和隐藏材料。"
+description_zh: "为潜行游戏空间提供 Blender 美术指导，包含阴影区域、便于巡逻路线的布局与可藏身的材质。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

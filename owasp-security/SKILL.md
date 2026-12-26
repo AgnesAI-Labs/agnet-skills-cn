@@ -1,8 +1,8 @@
 ---
 name: "owasp-security"
-name_zh: "OWASP 安全"
+name_zh: "《OWASP》全面安全指南"
 description: "Comprehensive OWASP-aligned security guidance across six standards - Top 10 (2021) for web apps, ASVS 5.0, MASVS v2.1.0 for mobile, API Security Top 10 (2023), Kubernetes Top 10 (2022), and the Agentic Applications 2026 edition for AI/LLM. Use for security reviews, vulnerability audits, secure auth/crypto/access-control implementation, Kubernetes manifest hardening, and LLM/agent prompt-injection defense - including indirect requests like \"is this login flow secure?\", \"review this endpoint\", or \"audit my pod spec\"."
-description_zh: "跨六项标准的符合 OWASP 的综合安全指南 - Web 应用程序 Top 10 (2021)、ASVS 5.0、移动设备 MASVS v2.1.0、API Security Top 10 (2023)、Kubernetes Top 10 (2022) 和 AI/LLM 代理应用程序 2026 版。用于安全审查、漏洞审核、安全身份验证/加密/访问控制实施、Kubernetes 清单强化和 LLM/代理提示注入防御 - 包括间接请求，例如“此登录流安全吗？”、“查看此端点”或“审核我的 Pod 规范”。"
+description_zh: "覆盖六项标准的 OWASP 对齐综合安全指南：Web 应用的 Top 10 (2021)、ASVS 5.0、移动端 MASVS v2.1.0、API Security Top 10 (2023)、Kubernetes Top 10 (2022)，以及面向 AI/LLM 的 Agentic Applications 2026 版。适用于安全评审、漏洞审计、安全的认证/加密/访问控制实现、Kubernetes manifest 加固，以及 LLM/智能体的提示注入防护——包括「is this login flow secure?」「review this endpoint」「audit my pod spec」这类间接请求。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

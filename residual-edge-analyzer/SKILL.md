@@ -1,8 +1,8 @@
 ---
 name: "residual-edge-analyzer"
-name_zh: "残差边缘分析器"
+name_zh: "残差优势分析器"
 description: "Separate a strategy return series into declared baseline exposure and residual edge with returns-based OLS attribution, HAC inference, rolling stability, alternate-baseline sensitivity, and regime breakdowns. Use when evaluating whether backtest, out-of-sample, or live returns contain independent alpha beyond market, equal-weight, momentum, sector, or user-supplied factor returns; when explaining whether a drawdown came from baseline exposure or strategy-specific behavior; or when a strategy needs an attribution quality gate after backtesting. Do not use for holdings-based Brinson attribution, feature-level Shapley explanations, or analysis from summary metrics without a dated return series."
-description_zh: "通过基于回报的 OLS 归因、HAC 推断、滚动稳定性、替代基线敏感性和制度细分，将策略回报系列分为声明的基线风险和剩余边缘。在评估回测、样本外或实时回报是否包含超出市场、等权重、动量、部门或用户提供的因子回报的独立阿尔法时使用；在解释回撤是来自基线风险还是特定于策略的行为时；或者当策略在回溯测试后需要归因质量门时。请勿用于基于持股的 Brinson 归因、特征级 Shapley 解释或没有日期回报系列的汇总指标分析。"
+description_zh: "通过基于收益的 OLS 归因、HAC 推断、滚动稳定性、替代基准敏感性和市场状态分解，把策略收益序列拆分为已声明的基准敞口和残差优势。适用于：评估回测、样本外或实盘收益在市场、等权、动量、行业或用户提供的因子收益之外是否含有独立 alpha；解释回撤来自基准敞口还是策略自身行为；或在回测后需要对策略做归因质量把关时。不适用于基于持仓的 Brinson 归因、特征级 Shapley 解释，或在缺少带日期收益序列的情况下仅凭汇总指标做分析。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

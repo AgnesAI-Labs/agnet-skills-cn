@@ -1,8 +1,8 @@
 ---
 name: "github-outside-sandbox"
-name_zh: "GitHub 外面沙箱"
+name_zh: "《GitHub》沙箱外执行"
 description: "Run Git and GitHub CLI commands on the host when sandboxing blocks Keychain auth, network access, or .git writes. Use for gh auth, repo/PR operations, index.lock, or permission errors; covers execution context only."
-description_zh: "当沙盒阻止钥匙串身份验证、网络访问或 .git 写入时，在主机上运行 Git 和 GitHub CLI 命令。用于 gh auth、repo/PR 操作、index.lock 或权限错误；仅涵盖执行上下文。"
+description_zh: "当沙箱阻止 Keychain 认证、网络访问或 .git 写入时，在宿主机上运行 Git 和 GitHub CLI 命令。适用于 gh auth、repo/PR 操作、index.lock 或权限报错；仅涉及执行上下文。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

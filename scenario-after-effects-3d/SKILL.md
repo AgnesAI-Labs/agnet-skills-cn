@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-3d"
-name_zh: "Scenario After Effects 3D"
+name_zh: "《Scenario》After Effects 3D 模型"
 description: "Use when building 3D in After Effects: importing a GLB or FBX model, fitting it, product orbits, HDRI environment light, shadow catcher, floor and reflection, extruded text, camera rigs, depth of field, motion blur, choosing Classic or Advanced 3D, or 2.5D parallax from a still. Also when the model is off-center or missing, the shadow is gone, Geometry Options are grayed out, or it renders blurry."
-description_zh: "在 After Effects 中构建 3D 时使用：导入 GLB 或 FBX 模型、对其进行拟合、产品轨道、HDRI 环境光、阴影捕捉器、地板和反射、挤出文本、相机装备、景深、运动模糊、选择经典或高级 3D，或从静态图像中选择 2.5D 视差。此外，当模型偏离中心或丢失时，阴影消失，几何选项变灰，或者呈现模糊。"
+description_zh: "当要在 After Effects 中搭建 3D 时使用：导入 GLB 或 FBX 模型、把它摆进画面、产品环绕、HDRI 环境光、阴影捕捉、地面与反射、挤出文字、摄像机装置、景深、运动模糊、选择 Classic 还是 Advanced 3D，或用静帧做 2.5D 视差。也适用于模型偏心或缺失、阴影不见、Geometry Options 变灰，或渲染模糊的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

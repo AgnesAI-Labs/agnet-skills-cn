@@ -1,8 +1,8 @@
 ---
 name: "article-prompts-to-skills"
-name_zh: "文章提示词技能"
+name_zh: "文章提示词转技能"
 description: "Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, with portable instructions, example prompts, working demos, preview screenshots, validation, gallery updates, and a narrow commit. Use when the user asks to turn an article's prompts, tutorial sections, design patterns, interactions, or workflow ideas into complete skills rather than leaving them as prose."
-description_zh: "将文章、教程或提示包转换为集中可重复使用的 AgentSkills，每种技能一项独立的功能，包括便携式说明、示例提示、工作演示、预览屏幕截图、验证、图库更新和狭窄的提交。当用户要求将文章的提示、教程部分、设计模式、交互或工作流程创意转变为完整的技能而不是让它们成为散文时使用。"
+description_zh: "把文章、教程或提示词包转换为聚焦、可复用的 AgentSkills，每个技能对应一项独立能力，包含可移植的说明、示例提示、可运行演示、预览截图、校验、图库更新以及一次范围收敛的提交。适用于用户希望把文章中的提示词、教程章节、设计模式、交互或工作流思路做成完整技能，而不是停留在文字描述中。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

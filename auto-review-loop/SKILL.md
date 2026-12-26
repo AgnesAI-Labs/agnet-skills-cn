@@ -1,8 +1,8 @@
 ---
 name: "auto-review-loop"
-name_zh: "自动审查循环"
+name_zh: "自动评审循环"
 description: "Autonomous multi-round research review loop. In Copilot CLI it defaults to the native complementary rubber-duck subagent with host-event model evidence; elsewhere it uses Codex, while explicit external reviewer overrides remain available. Implements fixes and re-reviews until a policy-approved positive assessment or max rounds is reached."
-description_zh: "自主多轮研究审查循环。在 Copilot CLI 中，它默认为具有主机事件模型证据的本机互补橡皮鸭子代理；在其他地方，它使用 Codex，而明确的外部审阅者覆盖仍然可用。实施修复和重新审查，直到达到政策批准的积极评估或最大轮次。"
+description_zh: "自主多轮研究评审循环。在 Copilot CLI 中默认使用原生的互补 rubber-duck 子代理并提供宿主机事件模型证据；其他环境使用 Codex，同时仍可显式指定外部评审者覆盖。会实施修改并重新评审，直到获得策略认可的正面评价或达到最大轮数。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

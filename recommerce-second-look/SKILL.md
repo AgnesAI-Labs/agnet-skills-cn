@@ -1,8 +1,8 @@
 ---
 name: "recommerce-second-look"
-name_zh: "Recommerce 第二看看"
+name_zh: "二手交易二次复核"
 description: "Reassess an existing shortlist of new or pre-owned items or a planned purchase against newer evidence before commitment. Use to check changed availability, complete costs, contents, compatibility, logistics, and buyer requirements. Produces a concise account of what changed and an updated recommendation; does not reserve, contact sellers, or transact."
-description_zh: "在承诺之前，根据新的证据重新评估现有的新的或二手的物品或计划的购买清单。用于检查更改后的可用性、完整成本、内容、兼容性、物流和买家要求。生成有关更改内容的简明说明和更新的建议；不保留、联系卖家或进行交易。"
+description_zh: "在做出承诺之前，对照更新的证据重新评估已有的新品/二手商品候选清单或计划中的购买。用于核查可获取性的变化、完整成本、内容物、兼容性、物流和买家需求。产出对变更的简洁说明和更新后的建议；不预留、不联系卖家，也不进行交易。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

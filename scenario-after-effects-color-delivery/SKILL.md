@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-color-delivery"
-name_zh: "Scenario After Effects 颜色交货"
+name_zh: "《Scenario》After Effects 色彩与交付"
 description: "Use when finishing or delivering from After Effects: color management, OCIO or ACES, log footage, LUTs, grade order, bit depth, banding, grain, safe zones, output modules, ProRes 4444 with alpha, PNG sequences, H.264 for YouTube, vertical and square versions, legal range, loudness, color tags, ffprobe checks. Also when exports look washed out, a gradient bands, or the MP4 lost its alpha."
-description_zh: "从 After Effects 完成或交付时使用：色彩管理、OCIO 或 ACES、日志素材、LUT、等级顺序、位深度、条带、纹理、安全区域、输出模块、带 Alpha 的 ProRes 4444、PNG 序列、YouTube 的 H.264、垂直和方形版本、合法范围、响度、颜色标签、ffprobe 检查。此外，当导出看起来被冲淡、渐变带或 MP4 失去其 alpha 时。"
+description_zh: "当要从 After Effects 输出成片或交付时使用：色彩管理、OCIO 或 ACES、log 素材、LUT、调色顺序、位深、色带、颗粒、安全框、输出模块、带 alpha 的 ProRes 4444、PNG 序列、YouTube 用 H.264、竖屏和方形版本、legal range、响度、色彩标签、ffprobe 检查。也适用于导出画面发灰、渐变出现色带，或 MP4 丢失 alpha 的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

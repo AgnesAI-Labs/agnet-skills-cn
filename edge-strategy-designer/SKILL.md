@@ -1,8 +1,8 @@
 ---
 name: "edge-strategy-designer"
-name_zh: "边缘策略设计师"
+name_zh: "交易优势策略设计器"
 description: "Convert abstract edge concepts into strategy draft variants and optional exportable ticket YAMLs for edge-candidate-agent export/validation."
-description_zh: "将抽象边缘概念转换为策略草案变体和可选的可导出票据 YAML，以用于边缘候选代理导出/验证。"
+description_zh: "把抽象的交易优势概念转换为多种策略草案变体，并可选生成可导出的工单 YAML，供 edge-candidate-agent 导出和验证。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

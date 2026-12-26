@@ -1,8 +1,8 @@
 ---
 name: "cohort-analysis"
-name_zh: "队列分析"
+name_zh: "同期群分析与留存"
 description: "Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights. Use when analyzing user retention by cohort, studying feature adoption over time, investigating churn patterns, or identifying engagement trends."
-description_zh: "对用户参与度数据进行群组分析——保留曲线、功能采用趋势和细分级别洞察。在按群组分析用户保留率、研究一段时间内的功能采用情况、调查流失模式或识别参与趋势时使用。"
+description_zh: "对用户互动数据做同期群（cohort）分析——留存曲线、功能采用趋势和分群体洞察。适用于按同期群分析用户留存、研究功能采用随时间的变化、排查流失模式，或识别互动趋势。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

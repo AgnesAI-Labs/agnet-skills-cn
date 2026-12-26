@@ -1,8 +1,8 @@
 ---
 name: "windows-privilege-escalation"
-name_zh: "Windows 特权 Escalation"
+name_zh: "《Windows》提权"
 description: "This skill should be used when the user asks to \"escalate privileges on Windows,\" \"find Windows privesc vectors,\" \"enumerate Windows for privilege escalation,\" \"exploit Windows misconfigurations,\" or \"perform post-exploitation privilege escalation.\" It provides comprehensive guidance for discovering and exploiting privilege escalation vulnerabilities in Windows environments."
-description_zh: "当用户要求“在 Windows 上升级权限”、“查找 Windows privesc 向量”、“枚举 Windows 进行权限升级”、“利用 Windows 错误配置”或“执行利用后权限升级”时，应使用此技能。它为发现和利用 Windows 环境中的权限提升漏洞提供了全面的指导。"
+description_zh: "当用户提出 “escalate privileges on Windows”、“find Windows privesc vectors”、“enumerate Windows for privilege escalation”、“exploit Windows misconfigurations” 或 “perform post-exploitation privilege escalation” 时使用。本技能提供发现和利用 Windows 环境中提权漏洞的全面指导。"
 author: "zebbern"
 version: "1.1"
 license: MIT

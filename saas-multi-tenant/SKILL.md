@@ -1,8 +1,8 @@
 ---
 name: "saas-multi-tenant"
-name_zh: "Saas 多租户"
+name_zh: "SaaS 多租户架构"
 description: "Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and TypeScript."
-description_zh: "在 PostgreSQL 和 TypeScript 中设计和实现具有行级安全性、租户范围查询、共享架构隔离以及安全跨租户管理模式的多租户 SaaS 架构。"
+description_zh: "设计和实现多租户 SaaS 架构，涵盖 PostgreSQL 与 TypeScript 中的行级安全、租户范围查询、共享 schema 隔离以及安全的跨租户管理模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

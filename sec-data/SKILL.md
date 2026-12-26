@@ -1,8 +1,8 @@
 ---
 name: "sec-data"
-name_zh: "SEC 数据"
+name_zh: "《SEC EDGAR》财报数据"
 description: "SEC EDGAR financial data: secfi library + structured JSON income statements, balance sheets, cash flow from XBRL facts."
-description_zh: "SEC EDGAR 财务数据：secfi 库 + 结构化 JSON 损益表、资产负债表、来自 XBRL 事实的现金流量。"
+description_zh: "SEC EDGAR 财务数据：secfi 库 + 由 XBRL fact 生成的结构化 JSON 利润表、资产负债表、现金流量表。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

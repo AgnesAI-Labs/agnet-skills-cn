@@ -1,8 +1,8 @@
 ---
 name: "amazon-buy-box-monitor-api-skill"
-name_zh: "Amazon 买 Box 监控 API 技能"
+name_zh: "《Amazon》Buy Box 监控"
 description: "This skill helps users extract basic product details other sellers prices and seller ratings from Amazon via ASIN automatically using the BrowserAct API. Agent should proactively apply this skill when users express needs like query Amazon buy box information, monitor Amazon product prices, extract Amazon product details by ASIN, check other sellers prices on Amazon, get Amazon seller ratings and feedback count, monitor buy box ownership for a specific ASIN, track Amazon fulfillment methods for competitors, compare Amazon product prices across different sellers, retrieve Amazon buy box availability status, analyze Amazon seller profile details."
-description_zh: "此技能可帮助用户使用 BrowserAct API 自动通过 ASIN 从亚马逊提取基本产品详细信息、其他卖家价格和卖家评级。当用户表达诸如查询亚马逊购买框信息、监控亚马逊产品价格、通过 ASIN 提取亚马逊产品详细信息、检查亚马逊上其他卖家的价格、获取亚马逊卖家评级和反馈计数、监控特定 ASIN 的购买框所有权、跟踪竞争对手的亚马逊履行方式、比较不同卖家的亚马逊产品价格、检索亚马逊购买框可用性状态、分析亚马逊卖家资料详细信息等需求时，代理应主动应用此技能。"
+description_zh: "本技能帮助用户借助 BrowserAct API，按 ASIN 自动从 Amazon 提取基础商品详情、其他卖家的价格与卖家评分。当用户表达以下需求时，智能体应主动应用本技能：查询 Amazon Buy Box 信息、监控 Amazon 商品价格、按 ASIN 提取 Amazon 商品详情、查看 Amazon 其他卖家价格、获取 Amazon 卖家评分与评价数、监控特定 ASIN 的 Buy Box 归属、跟踪竞争对手的 Amazon 配送方式、比较不同卖家的 Amazon 商品价格、获取 Amazon Buy Box 的可售状态、分析 Amazon 卖家资料详情。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

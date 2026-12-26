@@ -1,8 +1,8 @@
 ---
 name: "copy-to-output-directory"
-name_zh: "文案输出目录"
+name_zh: "CopyToOutputDirectory 模式选择"
 description: "Choosing an MSBuild CopyToOutputDirectory / CopyToPublishDirectory mode: Never, PreserveNewest, Always, and IfDifferent (MSBuild 17.13+), plus $(SkipUnchangedFilesOnCopyAlways). USE FOR: removing the per-build Always copy perf hit; resetting output files mutated between builds. DO NOT USE FOR: general incremental-build diagnosis (use incremental-build); non-MSBuild build systems."
-description_zh: "选择 MSBuild CopyToOutputDirectory / CopyToPublishDirectory 模式：Never、PreserveNewest、Always 和 IfDifferent (MSBuild 17.13+)，加上 $(SkipUnchangedFilesOnCopyAlways)。用途：删除每次构建时始终复制性能命中；重置在构建之间发生变化的输出文件。请勿用于：一般增量构建诊断（使用增量构建）；非 MSBuild 构建系统。"
+description_zh: "选择 MSBuild 的 CopyToOutputDirectory / CopyToPublishDirectory 模式：Never、PreserveNewest、Always，以及 IfDifferent（MSBuild 17.13+），还有 $(SkipUnchangedFilesOnCopyAlways)。适用：消除每次构建 Always 复制的性能损耗；重置在构建之间被改动的输出文件。不适用于：通用增量构建诊断（改用 incremental-build）、非 MSBuild 构建系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

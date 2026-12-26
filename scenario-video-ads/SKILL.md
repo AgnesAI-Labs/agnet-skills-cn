@@ -1,8 +1,8 @@
 ---
 name: "scenario-video-ads"
-name_zh: "Scenario 视频广告"
+name_zh: "《Scenario》视频广告"
 description: "Use when producing a video ad with Scenario from a product shot or brand assets: a mobile 9:16 or landscape 16:9 commercial, a TikTok, Reels, Shorts, YouTube, or CTV spot, or campaign creative needing a creative brief, storyboard, cinematic camera work, brand-faithful product footage, music and voiceover, captions, ad variants, budget planning, or platform delivery specs. Keywords: video ad, commercial, product video, advert, hook, CTA, end card, campaign, ad creative."
-description_zh: "在根据产品镜头或品牌资产制作带有场景的视频广告时使用：移动 9:16 或横向 16:9 商业广告、TikTok、Reels、Shorts、YouTube 或 CTV 广告，或需要创意简介、故事板、电影摄影作品、品牌忠实产品镜头、音乐和画外音、字幕、广告变体、预算规划或平台交付规范的活动创意。关键词：视频广告、商业、产品视频、广告、挂钩、CTA、结束卡、活动、广告创意。"
+description_zh: "当要用 Scenario 以产品图或品牌资产制作视频广告时使用：手机竖屏 9:16 或横屏 16:9 商业片，TikTok、Reels、Shorts、YouTube 或 CTV 广告，或需要创意简报、分镜、电影感运镜、忠于品牌的产品画面、音乐与旁白、字幕、广告变体、预算规划或平台投放规格的营销创意。关键词：视频广告、商业片、产品视频、广告片、开场钩子、CTA、结束卡、投放活动、广告创意。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

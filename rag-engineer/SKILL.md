@@ -2,7 +2,7 @@
 name: "rag-engineer"
 name_zh: "RAG 工程师"
 description: "Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM applications. Use when: building RAG, vector search, embeddings, semantic search, document retrieval."
-description_zh: "构建检索增强生成系统的专家。掌握 LLM 应用程序的嵌入模型、向量数据库、分块策略和检索优化。使用场合：构建 RAG、向量搜索、嵌入、语义搜索、文档检索。"
+description_zh: "构建检索增强生成（RAG）系统的专家。精通嵌入模型、向量数据库、分块策略和面向 LLM 应用的检索优化。适用于：building RAG、vector search、embeddings、semantic search、document retrieval。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

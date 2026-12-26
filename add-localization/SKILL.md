@@ -1,8 +1,8 @@
 ---
 name: "add-localization"
-name_zh: "添加本地化"
+name_zh: "《Power Pages》多语言本地化"
 description: "Adds or extends multilingual localization in a Power Pages code-site SPA. Use whenever the user asks to translate, localize, internationalize, support multiple languages, add a language selector, add locale routes, repair an i18n setup, or add languages to an existing React, Vue, Angular, or Astro Power Pages site."
-description_zh: "在 Power Pages 代码站点 SPA 中添加或扩展多语言本地化。每当用户要求翻译、本地化、国际化、支持多种语言、添加语言选择器、添加语言环境路由、修复 i18n 设置或向现有 React、Vue、Angular 或 Astro Power Pages 站点添加语言时使用。"
+description_zh: "为 Power Pages 代码站点 SPA 添加或扩展多语言本地化。适用于用户要求翻译、本地化、国际化、支持多语言、添加语言切换器、添加语言区域路由、修复 i18n 配置，或为现有 React、Vue、Angular、Astro 的 Power Pages 站点添加语言时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

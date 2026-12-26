@@ -1,8 +1,8 @@
 ---
 name: "animate-3d-construction"
-name_zh: "动画 3D 建筑"
+name_zh: "3D 建造动画"
 description: "Animate the assembly of placeable structures and upgrades in a 3D game. Use for construction sequences, scaffolding, staged mesh reveals and time-lapses that must finish in the exact playable model state."
-description_zh: "在 3D 游戏中对可放置结构的组装和升级进行动画制作。用于必须在精确的可玩模型状态下完成的构建序列、脚手架、分阶段网格显示和延时。"
+description_zh: "为 3D 游戏中可放置建筑与升级项的组装过程制作动画。适用于需要以精确的可玩模型状态收尾的建造序列、脚手架、分阶段网格揭示和时间流逝效果。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-sparc3d"
-name_zh: "Scenario Sparc3d"
+name_zh: "《Scenario》Sparc3D 图片转 3D"
 description: "Use when turning images or photos into 3D meshes with Sparc3D models on Scenario via MCP: single-image or multi-view image-to-3D, watertight meshes for game assets, AR/VR, or 3D printing, mesh-only versus PBR-textured output, face count targets, resolution tiers, or reconstructing human heads and busts with the Portrait variants. Keywords: Sparc3D 2.1 and 2.0, Hitem3D, image to 3D, img23d, multiview, watertight, PBR, GLB, OBJ, STL, FBX."
-description_zh: "通过 MCP 在场景上使用 Sparc3D 模型将图像或照片转换为 3D 网格时使用：单图像或多视图图像转 3D、游戏资产的防水网格、AR/VR 或 3D 打印、纯网格与 PBR 纹理输出、面部计数目标、分辨率层或使用肖像变体重建人头和半身像。关键词：Sparc3D 2.1 和 2.0、Hitem3D、图像转 3D、img23d、多视图、水密、PBR、GLB、OBJ、STL、FBX。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Sparc3D 模型把图片或照片转成 3D 网格时使用：单图或多视角图生 3D、用于游戏资产、AR/VR 或 3D 打印的水密网格、仅网格或带 PBR 贴图的输出、面数目标、分辨率档位，或用 Portrait 变体重建人头和半身像。关键词：Sparc3D 2.1 与 2.0、Hitem3D、图生 3D、img23d、多视角、水密网格、PBR、GLB、OBJ、STL、FBX。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

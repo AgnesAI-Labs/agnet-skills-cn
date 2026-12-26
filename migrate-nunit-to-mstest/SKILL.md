@@ -1,8 +1,8 @@
 ---
 name: "migrate-nunit-to-mstest"
-name_zh: "迁移 Nunit Mstest"
+name_zh: "《NUnit》迁移到 MSTest"
 description: "Convert .NET tests from NUnit 3/4 to MSTest v4 while preserving VSTest or MTP. Use for replacing NUnit/NUnit3TestAdapter packages, Test/TestCase/ TestCaseSource/Values attributes, constraint assertions, SetUp/TearDown, OneTimeSetUp, SetUpFixture, FixtureLifeCycle, TestContext, categories, retries, timeouts, and NUnit parallelization. Also use when a \"convert NUnit to MSTest\" request may already be migrated: inspect and report the no-op. Do not use for NUnit version upgrades, xUnit/TUnit conversion, MSTest upgrades, or runner-only VSTest-to-MTP migration."
-description_zh: "将 .NET 测试从 NUnit 3/4 转换为 MSTest v4，同时保留 VSTest 或 MTP。用于替换 NUnit/NUnit3TestAdapter 包、Test/TestCase/ TestCaseSource/Values 属性、约束断言、SetUp/TearDown、OneTimeSetUp、SetUpFixture、FixtureLifeCycle、TestContext、类别、重试、超时和 NUnit 并行化。当“将 NUnit 转换为 MSTest”请求可能已被迁移时也可使用：检查并报告无操作。请勿用于 NUnit 版本升级、xUnit/TUnit 转换、MSTest 升级或仅运行程序的 VSTest 到 MTP 迁移。"
+description_zh: "将 .NET 测试从 NUnit 3/4 转换为 MSTest v4，同时保留 VSTest 或 MTP。用于替换 NUnit/NUnit3TestAdapter 包、Test/TestCase/TestCaseSource/Values 特性、约束断言、SetUp/TearDown、OneTimeSetUp、SetUpFixture、FixtureLifeCycle、TestContext、分类、重试、超时以及 NUnit 并行化。若“convert NUnit to MSTest”的请求可能早已完成迁移，也使用本技能：检查后报告无需改动。不适用于 NUnit 版本升级、xUnit/TUnit 转换、MSTest 升级或仅做 VSTest 到 MTP 的运行器迁移。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

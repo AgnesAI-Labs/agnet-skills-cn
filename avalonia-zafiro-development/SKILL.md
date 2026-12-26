@@ -1,8 +1,8 @@
 ---
 name: "avalonia-zafiro-development"
-name_zh: "Avalonia Zafiro 开发"
+name_zh: "《Avalonia》Zafiro 开发"
 description: "Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit."
-description_zh: "使用 Zafiro 工具包进行 Avalonia UI 开发的强制性技能、约定和行为规则。"
+description_zh: "使用 Zafiro 工具包进行 Avalonia UI 开发时的强制技能、约定与行为规则。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

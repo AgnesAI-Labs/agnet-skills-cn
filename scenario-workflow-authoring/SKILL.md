@@ -1,8 +1,8 @@
 ---
 name: "scenario-workflow-authoring"
-name_zh: "Scenario 工作流编写"
+name_zh: "《Scenario》工作流编写"
 description: "Use when a task involves creating or editing a Scenario workflow graph through MCP: building an app from a brief, adding or rewiring nodes (models, prompts, approval gates, loops), authoring editor_info, publishing, unpublishing or renaming, importing an exported workflow JSON, migrating a graph built in Weavy, ComfyUI, or another node tool, copying a workflow, or turning a prompt chain into an app. Running or pricing a workflow is scenario-workflows. Keywords: node graph, editor_info, CEL."
-description_zh: "当任务涉及通过 MCP 创建或编辑场景工作流图表时使用：从摘要构建应用程序、添加或重新连接节点（模型、提示、批准门、循环）、创作 editor_info、发布、取消发布或重命名、导入导出的工作流 JSON、迁移在 Weavy、ComfyUI 或其他节点工具中构建的图表、复制工作流或将提示链转换为应用程序。运行或定价工作流程是场景工作流程。关键词：节点图、editor_info、CEL。"
+description_zh: "当任务涉及通过 MCP 创建或编辑 Scenario 工作流图时使用：根据简报搭建应用、增加或重连节点（模型、提示词、审批关卡、循环）、编写 editor_info、发布/取消发布/重命名、导入导出的工作流 JSON、迁移在 Weavy、ComfyUI 或其他节点工具里搭的图、复制工作流，或把提示词链变成应用。运行或计费工作流请用 scenario-workflows。关键词：节点图、editor_info、CEL。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

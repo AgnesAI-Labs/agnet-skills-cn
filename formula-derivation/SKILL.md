@@ -1,8 +1,8 @@
 ---
 name: "formula-derivation"
-name_zh: "公式推导"
+name_zh: "公式推导与理论线构建"
 description: "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof."
-description_zh: "当用户想要推导公式、构建理论路线、组织假设、将分散的方程转化为连贯的推导、或者将理论笔记重写为纸质公式文档时，构造并推导研究公式。当推导目标尚未完全确定，仍需要选择主要对象，或者用户需要一个连贯的推导包而不是完成的定理证明时使用。"
+description_zh: "在用户想要推导公式、构建理论线、组织假设、把零散公式整理成连贯推导，或把理论笔记改写为可入论文的公式文档时，对研究公式进行结构化整理与推导。适用于推导目标尚未完全确定、主体仍需选定，或用户需要一整份连贯推导材料而非已完成定理证明的场景。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

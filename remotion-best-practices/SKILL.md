@@ -1,8 +1,8 @@
 ---
 name: "remotion-best-practices"
-name_zh: "远程最佳 Practices"
+name_zh: "《Remotion》视频开发"
 description: "Best practices for Remotion - Video creation in React"
-description_zh: "Remotion 的最佳实践 - React 中的视频创建"
+description_zh: "Remotion 最佳实践——用 React 创建视频"
 author: "remotion-dev"
 version: "1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "3d-four-seasons"
-name_zh: "3D 四 Seasons"
+name_zh: "3D 四季变换"
 description: "Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, and particles without rebuilding the world. Use for seasonal controls, architectural walkthroughs, and outdoor scenes with four-season transitions."
-description_zh: "将协调的春季、夏季、秋季和冬季状态添加到 3D 场景中，混合树叶、阳光、天空、地面材料、雪和粒子，而无需重建世界。用于季节性控制、建筑演练和具有四个季节过渡的户外场景。"
+description_zh: "为 3D 场景添加协调一致的春、夏、秋、冬状态，在不重建整个场景的前提下混合植被、阳光、天空、地面材质、积雪和粒子。适用于季节控制、建筑漫游，以及需要四季过渡的户外场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "ux-heuristics"
-name_zh: "UX Heuristics"
+name_zh: "UX 可用性评估"
 description: "Load before you audit an interface for usability, rank its problems, fix confusing navigation or forms, or check if a flow tricks people, even when the user supplies all the facts. Use for \"is this easy to use?\" or \"users get lost\". One confusing control: design-everyday-things."
-description_zh: "在审核界面的可用性、对问题进行排名、修复令人困惑的导航或表单，或者检查流程是否欺骗了人们之前加载，即使用户提供了所有事实。用于“这个好用吗？”或“用户迷路”。一种令人困惑的控制：设计日常事物。"
+description_zh: "在对界面做可用性审查、给问题排优先级、修复令人困惑的导航或表单，或检查某个流程是否在误导用户之前加载，即使用户已给出全部事实也应加载。适用于「这个好用吗」「用户会迷路」。单个令人困惑的控件请参考 design-everyday-things。"
 author: "wondelai"
 version: "1.8.0"
 license: MIT

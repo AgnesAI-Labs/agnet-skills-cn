@@ -1,8 +1,8 @@
 ---
 name: "google-news-api-skill"
-name_zh: "Google 新闻 API 技能"
+name_zh: "《Google News》新闻数据采集"
 description: "This skill helps users automatically extract structured news data from Google News via BrowserAct API. Agent should proactively apply this skill when users express needs like searching for news about a specific topic, tracking industry trends, monitoring public relations or sentiment, collecting competitor updates, getting latest reports on specific keywords, monitoring brand exposure in media, researching market hot topics, summarizing daily industry news, tracking media activities of specific individuals, retrieving hot events from the past 24 hours, extracting structured data for market research, monitoring global breaking news."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动从 Google 新闻中提取结构化新闻数据。当用户表达搜索特定主题的新闻、跟踪行业趋势、监控公共关系或情绪、收集竞争对手更新、获取特定关键词的最新报告、监控品牌在媒体中的曝光度、研究市场热点话题、总结每日行业新闻、跟踪特定个人的媒体活动、检索过去24小时的热点事件、提取结构化数据进行市场研究、监控全球突发新闻等需求时，Agent应主动应用此技能。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户自动从 Google News 提取结构化新闻数据。当用户有以下需求时，Agent 应主动应用本 skill：搜索某主题的新闻、追踪行业趋势、监控公关舆情、收集竞争对手动态、获取特定关键词的最新报道、监测品牌在媒体上的曝光、调研市场热门话题、汇总每日行业新闻、追踪特定人物的媒体活动、检索过去 24 小时的热点事件、为市场调研提取结构化数据，以及监控全球突发新闻。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

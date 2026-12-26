@@ -1,8 +1,8 @@
 ---
 name: "youtube-transcript-analysis-api-skill"
-name_zh: "YouTube 成绩单分析 API 技能"
+name_zh: "《YouTube》字幕内容分析"
 description: "This skill helps users extract YouTube video transcripts and perform deep competitive analysis on the content. Agent should proactively apply this skill when users express needs like analyze YouTube video content strategy, perform competitive video content analysis, extract and analyze YouTube subtitles for marketing insights, understand competitor value propositions from their videos, identify target audience from YouTube video content, analyze pain points and needs mentioned in YouTube videos, evaluate competitor CTA strategies in video content, find content gaps in competitor YouTube videos, analyze video narrative structure and hooks, extract key messaging and positioning from YouTube content, benchmark competitor video content quality, research competitor marketing angles through video analysis, identify audience signals and terminology level in videos, analyze emotional tone and persuasion techniques in YouTube content."
-description_zh: "这项技能可以帮助用户提取 YouTube 视频文字记录并对内容进行深入的竞争分析。当用户表达需求时，代理应主动应用此技能，例如分析 YouTube 视频内容策略、执行竞争性视频内容分析、提取和分析 YouTube 字幕以获得营销洞察、从视频中了解竞争对手的价值主张、从 YouTube 视频内容中识别目标受众、分析 YouTube 视频中提到的痛点和需求、评估竞争对手视频内容中的 CTA 策略、发现竞争对手 YouTube 视频中的内容差距、分析视频叙事结构和挂钩、从 YouTube 内容中提取关键信息和定位、基准竞争对手视频内容质量、通过视频分析研究竞争对手营销角度、识别受众信号和视频中的术语水平，分析 YouTube 内容中的情绪基调和说服技巧。"
+description_zh: "该技能帮助用户提取 YouTube 视频字幕并对内容做深度竞品分析。当用户提出以下需求时，Agent 应主动应用：分析 YouTube 视频内容策略、做竞品视频内容分析、提取并分析 YouTube 字幕以获取营销洞察、从竞品视频中理解其价值主张、从 YouTube 视频内容中识别目标受众、分析 YouTube 视频中提到的痛点与需求、评估竞品视频中的 CTA 策略、发现竞品 YouTube 视频的内容空白、分析视频叙事结构与开场钩子、从 YouTube 内容中提取关键信息和定位、对标竞品视频内容质量、通过视频分析研究竞品营销角度、识别视频中的受众信号与术语水平、分析 YouTube 内容的情感基调与说服技巧。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

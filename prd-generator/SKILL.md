@@ -1,8 +1,8 @@
 ---
 name: "prd-generator"
-name_zh: "PRD 生成器"
+name_zh: "PRD 需求文档生成"
 description: "Generate comprehensive Product Requirements Documents (PRDs) for product managers. Use this skill when users ask to \"create a PRD\", \"write product requirements\", \"document a feature\", or need help structuring product specifications."
-description_zh: "为产品经理生成全面的产品需求文档 (PRD)。当用户要求“创建 PRD”、“编写产品需求”、“记录功能”或需要帮助构建产品规格时，请使用此技能。"
+description_zh: "为产品经理生成完整的产品需求文档（PRD）。适用于用户要求「create a PRD」「write product requirements」「document a feature」，或需要帮助组织结构化产品规格时。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

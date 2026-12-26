@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-lighting-rendering"
-name_zh: "Scenario Maya 照明渲染"
+name_zh: "《Scenario》Maya 灯光渲染"
 description: "Use when lighting or rendering in Maya with Arnold: a product hero shot, a character close-up or a sequence (master and shot lighting), key, fill and rim placement, \"the Arnold render is noisy\" or fireflies, render settings and time budgets, AOVs, light groups and EXRs for Nuke, OIDN or noice denoising, ACES or OCIO color, renders that look flat or too dark, Render Setup layers, batch or command-line renders, or judging a lit frame like a lighting supervisor."
-description_zh: "使用 Arnold 在 Maya 中进行照明或渲染时使用：产品英雄镜头、角色特写或序列（主照明和镜头照明）、关键帧、填充和边缘放置、“Arnold 渲染有噪音”或萤火虫、渲染设置和时间预算、AOV、灯光组和 EXR（用于 Nuke、OIDN 或噪音降噪、ACES 或 OCIO 颜色、看起来平坦或太暗的渲染、渲染设置图层、批处理或命令行渲染，或 judging a lit frame like a lighting supervisor."
+description_zh: "当要在 Maya 中用 Arnold 打光或渲染时使用：产品主视觉、角色特写或序列（master 与 shot 打光）、主光/补光/轮廓光的位置、「the Arnold render is noisy」或萤火虫噪点、渲染设置与时间预算、AOV、灯光组与给 Nuke 的 EXR、OIDN 或 noice 降噪、ACES 或 OCIO 色彩、渲染平淡或过暗、Render Setup 图层、批处理或命令行渲染，或像灯光指导一样审看已打光的画面。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

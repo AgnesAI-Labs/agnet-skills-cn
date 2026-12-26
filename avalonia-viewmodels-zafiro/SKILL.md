@@ -1,8 +1,8 @@
 ---
 name: "avalonia-viewmodels-zafiro"
-name_zh: "Avalonia Viewmodels Zafiro"
+name_zh: "《Avalonia》Zafiro 视图模型"
 description: "Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI."
-description_zh: "使用 Zafiro 和 ReactiveUI 为 Avalonia 提供最佳 ViewModel 和向导创建模式。"
+description_zh: "使用 Zafiro 和 ReactiveUI 的 Avalonia ViewModel 与向导的最佳创建模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

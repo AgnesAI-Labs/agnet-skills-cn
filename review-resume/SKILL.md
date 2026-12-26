@@ -1,8 +1,8 @@
 ---
 name: "review-resume"
-name_zh: "审查简历"
+name_zh: "产品经理简历审阅"
 description: "Comprehensive PM resume review and tailoring against 10 best practices including XYZ+S formula, keyword optimization, job-specific tailoring, and structure. Use when reviewing a PM resume, preparing for job applications, or improving resume impact."
-description_zh: "根据 XYZ+S 公式、关键字优化、针对特定职位的定制和结构等 10 种最佳实践进行全面的 PM 简历审查和定制。在审查 PM 简历、准备工作申请或提高简历影响时使用。"
+description_zh: "对照 10 项最佳实践对产品经理（PM）简历进行全面审阅与定制化改写，涵盖 XYZ+S 公式、关键词优化、按职位定制和结构安排。适用于审阅 PM 简历、准备求职申请，或提升简历的说服力。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

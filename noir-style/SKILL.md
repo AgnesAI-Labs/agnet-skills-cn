@@ -1,8 +1,8 @@
 ---
 name: "noir-style"
-name_zh: "黑色风格"
+name_zh: "黑色电影风格"
 description: "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading."
-description_zh: "Blender 的黑色艺术指导，具有高对比度照明、潮湿的街道、轮廓以及单色或有限颜色分级。"
+description_zh: "为 Blender 提供黑色电影风格的美术指导，包含高反差布光、湿润街道、剪影与单色或限色调色。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

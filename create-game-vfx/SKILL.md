@@ -1,8 +1,8 @@
 ---
 name: "create-game-vfx"
-name_zh: "创建游戏 VFX"
+name_zh: "游戏视觉特效制作"
 description: "Create readable, performance-safe Three.js game visual effects. Use for attacks, impacts, damage feedback, status effects, spell trails, particles, shaders, telegraphs, quality tiers, and reduced-motion alternatives."
-description_zh: "创建可读、性能安全的 Three.js 游戏视觉效果。用于攻击、冲击、伤害反馈、状态效果、法术轨迹、粒子、着色器、电报、质量层和简化运动替代方案。"
+description_zh: "制作清晰易读且性能安全的 Three.js 游戏视觉特效。适用于攻击、命中、伤害反馈、状态效果、法术拖尾、粒子、着色器、预警提示、画质分级和减弱动效替代方案。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

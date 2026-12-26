@@ -1,8 +1,8 @@
 ---
 name: "scenario-workflows"
-name_zh: "Scenario 工作流"
+name_zh: "《Scenario》工作流运行"
 description: "Use when a task involves running a Scenario workflow through MCP, including anything the user calls a Scenario app, a saved pipeline, or a multi-step generation graph. Triggers include listing workflows, building workflow_run's inputs object, pricing a run with a dry run, approving or rejecting a stuck approval node, a run rejected for input length, or a workflows_list reply flooding the context. Creating or editing graphs is scenario-workflow-authoring. Keywords: workflow, app, approval gate."
-description_zh: "当任务涉及通过 MCP 运行场景工作流（包括用户调用场景应用程序、保存的管道或多步骤生成图的任何内容）时使用。触发器包括列出工作流、构建工作流运行的输入对象、通过试运行对运行进行定价、批准或拒绝卡住的批准节点、因输入长度而被拒绝的运行或淹没上下文的工作流列表回复。创建或编辑图表是场景-工作流程-创作。关键词：工作流程、应用程序、审批门。"
+description_zh: "当任务涉及通过 MCP 运行 Scenario 工作流时使用，包括用户称之为 Scenario 应用、已保存管线或多步骤生成图的任何情况。触发场景包括列出工作流、构造 workflow_run 的 inputs 对象、用试运行估算费用、批准或拒绝卡住的审批节点、因输入过长被拒的运行，或 workflows_list 返回内容刷屏挤爆上下文。创建或编辑图请用 scenario-workflow-authoring。关键词：工作流、应用、审批关卡。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

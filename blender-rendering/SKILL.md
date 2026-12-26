@@ -1,8 +1,8 @@
 ---
 name: "blender-rendering"
-name_zh: "Blender 渲染"
+name_zh: "《Blender》渲染输出"
 description: "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output."
-description_zh: "在 Blender Cycles、EEVEE 或 Workbench 中渲染静止图像、动画帧或预览。用于 GPU 选择、去噪、样本、色彩管理、多相机作业、EXR 通道和 MP4 输出。"
+description_zh: "在 Blender Cycles、EEVEE 或 Workbench 中渲染静帧、动画帧或预览。适用于 GPU 选择、降噪、采样、色彩管理、多相机任务、EXR 通道和 MP4 输出。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

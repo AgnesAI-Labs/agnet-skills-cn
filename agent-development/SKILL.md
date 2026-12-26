@@ -1,8 +1,8 @@
 ---
 name: "agent-development"
-name_zh: "智能体开发"
+name_zh: "《Claude Code》智能体开发"
 description: "Use when someone asks to create, add or write a Claude Code agent or subagent (.claude/agents/, ~/.claude/agents/ or a plugin's agents/), to split work into specialist agents, to review or trim an existing set of agents, or asks how agent files work (frontmatter, tools, model, color, system prompt, description, triggering). Invoke it before writing any agent file - it first decides whether the job should be a skill, a tool or a subagent, and only then writes the file."
-description_zh: "当有人要求创建、添加或编写 Claude Code 代理或子代理（.claude/agents/、~/.claude/agents/ 或插件的代理/）、将工作拆分为专业代理、查看或修剪现有代理集或询问代理文件如何工作（frontmatter、工具、模型、颜色、系统提示、描述、触发）时使用。在写入任何代理文件之前调用它 - 它首先决定该作业应该是技能、工具还是子代理，然后才写入文件。"
+description_zh: "当有人要求创建、添加或编写 Claude Code 智能体或子智能体（.claude/agents/、~/.claude/agents/ 或插件的 agents/）、把工作拆分给专职智能体、审查或精简现有智能体集合，或询问智能体文件如何工作（frontmatter、tools、model、color、system prompt、description、触发方式）时使用。在编写任何智能体文件之前调用——它会先判断该任务应由技能、工具还是子智能体承担，然后再写文件。"
 author: "davila7"
 version: "0.2.0"
 license: MIT

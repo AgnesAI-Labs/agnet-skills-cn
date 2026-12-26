@@ -1,8 +1,8 @@
 ---
 name: "threejs-landscape"
-name_zh: "Three.js 风景"
+name_zh: "《Three.js》自然景观"
 description: "Build a live Three.js landscape that stays quiet behind a subject — a noise heightfield on a polar grid so resolution follows the lens, ground coloured by slope and moisture rather than by texture, instanced GPU grass whose wind costs nothing on the CPU, scattered stones, a gradient sky dome, a star field you can actually see, and a time-of-day system that cross-fades instead of cutting. Use for hero backdrops, product stages, scroll worlds, or any scene where a building, object, or figure has to sit in a place rather than float on a gradient."
-description_zh: "构建一个在主体后面保持安静的实时 Three.js 景观 - 极坐标网格上的噪声高度场，因此分辨率跟随镜头，地面根据坡度和湿度而不是纹理着色，实例化 GPU 草（其风不消耗 CPU 资源）、散落的石头、渐变的天空穹顶、您实际上可以看到的星空，以及交叉淡入淡出而不是剪切的时间系统。用于英雄背景、产品舞台、滚动世界或任何建筑物、物体或人物必须坐在某个地方而不是漂浮在渐变上的场景。"
+description_zh: "构建一个在主体背后保持安静的实时 Three.js 景观：极坐标网格上的噪声高度场，让分辨率随镜头变化；地面按坡度和湿度而非纹理上色；GPU 实例化草地，其风动不消耗 CPU；散布的石头；渐变天空穹顶；真正可见的星空；以及交叉淡入而非硬切的时间系统。适用于主视觉背景、产品舞台、滚动世界，或任何需要让建筑、物体或人物坐落于某处而不是漂浮在渐变上的场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

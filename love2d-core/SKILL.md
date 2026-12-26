@@ -1,8 +1,8 @@
 ---
 name: "love2d-core"
-name_zh: "Love2d 核心"
+name_zh: "《LÖVE》核心开发"
 description: "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. Use when main.lua calls love.*, or on blurry pixel art, the blue error screen or speed tied to frame rate. Not for Defold (`defold-core`) or engine-neutral saves and input (`save-systems`, `input-systems`)."
-description_zh: "在 Lua 中构建和调试 LÖVE (Love2D) 11.x 游戏：main.lua 回调、conf.lua、固定步骤、清晰的像素艺术缩放、love.filesystem 保存和脚本运行。当 main.lua 调用 love.* 时使用，或者在模糊的像素艺术、蓝色错误屏幕或与帧速率相关的速度上使用。不适用于 Defold (`defold-core`) 或与引擎无关的保存和输入 (`save-systems`、`input-systems`)。"
+description_zh: "用 Lua 构建并调试 LÖVE (Love2D) 11.x 游戏：main.lua 回调、conf.lua、固定步长、清晰的像素画缩放、love.filesystem 存档以及脚本化运行。适用于 main.lua 调用 love.*，或像素画模糊、出现蓝色报错屏、速度随帧率变化的情况。不适用于 Defold（`defold-core`）或与引擎无关的存档与输入（`save-systems`、`input-systems`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

@@ -1,8 +1,8 @@
 ---
 name: "prompt-engineering-dspy"
-name_zh: "提示词工程 Dspy"
+name_zh: "《DSPy》声明式编程"
 description: "Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and agents with DSPy - Stanford NLP's framework for systematic LM programming"
-description_zh: "使用声明式编程构建复杂的 AI 系统，自动优化提示，使用 DSPy 创建模块化 RAG 系统和代理 - 斯坦福 NLP 的系统 LM 编程框架"
+description_zh: "使用 DSPy（Stanford NLP 的系统化 LM 编程框架）以声明式编程构建复杂 AI 系统、自动优化提示、创建模块化 RAG 系统和智能体。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

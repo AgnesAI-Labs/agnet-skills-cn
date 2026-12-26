@@ -1,8 +1,8 @@
 ---
 name: "improve-business"
-name_zh: "改善商业"
+name_zh: "业务诊断改进"
 description: "Load before you find out why a business has stalled, plan a turnaround, or fix its strategy, team, metrics or prices, even with all the facts given. Use for \"revenue is flat and I don't know why\" or \"my team has checked out\". Basics work, you want more customers: grow-business."
-description_zh: "在找出企业停滞不前的原因、计划扭亏为盈或修正其战略、团队、指标或价格之前，即使给出了所有事实，也要先进行加载。用于“收入持平，我不知道为什么”或“我的团队已结帐”。基础工作有效，您想要更多客户：发展业务。"
+description_zh: "在查明业务为何停滞、规划扭转困局，或修复其战略、团队、指标或定价之前加载，即使已给出全部事实也应加载。适用于「收入持平，我找不到原因」「团队已经躺平」。基础已经跑通、只是想要更多客户请参考 grow-business。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

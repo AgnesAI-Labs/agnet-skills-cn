@@ -1,8 +1,8 @@
 ---
 name: "think-tank"
-name_zh: "认为坦克"
+name_zh: "虚拟智库辩论"
 description: "Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strategic decisions. Use this skill whenever the user is about to plan a system, make a technology choice, evaluate trade-offs, decide on an approach, or faces any decision where multiple perspectives would sharpen the outcome. Also trigger when the user says \"think tank\", \"debate this\", \"perspectives on\", \"trade-offs\", \"should I use X or Y\", \"help me decide\", \"before we plan\", or asks for pros/cons of competing approaches. This skill should run BEFORE any implementation planning begins — it produces a structured analysis that feeds into better plans."
-description_zh: "在规划或做出架构/设计/战略决策之前，运行虚拟智囊团 - 结构化的多人辩论。每当用户要规划一个系统、做出技术选择、评估权衡、决定一种方法或面临任何需要多个视角来强化结果的决策时，都可以使用此技能。当用户说“智囊团”、“辩论这个”、“观点”、“权衡”、“我应该使用 X 还是 Y”、“帮助我决定”、“在我们计划之前”或询问竞争方法的优缺点时也会触发。这项技能应该在任何实施计划开始之前运行——它会产生结构化分析，从而形成更好的计划。"
+description_zh: "在规划或做出架构/设计/战略决策之前运行「虚拟智库」——一场结构化的多人设辩论。只要用户即将规划系统、选择技术、评估取舍、决定方案，或面临任何多视角能提升结果的决策，就使用本 skill。当用户说 \"think tank\"、\"debate this\"、\"perspectives on\"、\"trade-offs\"、\"should I use X or Y\"、\"help me decide\"、\"before we plan\"，或询问竞争方案的优缺点时也触发。本 skill 应在任何实施规划开始之前运行——它产出结构化分析，为更好的计划提供输入。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

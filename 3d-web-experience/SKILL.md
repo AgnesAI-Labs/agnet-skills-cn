@@ -1,8 +1,8 @@
 ---
 name: "3d-web-experience"
-name_zh: "3D 网页经验"
+name_zh: "3D Web 体验"
 description: "Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product configurators, 3D portfolios, immersive websites, and bringing depth to web experiences. Use when: 3D website, three.js, WebGL, react three fiber, 3D experience."
-description_zh: "构建网络 3D 体验的专家 - Three.js、React Three Fiber、Spline、WebGL 和交互式 3D 场景。涵盖产品配置器、3D 产品组合、沉浸式网站以及深度 Web 体验。使用时：3D网站、三.js、WebGL、React三纤、3D体验。"
+description_zh: "擅长构建 Web 上的 3D 体验——Three.js、React Three Fiber、Spline、WebGL 和交互式 3D 场景。涵盖产品配置器、3D 作品集、沉浸式网站，以及为 Web 体验增加纵深感。适用于：3D website、three.js、WebGL、react three fiber、3D experience。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

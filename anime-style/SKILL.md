@@ -1,8 +1,8 @@
 ---
 name: "anime-style"
-name_zh: "动漫风格"
+name_zh: "动漫风格渲染"
 description: "Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language."
-description_zh: "Blender 的动画和卡通着色艺术指导，具有硬色中断、卡通着色器、干净的轮廓和动画比例语言。"
+description_zh: "用于 Blender 的动漫与赛璐璐着色美术指导，包含硬色块分界、卡通着色器、干净的剪影和动漫比例语言。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "burp-suite-testing"
-name_zh: "打嗝套房测试"
+name_zh: "《Burp Suite》Web 安全测试"
 description: "This skill should be used when the user asks to \"intercept HTTP traffic\", \"modify web requests\", \"use Burp Suite for testing\", \"perform web vulnerability scanning\", \"test with Burp Repeater\", \"analyze HTTP history\", or \"configure proxy for web testing\". It provides comprehensive guidance for using Burp Suite's core features for web application security testing."
-description_zh: "当用户要求“拦截 HTTP 流量”、“修改 Web 请求”、“使用 Burp Suite 进行测试”、“执行 Web 漏洞扫描”、“使用 Burp Repeater 进行测试”、“分析 HTTP 历史记录”或“配置代理进行 Web 测试”时，应该使用此技能。它提供了使用 Burp Suite 核心功能进行 Web 应用程序安全测试的全面指南。"
+description_zh: "当用户提出 “intercept HTTP traffic”、“modify web requests”、“use Burp Suite for testing”、“perform web vulnerability scanning”、“test with Burp Repeater”、“analyze HTTP history” 或 “configure proxy for web testing” 时使用。本技能提供使用 Burp Suite 核心功能进行 Web 应用安全测试的全面指导。"
 author: "zebbern"
 version: "1.1"
 license: MIT

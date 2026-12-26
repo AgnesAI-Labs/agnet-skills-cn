@@ -1,8 +1,8 @@
 ---
 name: "build-interactive-particle-trail"
-name_zh: "构建互动式粒子踪迹"
+name_zh: "交互式粒子拖尾"
 description: "Build a cursor or touch particle interaction that emits by distance along the traveled segment into a recycled GPU point pool, with optional keyboard-triggered bursts. Use for interactive particle trails, pollen lifted from a surface, dust disturbed by a pointer, hover particle bursts, and discrete motes whose spacing must stay consistent at different gesture speeds."
-description_zh: "构建光标或触摸粒子交互，沿着行进段按距离发射到回收的 GPU 点池中，并具有可选的键盘触发突发。用于交互式粒子轨迹、从表面升起的花粉、指针扰动的灰尘、悬停粒子爆发以及离散微粒（其间距在不同手势速度下必须保持一致）。"
+description_zh: "构建光标或触摸粒子交互：沿移动段按距离发射粒子到循环复用的 GPU 点池，并可选支持键盘触发爆发。适用于交互式粒子拖尾、从表面扬起的飘絮、被指针扰动的尘埃、悬停粒子爆发，以及间距在不同手势速度下都要保持一致的离散微粒。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

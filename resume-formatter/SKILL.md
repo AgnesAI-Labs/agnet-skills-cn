@@ -1,8 +1,8 @@
 ---
 name: "resume-formatter"
-name_zh: "简历格式化器"
+name_zh: "简历排版"
 description: "Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, template, design, or fixing formatting issues."
-description_zh: "确保 ATS 友好的格式并创建干净、可扫描的布局。当用户提及简历格式、布局、模板、设计或修复格式问题时使用。"
+description_zh: "确保符合 ATS 的排版格式，并打造干净、易扫读的版式。适用于用户提到简历格式、布局、模板、设计，或修正排版问题时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

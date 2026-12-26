@@ -1,8 +1,8 @@
 ---
 name: "scenario-minimax-video"
-name_zh: "Scenario Minimax 视频"
+name_zh: "《Scenario》MiniMax 视频生成"
 description: "Use when generating or editing video with MiniMax Hailuo models on Scenario via MCP: text-to-video, image-to-video, first and last frame anchors, reference images, videos, or audio, native stereo audio, bracketed camera commands, extending a clip, inserting a new scene into one, or recasting the people in it from photos. Keywords: MiniMax, Hailuo 3.0, H3, H3 Max, Turbo, Extend Video, Insert Video, Recast, Hailuo 2.3, T2V, I2V, V2V, 2K."
-description_zh: "通过 MCP 在场景上使用 MiniMax Hailuo 模型生成或编辑视频时使用：文本到视频、图像到视频、第一帧和最后一帧锚点、参考图像、视频或音频、原生立体声音频、括号式摄像机命令、扩展剪辑、将新场景插入其中或从照片中重新铸造其中的人物。关键词：MiniMax、Hailuo 3.0、H3、H3 Max、Turbo、扩展视频、插入视频、Recast、Hailuo 2.3、T2V、I2V、V2V、2K。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 MiniMax Hailuo 模型生成或编辑视频时使用：文生视频、图生视频、首尾帧锚点、参考图/参考视频/参考音频、原生立体声音频、方括号摄像机指令、延长片段、在片段中插入新场景，或用照片替换片中人物。关键词：MiniMax、Hailuo 3.0、H3、H3 Max、Turbo、Extend Video、Insert Video、Recast、Hailuo 2.3、T2V、I2V、V2V、2K。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "wechat-article-search-api-skill"
-name_zh: "微信文章搜索 API 技能"
+name_zh: "《WeChat》文章搜索"
 description: "Search public WeChat articles by keyword through the BrowserAct API, with an article limit and a publication-date value or explicit unrestricted value, returning article metadata, source links and available full text. Use for WeChat article discovery, content research and monitoring."
-description_zh: "通过 BrowserAct API 按关键字搜索微信公众号文章，带有文章限制和发布日期值或明确的无限制值，返回文章元数据、源链接和可用全文。用于微信文章发现、内容研究和监控。"
+description_zh: "通过 BrowserAct API 按关键词搜索 WeChat 公众号公开文章，可指定文章数量上限与发布日期取值（或显式设为不限），返回文章元数据、来源链接和可得的全文。用于 WeChat 文章发现、内容调研与监控。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

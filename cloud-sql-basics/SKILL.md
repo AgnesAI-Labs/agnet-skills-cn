@@ -1,8 +1,8 @@
 ---
 name: "cloud-sql-basics"
-name_zh: "云 SQL Basics"
+name_zh: "《Cloud SQL》基础"
 description: "Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, and secure connectivity for relational database workloads on Google Cloud."
-description_zh: "为 MySQL、PostgreSQL 和 SQL Server 创建和管理 Cloud SQL 实例。处理 Google Cloud 上关系数据库工作负载的备份、高可用性和安全连接。"
+description_zh: "创建并管理适用于 MySQL、PostgreSQL 和 SQL Server 的 Cloud SQL 实例。为 Google Cloud 上的关系型数据库工作负载处理备份、高可用和安全连接。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

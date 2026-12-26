@@ -1,8 +1,8 @@
 ---
 name: "ibd-distribution-day-monitor"
-name_zh: "Ibd 分布日监控"
+name_zh: "《IBD》派发日监控"
 description: "Detect IBD-style Distribution Days for QQQ/SPY (close down at least 0.2% on higher volume), track 25-session expiration and 5% invalidation, count d5/d15/d25 clusters, classify market risk (NORMAL/CAUTION/HIGH/SEVERE), and emit TQQQ/QQQ exposure recommendations. Use after market close, before TQQQ exposure changes, or as input to FTD/market-state frameworks. Does not execute trades."
-description_zh: "检测 QQQ/SPY 的 IBD 式分配日（交易量较大时至少收盘 0.2%），跟踪 25 个会话到期和 5% 失效，计算 d5/d15/d25 集群，对市场风险进行分类（正常/谨慎/高/严重），并发出 TQQQ/QQQ 暴露建议。在收市后、TQQQ 敞口变化之前使用，或作为 FTD/市场状态框架的输入。不执行交易。"
+description_zh: "针对 QQQ/SPY 检测 IBD 风格的派发日（收盘下跌至少 0.2% 且成交量放大），跟踪 25 个交易日的到期和 5% 的失效条件，统计 d5/d15/d25 聚类，划分市场风险等级（NORMAL/CAUTION/HIGH/SEVERE），并给出 TQQQ/QQQ 敞口建议。适用于收盘后、调整 TQQQ 敞口之前，或作为 FTD/市场状态框架的输入。不执行交易。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

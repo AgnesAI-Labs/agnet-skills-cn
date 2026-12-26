@@ -1,8 +1,8 @@
 ---
 name: "scenario-reve"
-name_zh: "Scenario 雷韦"
+name_zh: "《Scenario》Reve 图像生成"
 description: "Use when generating or editing images with Reve models on Scenario via MCP: text-to-image from a prompt alone, instruction edits (swap poster text, recolor a product, change materials, relight or restyle a scene), merging references with consistent subjects, blending up to 6 images into one composite, or choosing between Reve v2.1 and Reve Remix. Keywords: Reve v2.1, Reve Remix, Reve AI, txt2img, img2img, frame tags, compositing, style blending, text swap."
-description_zh: "通过 MCP 在 Scenario 上使用 Reve 模型生成或编辑图像时使用：仅根据提示进行文本到图像、指令编辑（交换海报文本、重新着色产品、更改材料、重新照明或重新设计场景）、将参考与一致的主题合并、将最多 6 个图像混合到一个合成中，或者在 Reve v2.1 和 Reve Remix 之间进行选择。关键词：Reve v2.1、Reve Remix、Reve AI、txt2img、img2img、帧标签、合成、风格混合、文本交换。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Reve 模型生成或编辑图像时使用：仅凭提示词做文生图、指令式编辑（替换海报文字、改产品颜色、改材质、重新打光或换风格）、合并参考图并保持主体一致、把最多 6 张图融合成一张合成图，或在 Reve v2.1 和 Reve Remix 之间选择。关键词：Reve v2.1、Reve Remix、Reve AI、txt2img、img2img、帧标签、合成、风格混合、文字替换。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

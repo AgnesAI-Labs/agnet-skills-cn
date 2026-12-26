@@ -1,8 +1,8 @@
 ---
 name: "remove-technical-debt"
-name_zh: "移除技术性的债务"
+name_zh: "技术债清理"
 description: "Load before you pay down technical debt in a big old codebase, judge a rewrite, switch from an old system to new code, or test code the team fears, even with all the facts given. Use for \"every change breaks something\" or \"should we rewrite it\". Young AI prototype: improve-code-quality."
-description_zh: "在偿还大型旧代码库中的技术债务、判断重写、从旧系统切换到新代码或测试团队担心的代码之前加载，即使给出了所有事实。用于“每个更改都会破坏某些内容”或“我们应该重写它”。年轻的人工智能原型：提高代码质量。"
+description_zh: "在偿还庞大老代码库的技术债、评估是否重写、从老系统切换到新代码，或给团队不敢碰的代码补测试之前加载，即使已给出全部事实也应加载。适用于「每次改动都会弄坏点什么」「我们该不该重写」。刚做出来的 AI 原型请参考 improve-code-quality。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

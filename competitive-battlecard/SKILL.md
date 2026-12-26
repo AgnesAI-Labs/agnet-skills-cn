@@ -1,8 +1,8 @@
 ---
 name: "competitive-battlecard"
-name_zh: "有竞争力的 Battlecard"
+name_zh: "竞品对抗卡片"
 description: "Create sales-ready competitive battlecards comparing your product against a specific competitor — positioning, feature comparison, objection handling, and win/loss patterns. Use when preparing sales teams, creating competitive materials, or responding to 'why not competitor X?'"
-description_zh: "创建可销售的竞争卡，将您的产品与特定竞争对手进行比较——定位、功能比较、异议处理和赢/输模式。在准备销售团队、创建竞争材料或回答“为什么不竞争对手 X？”时使用"
+description_zh: "制作可直接给销售使用的竞品对抗卡片，把你的产品与某个特定竞品逐项对比——定位、功能对比、异议应对和赢单/丢单模式。适用于培训销售团队、制作竞品材料，或回答「为什么不用竞品 X？」"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

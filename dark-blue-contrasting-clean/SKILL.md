@@ -1,8 +1,8 @@
 ---
 name: "dark-blue-contrasting-clean"
-name_zh: "黑暗蓝色 Contrasting 干净"
+name_zh: "深蓝对比净雅设计"
 description: "Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and restrained premium glow."
-description_zh: "创建一个深蓝色干净的设计系统，具有强烈的对比度、钴梯度特征块、清晰的框架结构和内敛的优质发光。"
+description_zh: "创建深蓝色干净设计系统，带强对比、钴蓝渐变特性区块、利落的框线结构和克制的质感辉光。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

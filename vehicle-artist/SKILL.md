@@ -1,8 +1,8 @@
 ---
 name: "vehicle-artist"
-name_zh: "车辆艺术家"
+name_zh: "载具建模师"
 description: "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP."
-description_zh: "通过 MCP 在 Blender 中为汽车、卡车、飞机、轮船、轮船、机甲和交通资产进行专用车辆建模，并具有比例、面板流程和游戏 LOD 意识。"
+description_zh: "通过 MCP 在 Blender 中进行专用载具建模，涵盖汽车、卡车、飞机、船舶、小艇、机甲与交通载具资产，关注比例、面板走向与游戏 LOD。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "ios-hig-design"
-name_zh: "iOS Hig 设计"
+name_zh: "《iOS Human Interface Guidelines》界面设计"
 description: "Load before you design or review a native iPhone or iPad screen, choose tabs, sheets or navigation, or plan widgets, icons, permission prompts or accessibility, even with all the facts given. Use for \"make my app feel native\" or \"review my SwiftUI screen\". For web: refactoring-ui."
-description_zh: "在设计或查看本机 iPhone 或 iPad 屏幕、选择选项卡、工作表或导航，或规划小部件、图标、权限提示或可访问性之前加载，即使给出了所有事实。用于“让我的应用程序感觉原生”或“查看我的 SwiftUI 屏幕”。对于网络：refactoring-ui。"
+description_zh: "在设计或评审原生 iPhone 或 iPad 界面、选择标签页、工作表或导航方式，或规划小组件、图标、权限弹窗与无障碍支持之前加载，即使已给出全部事实也应加载。适用于「让我的应用更有原生感」「帮我看看这个 SwiftUI 界面」。Web 端请参考 refactoring-ui。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

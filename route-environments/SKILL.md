@@ -1,8 +1,8 @@
 ---
 name: "route-environments"
-name_zh: "路由 Environments"
+name_zh: "《Power Platform》环境路由管理"
 description: "Check Power Platform environment routing status and understand default environment resolution. Use when the user asks about environment routing, developer environments, or new maker landing. Routing is configured in the admin center, not here. NOT for listing flows or managing connections."
-description_zh: "检查 Power Platform 环境路由状态并了解默认环境解析。当用户询问环境路由、开发者环境或新创客登陆时使用。路由是在管理中心配置的，而不是在这里。不适用于列出流或管理连接。"
+description_zh: "检查 Power Platform 环境路由状态，并理解默认环境的解析方式。适用于用户询问环境路由、开发者环境或新制作者落点时。路由在管理中心配置，不在此处配置。不适用于列出流程或管理连接。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

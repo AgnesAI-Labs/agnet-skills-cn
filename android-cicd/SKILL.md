@@ -1,8 +1,8 @@
 ---
 name: "android-cicd"
-name_zh: "Android Cicd"
+name_zh: "《Android》CI/CD 发布"
 description: "Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, GitHub Secrets, and a multi-stage workflow (internal/alpha/beta/production) with auto-bump versionCode."
-description_zh: "到 Google Play 的自动化 Android CI/CD 管道 — 支持 TWA、React Native、Flutter 和原生 Android。运行 npx android-cicd 以设置密钥库生成、GitHub Secrets 和具有自动凹凸版本代码的多阶段工作流程（内部/alpha/beta/生产）。"
+description_zh: "面向 Google Play 的自动化 Android CI/CD 流水线——支持 TWA、React Native、Flutter 和原生 Android。运行 npx android-cicd 即可配置密钥库生成、GitHub Secrets，以及带自动递增 versionCode 的多阶段工作流（internal/alpha/beta/production）。"
 author: "ezescholz"
 version: "1.0.0"
 license: MIT

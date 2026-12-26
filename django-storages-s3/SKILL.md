@@ -1,8 +1,8 @@
 ---
 name: "django-storages-s3"
-name_zh: "Django Storages S3"
+name_zh: "《Django》S3 存储配置"
 description: "Use when configuring Django to store static and media files on AWS S3 with django-storages. Invoke when working with the STORAGES setting, S3 buckets, presigned URLs, CloudFront, or boto3-backed file storage in settings.py. Configures the Django 5.2+ STORAGES dict, public/private custom backends, presigned GET/POST URLs, IAM policies, and S3 mocking for tests. Trigger terms: django-storages, S3, boto3, S3Boto3Storage, STORAGES, presigned URL, CloudFront, media files, collectstatic, AWS_STORAGE_BUCKET_NAME."
-description_zh: "将 Django 配置为使用 django-storages 在 AWS S3 上存储静态文件和媒体文件时使用。在使用 settings.py 中的 STORAGES 设置、S3 存储桶、预签名 URL、CloudFront 或 boto3 支持的文件存储时调用。配置 Django 5.2+ STORAGES dict、公共/私有自定义后端、预签名 GET/POST URL、IAM 策略和 S3 模拟以进行测试。触发条件：django-storages、S3、boto3、S3Boto3Storage、STORAGES、预签名 URL、CloudFront、媒体文件、collectstatic、AWS_STORAGE_BUCKET_NAME。"
+description_zh: "适用于使用 django-storages 将 Django 的静态文件和媒体文件存储到 AWS S3 时的配置。在涉及 STORAGES 设置、S3 存储桶、预签名 URL、CloudFront 或 settings.py 中基于 boto3 的文件存储时可调用。可配置 Django 5.2+ 的 STORAGES 字典、公开/私有自定义后端、预签名 GET/POST URL、IAM 策略以及测试用 S3 mock。触发词：django-storages、S3、boto3、S3Boto3Storage、STORAGES、presigned URL、CloudFront、media files、collectstatic、AWS_STORAGE_BUCKET_NAME。"
 author: "https://github.com/awais786"
 version: "1.0.0"
 license: MIT

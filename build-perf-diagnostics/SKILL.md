@@ -1,8 +1,8 @@
 ---
 name: "build-perf-diagnostics"
-name_zh: "构建 Perf 诊断"
+name_zh: "《MSBuild》构建性能诊断"
 description: "Diagnose MSBuild bottlenecks from binlog timelines and Target/Task Performance Summaries after baseline measurements. USE FOR: unknown build slowness, RAR >5s, analyzers >30% of Csc, a target >50% of build, node utilization below 80%, excessive Copy, restore overhead. DO NOT USE FOR: within-build duplicates (find-repeated-work-within-one-build), known repeated restores (eliminate-redundant-restores), initial baselines (build-perf-baseline), incremental rebuilds (incremental-build), parallelism tuning (build-parallelism), non-MSBuild builds."
-description_zh: "在基线测量后，根据二进制日志时间线和目标/任务性能摘要诊断 MSBuild 瓶颈。用于：未知的构建速度，RAR > 5 秒，分析器 > Csc 的 30%，目标 > 构建的 50%，节点利用率低于 80%，过多的复制、恢复开销。请勿用于：构建内重复项 (find-repeated-work-within-one-build)、已知重复恢复 (eliminate-redundant-restores)、初始基线 (build-perf-baseline)、增量重建 (incremental-build)、并行度调整 (build-parallelism)、非 MSBuild 构建。"
+description_zh: "在基线测量之后，根据 binlog 时间线与 Target/Task Performance Summary 诊断 MSBuild 瓶颈。适用：原因不明的构建缓慢、RAR 超过 5 秒、analyzer 耗时超过 Csc 的 30%、单个 target 超过构建总时长的 50%、节点利用率低于 80%、过多 Copy、restore 开销。不适用于：单次构建内的重复工作（find-repeated-work-within-one-build）、已知的重复 restore（eliminate-redundant-restores）、初始基线（build-perf-baseline）、增量重建（incremental-build）、并行度调优（build-parallelism）、非 MSBuild 构建。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

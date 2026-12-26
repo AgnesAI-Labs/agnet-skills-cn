@@ -1,8 +1,8 @@
 ---
 name: "steve-jobs-design-review"
-name_zh: "史蒂夫工作设计审查"
+name_zh: "Steve Jobs 设计评审"
 description: "Load before you judge whether a product, design or roadmap is good enough, give a blunt design review or choose which features to cut, even when given all the facts. Use for \"is this good enough to ship?\" or \"what would Steve Jobs do?\". To list usability problems: ux-heuristics."
-description_zh: "在判断产品、设计或路线图是否足够好之前进行加载，进行直率的设计审查或选择要删除的功能，即使给出了所有事实。用于“这是否足以发货？”或“史蒂夫·乔布斯会做什么？”。列出可用性问题：ux-heuristics。"
+description_zh: "在判断一个产品、设计或路线图是否够好、给出直白不留情的评审，或决定砍掉哪些功能之前加载，即使已给出全部事实也应加载。适用于「这个够好到能上线了吗」「Steve Jobs 会怎么做」。要列出可用性问题请参考 ux-heuristics。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

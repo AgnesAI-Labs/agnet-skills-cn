@@ -1,8 +1,8 @@
 ---
 name: "scenario-kinetic-film"
-name_zh: "Scenario 动力学影片"
+name_zh: "《Scenario》动态字体宣传片"
 description: "Use when making a launch film, game teaser, trailer, product promo or brand film from a brief in kinetic typography: huge type on every beat, whip pans, 3D letters, key art cut in, beat sync to generated music and sound effects, a 1080p or 4K render with motion blur. Not for a song the user already has (scenario-kinetic-music-video)."
-description_zh: "在根据动态排版简介制作发布电影、游戏预告片、预告片、产品宣传片或品牌电影时使用：每个节拍上的大字体、快速平移、3D 字母、关键艺术切入、与生成的音乐和音效的节拍同步、带有运动模糊的 1080p 或 4K 渲染。不适用于用户已有的歌曲（场景-动态-音乐-视频）。"
+description_zh: "适用于根据 brief 制作动态字体风格的发布会宣传片、游戏预告、trailer、产品推广或品牌短片：每个节拍配超大字号、甩镜（whip pan）、3D 字母、关键美术切入、与生成音乐和音效的节拍同步、带运动模糊的 1080p 或 4K 渲染。不适用于用户已有歌曲的情况（应使用 scenario-kinetic-music-video）。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

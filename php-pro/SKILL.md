@@ -1,8 +1,8 @@
 ---
 name: "php-pro"
-name_zh: "PHP 亲"
+name_zh: "《PHP》开发专家"
 description: "'Write idiomatic PHP code with generators, iterators, SPL data"
-description_zh: "'使用生成器、迭代器、SPL 数据编写惯用的 PHP 代码"
+description_zh: "编写符合惯用法的 PHP 代码，运用生成器、迭代器和 SPL 数据结构。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

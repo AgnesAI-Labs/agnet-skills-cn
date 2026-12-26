@@ -2,7 +2,7 @@
 name: "smtp-penetration-testing"
 name_zh: "SMTP 渗透测试"
 description: "This skill should be used when the user asks to \"perform SMTP penetration testing\", \"enumerate email users\", \"test for open mail relays\", \"grab SMTP banners\", \"brute force email credentials\", or \"assess mail server security\". It provides comprehensive techniques for testing SMTP server security."
-description_zh: "当用户要求“执行 SMTP 渗透测试”、“枚举电子邮件用户”、“测试开放邮件中继”、“抓取 SMTP 横幅”、“暴力破解电子邮件凭据”或“评估邮件服务器安全性”时，应使用此技能。它提供了用于测试 SMTP 服务器安全性的全面技术。"
+description_zh: "当用户提出 “perform SMTP penetration testing”、“enumerate email users”、“test for open mail relays”、“grab SMTP banners”、“brute force email credentials” 或 “assess mail server security” 时使用。本技能提供测试 SMTP 服务器安全的全面技术。"
 author: "zebbern"
 version: "1.1"
 license: MIT

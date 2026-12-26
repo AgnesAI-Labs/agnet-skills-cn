@@ -1,8 +1,8 @@
 ---
 name: "post-training-grpo-rl-training"
-name_zh: "帖子训练 Grpo RL 训练"
+name_zh: "《GRPO》强化学习训练"
 description: "Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training"
-description_zh: "使用 TRL 进行 GRPO/RL 微调的专家指导，以进行推理和特定于任务的模型训练"
+description_zh: "使用 TRL 进行 GRPO/RL 微调的专家指南，用于推理训练和特定任务模型训练。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "larp-detector"
-name_zh: "Larp 检测器"
+name_zh: "外部贡献怀疑式审查"
 description: "Skeptical review of outside contributions to public repos. Use when reviewing, ranking, or replying to public GitHub pull requests or issues from outside contributors, or when the user says \"larp-detector\"."
-description_zh: "对公共回购的外部贡献持怀疑态度的审查。在查看、排名或回复来自外部贡献者的公共 GitHub 拉取请求或问题时，或者当用户说“larp- detector”时使用。"
+description_zh: "对公开仓库的外部贡献做怀疑式审查。适用于评审、排序或回复来自外部贡献者的公开 GitHub pull request 或 issue，或用户说 “larp-detector” 时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

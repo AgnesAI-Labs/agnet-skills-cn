@@ -1,8 +1,8 @@
 ---
 name: "scenario-luma-video"
-name_zh: "Scenario Luma 视频"
+name_zh: "《Scenario》Luma 视频生成"
 description: "Use when generating or editing video with Luma Ray models on Scenario via MCP: cinematic text-to-video, image-to-video from a start frame, start plus end frame anchors, seamless looping clips, HDR output, restyling footage while preserving motion with edit strengths and face, pose, depth, or trajectory controls, reframing to another aspect ratio by outpainting, or budget prompt edits on real footage. Keywords: Luma, Dream Machine, Ray 3.2, Ray 3, Modify Video, Reframe, T2V, I2V, V2V, loop, HDR."
-description_zh: "通过 MCP 在场景上使用 Luma Ray 模型生成或编辑视频时使用：从开始帧开始的电影文本到视频、图像到视频、开始加结束帧锚点、无缝循环剪辑、HDR 输出、重新设计素材，同时通过编辑强度和面部、姿势、深度或轨迹控制保留运动，通过外画重新构建到另一个纵横比，或对真实素材进行预算提示编辑。关键词：Luma、Dream Machine、Ray 3.2、Ray 3、修改视频、重构、T2V、I2V、V2V、循环、HDR。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Luma Ray 模型生成或编辑视频：电影感 text-to-video、以起始帧做 image-to-video、起始加结束帧锚定、无缝循环片段、HDR 输出、通过 edit strength 以及面部、姿态、深度或轨迹控制在保持运动的同时为素材换风格、通过 outpainting 重构为其他宽高比，或在真实素材上做低成本的提示词编辑。关键词：Luma、Dream Machine、Ray 3.2、Ray 3、Modify Video、Reframe、T2V、I2V、V2V、loop、HDR。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "experiment-plan"
-name_zh: "实验计划"
+name_zh: "实验方案规划"
 description: "Turn a refined research proposal or method idea into a detailed, claim-driven experiment roadmap. Use after `research-refine`, or when the user asks for a detailed experiment plan, ablation matrix, evaluation protocol, run order, compute budget, or paper-ready validation that supports the core problem, novelty, simplicity, and any LLM / VLM / Diffusion / RL-based contribution."
-description_zh: "将完善的研究提案或方法想法转化为详细的、以主张为驱动的实验路线图。在“研究细化”之后，或者当用户要求提供详细的实验计划、消融矩阵、评估协议、运行顺序、计算预算或支持核心问题、新颖性、简单性以及任何基于 LLM / VLM / 扩散 / RL 的贡献的纸质验证时使用。"
+description_zh: "把细化后的研究提案或方法构想变成一份详细的、以声明为驱动的实验路线图。在 `research-refine` 之后使用，或当用户需要详细的实验计划、消融矩阵、评估协议、运行顺序、算力预算，或面向论文的验证来支撑核心问题、新颖性、简洁性，以及任何基于 LLM / VLM / Diffusion / RL 的贡献时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

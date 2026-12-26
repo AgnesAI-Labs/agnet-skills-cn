@@ -1,8 +1,8 @@
 ---
 name: "image-to-rigged-character"
-name_zh: "图像 Rigged 性格"
+name_zh: "图像转绑定角色"
 description: "Turn a character's front (and back) view into a textured, rigged, animated 3D model that plays idle, walk and run in three.js. Covers choosing the route (Tripo Studio's H3.5 Preview for the most detail, Smart Mesh for clean quads, or Tripo 3.1 and Meshy through an API or Fil's MCP when an agent must do it alone), the settings and prices, auto-rigging with a Mixamo-style skeleton, preset animations exported in place, the fixes Tripo's files need, and a three.js viewer with GLTFLoader, AnimationMixer and cross-fades between clips, plus side-by-side checks of triangles, quads, maps and file size. Use whenever someone wants to rig or animate a generated character, turn a character sheet or concept into a game-ready model, compare \"generated model vs Smart Mesh\", get a walking or running character into three.js, or asks about Tripo, H3.5, Smart Mesh, auto-rig, Mixamo clips or AnimationMixer, even if they don't name a tool."
-description_zh: "将角色的前（和后）视图转换为带纹理、已装配的动画 3D 模型，可在 Three.js 中进行闲置、行走和奔跑操作。涵盖选择路线（Tripo Studio 的 H3.5 预览提供最详细的信息，Smart Mesh 提供干净的四边形，或者当代理必须单独完成时通过 API 或 Fil 的 MCP 选择 Tripo 3.1 和 Meshy）、设置和价格、使用 Mixamo 风格骨架进行自动装配、导出到位的预设动画、Tripo 文件所需的修复，以及带有 GLTFLoader、AnimationMixer 和剪辑之间交叉淡入淡出的 Three.js 查看器，加上三角形、四边形、地图和文件大小的并排检查。每当有人想要对生成的角色进行装备或动画制作、将角色表或概念转换为游戏就绪模型、比较“生成的模型与智能网格”、将行走或跑步的角色放入 Three.js 或询问有关 Tripo、H3.…"
+description_zh: "把角色的正面（和背面）视图转成带贴图、带绑定、带动画的 3D 模型，可在 three.js 中播放待机、行走和奔跑。涵盖路线选择（细节最多的 Tripo Studio H3.5 Preview、生成干净四边面的 Smart Mesh，或在必须由智能体独立完成时通过 API 或 Fil 的 MCP 使用 Tripo 3.1 和 Meshy）、各项设置与价格、用 Mixamo 风格骨架自动绑定、原地导出的预设动画、Tripo 文件所需的修复，以及使用 GLTFLoader、AnimationMixer 和片段间交叉淡化的 three.js 查看器，还包括对三角面数、四边面数、贴图和文件大小的并排对比。适用于用户想给生成的角色做绑定或动画、把角色设定表或概念图转成可直接进游戏的模型、比较「生成模型 vs Smart Mesh」、把能走能跑的角色放进 three.js，或询问 Tripo、H3.5、Smart Mesh、自动绑定、Mixamo 片段或 AnimationMixer，即使用户没有指明工具。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

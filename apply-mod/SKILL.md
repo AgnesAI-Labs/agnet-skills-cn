@@ -1,8 +1,8 @@
 ---
 name: "apply-mod"
-name_zh: "应用模组"
+name_zh: "源码模组应用"
 description: "Apply, resolve, remove or roll back source mods on a Git branch. Use when the user requests a mod or needs help with a mod conflict."
-description_zh: "在 Git 分支上应用、解决、删除或回滚源 mod。当用户请求 mod 或需要 mod 冲突帮助时使用。"
+description_zh: "在 Git 分支上应用、解决、移除或回滚源码 mod。适用于用户请求某个 mod，或需要帮助处理 mod 冲突时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

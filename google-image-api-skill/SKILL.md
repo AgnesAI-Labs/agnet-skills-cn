@@ -1,8 +1,8 @@
 ---
 name: "google-image-api-skill"
-name_zh: "Google 图像 API 技能"
+name_zh: "《Google Images》图片数据采集"
 description: "This skill helps users automatically extract structured image data from Google Images via BrowserAct API. Agent should proactively apply this skill when users express needs like finding images for specific keywords, gathering product style images for competitors, building visual datasets at scale, scanning visual search results for market research, tracking localized image trends by country, compiling related image thumbnails and links, extracting image titles and source logos, fetching click through URLs from image results, monitoring competitor visual assets, sourcing creative content for specific topics, looking up product pictures in different regions, collecting structured image metadata without opening detail pages."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动从 Google Images 中提取结构化图像数据。当用户表达以下需求时，代理应主动应用此技能：查找特定关键字的图像、为竞争对手收集产品风格图像、大规模构建视觉数据集、扫描视觉搜索结果进行市场研究、按国家/地区跟踪本地化图像趋势、编译相关图像缩略图和链接、提取图像标题和源徽标、从图像结果中获取点击 URL、监控竞争对手视觉资产、为特定主题寻找创意内容、查找不同地区的产品图片、在不打开详细信息页面的情况下收集结构化图像元数据。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户自动从 Google Images 提取结构化图片数据。当用户有以下需求时，Agent 应主动应用本 skill：按特定关键词查找图片、为竞争对手收集产品风格图片、大规模构建视觉数据集、为市场调研扫描视觉搜索结果、按国家追踪本地化图片趋势、整理相关图片缩略图和链接、提取图片标题和来源 logo、获取图片结果的点击跳转 URL、监控竞争对手的视觉素材、为特定主题寻找创意内容、查询不同地区的商品图片，以及无需打开详情页即可采集结构化图片元数据。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "reducing-entropy"
-name_zh: "减少熵"
+name_zh: "代码精简降熵"
 description: "Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias toward deletion."
-description_zh: "用于最小化总代码库大小的纯手动技能。仅在用户明确请求时激活。通过最终代码量而不是工作量来衡量成功。偏向于删除。"
+description_zh: "仅手动激活的 skill，用于最小化代码库总体积。仅在用户明确要求时才激活。以最终代码量为成败标准，而非投入的努力。倾向于删除。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

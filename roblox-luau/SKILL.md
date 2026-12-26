@@ -1,8 +1,8 @@
 ---
 name: "roblox-luau"
-name_zh: "Roblox Luau"
+name_zh: "《Roblox》Luau 脚本"
 description: "Writes and debugs Roblox Luau scripts, services and modules. Use for LocalScript execution, task scheduling, nil after joining, typed Luau, selene or luau-lsp errors. Not for remotes (`roblox-networking`), saving (`roblox-datastores`), place structure, tags, attributes or choosing where to put instances (`roblox-studio-workflow`)."
-description_zh: "编写和调试 Roblox Luau 脚本、服务和模块。用于 LocalScript 执行、任务调度、加入后 nil、键入 Luau、selene 或 luau-lsp 错误。不适用于遥控器（`roblox-networking`）、保存（`roblox-datastores`）、放置结构、标签、属性或选择放置实例的位置（`roblox-studio-workflow`）。"
+description_zh: "编写并调试 Roblox Luau 脚本、service 与 module。适用于 LocalScript 执行、task 调度、加入后为 nil、类型化 Luau、selene 或 luau-lsp 报错。不适用于 remote（`roblox-networking`）、存档（`roblox-datastores`）、place 结构、tag、attribute 以及决定实例应放在哪里（`roblox-studio-workflow`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

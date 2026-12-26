@@ -1,8 +1,8 @@
 ---
 name: "simulate-character-cloth"
-name_zh: "模拟性格布"
+name_zh: "角色布料模拟"
 description: "Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwyrm cloth, plastic folds, stiff collars, moving clips, grounded drapes, wind controls, animated shape keys, garment collision or a wind gust that works while playback is paused."
-description_zh: "在 Blender 和 GLB 查看器中使角色的腰带、围巾、斗篷或分层服装感觉像织物。用于 Ashwyrm 布料、塑料褶皱、硬领、移动剪辑、接地窗帘、风控制、动画形状键、服装碰撞或播放暂停时起作用的阵风。"
+description_zh: "让角色的腰带、围巾、披风或层叠衣物在 Blender 和 GLB 查看器中呈现出织物质感。适用于 Ashwyrm 布料、塑料感的褶皱、僵硬的衣领、运动时的穿模、落地的垂坠、风力控制、动画形态键、衣物碰撞，以及暂停播放时仍可用的阵风。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

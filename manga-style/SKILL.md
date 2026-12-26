@@ -2,7 +2,7 @@
 name: "manga-style"
 name_zh: "漫画风格"
 description: "Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging."
-description_zh: "Blender 受漫画启发的艺术指导，强调单色值设计、速度线、屏幕色调感觉和漫画面板舞台。"
+description_zh: "受漫画启发的 Blender 美术指导，强调单色明度设计、速度线、网点纸质感与漫画分镜式构图。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

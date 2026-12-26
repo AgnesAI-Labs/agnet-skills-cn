@@ -1,8 +1,8 @@
 ---
 name: "git-commit-helper"
-name_zh: "Git 提交助手"
+name_zh: "Git 提交信息助手"
 description: "Generate descriptive commit messages by analyzing git diffs. Use when the user asks for help writing commit messages or reviewing staged changes."
-description_zh: "通过分析 git diff 生成描述性提交消息。当用户请求帮助编写提交消息或查看分阶段更改时使用。"
+description_zh: "通过分析 git diff 生成描述性的提交信息。当用户请求帮助撰写提交信息或审查已暂存的变更时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

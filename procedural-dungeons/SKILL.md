@@ -1,8 +1,8 @@
 ---
 name: "procedural-dungeons"
-name_zh: "程序性的 Dungeons"
+name_zh: "程序化地牢生成"
 description: "Generate or repair seeded dungeon floors, cave networks, crypts, cathedrals and catacombs with loops, bridges, boss rooms and optional rewards. Use for procedural level design, blocked paths, bad spawn positions, camera cutaways, repeatable saves or differences between a map editor and the playable world."
-description_zh: "生成或修复带有循环、桥梁、老板房间和可选奖励的地下城地板、洞穴网络、地下室、大教堂和地下墓穴。用于程序关卡设计、阻塞路径、错误的生成位置、镜头切角、可重复保存或地图编辑器与可玩世界之间的差异。"
+description_zh: "生成或修复带种子的地牢楼层、洞穴网络、墓穴、大教堂和地下墓窟，包含环路、桥梁、Boss 房间和可选奖励。适用于程序化关卡设计、被阻断的路径、错误的刷怪位置、相机穿切问题、可重复的存档，或地图编辑器与可玩世界之间的差异。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "piv-validate"
-name_zh: "Piv 校验"
+name_zh: "完整验证执行"
 description: "Runs this project's full validation suite — tests, type checks, and linting across every part of the stack — then reports overall health. Use before committing, before opening a PR, or after finishing a chunk of work to confirm zero regressions."
-description_zh: "运行该项目的完整验证套件 - 测试、类型检查和跨堆栈每个部分的 linting - 然后报告整体运行状况。在提交之前、打开 PR 之前或完成一大块工作之后使用，以确认零回归。"
+description_zh: "运行本项目的完整验证套件——覆盖技术栈各部分的测试、类型检查和 lint——然后报告整体健康状况。适用于提交之前、创建 PR 之前，或完成一批工作后确认零回归。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

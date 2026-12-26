@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-texturing-shading"
-name_zh: "Scenario Blender Texturing 阴影"
+name_zh: "《Scenario》Blender 贴图着色"
 description: "Use when texturing, shading or look-developing in Blender: building a PBR material from a texture set, displacement, procedural materials, edge wear, dirt, grime, color variation, decals, box or triplanar mapping on meshes without UVs, stylized character skin (subsurface, pores), eyes and cornea, hand-painted stylized textures, texture painting or painting masks headless. Also when a material looks plastic, CG, waxy or blown out, color spaces are wrong, or EEVEE and Cycles disagree."
-description_zh: "在 Blender 中进行纹理、着色或外观开发时使用：从纹理集、位移、程序材质、边缘磨损、污垢、污垢、颜色变化、贴花、网格上的框或三平面映射（无 UV）、风格化角色皮肤（次表面、毛孔）、眼睛和角膜、手绘风格化纹理、纹理绘画或无头绘画蒙版构建 PBR 材质。此外，当材质看起来是塑料、CG、蜡质或吹出时，色彩空间是错误的，或者 EEVEE 和 Cycles 不一致。"
+description_zh: "当要在 Blender 中做贴图、着色或 look development 时使用：用一套贴图搭建 PBR 材质、置换、程序化材质、边缘磨损、灰尘、污垢、颜色变化、贴花、在无 UV 网格上做 box 或 triplanar 映射、风格化角色皮肤（次表面散射、毛孔）、眼睛与角膜、手绘风格贴图、无头模式下绘制贴图或绘制遮罩。也适用于材质看起来像塑料、CG、蜡质或过曝，色彩空间错误，或 EEVEE 和 Cycles 结果不一致的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "pricewin-travel-search"
-name_zh: "Pricewin 旅行搜索"
+name_zh: "《PriceWin》旅游比价搜索"
 description: "Search and compare live hotel and flight prices with the PriceWin MCP server, look up one named hotel, inspect OpenTravel direct listings, send a booking request to a partner hotel (no payment; the guest pays at the property), and cancel one. Use when the user asks to find hotels or flights for dates, compare travel prices, inspect a hotel or room, check a rate's cancellation policy, book a partner hotel, or cancel a booking they made this way."
-description_zh: "使用 PriceWin MCP 服务器搜索并比较实时酒店和航班价格，查找一家指定酒店，检查 OpenTravel 直接列表，向合作酒店发送预订请求（无需付款；客人在酒店付款），然后取消预订。当用户要求查找日期的酒店或航班、比较旅行价格、检查酒店或房间、检查房价的取消政策、预订合作伙伴酒店或取消通过这种方式进行的预订时使用。"
+description_zh: "使用 PriceWin MCP 服务器搜索并比较实时酒店和航班价格，可按名称查询某家酒店、查看 OpenTravel 直连房源列表、向合作酒店发送预订请求（不涉及支付，住客在酒店现场付款），以及取消预订。当用户要求按日期查找酒店或航班、比较出行价格、查看某家酒店或房型、核对某个价格的取消政策、预订合作酒店，或取消通过此方式完成的预订时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "design-system-starter"
-name_zh: "设计系统开胃菜"
+name_zh: "设计系统入门"
 description: "Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scalable, and accessible UI across products."
-description_zh: "使用设计令牌、组件架构、可访问性指南和文档模板创建和发展设计系统。确保跨产品的一致、可扩展且可访问的 UI。"
+description_zh: "借助设计令牌、组件架构、无障碍规范和文档模板创建并演进设计系统。确保跨产品的 UI 一致、可扩展且具备无障碍性。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "video-to-animations"
-name_zh: "视频 Animations"
+name_zh: "视频转骨骼动画"
 description: "Translate motion from a reference clip such as Muse Video 2 into a playable skeletal animation with timed contacts, follow-through, weapon sockets and trails. Use when rebuilding motion on a Three.js rig, retiming a combat clip to a game clock or diagnosing drift between a pose and a hit."
-description_zh: "将 Muse Video 2 等参考剪辑中的运动转换为可播放的骨骼动画，其中包含定时接触、跟随、武器插槽和轨迹。在 Three.js 装备上重建运动、根据游戏时钟重新调整战斗剪辑或诊断姿势和击球之间的漂移时使用。"
+description_zh: "把参考片段（如 Muse Video 2）中的动作转换成可玩的骨骼动画，包含带时序的接触、跟随动作、武器插槽和拖尾。适用于在 Three.js 绑定上重建动作、把战斗片段重新对时到游戏时钟，或诊断姿势与命中之间的漂移。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

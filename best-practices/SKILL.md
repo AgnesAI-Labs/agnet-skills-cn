@@ -1,8 +1,8 @@
 ---
 name: "best-practices"
-name_zh: "最佳 Practices"
+name_zh: "Web 开发最佳实践"
 description: "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\"."
-description_zh: "应用现代 Web 开发最佳实践以确保安全性、兼容性和代码质量。当被要求“应用最佳实践”、“安全审核”、“现代化代码”、“代码质量审查”或“检查漏洞”时使用。"
+description_zh: "应用现代 Web 开发最佳实践，兼顾安全、兼容性和代码质量。当用户要求“apply best practices”“security audit”“modernize code”“code quality review”或“check for vulnerabilities”时使用。"
 author: "web-quality-skills"
 version: "1.0"
 license: MIT

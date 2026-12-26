@@ -1,8 +1,8 @@
 ---
 name: "css-alpha-masking"
-name_zh: "CSS 阿尔法 Masking"
+name_zh: "CSS Alpha 遮罩"
 description: "Apply CSS alpha masking with linear-gradient for horizontal or vertical edge fades (mask-image and -webkit-mask-image). Use when asked for alpha masks, fade edges, or CSS mask gradients."
-description_zh: "使用线性渐变应用 CSS alpha 遮罩以实现水平或垂直边缘淡入淡出（mask-image 和 -webkit-mask-image）。当需要 alpha 遮罩、淡入淡出边缘或 CSS 遮罩渐变时使用。"
+description_zh: "用 linear-gradient 应用 CSS alpha 遮罩实现水平或垂直方向的边缘淡出（mask-image 和 -webkit-mask-image）。适用于要求 alpha 遮罩、边缘淡出或 CSS 遮罩渐变时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

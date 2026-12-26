@@ -1,8 +1,8 @@
 ---
 name: "create-flow"
-name_zh: "创建流量"
+name_zh: "《Power Automate》流程创建向导"
 description: "Guided flow creation wizard. Use when the user wants to create a new flow interactively. Always validates first and uses OpenApiConnection with Embedded connection references; when asked to skip validation, use legacy ApiConnection, use Invoker, or add authentication to connector actions, it explains why not and builds the flow the supported way instead."
-description_zh: "引导流程创建向导。当用户想要以交互方式创建新流时使用。始终首先验证并将 OpenApiConnection 与嵌入式连接引用一起使用；当被要求跳过验证、使用旧版 ApiConnection、使用 Invoker 或向连接器操作添加身份验证时，它会解释原因并以支持的方式构建流程。"
+description_zh: "引导式流程创建向导。适用于用户想以交互方式新建流程时。始终先做校验，并使用带 Embedded 连接引用的 OpenApiConnection；当被要求跳过校验、改用旧版 ApiConnection、使用 Invoker，或为连接器操作添加身份验证时，会解释为何不可行，并改以受支持的方式构建流程。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

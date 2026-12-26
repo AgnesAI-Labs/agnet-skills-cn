@@ -1,8 +1,8 @@
 ---
 name: "lead-research-assistant"
-name_zh: "线索研究助手"
+name_zh: "线索调研助手"
 description: "Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales, business development, and marketing professionals."
-description_zh: "通过分析您的业务、搜索目标公司并提供可行的联系策略，为您的产品或服务识别高质量的潜在客户。非常适合销售、业务开发和营销专业人士。"
+description_zh: "通过分析你的业务、搜索目标公司并提供可落地的联系策略，为你的产品或服务找出高质量销售线索。非常适合销售、业务拓展和营销专业人士。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

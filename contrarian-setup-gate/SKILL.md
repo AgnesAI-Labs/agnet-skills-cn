@@ -1,8 +1,8 @@
 ---
 name: "contrarian-setup-gate"
-name_zh: "Contrarian 配置门"
+name_zh: "逆向交易信号合成"
 description: "Synthesize the three Jason Shapiro contrarian-pipeline verdicts (COT crowding, news-reaction failure, weekly price-action confirmation) into one actionable setup_status via a fail-closed precedence state machine. Pure, offline synthesis -- no network, no API keys, no computation beyond validation and precedence."
-description_zh: "通过故障关闭优先状态机将三个 Jason Shapiro 逆向管道判决（COT 拥挤、新闻反应失败、每周价格行为确认）合成为一个可操作的 setup_status。纯粹的离线综合——没有网络，没有 API 密钥，没有超出验证和优先级的计算。"
+description_zh: "把 Jason Shapiro 逆向流水线的三项判定（COT 拥挤度、新闻反应失效、周线价格行为确认）通过一个失败即关闭的优先级状态机，合成为一个可执行的 setup_status。纯离线合成——不需要网络、API key，除校验与优先级判断外不做任何计算。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

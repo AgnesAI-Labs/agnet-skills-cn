@@ -1,8 +1,8 @@
 ---
 name: "remove-animations"
-name_zh: "移除 Animations"
+name_zh: "多余动画移除"
 description: "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations."
-description_zh: "找到界面不需要的动画并删除它们——键盘操作上的运动、高频表面、功能数据和无目的的装饰——然后清理它们留下的内容。编辑代码，但仅限于减去；它从不添加或重新调整运动。当用户说应用程序“感觉很慢”、“动画太多”、“感觉动画过度”、想要“减弱动作”或询问要删除哪些动画时使用。要查找应该设置动画的位置，请使用 find-animation-opportunities；要修复应保留的动画，请使用 Improve-animations 或 review-animations。"
+description_zh: "找出界面上不需要的动画并移除——键盘操作上的动效、高频交互表面的动效、功能性数据上的动效，以及没有目的的装饰——然后清理它们留下的痕迹。会编辑代码，但只做删减，绝不新增或重调动效。适用于用户说应用「feels slow」「has too much animation」「feels over-animated」，想「tone down the motion」，或问该移除哪些动画时。若要找应该加动画的地方，请用 find-animation-opportunities；若要修复应保留的动画，请用 improve-animations 或 review-animations。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

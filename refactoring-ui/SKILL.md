@@ -1,8 +1,8 @@
 ---
 name: "refactoring-ui"
-name_zh: "重构 UI"
+name_zh: "《Refactoring UI》界面视觉设计"
 description: "Load before you restyle, build or review a web screen, fix its layout, spacing, contrast or clutter, choose or repair its colors, or add dark mode, even with all the facts given. Use for \"make this look better\", \"my UI looks off\" or \"tidy this dashboard\". People get lost: ux-heuristics."
-description_zh: "在重新设计、构建或查看网页屏幕、修复其布局、间距、对比度或混乱、选择或修复其颜色或添加暗模式之前加载，即使给出了所有事实。用于“让这个看起来更好”、“我的 UI 看起来不太好”或“整理这个仪表板”。人们会迷失方向：用户体验启发法。"
+description_zh: "在重新设计、搭建或评审网页界面，修正布局、间距、对比度或杂乱问题，挑选或修复配色，或加入深色模式之前加载，即使已给出全部事实也应加载。适用于「让它好看点」「我的 UI 看着哪里不对」「整理下这个仪表盘」。用户会迷路时请参考 ux-heuristics。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

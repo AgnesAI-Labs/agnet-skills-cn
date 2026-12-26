@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-expressions"
-name_zh: "Scenario After Effects Expressions"
+name_zh: "《Scenario》After Effects 表达式"
 description: "Use when writing, fixing or speeding up After Effects expressions or rigs: a box that fits its text, delay from one controller, a loop that jumps, inertial bounce, counters, dropdown themes, toComp, text style or JSON-driven text, music-reactive graphics from Convert Audio to Keyframes, an expression error, a rename that broke expressions, or a slow render to bake."
-description_zh: "在编写、修复或加速 After Effects 表达式或装备时使用：适合其文本的框、来自一个控制器的延迟、跳跃的循环、惯性弹跳、计数器、下拉主题、toComp、文本样式或 JSON 驱动的文本、将音频转换为关键帧的音乐反应图形、表达式错误、破坏表达式的重命名或缓慢的渲染烘焙。"
+description_zh: "当要编写、修复或加速 After Effects 表达式或绑定装置时使用：自适应文字的框、由一个控制器驱动的延迟、会跳变的循环、惯性弹跳、计数器、下拉主题、toComp、文字样式或 JSON 驱动文本、用 Convert Audio to Keyframes 做音乐律动图形、表达式报错、重命名导致表达式失效，或渲染太慢需要烘焙。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

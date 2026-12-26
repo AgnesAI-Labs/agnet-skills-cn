@@ -1,8 +1,8 @@
 ---
 name: "fxmacrodata-calendar"
-name_zh: "Fxmacrodata 日历"
+name_zh: "《FXMacroData》宏观日历"
 description: "Fetch official FXMacroData macro release-calendar events for trade planning, macro regime checks, and event-risk filters. Use before CPI, NFP, GDP, PCE, retail sales, PMI, and central-bank decision windows."
-description_zh: "获取官方 FXMacroData 宏观发布日历事件，以进行交易规划、宏观制度检查和事件风险过滤器。在 CPI、NFP、GDP、PCE、零售销售、PMI 和央行决策窗口之前使用。"
+description_zh: "获取 FXMacroData 官方的宏观数据发布日历事件，用于交易计划、宏观状态检查和事件风险过滤。适用于 CPI、NFP、GDP、PCE、零售销售、PMI 以及央行决议窗口之前。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

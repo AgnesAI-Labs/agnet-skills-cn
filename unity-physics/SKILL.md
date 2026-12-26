@@ -1,8 +1,8 @@
 ---
 name: "unity-physics"
-name_zh: "Unity 物理"
+name_zh: "《Unity》物理"
 description: "Unity 6.7 and 6.3 LTS dynamic bodies in 3D and 2D. Use when an enemy or object falls through the floor, OnTriggerEnter never fires or a ground ray hits the player, and for Rigidbody and Rigidbody2D forces, linearVelocity, the layer collision matrix and raycasts. For a TilemapCollider2D problem start with `unity-tilemap-2d`. Not for general tunnelling trade-offs (`physics-tuning`) or pathfinding (`unity-navmesh`)."
-description_zh: "Unity 6.7 和 6.3 LTS 3D 和 2D 动态主体。当敌人或物体从地板上掉下来时使用，OnTriggerEnter 永远不会触发或地面射线击中玩家，对于 Rigidbody 和 Rigidbody2D 力，线性速度、层碰撞矩阵和射线投射。对于 TilemapCollider2D 问题，请从“unity-tilemap-2d”开始。不适用于一般的隧道权衡（“物理调整”）或寻路（“unity-navmesh”）。"
+description_zh: "Unity 6.7 与 6.3 LTS 的 3D 和 2D 动态刚体。适用于敌人或物体穿过地板掉落、OnTriggerEnter 从不触发或地面射线打到玩家，以及 Rigidbody 与 Rigidbody2D 的力、linearVelocity、层碰撞矩阵和射线检测。遇到 TilemapCollider2D 问题请先从 `unity-tilemap-2d` 入手。不适用于通用的穿透取舍（`physics-tuning`）或寻路（`unity-navmesh`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

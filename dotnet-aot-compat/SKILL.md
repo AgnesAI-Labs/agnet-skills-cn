@@ -1,8 +1,8 @@
 ---
 name: "dotnet-aot-compat"
-name_zh: ".NET AOT 兼容"
+name_zh: ".NET Native AOT 兼容性"
 description: "Make .NET projects compatible with Native AOT and trimming by systematically resolving IL trim/AOT analyzer warnings. USE FOR: making projects AOT-compatible, fixing trimming warnings, resolving IL warnings (IL2026, IL2070, IL2067, IL2072, IL3050), adding DynamicallyAccessedMembers annotations, enabling IsAotCompatible. DO NOT USE FOR: publishing native AOT binaries, optimizing binary size, replacing reflection-heavy libraries with alternatives. INVOKES: no tools — pure knowledge skill."
-description_zh: "通过系统地解决 IL 修剪/AOT 分析器警告，使 .NET 项目与本机 AOT 和修剪兼容。用途：使项目与 AOT 兼容、修复修剪警告、解决 IL 警告（IL2026、IL2070、IL2067、IL2072、IL3050）、添加 DynamicallyAccessedMembers 注释、启用 IsAotCompatible。请勿用于：发布本机 AOT 二进制文件、优化二进制文件大小、用替代方案替换反射密集型库。调用：没有工具——纯粹的知识技能。"
+description_zh: "通过系统性解决 IL 裁剪/AOT 分析器警告，让 .NET 项目兼容 Native AOT 与裁剪。适用场景：让项目兼容 AOT、修复裁剪警告、解决 IL 警告（IL2026、IL2070、IL2067、IL2072、IL3050）、添加 DynamicallyAccessedMembers 注解、启用 IsAotCompatible。不适用：发布 Native AOT 二进制文件、优化二进制体积、用替代方案替换重度依赖反射的库。调用：不使用任何工具——纯知识型技能。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "relight-layers-in-blender"
-name_zh: "重新点燃 Layers Blender"
+name_zh: "Blender 图层重新布光"
 description: "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use after a scene has registered materials and depth geometry."
-description_zh: "Blender 中的灯光和动画相机投影场景图层具有移动的倾斜键、鼠标驱动的投射阴影、湿反射以及匹配的粘土或点扫描分解。在场景注册材质和深度几何体后使用。"
+description_zh: "在 Blender 中为相机投影的场景图层布光并做动画，包含移动的掠射主光、鼠标驱动的投射阴影、湿润反射，以及与之匹配的黏土或点阵扫描分解视图。适用于场景已经配准好材质和深度几何之后。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

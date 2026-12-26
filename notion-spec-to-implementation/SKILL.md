@@ -1,8 +1,8 @@
 ---
 name: "notion-spec-to-implementation"
-name_zh: "Notion 规格实施"
+name_zh: "《Notion》规格转实施"
 description: "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them."
-description_zh: "将概念规范转化为实施计划、任务和进度跟踪；在实现 PRD/功能规范并从中创建概念计划+任务时使用。"
+description_zh: "把 Notion 规格转化为实施计划、任务与进度跟踪；适用于实现 PRD/功能规格，并据此创建 Notion 计划和任务时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

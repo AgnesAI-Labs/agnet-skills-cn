@@ -1,8 +1,8 @@
 ---
 name: "scenario-3d-worlds"
-name_zh: "Scenario 3D 世界"
+name_zh: "《Scenario》3D 世界生成"
 description: "Use when generating navigable 3D worlds or Gaussian splat scenes on Scenario via MCP: text-to-world, image-to-world, a 360 panorama or skybox turned into a walkable splat, multi-view photos or a video walkthrough reconstructed as a splat, or one object photo to splat. Keywords: World Labs Marble 1.1, 1.1 Plus, 1.0 Draft, Hunyuan World, HY World, image-to-skybox, skybox-to-splat, multiview-to-splat, TripoSplat, gaussian splatting, 3DGS, spz, world generation, explorable scene, VR."
-description_zh: "通过 MCP 在场景上生成可导航 3D 世界或高斯 splat 场景时使用：文本到世界、图像到世界、360 度全景或天空盒转换为可行走的 splat、多视图照片或视频演练重建为 splat，或一张对象照片到 splat。关键词：World Labs Marble 1.1、1.1 Plus、1.0 Draft、浑源世界、HY World、图像到天空盒、天空盒到splat、多视图到splat、TripoSplat、高斯splatting、3DGS、spz、世界生成、可探索场景、VR。"
+description_zh: "适用于通过 MCP 在 Scenario 上生成可导航的 3D 世界或 Gaussian splat 场景：text-to-world、image-to-world、把 360 全景或 skybox 转成可行走的 splat、把多视角照片或视频漫游重建为 splat，或单张物体照片转 splat。关键词：World Labs Marble 1.1、1.1 Plus、1.0 Draft、Hunyuan World、HY World、image-to-skybox、skybox-to-splat、multiview-to-splat、TripoSplat、gaussian splatting、3DGS、spz、world generation、explorable scene、VR。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

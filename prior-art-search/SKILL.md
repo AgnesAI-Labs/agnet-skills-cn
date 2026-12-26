@@ -1,8 +1,8 @@
 ---
 name: "prior-art-search"
-name_zh: "先前的艺术搜索"
+name_zh: "现有技术检索"
 description: "Search patent databases and academic literature for prior art relevant to an invention. Use when user says \"现有技术检索\", \"prior art search\", \"专利检索\", \"check patents\", or wants to find relevant prior art."
-description_zh: "搜索专利数据库和学术文献以查找与发明相关的现有技术。当用户说“现有技术检索”、“现有技术检索”、“专利检索”、“检查专利”或想要查找相关现有技术时使用。"
+description_zh: "在专利数据库和学术文献中检索与某项发明相关的现有技术。当用户说 \"现有技术检索\"、\"prior art search\"、\"专利检索\"、\"check patents\"，或想查找相关现有技术时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

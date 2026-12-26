@@ -1,8 +1,8 @@
 ---
 name: "skills-pr-handle"
-name_zh: "技能 PR 处理"
+name_zh: "《Scenario》技能仓库 PR 处理"
 description: "Use when explicitly asked to handle a pull request in the Scenario skills repository, including review comments, script tests and dependency pins, and skill validation."
-description_zh: "当明确要求处理场景技能存储库中的拉取请求时使用，包括审核评论、脚本测试和依赖项引脚以及技能验证。"
+description_zh: "当被明确要求处理 Scenario 技能仓库中的 pull request 时使用，包括评审评论、脚本测试与依赖锁定，以及技能校验。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

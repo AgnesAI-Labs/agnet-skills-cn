@@ -1,8 +1,8 @@
 ---
 name: "cloud-architect"
-name_zh: "云建筑师"
+name_zh: "云架构设计"
 description: "Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and modern architectural patterns."
-description_zh: "专家云架构师，专门从事 AWS/Azure/GCP 多云基础设施设计、高级 IaC (Terraform/OpenTofu/CDK)、FinOps 成本优化和现代架构模式。"
+description_zh: "资深云架构师，专精 AWS/Azure/GCP 多云基础设施设计、高级 IaC（Terraform/OpenTofu/CDK）、FinOps 成本优化和现代架构模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "bash-linux"
-name_zh: "Bash Linux"
+name_zh: "Bash/Linux 终端"
 description: "Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems."
-description_zh: "Bash/Linux 终端模式。关键命令、管道、错误处理、脚本编写。在 macOS 或 Linux 系统上工作时使用。"
+description_zh: "Bash/Linux 终端模式。关键命令、管道、错误处理和脚本编写。适用于在 macOS 或 Linux 系统上工作时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

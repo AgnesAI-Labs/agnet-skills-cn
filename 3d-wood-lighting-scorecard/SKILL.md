@@ -1,8 +1,8 @@
 ---
 name: "3d-wood-lighting-scorecard"
-name_zh: "3D 木头照明 Scorecard"
+name_zh: "3D 木质光照评分"
 description: "Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shadows that touch, light shafts, background rays and dust, then score the render out of 10 on an anchored rubric with a runnable headless scorecard and iterate until each item reaches the target. Use for oiled timber, kumiko, joinery and workshop scenes; wood that reads flat, plastic or washed out; volumetrics that lift the blacks; \"score this out of 10\"; or \"get the lighting to 8\"."
-description_zh: "在 3.js 中的黑暗房间中对木头进行光雕，具有程序纹理和毛孔，通过窗户的一把温暖的钥匙，触摸的柔和阴影，光轴，背景光线和灰尘，然后使用可运行的无头记分卡在锚定的评分标准上对渲染进行评分，满分 10 分，并迭代，直到每个项目都达到目标。用于涂油木材、久美子、细木工和车间场景；字迹扁平、塑料或褪色的木材；提升黑人的体积； “给这个评分（满分 10 分）”；或“将照明设置为 8”。"
+description_zh: "在 three.js 的暗室场景中为雕刻木材布光：程序化木纹与木孔、一束从窗户射入的暖色主光、贴合的柔阴影、光柱、背景光线与灰尘，然后用锚定的评分量表以 10 分制为渲染打分，配套可运行的无头评分工具，反复迭代直到每一项达到目标。适用于上油木材、kumiko 木格、木作榫卯与工坊场景；木材看起来扁平、像塑料或发白；体积光把黑位提亮；以及「score this out of 10」「get the lighting to 8」这类需求。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "youtube-influencer-finder-api-skill"
-name_zh: "YouTube 影响者查找器 API 技能"
+name_zh: "《YouTube》网红发现"
 description: "This skill helps users extract YouTube influencer profiles including social links, subscriber counts, and channel stats via the BrowserAct API. Agent should proactively apply this skill when users express needs like finding YouTube creators for specific keywords, discovering influencers for a marketing campaign, extracting YouTube channel contact emails, scraping YouTube influencer social media links, gathering subscriber counts for YouTube creators, researching top YouTube channels in a specific niche, compiling a list of YouTube content creators with recent uploads, collecting YouTube creator profiles for outreach, extracting total views and video counts for specific YouTube influencers, building a database of YouTube partners for market research, finding YouTube influencers who uploaded videos this month, or monitoring competitor influencer activities on YouTube."
-description_zh: "此技能可帮助用户通过 BrowserAct API 提取 YouTube 影响者资料，包括社交链接、订阅者数量和频道统计信息。当用户表达以下需求时，代理应主动应用此技能，例如寻找特定关键字的 YouTube 创作者、发现营销活动的影响者、提取 YouTube 频道联系电子邮件、抓取 YouTube 影响者社交媒体链接、收集 YouTube 创作者的订阅者数量、研究特定领域的顶级 YouTube 频道、编制最近上传的 YouTube 内容创作者列表、收集 YouTube 创作者个人资料以进行推广、提取特定 YouTube 影响者的总观看次数和视频数量、建立 YouTube 合作伙伴数据库以进行市场研究、寻找 YouTube 影响者本月上传的视频，或监控 YouTube 上竞争对手影响者的活动。"
+description_zh: "该技能帮助用户通过 BrowserAct API 提取 YouTube 网红档案，包括社交链接、订阅者数和频道数据。当用户提出以下需求时，Agent 应主动应用：按特定关键词寻找 YouTube 创作者、为营销活动发掘网红、提取 YouTube 频道联系邮箱、抓取 YouTube 网红的社交媒体链接、收集 YouTube 创作者订阅者数、调研特定细分领域的热门 YouTube 频道、汇总近期有上传的 YouTube 内容创作者名单、收集 YouTube 创作者档案用于外联、提取特定 YouTube 网红的总播放量与视频数、构建用于市场研究的 YouTube 合作伙伴数据库、发现本月上传过视频的 YouTube 网红，或监控竞品网红在 YouTube 上的动态。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

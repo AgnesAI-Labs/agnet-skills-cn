@@ -1,8 +1,8 @@
 ---
 name: "segment-cdp"
-name_zh: "段 CDP"
+name_zh: "《Segment》CDP 客户数据平台"
 description: "Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Protocols, identity resolution, destinations configuration, and data governance best practices. Use when: segment, analytics.js, customer data platform, cdp, tracking plan."
-description_zh: "细分客户数据平台的专家模式，包括 Analytics.js、服务器端跟踪、协议跟踪计划、身份解析、目的地配置和数据治理最佳实践。使用时机：segment、analytics.js、客户数据平台、cdp、跟踪计划。"
+description_zh: "Segment 客户数据平台（CDP）的专家模式，涵盖 Analytics.js、服务端追踪、基于 Protocols 的 tracking plan、身份解析、destinations 配置和数据治理最佳实践。适用于：segment、analytics.js、customer data platform、cdp、tracking plan。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

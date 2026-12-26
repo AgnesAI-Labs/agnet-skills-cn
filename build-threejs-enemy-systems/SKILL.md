@@ -1,8 +1,8 @@
 ---
 name: "build-threejs-enemy-systems"
-name_zh: "构建 Three.js 敌人 Systems"
+name_zh: "《Three.js》敌人系统"
 description: "Build or refactor reusable, data-driven enemy archetype and moveset systems for Three.js action games. Use for enemy content schemas, model and rig conventions, combat move timing and contact contracts, runtime state boundaries, placeholder fallbacks, deterministic fixtures, or production playthrough validation."
-description_zh: "为 Three.js 动作游戏构建或重构可重用、数据驱动的敌人原型和动作系统。用于敌人内容模式、模型和装备约定、战斗移动时间和接触契约、运行时状态边界、占位符回退、确定性装置或生产游戏验证。"
+description_zh: "为 Three.js 动作游戏构建或重构可复用、数据驱动的敌人原型与动作集系统。适用于敌人内容数据结构、模型与绑定规范、战斗动作时机与接触契约、运行时状态边界、占位回退、确定性夹具，或生产级试玩验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

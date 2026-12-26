@@ -1,8 +1,8 @@
 ---
 name: "image-to-3d-character"
-name_zh: "图像 3D 性格"
+name_zh: "图像转 3D 角色"
 description: "Turn an approved character image into a consistent multiview reference, a textured Tripo master, and a grounded, rigged character with a verified idle for a Three.js game."
-description_zh: "将经过批准的角色图像转换为一致的多视图参考、带纹理的 Tripo 大师以及经过验证的 Three.js 游戏空闲角色。"
+description_zh: "把已通过的角色图像转成一致的多视角参考、带贴图的 Tripo 主模型，以及一个落地、带绑定并带已验证待机动画的 Three.js 游戏角色。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

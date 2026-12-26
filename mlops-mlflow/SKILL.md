@@ -1,8 +1,8 @@
 ---
 name: "mlops-mlflow"
-name_zh: "Mlops Mlflow"
+name_zh: "《MLflow》生命周期管理"
 description: "Track ML experiments, manage model registry with versioning, deploy models to production, and reproduce experiments with MLflow - framework-agnostic ML lifecycle platform"
-description_zh: "跟踪 ML 实验，通过版本控制管理模型注册表，将模型部署到生产环境，并使用 MLflow（与框架无关的 ML 生命周期平台）重现实验"
+description_zh: "使用 MLflow 跟踪 ML 实验、管理带版本控制的模型注册表、将模型部署到生产环境并复现实验——这是框架无关的 ML 生命周期平台。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

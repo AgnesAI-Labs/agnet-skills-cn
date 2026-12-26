@@ -1,8 +1,8 @@
 ---
 name: "slides-polish"
-name_zh: "幻灯片波兰语"
+name_zh: "幻灯片逐页打磨"
 description: "Per-page Codex review + targeted python-pptx / Beamer fixes for academic talk slides. Use AFTER /paper-slides (or any externally generated PPTX/Beamer) when the deck looks 'mostly OK' but the user wants a final pass that aligns visual weight with a reference, bumps PPTX fonts to projector-readable size, kills italic style leaks, fixes text-frame overflow, and catches per-slide layout drift. Trigger phrases: \"polish slides\", \"slides 排版不对\", \"PPTX 字体太小\", \"和 Beamer 比一下\", \"per-page review\", \"和 codex 一页一页过\"."
-description_zh: "每页 Codex 审查 + 针对学术演讲幻灯片的有针对性的 python-pptx / Beamer 修复。当幻灯片看起来“基本没问题”，但用户想要最终通道将视觉权重与参考对齐、将 PPTX 字体调整为投影仪可读大小、消除斜体样式泄漏、修复文本框架溢出以及捕获每张幻灯片布局漂移时，请使用 AFTER /paper-slides（或任何外部生成的 PPTX/Beamer）。触发短语：“润色幻灯片”、“幻灯片排版不”、“PPTX 字体太小”、“和 Beamer 比一下”、“每页审查”、“和 codex 一页一页过”。"
+description_zh: "面向学术报告幻灯片的逐页 Codex 评审 + 针对性 python-pptx / Beamer 修复。在 /paper-slides（或其他方式生成的 PPTX/Beamer）之后使用，适用于讲稿 \"基本还行\" 但用户想要最后一轮打磨的场景：使视觉重量与参考对齐、把 PPTX 字号提到投影仪可读大小、消除斜体样式渗漏、修复文本框溢出，并捕捉逐页的版式漂移。触发短语：\"polish slides\"、\"slides 排版不对\"、\"PPTX 字体太小\"、\"和 Beamer 比一下\"、\"per-page review\"、\"和 codex 一页一页过\"。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

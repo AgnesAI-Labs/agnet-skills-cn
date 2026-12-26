@@ -1,8 +1,8 @@
 ---
 name: "game-ai"
-name_zh: "游戏 AI"
+name_zh: "游戏 AI 架构"
 description: "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through walls. Not for BT or utility code (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh (`unity-navmesh`)."
-description_zh: "设计引擎中立的敌人和 NPC AI：选择 FSM、行为树、实用程序或 GOAP，并构建感知、转向和 A* 寻路。用于巡逻和追逐、“找到通往玩家的路径”、卡在角落的特工或能看穿墙壁的 AI。不适用于 BT 或实用程序代码 (`ai-behavior-trees-utility-ai`)、Unreal AI (`unreal-behavior-trees`) 或 Unity NavMesh (`unity-navmesh`)。"
+description_zh: "设计与引擎无关的敌人和 NPC AI：在 FSM、行为树、Utility 或 GOAP 中做选择，并构建感知、转向与 A* 寻路。适用于巡逻与追击、「find a path to the player」、智能体卡在角落或 AI 穿墙看到玩家。不适用于行为树或 Utility 代码（`ai-behavior-trees-utility-ai`）、Unreal AI（`unreal-behavior-trees`）或 Unity NavMesh（`unity-navmesh`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

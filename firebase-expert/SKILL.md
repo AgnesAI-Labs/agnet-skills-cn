@@ -1,8 +1,8 @@
 ---
 name: "firebase-expert"
-name_zh: "Firebase 专家"
+name_zh: "《Firebase》开发专家"
 description: "Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin 14 and Cloud Functions 2nd gen: Firestore data modeling, queries, indexes, transactions and offline cache, Firestore and Storage Security Rules with emulator tests, Firebase Authentication and Identity Platform (custom claims, session cookies, blocking functions), callable and event-triggered functions with secrets, App Check, Firebase Hosting and App Hosting deploys, and Firestore cost control. Use when code imports from firebase/*, firebase-admin or firebase-functions, when editing firestore.rules, storage.rules, firestore.indexes.json, firebase.json or apphosting.yaml, when choosing between Firestore, Realtime Database and SQL Connect, or when diagnosing permission-denied errors, missing-index errors, runaway read costs or functions that loop on their own writes. Not for Supabase, AWS Amplify or plain Google Cloud projects with no Firebase."
-description_zh: "使用模块化 JS SDK (firebase 13)、firebase-admin 14 和第二代 Cloud Functions 构建、保护和审查 Firebase 应用程序：Firestore 数据建模、查询、索引、事务和离线缓存、带有模拟器测试的 Firestore 和存储安全规则、Firebase 身份验证和身份平台（自定义声明、会话 cookie、阻止函数）、带有机密的可调用和事件触发函数、应用程序检查、Firebase 托管和应用程序托管部署以及 Firestore 成本控制。当从 firebase/*、firebase-admin 或 firebase-functions 导入代码时，编辑 firestore.rules、storage.rules、firestore.indexes.json、firebase.json 或 apphosting.…"
+description_zh: "使用模块化 JS SDK（firebase 13）、firebase-admin 14 和 Cloud Functions 第 2 代来构建、加固和评审 Firebase 应用：Firestore 数据建模、查询、索引、事务和离线缓存；Firestore 与 Storage 安全规则及模拟器测试；Firebase Authentication 与 Identity Platform（自定义 claim、session cookie、blocking function）；带密钥的可调用函数和事件触发函数；App Check；Firebase Hosting 与 App Hosting 部署；以及 Firestore 成本控制。适用于代码导入 firebase/*、firebase-admin 或 firebase-functions，编辑 firestore.rules、storage.rules、firestore.indexes.json、firebase.json 或 apphosting.yaml，在 Firestore、Realtime Database 和 SQL Connect 之间做选择，或排查 permission-denied 错误、缺失索引错误、失控的读取成本，以及在自身写入上循环触发的函数时。不适用于 Supabase、AWS Amplify 或不含 Firebase 的普通 Google Cloud 项目。"
 author: "https://github.com/Jeffallan"
 version: "1.0.0"
 license: MIT

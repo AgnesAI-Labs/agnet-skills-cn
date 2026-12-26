@@ -1,8 +1,8 @@
 ---
 name: "metrics-dashboard"
-name_zh: "指标仪表盘"
+name_zh: "指标看板设计"
 description: "Define and design a product metrics dashboard with key metrics, data sources, visualization types, and alert thresholds. Use when creating a metrics dashboard, defining KPIs, setting up product analytics, or building a data monitoring plan."
-description_zh: "定义和设计包含关键指标、数据源、可视化类型和警报阈值的产品指标仪表板。在创建指标仪表板、定义 KPI、设置产品分析或构建数据监控计划时使用。"
+description_zh: "定义并设计产品指标看板，涵盖关键指标、数据来源、可视化类型和告警阈值。适用于创建指标看板、定义 KPI、搭建产品分析，或制定数据监控计划。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "fix-layout-shift"
-name_zh: "修复布局转变"
+name_zh: "布局偏移修复"
 description: "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance."
-description_zh: "查找并修复应用程序中的每个布局变化 - 当字体、图像或数据到达时跳转的内容，在单击它们之前移动的按钮，当数字更新时改变宽度的文本，以及交互后发生的变化，而不仅仅是加载时发生的变化。在移动设备和桌面宽度禁用缓存的情况下，以慢速连接加载每个页面，记录每个移动的元素的变化，修复原因而不是症状，并记录每个修复之前/之后的视频。当要求查找、审核或修复布局偏移、CLS、跳跃或跳跃内容、卡顿加载、“单击时按钮移动”或加载时闪烁时使用。对于感觉错误的动作，请使用回顾动画；对于丢帧，请使用动画性能。"
+description_zh: "找出并修复应用中的每一处布局偏移——字体、图片或数据到达时内容跳动，按钮在刚要点击前移动，数字更新时文本宽度变化，以及交互之后（而不仅是加载时）发生的偏移。在慢速连接、禁用缓存的情况下，以移动端和桌面端宽度加载每个页面，记录每次偏移及移动的元素，修复根因而非症状，并为每次修复录制前后对比视频。适用于要求查找、审计或修复布局偏移、CLS、内容跳动、加载抖动、「the button moved when I clicked」或加载闪烁时。手感不对的动效请用 review-animations；掉帧请用 animation-performance。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

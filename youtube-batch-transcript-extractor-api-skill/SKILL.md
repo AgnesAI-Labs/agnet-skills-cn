@@ -1,8 +1,8 @@
 ---
 name: "youtube-batch-transcript-extractor-api-skill"
-name_zh: "YouTube 批处理成绩单提取器 API 技能"
+name_zh: "《YouTube》批量字幕提取"
 description: "This skill helps users automatically extract YouTube video transcripts and metadata in batch via the BrowserAct API. The Agent should proactively apply this skill when users express needs like batch extract full transcripts from YouTube videos for specific keywords, scrape YouTube subtitles for a list of videos, get batch video metadata and likes counts for analysis, automate YouTube search and subtitle extraction, collect multiple video transcripts published this week, download bulk YouTube video subtitles without writing crawler scripts, build a dataset of transcripts from top YouTube videos, extract YouTube video URLs and publisher info in batch, gather full video content for AI summarization pipelines, monitor recent YouTube videos and extract their transcripts, batch retrieve structured subtitle data for media research, extract transcripts from trending YouTube content automatically."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动批量提取 YouTube 视频脚本和元数据。当用户表达以下需求时，代理应主动应用此技能：从 YouTube 视频中批量提取特定关键字的完整文字记录、抓取视频列表的 YouTube 字幕、获取批量视频元数据和点赞数进行分析、自动化 YouTube 搜索和字幕提取、收集本周发布的多个视频文字记录、在不编写爬虫脚本的情况下下载批量 YouTube 视频字幕、从热门 YouTube 视频中构建文字记录数据集、批量提取 YouTube 视频 URL 和发布商信息、为 AI 摘要管道收集完整视频内容、监控最近的 YouTube 视频并提取他们的成绩单，批量检索用于媒体研究的结构化字幕数据，自动从热门 YouTube 内容中提取成绩单。"
+description_zh: "该技能帮助用户通过 BrowserAct API 自动批量提取 YouTube 视频字幕与元数据。当用户提出以下需求时，Agent 应主动应用：批量提取特定关键词 YouTube 视频的完整字幕、按视频列表抓取 YouTube 字幕、获取批量视频元数据与点赞数用于分析、自动化 YouTube 搜索与字幕提取、收集本周发布的多个视频字幕、不写爬虫脚本即可批量下载 YouTube 视频字幕、构建热门 YouTube 视频字幕数据集、批量提取 YouTube 视频 URL 与发布者信息、为 AI 摘要流水线收集完整视频内容、监控近期 YouTube 视频并提取字幕、为媒体研究批量获取结构化字幕数据、自动提取热门 YouTube 内容的字幕。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

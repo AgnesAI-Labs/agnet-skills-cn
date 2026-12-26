@@ -1,8 +1,8 @@
 ---
 name: "build-game-map-editor"
-name_zh: "构建游戏地图编辑器"
+name_zh: "游戏地图编辑器"
 description: "Build, extend, or audit production-linked browser map editors for Three.js and isometric games. Use when Codex needs to create a private director view, derive a versioned editor document from authored placements, add outliner, layer, selection, drag, snap, inspector, or camera controls, expose enemy aggro, leash, or patrol overlays, implement local draft import, export, undo, and reset, secure an editor route with IP and password sessions, or validate and release a map editor without mutating live gameplay data."
-description_zh: "为 Three.js 和等距游戏构建、扩展或审核与生产相关的浏览器地图编辑器。当 Codex 需要创建私有导演视图、从创作的放置派生版本化编辑器文档、添加大纲、图层、选择、拖动、捕捉、检查器或摄像机控件、暴露敌人仇恨、皮带或巡逻覆盖、实施本地草稿导入、导出、撤消和重置、使用 IP 和密码会话保护编辑器路线或验证和发布地图编辑器而不改变实时游戏数据时使用。"
+description_zh: "构建、扩展或审查与生产数据联动的 Three.js 和等距游戏浏览器地图编辑器。适用于 Codex 需要创建私有导演视图、根据已编排的放置数据派生带版本的编辑器文档、添加大纲、图层、选择、拖拽、吸附、属性检查器或相机控制、显示敌人仇恨、脱战距离或巡逻叠加层、实现本地草稿导入、导出、撤销与重置、用 IP 与密码会话保护编辑器路由，或在不变动线上玩法数据的前提下校验并发布地图编辑器。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

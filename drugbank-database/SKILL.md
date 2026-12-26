@@ -1,8 +1,8 @@
 ---
 name: "drugbank-database"
-name_zh: "Drugbank 数据库"
+name_zh: "《DrugBank》药物数据库"
 description: "Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions, targets, pathways, chemical structures, and pharmacology data. This skill should be used when working with pharmaceutical data, drug discovery research, pharmacology studies, drug-drug interaction analysis, target identification, chemical similarity searches, ADMET predictions, or any task requiring detailed drug and drug target information from DrugBank."
-description_zh: "访问并分析 DrugBank 数据库中的全面药物信息，包括药物特性、相互作用、靶标、途径、化学结构和药理学数据。在处理药物数据、药物发现研究、药理学研究、药物相互作用分析、靶点识别、化学相似性搜索、ADMET 预测或任何需要 DrugBank 中详细药物和药物靶点信息的任务时，应使用此技能。"
+description_zh: "访问并分析 DrugBank 数据库中的全面药物信息，包括药物性质、相互作用、靶点、通路、化学结构和药理学数据。适用于处理药物数据、药物研发研究、药理学研究、药物-药物相互作用分析、靶点识别、化学相似性搜索、ADMET 预测，以及任何需要 DrugBank 中详细药物和药物靶点信息的任务。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "etsy-category-listing"
-name_zh: "Etsy 类别上市"
+name_zh: "《Etsy》分类列表"
 description: "Etsy category page scraper: given an Etsy category URL (e.g. https://www.etsy.com/c/jewelry) and optional page number, returns paginated product listings with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName, isAd, freeShipping, badge from category and subcategory pages. Use when user mentions Etsy category, Etsy c/ URL, etsy.com category, browse Etsy categories, scrape Etsy category, Etsy category listing, extract Etsy category products, Etsy subcategory, Etsy jewelry, Etsy clothing, Etsy home decor, Etsy wedding, Etsy accessories, Etsy craft supplies, Etsy vintage category, Etsy category page scraper, Etsy taxonomy, get all products from an Etsy category, bulk category export from Etsy, Etsy niche scraping. Also applies to trend research within a specific Etsy category, competitor benchmarking within a category, sourcing suppliers by category, seasonal product monitoring, and paginated bulk collection driven by a category URL."
-description_zh: "Etsy 类别页面抓取工具：给定 Etsy 类别 URL（例如 https://www.etsy.com/c/jewelry）和可选页码，返回分页产品列表，其中包含listingId、shopId、标题、url、图像、salePrice、originalPrice、货币、评级、reviewCount、shopName、isAd、freeShipping、类别和子类别页面的徽章。当用户提及 Etsy 类别、Etsy c/ URL、etsy.…"
+description_zh: "Etsy 分类页抓取：给定 Etsy 分类 URL（例如 https://www.etsy.com/c/jewelry）与可选的页码，从分类页和子分类页返回分页商品列表，含 listingId、shopId、title、url、image、salePrice、originalPrice、currency、rating、reviewCount、shopName、isAd、freeShipping、badge。当用户提到 Etsy category、Etsy c/ URL、etsy.com category、browse Etsy categories、scrape Etsy category、Etsy category listing、extract Etsy category products、Etsy subcategory、Etsy jewelry、Etsy clothing、Etsy home decor、Etsy wedding、Etsy accessories、Etsy craft supplies、Etsy vintage category、Etsy category page scraper、Etsy taxonomy、get all products from an Etsy category、bulk category export from Etsy、Etsy niche scraping 时使用。也适用于：特定 Etsy 分类下的趋势调研、分类内竞品对标、按分类寻找供应商、季节性商品监控，以及由分类 URL 驱动的分页批量采集。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

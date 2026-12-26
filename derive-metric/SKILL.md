@@ -1,8 +1,8 @@
 ---
 name: "derive-metric"
-name_zh: "导出指标"
+name_zh: "指标缺口临时推导"
 description: "Use when a requested measure is missing, a saved custom metric needs reuse, or an ephemeral formula or derived scalar is needed."
-description_zh: "当请求的度量丢失、保存的自定义指标需要重用或需要临时公式或派生标量时使用。"
+description_zh: "适用于请求的度量缺失、需要复用已保存的自定义指标，或需要临时公式或派生标量时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

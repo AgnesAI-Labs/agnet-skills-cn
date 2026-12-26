@@ -1,8 +1,8 @@
 ---
 name: "prompt-engineering-outlines"
-name_zh: "提示词工程 Outlines"
+name_zh: "《Outlines》结构化生成"
 description: "Guarantee valid JSON/XML/code structure during generation, use Pydantic models for type-safe outputs, support local models (Transformers, vLLM), and maximize inference speed with Outlines - dottxt.ai's structured generation library"
-description_zh: "在生成过程中保证有效的 JSON/XML/代码结构，使用 Pydantic 模型进行类型安全输出，支持本地模型（Transformers、vLLM），并通过 Outlines 最大化推理速度 - dottxt.ai 的结构化生成库"
+description_zh: "使用 Outlines（dottxt.ai 的结构化生成库）在生成时保证 JSON/XML/代码结构有效，用 Pydantic 模型实现类型安全输出，支持本地模型（Transformers、vLLM），并最大化推理速度。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

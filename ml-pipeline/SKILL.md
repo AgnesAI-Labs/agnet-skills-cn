@@ -1,8 +1,8 @@
 ---
 name: "ml-pipeline"
-name_zh: "ML 流水线"
+name_zh: "ML 流水线专家"
 description: "Designs and implements production-grade ML pipeline infrastructure: configures experiment tracking with MLflow or Weights & Biases, creates Kubeflow or Airflow DAGs for training orchestration, builds feature store schemas with Feast, deploys model registries, and automates retraining and validation workflows. Use when building ML pipelines, orchestrating training workflows, automating model lifecycle, implementing feature stores, managing experiment tracking systems, setting up DVC for data versioning, tuning hyperparameters, or configuring MLOps tooling like Kubeflow, Airflow, MLflow, or Prefect."
-description_zh: "设计和实现生产级 ML 管道基础设施：使用 MLflow 或权重和偏差配置实验跟踪，创建用于训练编排的 Kubeflow 或 Airflow DAG，使用 Feast 构建特征存储架构，部署模型注册表，并自动执行重新训练和验证工作流程。在构建 ML 管道、编排训练工作流程、自动化模型生命周期、实施特征存储、管理实验跟踪系统、设置数据版本控制 DVC、调整超参数或配置 MLOps 工具（如 Kubeflow、Airflow、MLflow 或 Prefect）时使用。"
+description_zh: "设计并实现生产级 ML 流水线基础设施：使用 MLflow 或 Weights & Biases 配置实验追踪，创建用于训练编排的 Kubeflow 或 Airflow DAG，用 Feast 构建特征存储 schema，部署模型注册中心，并自动化重训练与验证流程。适用于构建 ML 流水线、编排训练工作流、自动化模型生命周期、实现特征存储、管理实验追踪系统、配置 DVC 做数据版本管理、调优超参数，或配置 Kubeflow、Airflow、MLflow、Prefect 等 MLOps 工具时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

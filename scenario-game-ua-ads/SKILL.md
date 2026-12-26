@@ -1,8 +1,8 @@
 ---
 name: "scenario-game-ua-ads"
-name_zh: "Scenario 游戏 Ua 广告"
+name_zh: "《Scenario》手游买量广告"
 description: "Use when making a finished mobile game user-acquisition (UA) video ad with Scenario at an exact length for TikTok, Reels, Stories, Meta feed, YouTube Shorts, or ad networks: from a one-line concept or the game's own screenshots, screen recording, gameplay video, characters, icon, or UI kit. Pin-pull, parking jam, match-3, swallow hole, evolution runner, stacker, draw to protect, odd one out, gacha, merge. Also hook, hand, HUD counter, end card. Not for ads from a product photo."
-description_zh: "在为 TikTok、Reels、Stories、Meta feed、YouTube Shorts 或广告网络制作具有精确长度的 Scenario 的移动游戏用户获取 (UA) 视频广告时使用：来自单行概念或游戏自己的屏幕截图、屏幕录制、游戏视频、角色、图标或 UI 套件。拔针、停车堵塞、三消、吞洞、进化跑者、堆垛机、抽奖保护、单数出局、扭蛋、合并。还有钩子、手牌、HUD 计数器、结束卡。不适用于产品照片中的广告。"
+description_zh: "适用于用 Scenario 制作精确时长的成品手游用户获取（UA）视频广告，适配 TikTok、Reels、Stories、Meta 信息流、YouTube Shorts 或广告网络：素材可来自一句话创意，或游戏自身的截图、录屏、实机视频、角色、图标或 UI 套件。支持 pin-pull、停车解谜、三消、吞噬洞、进化跑酷、堆叠、划线保护、找不同、抽卡、合成等玩法；也覆盖 hook、hand、HUD 计数器、片尾卡。不适用于基于商品照片的广告。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

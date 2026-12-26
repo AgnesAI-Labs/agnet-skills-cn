@@ -1,8 +1,8 @@
 ---
 name: "earnings-trade-analyzer"
-name_zh: "收益交易分析器"
+name_zh: "财报交易分析"
 description: "Analyze recent post-earnings stocks using a 5-factor scoring system (Gap Size, Pre-Earnings Trend, Volume Trend, MA200 Position, MA50 Position). Scores each stock 0-100 and assigns A/B/C/D grades. Use when user asks about earnings trade analysis, post-earnings momentum screening, earnings gap scoring, or finding best recent earnings reactions."
-description_zh: "使用 5 因素评分系统（差距大小、盈利前趋势、交易量趋势、MA200 头寸、MA50 头寸）分析近期盈利后股票。对每只股票进行 0-100 分评分并分配 A/B/C/D 等级。当用户询问收益交易分析、收益后动量筛选、收益差距评分或查找近期最佳收益反应时使用。"
+description_zh: "使用 5 因子评分体系（Gap Size、Pre-Earnings Trend、Volume Trend、MA200 Position、MA50 Position）分析近期发布财报的股票。为每只股票打 0-100 分并给出 A/B/C/D 评级。当用户询问财报交易分析、财报后动量筛选、财报跳空评分，或想找出近期表现最好的财报反应时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

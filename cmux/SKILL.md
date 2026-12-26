@@ -1,8 +1,8 @@
 ---
 name: "cmux"
-name_zh: "Cmux"
+name_zh: "cmux 终端控制"
 description: "Control the cmux macOS terminal app: workspaces, panes, surfaces, browsers, notifications, settings, and hooks. Use only when the user explicitly names cmux. Read before running any cmux command."
-description_zh: "控制 cmux macOS 终端应用程序：工作区、窗格、表面、浏览器、通知、设置和挂钩。仅当用户明确命名 cmux 时才使用。在运行任何 cmux 命令之前请阅读。"
+description_zh: "控制 cmux macOS 终端应用：工作区、窗格、surface、浏览器、通知、设置和 hooks。仅在用户明确提到 cmux 时使用。运行任何 cmux 命令前请先阅读本技能。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

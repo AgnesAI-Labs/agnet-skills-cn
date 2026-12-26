@@ -1,8 +1,8 @@
 ---
 name: "mechanistic-interpretability-transformer-lens"
-name_zh: "机械论的可解释性变压器镜头"
+name_zh: "《TransformerLens》机制可解释性"
 description: "Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching. Use when reverse-engineering model algorithms, studying attention patterns, or performing activation patching experiments."
-description_zh: "为使用 TransformerLens 通过 HookPoints 和激活缓存检查和操作变压器内部结构的机械可解释性研究提供指导。在逆向工程模型算法、研究注意力模式或执行激活修补实验时使用。"
+description_zh: "指导如何使用 TransformerLens 进行机制可解释性研究，通过 HookPoints 和激活缓存检查并操纵 transformer 内部。适用于逆向分析模型算法、研究注意力模式，或进行激活修补实验时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

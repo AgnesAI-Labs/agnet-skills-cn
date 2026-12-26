@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-vfx"
-name_zh: "Scenario After Effects VFX"
+name_zh: "《Scenario》After Effects 内置特效"
 description: "Use when building effects in After Effects with built-in tools: glow, sparks, bursts, embers, dust, smoke, flame, shockwave rings, light rays, lightning, heat haze, lens finish, or when a glow burns to white, rays gray the frame, particles look like sand, or the effect does not sit in the plate."
-description_zh: "在 After Effects 中使用内置工具构建效果时使用：辉光、火花、爆炸、余烬、灰尘、烟雾、火焰、冲击波环、光线、闪电、热雾、镜头光洁度，或者当辉光燃烧成白色、光线使框架变灰、粒子看起来像沙子或效果不在板中时使用。"
+description_zh: "当要用内置工具在 After Effects 中做特效时使用：辉光、火花、爆散、余烬、灰尘、烟雾、火焰、冲击波环、光线、闪电、热浪、镜头收尾，或辉光烧成一片白、射线让画面发灰、粒子看起来像沙子，或特效不贴合底片的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

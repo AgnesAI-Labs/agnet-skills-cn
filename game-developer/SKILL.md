@@ -1,8 +1,8 @@
 ---
 name: "game-developer"
-name_zh: "游戏开发者"
+name_zh: "游戏开发专家"
 description: "Use when building game systems, implementing Unity/Unreal Engine features, or optimizing game performance. Invoke to implement ECS architecture, configure physics systems and colliders, set up multiplayer networking with lag compensation, optimize frame rates to 60+ FPS targets, develop shaders, or apply game design patterns such as object pooling and state machines. Trigger keywords: Unity, Unreal Engine, game development, ECS architecture, game physics, multiplayer networking, game optimization, shader programming, game AI."
-description_zh: "在构建游戏系统、实现 Unity/Unreal Engine 功能或优化游戏性能时使用。调用以实现 ECS 架构、配置物理系统和碰撞器、设置具有延迟补偿的多人网络、将帧速率优化至 60+ FPS 目标、开发着色器或应用游戏设计模式（例如对象池和状态机）。触发关键词：Unity、虚幻引擎、游戏开发、ECS架构、游戏物理、多人网络、游戏优化、着色器编程、游戏AI。"
+description_zh: "适用于构建游戏系统、实现 Unity/Unreal Engine 功能或优化游戏性能时。可用于实现 ECS 架构、配置物理系统和碰撞体、搭建带延迟补偿的多人联机网络、把帧率优化到 60+ FPS 目标、开发 shader，或应用对象池、状态机等游戏设计模式。触发关键词：Unity、Unreal Engine、game development、ECS architecture、game physics、multiplayer networking、game optimization、shader programming、game AI。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

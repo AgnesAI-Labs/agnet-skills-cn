@@ -1,8 +1,8 @@
 ---
 name: "footballbin-predictions"
-name_zh: "Footballbin Predictions"
+name_zh: "《FootballBin》足球赛事预测"
 description: "Get AI-powered match predictions for Premier League and Champions League including scores, next goal, and corners."
-description_zh: "获取由 AI 支持的英超联赛和冠军联赛比赛预测，包括比分、下一个进球和角球。"
+description_zh: "获取 AI 生成的 Premier League 和 Champions League 比赛预测，包括比分、下一个进球和角球。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

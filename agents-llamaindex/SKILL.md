@@ -1,8 +1,8 @@
 ---
 name: "agents-llamaindex"
-name_zh: "智能体 Llamaindex"
+name_zh: "《LlamaIndex》数据框架"
 description: "Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing, and querying. Features vector indices, query engines, agents, and multi-modal support. Use for document Q&A, chatbots, knowledge retrieval, or building RAG pipelines. Best for data-centric LLM applications."
-description_zh: "使用 RAG 构建 LLM 应用程序的数据框架。专注于文档摄取（300 多个连接器）、索引和查询。具有向量索引、查询引擎、代理和多模式支持。用于文档问答、聊天机器人、知识检索或构建 RAG 管道。最适合以数据为中心的法学硕士应用程序。"
+description_zh: "用于构建 RAG 类 LLM 应用的数据框架。专长于文档摄入（300+ 连接器）、索引和查询，提供向量索引、查询引擎、智能体和多模态支持。适用于文档问答、聊天机器人、知识检索或构建 RAG 流水线，最适合以数据为中心的 LLM 应用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

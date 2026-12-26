@@ -2,7 +2,7 @@
 name: "dotnet-test-runner"
 name_zh: ".NET 测试运行器"
 description: "Use for non-obvious .NET test commands, flags, repository test overlays/entry points, platform detection, or MTP hot reload: MSTest/xUnit/NUnit/TUnit filters, --filter-query, --treenode-filter, TRX, dumps, classic non-SDK, bridged vs native MTP, filter/platform/option mismatches, unexplained zero tests, \"VSTest or MTP?\", explicit MTP console hot reload. ALWAYS USE for .NET coverage/CRAP: Cobertura, coverage plateaus, target arithmetic, CRAP scores. Stay dormant for routine dotnet test runs during bug fixing or verification, even when picking a filter yourself. DO NOT USE for writing/editing tests or repairing established test or test-project wiring defects (test-authoring), read-only reviews (test-review), IDE/Test Explorer auto-rerun, or framework migration."
-description_zh: "用于不明显的 .NET 测试命令、标志、存储库测试覆盖/入口点、平台检测或 MTP 热重载：MSTest/xUnit/NUnit/TUnit 过滤器、--filter-query、--treenode-filter、TRX、转储、经典非 SDK、桥接与本机 MTP、过滤器/平台/选项不匹配、无法解释的零测试、“VSTest 或 MTP？”、显式 MTP 控制台热重载。始终用于 .NET 覆盖率/CRAP：Cobertura、覆盖率高原、目标算术、CRAP 分数。在错误修复或验证期间，即使您自己选择过滤器，也可以在常规 dotnet 测试运行中保持休眠状态。请勿用于编写/编辑测试或修复已建立的测试或测试项目接线缺陷（测试创作）、只读审查（测试审查）、IDE/测试资源管理器自动重新运行或框架迁移。"
+description_zh: "用于不常见的 .NET 测试命令、参数、仓库级测试覆盖/入口、平台检测或 MTP 热重载：MSTest/xUnit/NUnit/TUnit 筛选器、--filter-query、--treenode-filter、TRX、dump、经典非 SDK 项目、桥接式与原生 MTP、筛选器/平台/选项不匹配、原因不明的零测试、\"VSTest or MTP?\"、显式 MTP 控制台热重载。涉及 .NET 覆盖率/CRAP 时一律使用：Cobertura、覆盖率平台期、目标算术、CRAP 分数。修复 Bug 或验证时的常规 dotnet test 执行保持休眠，即使你自己在挑选筛选器也一样。不适用于编写/修改测试或修复既有测试与测试项目接线缺陷（test-authoring）、只读审查（test-review）、IDE/Test Explorer 自动重跑或框架迁移。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

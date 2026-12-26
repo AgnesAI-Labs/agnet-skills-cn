@@ -1,8 +1,8 @@
 ---
 name: "llm-router"
-name_zh: "LLM 路由器"
+name_zh: "LLM 请求路由"
 description: "This skill should be used when users want to route LLM requests to different AI providers (OpenAI, Grok/xAI, Groq, DeepSeek, OpenRouter) using SwiftOpenAI-CLI. Use this skill when users ask to \"use grok\", \"ask grok\", \"use groq\", \"ask deepseek\", or any similar request to query a specific LLM provider in agent mode."
-description_zh: "当用户想要使用 SwiftOpenAI-CLI 将 LLM 请求路由到不同的 AI 提供商（OpenAI、Grok/xAI、Groq、DeepSeek、OpenRouter）时，应该使用此技能。当用户要求“使用 grok”、“询问 grok”、“使用 groq”、“询问 deepseek”或任何类似请求以代理模式查询特定 LLM 提供商时，请使用此技能。"
+description_zh: "当用户想用 SwiftOpenAI-CLI 把 LLM 请求路由到不同 AI 提供商（OpenAI、Grok/xAI、Groq、DeepSeek、OpenRouter）时使用。适用于用户说「use grok」「ask grok」「use groq」「ask deepseek」，或类似地想在 agent 模式下查询某个指定 LLM 提供商时。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "fine-tuning-expert"
-name_zh: "微调微调专家"
+name_zh: "模型微调专家"
 description: "Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configuring LoRA/QLoRA adapters, preparing JSONL training datasets, setting hyperparameters for fine-tuning runs, adapter training, transfer learning, finetuning with Hugging Face PEFT, OpenAI fine-tuning, instruction tuning, RLHF, DPO, or quantizing and deploying fine-tuned models. Trigger terms include: LoRA, QLoRA, PEFT, finetuning, fine-tuning, adapter tuning, LLM training, model training, custom model."
-description_zh: "在微调 LLM、训练自定义模型或针对特定任务调整基础模型时使用。调用以配置 LoRA/QLoRA 适配器、准备 JSONL 训练数据集、设置微调运行的超参数、适配器训练、迁移学习、使用 Hugging Face PEFT 进行微调、OpenAI 微调、指令调整、RLHF、DPO 或量化和部署微调模型。触发术语包括：LoRA、QLoRA、PEFT、微调、微调、适配器调优、LLM 训练、模型训练、自定义模型。"
+description_zh: "适用于微调 LLM、训练自定义模型或为特定任务适配基础模型时。可用于配置 LoRA/QLoRA 适配器、准备 JSONL 训练数据集、为微调运行设置超参数、适配器训练、迁移学习、使用 Hugging Face PEFT 微调、OpenAI 微调、指令微调、RLHF、DPO，或量化与部署微调后的模型。触发词包括：LoRA、QLoRA、PEFT、finetuning、fine-tuning、adapter tuning、LLM training、model training、custom model。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "add-teams"
-name_zh: "添加团队"
+name_zh: "添加 Teams"
 description: "Adds Microsoft Teams connector to a Power Apps code app. Use when sending Teams messages, posting to channels, or integrating with Teams chat."
-description_zh: "将 Microsoft Teams 连接器添加到 Power Apps 代码应用。在发送 Teams 消息、发布到频道或与 Teams 聊天集成时使用。"
+description_zh: "向 Power Apps code app 添加 Microsoft Teams 连接器。用于发送 Teams 消息、向频道发帖或集成 Teams 聊天。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

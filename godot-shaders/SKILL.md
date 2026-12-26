@@ -1,8 +1,8 @@
 ---
 name: "godot-shaders"
-name_zh: "Godot 着色器"
+name_zh: "《Godot》着色器"
 description: "Godot 4 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting. Use for a .gdshader, a SHADER ERROR, shader parameters set from GDScript, or an effect that looks washed out or sorts wrong. Not for effect maths such as dissolve or outline (`shader-programming`)."
-description_zh: "Godot 4 着色语言语法和管道：canvas_item、空间和粒子着色器、内置、ShaderMaterial 接线、无头编译检查和 3.x 移植。用于 .gdshader、SHADER ERROR、从 GDScript 设置的着色器参数，或者看起来褪色或排序错误的效果。不适用于效果数学，例如溶解或轮廓（“着色器编程”）。"
+description_zh: "Godot 4 Shading Language 的语法与管线：canvas_item、spatial 与 particle 着色器、内置变量、ShaderMaterial 的接入、无头编译检查，以及从 3.x 移植。适用于 .gdshader 文件、SHADER ERROR、从 GDScript 设置着色器参数，或特效发白、排序错误。不适用于溶解、描边等特效数学（`shader-programming`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

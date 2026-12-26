@@ -1,8 +1,8 @@
 ---
 name: "bb-cli"
-name_zh: "BB CLI"
+name_zh: "bb CLI 操作"
 description: "Use this when controlling bb. The bb CLI inspects and manages threads, environments, projects, machines, providers, skills, plugins, settings, terminals, and other BB services."
-description_zh: "控制bb时使用。 bb CLI 检查和管理线程、环境、项目、机器、提供程序、技能、插件、设置、终端和其他 BB 服务。"
+description_zh: "当你需要操控 bb 时使用。bb CLI 可查看并管理 thread、环境、项目、机器、provider、技能、插件、设置、终端以及其他 BB 服务。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

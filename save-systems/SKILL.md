@@ -1,8 +1,8 @@
 ---
 name: "save-systems"
-name_zh: "保存 Systems"
+name_zh: "存档系统"
 description: "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`), data assets (`godot-resources`, `unity-scriptableobjects`) or genre save screens (`rpg`, `visual-novel`)."
-description_zh: "使用 Godot 和 Python 代码进行与引擎无关的保存和加载：序列化内容、插槽和自动保存、原子写入和版本化迁移。用于保存/加载或继续按钮，或保存在补丁后崩溃或中断后损坏的内容。不适用于 Roblox 数据存储（`roblox-datastores`）、数据资产（`godot-resources`、`unity-scriptableobjects`）或类型保存屏幕（`rpg`、`视觉小说`）。"
+description_zh: "与引擎无关的存档与读档，附 Godot 和 Python 代码：确定要序列化的内容、存档槽与自动存档、原子写入以及带版本的迁移。适用于存档/读档或「继续游戏」按钮，或崩溃后存档损坏、打补丁后存档失效的情况。不适用于 Roblox DataStore（`roblox-datastores`）、数据资产（`godot-resources`、`unity-scriptableobjects`）或特定品类存档界面（`rpg`、`visual-novel`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

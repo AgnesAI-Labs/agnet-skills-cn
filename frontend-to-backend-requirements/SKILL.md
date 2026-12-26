@@ -1,8 +1,8 @@
 ---
 name: "frontend-to-backend-requirements"
-name_zh: "前端后端 Requirements"
+name_zh: "前端数据需求文档"
 description: "Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backend, or user says 'backend requirements', 'what data do I need', 'API requirements', or is describing data needs for a UI."
-description_zh: "记录后端开发人员的前端数据需求。当前端需要向后端传达 API 要求，或者用户说“后端要求”、“我需要什么数据”、“API 要求”，或者描述 UI 的数据需求时使用。"
+description_zh: "为后端开发者记录前端的数据需求。适用于前端需要把 API 需求传达给后端时，或用户说 'backend requirements'、'what data do I need'、'API requirements'，或在描述某个 UI 的数据需求时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

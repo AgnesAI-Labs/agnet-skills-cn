@@ -1,8 +1,8 @@
 ---
 name: "claude-code-sessions"
-name_zh: "Claude 代码会话"
+name_zh: "《Claude Code》会话管理"
 description: "Search, analyze, and manage Claude Code session history. Use when the user wants to find past sessions, check token usage, review tool breakdowns, resume previous work, or manage tasks across sessions. Provides 11 skills and a web dashboard."
-description_zh: "搜索、分析和管理 Claude Code 会话历史记录。当用户想要查找过去的会话、检查令牌使用情况、查看工具故障、恢复以前的工作或跨会话管理任务时使用。提供 11 项技能和一个 Web 仪表板。"
+description_zh: "搜索、分析并管理 Claude Code 会话历史。适用于用户想查找过往会话、查看 token 用量、回顾工具使用分布、恢复之前的工作，或跨会话管理任务时。提供 11 个 skill 和一个 Web 仪表板。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

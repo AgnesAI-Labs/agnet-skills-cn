@@ -1,8 +1,8 @@
 ---
 name: "short-twin-camera"
-name_zh: "短双胞胎相机"
+name_zh: "数字人分身镜头重剪"
 description: "Recut a finished vertical short with the creator’s trained HeyGen Avatar 6 twin below the demo. Use when replacing on-camera scenes, choosing a half, third or full camera layout, or preparing separate Instagram and Shorts/TikTok endings. Covers the script, layout mock, voice slots, render quote, composition and review."
-description_zh: "使用演示下方经过创作者训练的 HeyGen Avatar 6 双胞胎重新剪辑完成的垂直短片。在替换相机上的场景、选择一半、三分之一或完整的相机布局或准备单独的 Instagram 和 Shorts/TikTok 结局时使用。涵盖脚本、布局模拟、语音槽、渲染引用、合成和评论。"
+description_zh: "用创作者训练好的 HeyGen Avatar 6 数字人分身置于演示下方，重新剪辑一条已完成的竖版短视频。适用于替换出镜场景、选择半屏、三分之一或全屏镜头布局，或准备 Instagram 与 Shorts/TikTok 各自的结尾时。涵盖脚本、布局模型稿、配音槽位、渲染报价、合成与审阅。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

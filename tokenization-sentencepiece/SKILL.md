@@ -1,8 +1,8 @@
 ---
 name: "tokenization-sentencepiece"
-name_zh: "Tokenization Sentencepiece"
+name_zh: "《SentencePiece》分词"
 description: "Language-independent tokenizer treating text as raw Unicode. Supports BPE and Unigram algorithms. Fast (50k sentences/sec), lightweight (6MB memory), deterministic vocabulary. Used by T5, ALBERT, XLNet, mBART. Train on raw text without pre-tokenization. Use when you need multilingual support, CJK languages, or reproducible tokenization."
-description_zh: "独立于语言的分词器将文本视为原始 Unicode。支持 BPE 和 Unigram 算法。快速（50k 句子/秒）、轻量级（6MB 内存）、确定性词汇。由 T5、ALBERT、XLNet、mBART 使用。在没有预标记化的情况下训练原始文本。当您需要多语言支持、CJK 语言或可重现的标记化时使用。"
+description_zh: "与语言无关的分词器，把文本视为原始 Unicode。支持 BPE 和 Unigram 算法。速度快（每秒 5 万句）、内存占用低（6MB）、词表确定性高。被 T5、ALBERT、XLNet、mBART 采用。无需预分词即可在原始文本上训练。适用于需要多语言支持、CJK 语言或可复现分词时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

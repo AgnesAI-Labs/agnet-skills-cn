@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-expert"
-name_zh: "Scenario Maya 专家"
+name_zh: "《Scenario》Maya 专家"
 description: "Use when doing any Autodesk Maya task through Python or a bridge, headless or live: maya.cmds or OpenMaya 2.0 scripts, mayapy or maya.standalone batch jobs, a commandPort or MCP connection into a running Maya, \"Maya 2027\", validating or exporting scenes, or a maya.cmds script that fails after the 2025 to 2027 changes (PySide6, OpenPBR, renamed math nodes, removed flags). Also when a Maya model, rig, shot or render must be judged like a professional before it is called done, or a brief must be routed to the right Maya specialist."
-description_zh: "通过 Python 或桥（无头或实时）执行任何 Autodesk Maya 任务时使用：maya.cmds 或 OpenMaya 2.0 脚本、mayapy 或 maya.standalone 批处理作业、与正在运行的 Maya 的 commandPort 或 MCP 连接、“Maya 2027”、验证或导出场景，或在 2025 年至 2027 年更改后失败的 maya.cmds 脚本（PySide6、OpenPBR、重命名数学节点、删除）标志）。此外，当 Maya 模型、装备、镜头或渲染必须像专业人士一样进行判断才能称为完成时，或者必须将概要发送给正确的 Maya 专家时。"
+description_zh: "当要通过 Python 或桥接执行任何 Autodesk Maya 任务（无头或实时）时使用：maya.cmds 或 OpenMaya 2.0 脚本、mayapy 或 maya.standalone 批处理任务、连接运行中 Maya 的 commandPort 或 MCP、「Maya 2027」、校验或导出场景，或在 2025 到 2027 版本变化后失败的 maya.cmds 脚本（PySide6、OpenPBR、数学节点改名、参数被移除）。也适用于 Maya 模型、绑定、镜头或渲染在完工前需要像专业人士一样审看，或需要把需求分派给合适的 Maya 专长技能的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

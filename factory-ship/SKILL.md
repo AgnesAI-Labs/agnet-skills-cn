@@ -1,8 +1,8 @@
 ---
 name: "factory-ship"
-name_zh: "工厂船"
+name_zh: "《Factory》发布完成"
 description: "Experimental workflow for publishing and completing configured software delivery work. Use when the user or an enabled factory policy asks to ship."
-description_zh: "用于发布和完成配置的软件交付工作的实验工作流程。当用户或启用的工厂策略要求发货时使用。"
+description_zh: "用于发布并完成已配置的软件交付工作的实验性工作流。适用于用户或已启用的工厂策略要求发布时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "summarize-interview"
-name_zh: "摘要面试"
+name_zh: "访谈总结"
 description: "Summarize a customer interview transcript into a structured template with JTBD, satisfaction signals, and action items. Use when processing interview recordings or transcripts, synthesizing discovery interviews, or creating interview summaries."
-description_zh: "将客户访谈记录总结为包含 JTBD、满意度信号和行动项目的结构化模板。在处理采访录音或笔录、综合发现采访或创建采访摘要时使用。"
+description_zh: "将客户访谈逐字稿总结为结构化模板，涵盖 JTBD、满意度信号和行动项。适用于处理访谈录音或逐字稿、综合发现阶段的访谈内容，或生成访谈摘要。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

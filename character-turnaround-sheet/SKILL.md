@@ -1,8 +1,8 @@
 ---
 name: "character-turnaround-sheet"
-name_zh: "性格扭转局面表格"
+name_zh: "角色三视图设定表"
 description: "Design an original game or web character and make the pictures a 3D model is built from - a written brief, a mood board made from words, a few concepts, a clean turnaround sheet (front, three-quarter, side, back in one A-pose) and the single front and back views that image-to-3D tools such as Tripo, Meshy or Hi3D need. Covers where to find references without copying anyone, the exact prompt shape that gives consistent angles, which image models hold a pose and a face across views, the checks before any 3D spend, and pricing every run first. Use whenever someone wants a character sheet, a turnaround, model sheet, \"front side back views\", \"different angles of my character\", a reference for Tripo or Meshy, a character concept for a three.js game or landing page, or says \"design a character\", even if they never say \"turnaround\"."
-description_zh: "设计原创游戏或网络角色，并将图片制作成 3D 模型 - 一份书面简介、由文字组成的情绪板、一些概念、一张干净的周转表（正面、四分之三、侧面、背面的 A 姿势）以及 Tripo、Mesy 或 Hi3D 等图像转 3D 工具所需的单一正面和背面视图。涵盖在不复制任何人的情况下在哪里找到参考、提供一致角度的确切提示形状、哪些图像模型在视图中保持姿势和脸部、任何 3D 支出之前的检查以及每次运行的首先定价。每当有人想要角色表、周转、模型表、“正面、后视图”、“角色的不同角度”、Tripo 或 Meshy 的参考、 Three.js 游戏或登陆页面的角色概念，或者说“设计角色”时使用，即使他们从未说过“周转”。"
+description_zh: "设计原创的游戏或 Web 角色，并产出用于建立 3D 模型的图片：文字简报、用文字描述的情绪板、几个概念草图、一张干净的转面设定表（同一 A-pose 下的正面、四分之三侧面、侧面、背面），以及 Tripo、Meshy、Hi3D 等图生 3D 工具所需的单张正面与背面视图。涵盖在不抄袭他人的前提下到哪里找参考、能给出角度一致的精确提示词写法、哪些图像模型能跨视角保持姿势与脸部一致、任何 3D 开销之前的检查项，以及每次运行前先算清价格。适用于用户需要角色设定表、转面图、模型设定表、「front side back views」「different angles of my character」、给 Tripo 或 Meshy 的参考图、three.js 游戏或落地页的角色概念，或只说「design a character」的场景，即使用户从未提到「turnaround」。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

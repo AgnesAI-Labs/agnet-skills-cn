@@ -1,8 +1,8 @@
 ---
 name: "scenario-asset-analysis"
-name_zh: "Scenario 资产分析"
+name_zh: "《Scenario》资产分析"
 description: "Use when finished Scenario assets have to give something back: a caption for a dataset or alt text, a reusable style description, a verdict against a brief, a canny, depth, pose, or segmentation control map for the next model, or the asset itself found again by text, tags, or visual similarity and filed into a collection. Keywords: caption, describe, analyze, QA, control map, find similar, reverse image search, semantic search, tag, collection."
-description_zh: "完成后使用场景资产必须提供一些回报：数据集或替代文本的标题、可重复使用的风格描述、针对下一个模型的摘要、精明、深度、姿势或分段控制图的判断，或者通过文本、标签或视觉相似性再次找到的资产本身并归档到集合中。关键词：标题、描述、分析、QA、控制图、查找相似、反向图像搜索、语义搜索、标签、集合。"
+description_zh: "适用于已完成的 Scenario 资产需要产出复用价值时：数据集说明或 alt 文本、可复用的风格描述、对照 brief 的判定结论、供下一个模型使用的 canny、depth、pose 或分割控制图，或按文本、标签或视觉相似度重新找回该资产并归入集合。关键词：caption、describe、analyze、QA、control map、find similar、reverse image search、semantic search、tag、collection。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

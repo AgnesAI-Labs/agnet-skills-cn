@@ -1,8 +1,8 @@
 ---
 name: "brainstorm-ideas-existing"
-name_zh: "Brainstorm Ideas Existing"
+name_zh: "现有产品创意头脑风暴"
 description: "Brainstorm product ideas for an existing product using multi-perspective ideation from PM, Designer, and Engineer viewpoints. Use when generating new feature ideas, brainstorming solutions for an identified opportunity, or ideating with a product trio."
-description_zh: "使用产品经理、设计师和工程师的多视角构思，针对现有产品集思广益。在产生新功能创意、针对已确定的机会集思广益解决方案或构思产品三重奏时使用。"
+description_zh: "从产品经理、设计师和工程师等多重视角，为现有产品进行创意发想。适用于生成新功能创意、为已识别的机会头脑风暴解决方案，或与产品三人组一起做创意讨论。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

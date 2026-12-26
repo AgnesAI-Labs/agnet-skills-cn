@@ -1,8 +1,8 @@
 ---
 name: "scenario-video-editing"
-name_zh: "Scenario 视频剪辑"
+name_zh: "《Scenario》视频编辑"
 description: "Use when editing footage already on Scenario through MCP with a tool model, not a new generation: LUT grading, color correction, grain, vignette, blur, sharpen, glow, tint, desaturate, posterize, solarize, oilify, cubism, chromatic aberration, dodge and burn on a clip; trimming, splitting, reversing, resizing, re-encoding, frame extraction, image sequences; chroma key, green or blue screen removal to transparent WebM or ProRes MOV, background removal, segmentation masks, subjects as layers."
-description_zh: "当通过 MCP 使用工具模型（而非新一代）编辑场景中已有的素材时使用：LUT 分级、色彩校正、颗粒、晕影、模糊、锐化、发光、色调、去饱和、色调分离、曝光、油化、立体主义、色差、闪避和剪辑上的加深；修剪、分割、反转、调整大小、重新编码、帧提取、图像序列；色度键、绿屏或蓝屏去除到透明 WebM 或 ProRes MOV、背景去除、分割蒙版、主题作为图层。"
+description_zh: "当需要通过 MCP 用工具模型（而非重新生成）编辑 Scenario 上已有的素材时使用：对片段做 LUT 调色、色彩校正、颗粒、暗角、模糊、锐化、辉光、染色、去饱和、色调分离、曝光过曝、油画化、立体派、色差、减淡与加深；裁剪、分割、倒放、调整尺寸、重编码、抽帧、图像序列；色度键、绿幕或蓝幕抠像为透明 WebM 或 ProRes MOV、去背景、分割蒙版、把主体分层。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

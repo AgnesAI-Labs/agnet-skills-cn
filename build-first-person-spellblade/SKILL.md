@@ -1,8 +1,8 @@
 ---
 name: "build-first-person-spellblade"
-name_zh: "构建第一人 Spellblade"
+name_zh: "第一人称魔剑操控"
 description: "Build or repair first-person sword and spell controls in a Three.js game. Use for mouse look, camera-relative arms, a stable weapon grip, an off-hand cast, or a parry that connects on the visible frame."
-description_zh: "在 Three.js 游戏中构建或修复第一人称剑和法术控件。用于鼠标外观、与摄像机相关的手臂、稳定的武器握把、副手投掷或连接到可见框架的招架。"
+description_zh: "在 Three.js 游戏中构建或修复第一人称的剑与法术操控。适用于鼠标视角、随相机旋转的手臂、稳定的握持武器、副手法术施放，或在可见帧上准确命中的格挡。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

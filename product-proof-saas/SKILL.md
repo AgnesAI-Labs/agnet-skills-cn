@@ -1,8 +1,8 @@
 ---
 name: "product-proof-saas"
-name_zh: "产品证明 Saas"
+name_zh: "产品实证型 SaaS 落地页"
 description: "Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the central proof. Use for pale atmospheric shells, product UI in the hero, prompt-to-output stories, audience tabs, compact feature modules, honest pricing comparisons, and FAQ handoffs."
-description_zh: "创建或重新设计 SaaS 和 AI 产品登陆页面，其中真实的工作流程、界面或确定性演示是核心证据。用于苍白大气的外壳、英雄中的产品 UI、提示输出故事、受众选项卡、紧凑的功能模块、诚实的价格比较和常见问题解答交接。"
+description_zh: "创建或重新设计以真实工作流、界面或确定性演示作为核心佐证的 SaaS 和 AI 产品落地页。适用于浅色氛围外壳、主视觉中的产品 UI、提示词到输出的叙事、受众标签页、紧凑功能模块、诚实的定价对比和 FAQ 引导。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

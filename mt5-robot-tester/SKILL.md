@@ -1,8 +1,8 @@
 ---
 name: "mt5-robot-tester"
-name_zh: "MT5 机器人测试"
+name_zh: "《MT5》交易机器人测试"
 description: "Select the best MetaTrader 5 trading robots (Expert Advisors) that have not been backtested yet, by running the MT5 Strategy Tester from the command line through a 3-round pipeline. Use when the user wants to batch-test MT5 bots/EAs, screen robots across all symbols, optimize EA parameters, or move candidate bots to finalists based on profit, drawdown, positive months/years and equity-curve criteria. Runs terminal64.exe headless; Windows + MetaTrader 5 required at run time."
-description_zh: "通过从命令行通过 3 轮管道运行 MT5 策略测试器，选择尚未经过回溯测试的最佳 MetaTrader 5 交易机器人（EA 交易）。当用户想要批量测试 MT5 机器人/EA、筛选所有交易品种的机器人、优化 EA 参数或根据利润、回撤、正月/年和净值曲线标准将候选机器人移至决赛时使用。无头运行terminal64.exe；运行时需要 Windows + MetaTrader 5。"
+description_zh: "通过命令行运行 MT5 Strategy Tester 的三轮流水线，从尚未回测的 MetaTrader 5 交易机器人（Expert Advisor）中选出最佳者。适用于用户想批量测试 MT5 机器人/EA、在所有品种上筛选机器人、优化 EA 参数，或根据利润、回撤、正收益月份/年份和净值曲线标准把候选机器人晋级为决赛者时。以无头方式运行 terminal64.exe；运行时需要 Windows + MetaTrader 5。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

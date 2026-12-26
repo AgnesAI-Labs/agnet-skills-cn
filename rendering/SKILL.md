@@ -1,8 +1,8 @@
 ---
 name: "rendering"
-name_zh: "渲染"
+name_zh: "渲染输出"
 description: "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP."
-description_zh: "使用 Cycles 和 Eevee 进行 Blender 渲染，包括采样、去噪、相机设置、渲染通道、颜色管理和渲染优化。用于最终输出并通过 MCP 进行外观验证。"
+description_zh: "使用 Blender 的 Cycles 与 Eevee 进行渲染，包含采样、降噪、相机设置、渲染通道、色彩管理与渲染优化。适用于通过 MCP 输出最终成果与验证外观效果。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

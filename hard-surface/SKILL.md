@@ -1,8 +1,8 @@
 ---
 name: "hard-surface"
-name_zh: "硬表面"
+name_zh: "硬表面建模"
 description: "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP."
-description_zh: "适用于科幻、工业、军事、车辆、武器、机器人和机械道具的 AAA 硬表面建模。通过 MCP 在 Blender 中用于布尔/斜角工作流程、面板线、几何图形、倒角和制造精确的曲面。"
+description_zh: "AAA 级硬表面建模，涵盖科幻、工业、军事、载具、武器、机器人与机械道具。适用于通过 MCP 在 Blender 中处理布尔/倒角工作流、面板线、细节贴片（greebles）、倒棱与符合制造精度的表面。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

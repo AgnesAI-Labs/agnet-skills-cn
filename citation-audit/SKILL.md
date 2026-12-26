@@ -1,8 +1,8 @@
 ---
 name: "citation-audit"
-name_zh: "引用审计"
+name_zh: "引用真实性审查"
 description: "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity."
-description_zh: "零上下文验证论文中的每个书目条目都是真实的、正确归因的，并且在被引用论文实际支持的上下文中使用——捕获幻觉的作者、错误的年份、捏造的地点、版本不匹配和错误的上下文引用。当用户说“审查引用”、“检查引用”、“引用审计”、“验证引用”、“引用核对”时或在提交之前使用，以确保参考书目的完整性。"
+description_zh: "零上下文核验论文中每一条参考文献都真实存在、归属正确，且引用处的语境确实被被引论文支持——可捕获虚构作者、年份错误、伪造的发表场所、版本不匹配和错误语境引用。当用户说 \"审查引用\"、\"check citations\"、\"citation audit\"、\"verify references\"、\"引用核对\"，或投稿前需要保证参考文献完整性时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

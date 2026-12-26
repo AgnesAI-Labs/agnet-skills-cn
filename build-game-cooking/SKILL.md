@@ -1,8 +1,8 @@
 ---
 name: "build-game-cooking"
-name_zh: "构建游戏烹饪"
+name_zh: "游戏烹饪系统"
 description: "Build a cooking system for a village builder, survival game or RPG. Use for campfires, hanging pots, ovens, recipes, ingredient costs, timed batches, serving food and temporary character bonuses."
-description_zh: "为村庄建设者、生存游戏或角色扮演游戏构建烹饪系统。用于篝火、吊锅、烤箱、食谱、原料成本、定时批次、提供食物和临时角色奖励。"
+description_zh: "为村庄建造、生存游戏或 RPG 构建烹饪系统。适用于篝火、吊锅、烤箱、食谱、食材成本、定时批次、上菜以及临时的角色增益。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

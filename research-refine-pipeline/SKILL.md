@@ -1,8 +1,8 @@
 ---
 name: "research-refine-pipeline"
-name_zh: "研究精炼流水线"
+name_zh: "研究方案与实验规划流水线"
 description: "Run an end-to-end workflow that chains `research-refine` and `experiment-plan`. Use when the user wants a one-shot pipeline from vague research direction to focused final proposal plus detailed experiment roadmap, or asks to \"串起来\", build a pipeline, do it end-to-end, or generate both the method and experiment plan together."
-description_zh: "运行链接“研究-细化”和“实验计划”的端到端工作流程。当用户想要从模糊的研究方向到集中的最终提案加上详细的实验路线图的一次性管道时使用，或者要求“串起来”，构建管道，端到端地执行，或者一起生成方法和实验计划。"
+description_zh: "运行把 `research-refine` 与 `experiment-plan` 串起来的端到端工作流。当用户想要从模糊研究方向一步到位得到聚焦的最终提案加详细实验路线图，或要求 \"串起来\"、搭一条流水线、端到端完成，或同时生成方法与实验方案时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-image-editing"
-name_zh: "Scenario 图像剪辑"
+name_zh: "《Scenario》图像后期编辑"
 description: "Use when editing an existing image on Scenario through MCP with a tool model, not a new generation: upscale or enhance to 2x, 4K, 8K, super resolution, 3D LUT color grade, color correction, posterize, solarize, vignette, film grain, blur, sharpen, glow, chromatic aberration, oilify, cubism, crystallize, dodge and burn, tint, desaturate, expand or uncrop, reframe an aspect ratio, resize to exact pixels, slice tiles, contact sheet, split into layers, remove a background or watermark, vectorize."
-description_zh: "使用工具模型（而非新一代）通过 MCP 编辑 Scenario 上的现有图像时使用：升级或增强到 2x、4K、8K、超分辨率、3D LUT 颜色等级、色彩校正、色调分离、曝光、晕影、胶片颗粒、模糊、锐化、发光、色差、油化、立体、结晶、闪避和加深、着色、去饱和、扩展或取消裁剪、重新构建纵横比，调整大小至精确像素、切片图块、接触表、拆分为图层、删除背景或水印、矢量化。"
+description_zh: "适用于在 Scenario 上通过 MCP 用工具模型对现有图像做编辑（而非重新生成）：放大或增强到 2x、4K、8K、超分辨率、3D LUT 调色、色彩校正、色调分离（posterize）、日晒（solarize）、暗角、胶片颗粒、模糊、锐化、辉光、色差、油画化、立体主义、结晶化、加深减淡、着色、去饱和、扩展或解除裁剪、重设宽高比、缩放到精确像素、切片分块、联系表（contact sheet）、拆分为图层、去除背景或水印、矢量化。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

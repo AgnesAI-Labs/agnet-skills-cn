@@ -1,8 +1,8 @@
 ---
 name: "viral-generator-builder"
-name_zh: "病毒式的生成器构建器"
+name_zh: "爆款生成器构建"
 description: "Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. Covers the psychology of sharing, viral mechanics, and building tools people can't resist sharing with friends. Use when: generator tool, quiz maker, name generator, avatar creator, viral tool."
-description_zh: "构建病毒式传播的可共享生成器工具的专家 - 姓名生成器、测验制作器、头像创建器、性格测试和计算器工具。涵盖分享心理学、病毒传播机制以及构建人们无法抗拒与朋友分享的工具。使用场合：生成器工具、测验生成器、名称生成器、头像创建器、病毒工具。"
+description_zh: "擅长构建易传播、会病毒式扩散的生成器工具——名称生成器、测验制作器、头像生成器、性格测试和计算器工具。涵盖分享心理学、传播机制，以及打造用户忍不住分享给朋友的工具。适用于：generator tool、quiz maker、name generator、avatar creator、viral tool。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

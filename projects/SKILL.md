@@ -1,8 +1,8 @@
 ---
 name: "projects"
-name_zh: "项目"
+name_zh: "《Railway》项目管理"
 description: "List, switch, and configure Railway projects. Use when user wants to list all projects, switch projects, rename a project, enable/disable PR deploys, make a project public/private, or modify project settings."
-description_zh: "列出、切换和配置铁路项目。当用户想要列出所有项目、切换项目、重命名项目、启用/禁用 PR 部署、使项目公开/私有或修改项目设置时使用。"
+description_zh: "列出、切换和配置 Railway 项目。适用于查看全部项目、切换项目、重命名项目、开启或关闭 PR 部署、把项目设为公开或私有，以及修改项目设置。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

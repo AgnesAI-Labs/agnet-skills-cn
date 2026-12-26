@@ -2,7 +2,7 @@
 name: "opportunity-solution-tree"
 name_zh: "机会解决方案树"
 description: "Build an Opportunity Solution Tree (OST) to structure product discovery — map a desired outcome to opportunities, solutions, and experiments. Based on Teresa Torres' Continuous Discovery Habits. Use when structuring discovery work, mapping opportunities to solutions, or deciding what to build next."
-description_zh: "构建机会解决方案树 (OST) 来构建产品发现——将期望的结果映射到机会、解决方案和实验。基于 Teresa Torres 的持续探索习惯。在构建发现工作、将机会映射到解决方案或决定下一步构建什么时使用。"
+description_zh: "构建机会解决方案树（OST）来组织产品发现过程——把期望结果映射到机会、解决方案与实验，基于 Teresa Torres 的《Continuous Discovery Habits》。适用于梳理发现阶段工作、将机会映射到解决方案，或决定下一步做什么。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

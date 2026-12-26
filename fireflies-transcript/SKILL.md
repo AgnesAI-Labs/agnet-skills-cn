@@ -1,8 +1,8 @@
 ---
 name: "fireflies-transcript"
-name_zh: "Fireflies 成绩单"
+name_zh: "《Fireflies》会议逐字稿"
 description: "Fetch raw Fireflies.ai meeting transcripts. Use only when the user explicitly invokes /fireflies-transcript; for YouTube, use youtube-transcript."
-description_zh: "获取原始 Fireflies.ai 会议记录。仅当用户显式调用 /fireflies-transcript 时使用；对于 YouTube，请使用 youtube-transcript。"
+description_zh: "获取 Fireflies.ai 的原始会议逐字稿。仅在用户明确调用 /fireflies-transcript 时使用；处理 YouTube 请使用 youtube-transcript。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

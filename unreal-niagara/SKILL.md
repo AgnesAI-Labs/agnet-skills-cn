@@ -1,8 +1,8 @@
 ---
 name: "unreal-niagara"
-name_zh: "Unreal 尼亚加拉"
+name_zh: "《Unreal》Niagara 特效"
 description: "Unreal Engine 5 Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. Use for any Unreal particle effect, NS_ assets, muzzle flashes or impacts, or effects that do not show, vanish at the screen edge or never stop. Not for Unity VFX Graph, shader authoring (`shader-programming`) or hit-stop (`game-feel`)."
-description_zh: "Unreal Engine 5 Niagara VFX：系统、发射器、用户参数、从 C++ 或蓝图生成、边界以及 GPU 与 CPU 模拟。用于任何虚幻粒子效果、NS_ 资源、枪口闪光或撞击，或不显示、在屏幕边缘消失或永不停止的效果。不适用于 Unity VFX Graph、着色器创作（“着色器编程”）或点击停止（“游戏感觉”）。"
+description_zh: "Unreal Engine 5 的 Niagara 特效：system、emitter、User 参数、从 C++ 或 Blueprint 生成、边界与 GPU/CPU 模拟的取舍。适用于任何 Unreal 粒子特效、NS_ 资产、枪口闪光或命中效果，或特效不显示、在屏幕边缘消失、永不停止的情况。不适用于 Unity VFX Graph、着色器编写（`shader-programming`）或 hit-stop（`game-feel`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

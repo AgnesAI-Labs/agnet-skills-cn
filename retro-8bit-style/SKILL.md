@@ -1,8 +1,8 @@
 ---
 name: "retro-8bit-style"
-name_zh: "Retro 8bit 风格"
+name_zh: "8 位复古风格"
 description: "Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints."
-description_zh: "复古 8 位艺术指导，用于 Blender 辅助的像素/低分辨率美学，灵感来自 NES 时代的限制。"
+description_zh: "面向 Blender 辅助制作的 8 位复古美术指导，呈现受 NES 时代限制启发的像素与低分辨率美学。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

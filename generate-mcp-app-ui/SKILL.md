@@ -1,8 +1,8 @@
 ---
 name: "generate-mcp-app-ui"
-name_zh: "生成 MCP 应用 UI"
+name_zh: "生成 MCP App 界面"
 description: "Generate a single-file MCP App widget for an MCP tool, with either bundled runtime code or user-approved public CDN imports. Describe the visual and provide a plain structured payload or a full tool result with content, structuredContent, and meta."
-description_zh: "使用捆绑的运行时代码或用户批准的公共 CDN 导入，为 MCP 工具生成单文件 MCP 应用程序小部件。描述视觉效果并提供简单的结构化负载或包含内容、结构化内容和元的完整工具结果。"
+description_zh: "为 MCP 工具生成单文件 MCP App widget，可使用打包好的运行时代码，也可使用经用户批准的公共 CDN 导入。用户描述界面外观，并提供纯结构化载荷，或包含 content、structuredContent 和 meta 的完整工具结果。"
 author: "Microsoft Corporation"
 version: "1.1.0"
 license: MIT

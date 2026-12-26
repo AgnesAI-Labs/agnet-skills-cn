@@ -1,8 +1,8 @@
 ---
 name: "planning"
-name_zh: "规划"
+name_zh: "《AI Maestro》任务规划"
 description: "Create and manage persistent markdown planning files for structured task execution. Use when the user asks to \"create a plan\", \"track progress\", \"start a research project\", or when a task requires more than 5 tool calls and needs structured phase tracking to stay focused and avoid goal drift."
-description_zh: "创建和管理持久降价计划文件以执行结构化任务。当用户要求“创建计划”、“跟踪进度”、“启动研究项目”时，或者当任务需要超过 5 个工具调用并且需要结构化阶段跟踪以保持专注并避免目标漂移时使用。"
+description_zh: "创建和管理持久化的 Markdown 规划文件，用于结构化执行任务。适用于用户说 “create a plan”、“track progress”、“start a research project”，或任务需要超过 5 次工具调用、需要分阶段跟踪以保持专注、避免偏离目标时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

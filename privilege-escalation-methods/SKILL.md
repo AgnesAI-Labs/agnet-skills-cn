@@ -1,8 +1,8 @@
 ---
 name: "privilege-escalation-methods"
-name_zh: "特权 Escalation Methods"
+name_zh: "提权方法"
 description: "This skill should be used when the user asks to \"escalate privileges\", \"get root access\", \"become administrator\", \"privesc techniques\", \"abuse sudo\", \"exploit SUID binaries\", \"Kerberoasting\", \"pass-the-ticket\", \"token impersonation\", or needs guidance on post-exploitation privilege escalation for Linux or Windows systems."
-description_zh: "当用户要求“升级权限”、“获得 root 访问权限”、“成为管理员”、“privesc 技术”、“滥用 sudo”、“利用 SUID 二进制文件”、“Kerberoasting”、“传递票证”、“令牌模拟”或需要有关 Linux 或 Windows 系统的利用后权限升级的指导时，应使用此技能。"
+description_zh: "当用户提出 “escalate privileges”、“get root access”、“become administrator”、“privesc techniques”、“abuse sudo”、“exploit SUID binaries”、“Kerberoasting”、“pass-the-ticket”、“token impersonation”，或需要 Linux 或 Windows 系统后渗透提权指导时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "interview-cheatsheet"
-name_zh: "面试 Cheatsheet"
+name_zh: "ML/LLM 面试速查手册"
 description: "Generate a long-form Chinese interview-prep cheat sheet on a specific ML/LLM topic — formulas with derivations, from-scratch PyTorch code, comparison tables, and 高频面试题 (L1 必会 / L2 进阶 / L3 顶级 lab). Use when the user says '写面试 cheat sheet', '写一份 X 教程', '帮我准备 Y 面试题', '出一份 X 速查', or wants a detailed Chinese tutorial on a specific ML topic."
-description_zh: "生成关于特定 ML/LLM 主题的长篇中文面试准备备忘单 - 带推导的公式、从头开始的 PyTorch 代码、比较表和高频面试题（L1 必会 / L2 进阶 / L3 顶级实验室）。当用户说“写一份面试备忘单”、“写一份 X 教程”、“帮我准备 Y 面试题”、“出一份 X 速查”，或者想要有关特定 ML 主题的详细中文教程时使用。"
+description_zh: "围绕特定 ML/LLM 主题生成一份长篇中文面试准备速查手册——含带推导的公式、从零实现的 PyTorch 代码、对比表格，以及高频面试题（L1 必会 / L2 进阶 / L3 顶级 lab）。当用户说 '写面试 cheat sheet'、'写一份 X 教程'、'帮我准备 Y 面试题'、'出一份 X 速查'，或想要某个 ML 主题的详细中文教程时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "test-fixing"
 name_zh: "测试修复"
 description: "Run tests and systematically fix all failing tests using smart error grouping. Use when user asks to fix failing tests, mentions test failures, runs test suite and failures occur, or requests to make tests pass."
-description_zh: "运行测试并使用智能错误分组系统地修复所有失败的测试。当用户要求修复失败的测试、提及测试失败、运行测试套件并发生故障或请求使测试通过时使用。"
+description_zh: "运行测试并通过智能的错误分组系统地修复所有失败测试。当用户要求修复失败测试、提到测试失败、运行测试套件出现失败，或希望让测试通过时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

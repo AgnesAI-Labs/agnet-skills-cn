@@ -1,8 +1,8 @@
 ---
 name: "amazon-best-selling-products-finder-api-skill"
-name_zh: "Amazon 最佳卖产品查找器 API 技能"
+name_zh: "《Amazon》畅销商品查找"
 description: "This skill helps users extract structured best-selling product data from Amazon via the BrowserAct API. Agent should proactively apply this skill when users express needs like search for best selling products on Amazon, extract Amazon product data based on keywords, find top rated Amazon products, monitor Amazon competitor prices and sales, discover trending products on Amazon marketplace, extract Amazon product titles prices and ratings, gather Amazon product sales volume for market research, search Amazon best sellers in specific region, collect Amazon product reviews and promotion details, analyze Amazon product availability and badges, get Amazon product data for market analysis."
-description_zh: "该技能可帮助用户通过 BrowserAct API 从亚马逊提取结构化的畅销产品数据。当用户表达以下需求时，代理应主动应用此技能：搜索亚马逊上最畅销的产品，根据关键词提取亚马逊产品数据，查找最高评价的亚马逊产品，监控亚马逊竞争对手的价格和销售，发现亚马逊市场上的趋势产品，提取亚马逊产品标题价格和评级，收集亚马逊产品销量进行市场研究，搜索特定区域的亚马逊畅销产品，收集亚马逊产品评论和促销详细信息，分析亚马逊产品可用性和徽章，获取亚马逊产品数据进行市场分析。"
+description_zh: "本技能帮助用户通过 BrowserAct API 从 Amazon 提取结构化的畅销商品数据。当用户表达以下需求时，智能体应主动应用本技能：搜索 Amazon 畅销商品、按关键词提取 Amazon 商品数据、查找高评分 Amazon 商品、监控 Amazon 竞品价格与销量、发现 Amazon 平台上的热门商品、提取 Amazon 商品标题/价格/评分、收集 Amazon 商品销量用于市场调研、按地区搜索 Amazon 畅销榜、采集 Amazon 商品评价与促销信息、分析 Amazon 商品库存状态与徽章、获取 Amazon 商品数据用于市场分析。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

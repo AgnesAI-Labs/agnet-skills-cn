@@ -1,8 +1,8 @@
 ---
 name: "google-maps-search-api-skill"
-name_zh: "Google Maps 搜索 API 技能"
+name_zh: "《Google Maps》搜索数据采集"
 description: "This skill is designed to help users automatically extract business data from Google Maps search results. The Agent should proactively apply this skill when the user makes the following requests searching for coffee shops in a specific city, finding dentists or medical clinics nearby, tracking competitors' locations in a certain area, extracting business leads from Google Maps lists, gathering restaurant data for market research, finding hotels or accommodation options in a region, locating specific services like coworking spaces or gyms, monitoring new business openings in a neighborhood, collecting contact information and addresses for sales prospecting, analyzing price ranges and cuisines of local eateries, getting ratings and review counts for a list of businesses, exporting local business data into a CRM or database."
-description_zh: "该技能旨在帮助用户自动从 Google 地图搜索结果中提取商业数据。当用户提出以下请求时，代理应主动应用此技能：搜索特定城市的咖啡店、查找附近的牙医或医疗诊所、跟踪竞争对手在特定区域的位置、从 Google 地图列表中提取业务线索、收集餐厅数据进行市场研究、查找某个地区的酒店或住宿选择、定位联合办公空间或健身房等特定服务、监控附近的新营业场所、收集联系信息和地址以进行销售勘探、分析当地餐馆的价格范围和美食、获取评分和评论计数对于企业列表，将本地企业数据导出到 CRM 或数据库中。"
+description_zh: "本 skill 用于自动提取 Google Maps 搜索结果中的商家数据。当用户提出以下请求时，Agent 应主动应用本 skill：搜索某城市的咖啡店、查找附近的牙医或诊所、追踪某个区域内竞争对手的位置、从 Google Maps 列表中提取商家线索、为市场调研收集餐厅数据、查找某地区的酒店或住宿、定位联合办公空间或健身房等特定服务、监控社区内新开业的商家、为销售拓展收集联系方式与地址、分析本地餐馆的价格区间和菜系、获取一批商家的评分和评论数，或把本地商家数据导出到 CRM 或数据库。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

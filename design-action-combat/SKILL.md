@@ -1,8 +1,8 @@
 ---
 name: "design-action-combat"
-name_zh: "设计行动战斗"
+name_zh: "动作战斗设计"
 description: "Design, implement, tune, or test readable tactical action combat for web games. Use for attack timing, guard and dodge windows, hit contact, posture, lock-on, weapons, boss phases, combat feedback, and deterministic combat tests."
-description_zh: "设计、实现、调整或测试网页游戏的可读战术动作战斗。用于攻击时机、防护和闪避窗口、接触接触、姿势、锁定、武器、Boss 阶段、战斗反馈和确定性战斗测试。"
+description_zh: "为 Web 游戏设计、实现、调优或测试清晰易读的战术动作战斗。适用于攻击时机、防御与闪避窗口、命中接触、韧性、锁定、武器、Boss 阶段、战斗反馈以及确定性的战斗测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

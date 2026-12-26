@@ -1,8 +1,8 @@
 ---
 name: "twilio-communications"
-name_zh: "Twilio Communications"
+name_zh: "《Twilio》通信功能"
 description: "Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA). Covers the full spectrum from simple notifications to complex IVR systems and multi-channel authentication. Critical focus on compliance, rate limits, and error handling. Use when: twilio, send SMS, text message, voice call, phone verification."
-description_zh: "使用 Twilio 构建通信功能：短信、语音通话、WhatsApp Business API 和用户验证 (2FA)。涵盖从简单通知到复杂 IVR 系统和多渠道身份验证的全方位。重点关注合规性、速率限制和错误处理。使用时：twilio、发送短信、短信、语音通话、电话验证。"
+description_zh: "使用 Twilio 构建通信功能：SMS 短信、语音通话、WhatsApp Business API 与用户验证（2FA）。覆盖从简单通知到复杂 IVR 系统与多渠道认证的完整场景，重点关注合规、限流与错误处理。触发关键词：twilio、send SMS、text message、voice call、phone verification。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

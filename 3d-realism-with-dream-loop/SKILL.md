@@ -1,8 +1,8 @@
 ---
 name: "3d-realism-with-dream-loop"
-name_zh: "3D 现实主义梦想循环"
+name_zh: "Dream Loop 3D 写实迭代"
 description: "Raise a three.js scene toward a realism target with a scored loop, the way Andon's 3D home was pushed toward \"8 out of 10 in terms of quality and realism\". Covers a scorecard out of 10 per part, a target picture per part, rounds with before and after screenshots and a written verdict, one part changed per round, fresh blind judges and paired A/B judging, real assets where code-built ones stall (Blender-built GLBs, CC0 Poly Haven scans, skies and plants), idle progressive refinement so the still view is beautiful and motion stays cheap, a frame budget with 0 frames when idle, and an honest stop when the scores plateau. Built around Dream Loop by Anshu Chimala. Use when someone asks to make a three.js or WebGL scene more realistic, \"get everything to 8 out of 10\", \"improve every part until 8/10\", to score or judge 3D views, to run a dream loop on a scene, or to compare two builds of a model."
-description_zh: "通过评分循环将 3.js 场景提升到现实主义目标，Andon 的 3D 主页在质量和现实主义方面被推向“满分 8 分”。涵盖每个部分 10 分的记分卡、每个部分一张目标图片、带有前后屏幕截图和书面判决的轮次、每轮更改一个部分、新鲜的盲评和配对 A/B 判断、代码构建的停滞的真实资产（Blender 构建的 GLB、CC0 Poly Haven 扫描、天空和植物）、闲置渐进细化，使静态视图美观且运动保持便宜、闲置时 0 帧的帧预算以及得分时诚实的停止高原。由 Anshu Chimala 围绕 Dream Loop 建造。当有人要求使 Three.js 或 WebGL 场景更加真实、“将所有内容都达到 10 分之 8”、“改进每个部分直到 8/10”、评分或判断 3D 视图、在场景上运行梦想循环或比较模型的两个构建时使用。"
+description_zh: "借助评分循环把 three.js 场景推向写实目标，就像 Andon 的 3D 家居被推向“8 out of 10 in terms of quality and realism”那样。涵盖每个部件满分 10 分的评分卡、每个部件的目标图片、带前后截图和书面评判的多轮迭代、每轮只改动一个部件、全新的盲评评审和成对 A/B 评判、在代码构建的资产停滞时改用真实资产（用 Blender 制作的 GLB、CC0 的 Poly Haven 扫描、天空和植物）、空闲时的渐进式细化以让静帧好看且动态开销低，以及空闲时 0 帧的帧预算，并在分数进入平台期时诚实叫停。围绕 Anshu Chimala 的 Dream Loop 构建。适用于用户要求让 three.js 或 WebGL 场景更写实、说“get everything to 8 out of 10”或“improve every part until 8/10”、给 3D 视图打分或评判、对场景运行 dream loop，或比较模型的两个构建版本时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

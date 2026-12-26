@@ -1,8 +1,8 @@
 ---
 name: "hmdb-database"
-name_zh: "HMDB 数据库"
+name_zh: "《HMDB》人类代谢组数据库"
 description: "Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biomarker data, NMR/MS spectra, pathways, for metabolomics and identification."
-description_zh: "访问人类代谢组数据库（220K+ 代谢物）。按名称/ID/结构搜索，检索化学性质、生物标志物数据、NMR/MS 谱、途径，用于代谢组学和鉴定。"
+description_zh: "访问 Human Metabolome Database（HMDB，22 万+ 代谢物）。按名称、ID 或结构搜索，获取化学性质、生物标志物数据、NMR/MS 谱图、通路信息，用于代谢组学和化合物鉴定。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

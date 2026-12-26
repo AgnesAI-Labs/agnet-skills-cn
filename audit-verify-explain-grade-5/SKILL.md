@@ -1,8 +1,8 @@
 ---
 name: "audit-verify-explain-grade-5"
-name_zh: "审计验证解释一下等级 5"
+name_zh: "审查验证与通俗解释"
 description: "Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user asks to review, audit, check, verify, explain a change, explain a fix, summarize test results, validate whether something works, or translate technical findings into plain language for non-technical readers."
-description_zh: "审核工作，用具体证据验证索赔，并用简单的 5 级语言解释结果。当用户要求审查、审核、检查、验证、解释更改、解释修复、总结测试结果、验证某些内容是否有效或将技术发现翻译成简单语言以供非技术读者使用时使用。"
+description_zh: "审查工作成果、用确凿证据核验各项主张，并用小学五年级水平的通俗语言解释结果。适用于用户要求审查、审计、检查、验证、解释某项改动或修复、总结测试结果、验证功能是否有效，以及把技术发现转译给非技术读者。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

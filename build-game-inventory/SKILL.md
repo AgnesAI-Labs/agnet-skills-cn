@@ -1,8 +1,8 @@
 ---
 name: "build-game-inventory"
-name_zh: "构建游戏库存"
+name_zh: "游戏背包系统"
 description: "Build or repair game inventory, loot, equipment, tooltips, drag-and-drop, persistence, and progression systems. Use for item schemas, pickup flows, stack rules, equipment slots, atomic swaps, save migration, and no-loss regression testing."
-description_zh: "构建或修复游戏库存、战利品、设备、工具提示、拖放、持久性和进度系统。用于项目模式、拾取流程、堆栈规则、设备槽、原子交换、保存迁移和无损回归测试。"
+description_zh: "构建或修复游戏背包、战利品、装备、提示框、拖放、持久化和成长系统。适用于物品数据结构、拾取流程、堆叠规则、装备槽、原子交换、存档迁移，以及不丢物品的回归测试。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

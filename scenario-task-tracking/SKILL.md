@@ -1,8 +1,8 @@
 ---
 name: "scenario-task-tracking"
-name_zh: "Scenario 任务追踪"
+name_zh: "《Scenario》任务归因"
 description: "Use when a Scenario billed call is refused with task-id-required, when a project attributes Creative Units to tasks of the team's task tracker, when the user asks which task their generations are billed to, or when the user moves on to other work on such a project. Keywords: task_id, task tracker, task attribution, project tasks, cost attribution, time tracking, production tracking, enterprise."
-description_zh: "当场景计费呼叫被拒绝且需要任务 ID 时、当项目将创意单元归因于团队任务跟踪器的任务时、当用户询问他们的世代被计费到哪个任务时，或者当用户继续进行此类项目的其他工作时，请使用。关键词：task_id、任务跟踪器、任务归因、项目任务、成本归因、时间跟踪、生产跟踪、企业。"
+description_zh: "当 Scenario 的计费调用因 task-id-required 被拒绝、项目把 Creative Units 归因到团队任务跟踪器中的任务、用户询问其生成计费归属哪个任务，或用户在该类项目上转向其他工作时使用。关键词：task_id、任务跟踪器、任务归因、项目任务、成本归因、工时记录、制作跟踪、企业版。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

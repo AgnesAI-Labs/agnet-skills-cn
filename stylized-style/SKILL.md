@@ -1,8 +1,8 @@
 ---
 name: "stylized-style"
-name_zh: "Stylized 风格"
+name_zh: "风格化美术"
 description: "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects."
-description_zh: "Blender 的风格化艺术指导，包括形状语言、夸张、色彩和谐、NPR 渲染和手绘资源工作流程。用于非真实感游戏和动画项目。"
+description_zh: "为 Blender 提供风格化美术指导，包含形状语言、夸张表现、色彩和谐、NPR 渲染与手绘资产工作流。适用于非写实游戏与动画项目。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

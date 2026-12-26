@@ -1,8 +1,8 @@
 ---
 name: "setup-local-sdk"
-name_zh: "配置本地 SDK"
+name_zh: "本地 .NET SDK 安装"
 description: "Install a .NET SDK locally for safe preview testing, specific-version pinning, or reproducible team setups — without modifying the system-wide installation. USE FOR: trying .NET previews safely, testing specific SDK versions, installing MAUI or other workloads on a preview, updating or replacing an existing local SDK, creating reproducible team/CI install scripts, configuring global.json paths. DO NOT USE FOR: system-wide SDK installs, .NET hosts older than 10, runtime-only installs, or projects not using SDK-style commands."
-description_zh: "在本地安装 .NET SDK 以进行安全预览测试、特定版本固定或可重复的团队设置 - 无需修改系统范围的安装。用途：安全地尝试 .NET 预览版、测试特定 SDK 版本、在预览版上安装 MAUI 或其他工作负载、更新或替换现有本地 SDK、创建可重现的团队/CI 安装脚本、配置 global.json 路径。请勿用于：系统范围的 SDK 安装、版本超过 10 的 .NET 主机、仅运行时安装或不使用 SDK 样式命令的项目。"
+description_zh: "在本地安装 .NET SDK，用于安全的预览版测试、固定特定版本或可复现的团队配置——且不修改系统级安装。适用场景：安全试用 .NET 预览版、测试特定 SDK 版本、在预览版上安装 MAUI 等工作负载、更新或替换已有本地 SDK、创建可复现的团队/CI 安装脚本、配置 global.json 路径。不适用：系统级 SDK 安装、.NET 10 之前的宿主、仅安装运行时，或不使用 SDK 风格命令的项目。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "macro-regime-detector"
-name_zh: "宏政权检测器"
+name_zh: "宏观状态检测器"
 description: "Detect structural macro regime transitions (1-2 year horizon) using cross-asset ratio analysis. Analyze RSP/SPY concentration, yield curve, credit conditions, size factor, equity-bond relationship, and sector rotation to identify regime shifts between Concentration, Broadening, Contraction, Inflationary, and Transitional states. Run when user asks about macro regime, market regime change, structural rotation, or long-term market positioning."
-description_zh: "使用跨资产比率分析检测结构性宏观制度转变（1-2 年范围）。分析 RSP/SPY 集中度、收益率曲线、信贷条件、规模因素、股票-债券关系和部门轮换，以确定集中、扩大、收缩、通货膨胀和转型状态之间的制度转变。当用户询问宏观机制、市场机制变化、结构轮动或长期市场定位时运行。"
+description_zh: "通过跨资产比率分析检测结构性宏观状态转换（1–2 年时间尺度）。分析 RSP/SPY 集中度、收益率曲线、信用状况、规模因子、股债关系和板块轮动，识别集中（Concentration）、扩散（Broadening）、收缩（Contraction）、通胀（Inflationary）和过渡（Transitional）状态之间的转换。适用于用户询问宏观状态、市场状态变化、结构性轮动或长期市场定位时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "genre-open-world-sandbox"
-name_zh: "流派打开世界沙箱"
+name_zh: "开放世界沙盒品类"
 description: "Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props."
-description_zh: "Blender 中开放世界和沙盒游戏的艺术指导，包括生物群落地标、可穿越的规模和发现道具。"
+description_zh: "为开放世界与沙盒游戏提供 Blender 美术指导，包含生物群系地标、可通行的尺度与探索发现类道具。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

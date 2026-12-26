@@ -1,8 +1,8 @@
 ---
 name: "godot-resources"
-name_zh: "Godot Resources"
+name_zh: "《Godot》资源系统"
 description: "Godot 4 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading. Use for items, stats or enemy configs as data, or when editing one enemy changes every enemy or a .tres stops loading. Not for save slots (`save-systems`) or the C# version (`godot-csharp`)."
-description_zh: "Godot 4 数据驱动设计，具有自定义资源：class_name 和 @export 字段、.tres 文件、共享引用与重复_deep()、uid 和线程加载。用于项目、统计数据或敌人配置作为数据，或者当编辑一个敌人时会更改每个敌人或 .tres 停止加载。不适用于保存槽（`save-systems`）或 C# 版本（`godot-csharp`）。"
+description_zh: "用自定义 Resource 实现 Godot 4 的数据驱动设计：class_name 与 @export 字段、.tres 文件、共享引用与 duplicate_deep() 的区别、uid 以及多线程加载。适用于把物品、属性或敌人配置做成数据，或改一个敌人却影响所有敌人、.tres 无法加载的情况。不适用于存档槽（`save-systems`）或 C# 版本（`godot-csharp`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

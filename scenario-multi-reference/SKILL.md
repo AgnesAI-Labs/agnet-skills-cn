@@ -1,8 +1,8 @@
 ---
 name: "scenario-multi-reference"
-name_zh: "Scenario 多参考"
+name_zh: "《Scenario》多参考图合成"
 description: "Use when one image must be composed from several reference pictures through the Scenario MCP server, each lending one thing: the character from one, the place, pose, style, light, palette, material, outfit, or layout from others. Also when a reference leaks into the result (its object, colors, or face showing where it should not) or a reference's role is ignored. Keywords: multi-reference, reference roles, combine references, style reference, pose reference, give each picture a job."
-description_zh: "当一张图像必须通过 Scenario MCP 服务器由多张参考图片合成时使用，每张图片都提供一件事：来自一张图片的角色、来自其他图片的地点、姿势、风格、光线、调色板、材质、服装或布局。此外，当引用泄漏到结果中（其对象、颜色或脸部显示不应该出现的位置）或引用的角色被忽略时。关键词：多参考、参考角色、组合参考、风格参考、姿势参考、给每张图片分配工作。"
+description_zh: "当一张图需要通过 Scenario MCP 服务器由多张参考图合成、每张各提供一项要素时使用：角色取自一张，地点、姿势、风格、光线、配色、材质、服装或构图取自其他几张。也适用于参考内容串入结果（本不该出现的物体、颜色或人脸出现）或参考图的角色分工被忽略的情况。关键词：多参考图、参考角色分工、组合参考、风格参考、姿势参考、让每张图各司其职。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

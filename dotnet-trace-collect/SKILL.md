@@ -1,8 +1,8 @@
 ---
 name: "dotnet-trace-collect"
-name_zh: ".NET 追踪收集"
+name_zh: ".NET 跟踪数据采集"
 description: "Guide developers through capturing diagnostic artifacts to diagnose production .NET performance issues. Use when the user needs help choosing diagnostic tools, collecting performance data, or understanding tool trade-offs across different environments (Windows/Linux, .NET Framework/modern .NET, container/non-container)."
-description_zh: "指导开发人员捕获诊断工件来诊断生产 .NET 性能问题。当用户需要帮助选择诊断工具、收集性能数据或了解不同环境（Windows/Linux、.NET Framework/现代 .NET、容器/非容器）之间的工具权衡时使用。"
+description_zh: "引导开发者采集诊断产物，以诊断生产环境的 .NET 性能问题。当用户需要帮助选择诊断工具、采集性能数据，或了解不同环境（Windows/Linux、.NET Framework/现代 .NET、容器/非容器）下工具的取舍时使用。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

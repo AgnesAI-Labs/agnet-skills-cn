@@ -1,8 +1,8 @@
 ---
 name: "ride-particles-and-clouds"
-name_zh: "骑 Particles Clouds"
+name_zh: "风中粒子与云层"
 description: "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light."
-description_zh: "用于通过移动 3D 云层下方的花粉、种子或雨水进行向前运动。将气氛与地形和光线联系起来。"
+description_zh: "适用于在移动的 3D 云层下向前穿过花粉、种子或雨滴的场景。让大气效果与地形和光照相互协调。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

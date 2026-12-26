@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-coding-standards"
-name_zh: "CC 技能编程规范"
+name_zh: "编码规范与最佳实践"
 description: "Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development."
-description_zh: "TypeScript、JavaScript、React 和 Node.js 开发的通用编码标准、最佳实践和模式。"
+description_zh: "面向 TypeScript、JavaScript、React 和 Node.js 开发的通用编码规范、最佳实践与模式。"
 author: "affaan-m"
 version: "1.0"
 license: MIT

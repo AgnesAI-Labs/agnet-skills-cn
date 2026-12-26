@@ -1,8 +1,8 @@
 ---
 name: "firecrawl-search"
-name_zh: "Firecrawl 搜索"
+name_zh: "《Firecrawl》网页搜索与抓取"
 description: "Web search and page scraping via Firecrawl, returning full-page markdown. Use when user says \"firecrawl search\", \"firecrawl scrape\" or \"/firecrawl-search\"."
-description_zh: "通过 Firecrawl 进行网络搜索和页面抓取，返回整页降价。当用户说“firecrawl search”、“firecrawl scrape”或“/firecrawl-search”时使用。"
+description_zh: "通过 Firecrawl 做网页搜索和页面抓取，返回整页 markdown。当用户说 \"firecrawl search\"、\"firecrawl scrape\" 或 \"/firecrawl-search\" 时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

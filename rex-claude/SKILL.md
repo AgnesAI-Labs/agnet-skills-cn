@@ -1,8 +1,8 @@
 ---
 name: "rex-claude"
-name_zh: "霸王龙 Claude"
+name_zh: "《Rex》Claude Code 会话操控"
 description: "Open other Claude Code sessions in Rex terminal panes or tabs and drive them: launch claude in a directory, answer the workspace trust dialog, send prompts, wait for each turn by its reported status (working, done, blocked on a permission prompt), read the screen, press keys and close the pane. Use when running inside the Rex terminal (REX_SESSION is set, TERM_PROGRAM=rex) and the user wants to start, delegate to, test in, watch or control a second Claude Code session side by side, for example to test a setting or permission in a fresh session, run a task in parallel in another pane, or check what another Claude pane is doing."
-description_zh: "在 Rex 终端窗格或选项卡中打开其他 Claude 代码会话并驱动它们：在目录中启动 claude、回答工作区信任对话框、发送提示、等待每个回合的报告状态（正在运行、已完成、在权限提示上被阻止）、读取屏幕、按键并关闭窗格。当在 Rex 终端内运行（设置了 REX_SESSION，TERM_PROGRAM=rex）并且用户想要并行启动、委托、测试、监视或控制第二个 Claude Code 会话时使用，例如在新会话中测试设置或权限、在另一个窗格中并行运行任务或检查另一个 Claude 窗格正在执行的操作。"
+description_zh: "在 Rex 终端面板或标签页中打开其他 Claude Code 会话并操控它们：在某个目录启动 claude、应对工作区信任对话框、发送提示词、按上报状态（working、done、blocked on a permission prompt）等待每一轮、读取屏幕、按键并关闭面板。当运行在 Rex 终端内（设置了 REX_SESSION，TERM_PROGRAM=rex）且用户想要并排启动、委派给、测试、观察或控制第二个 Claude Code 会话时使用，例如在全新会话中测试某个设置或权限、在另一个面板并行运行任务，或查看另一个 Claude 面板在做什么。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

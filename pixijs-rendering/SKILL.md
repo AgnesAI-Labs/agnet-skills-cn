@@ -1,8 +1,8 @@
 ---
 name: "pixijs-rendering"
-name_zh: "Pixijs 渲染"
+name_zh: "《PixiJS》渲染"
 description: "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`)."
-description_zh: "使用 PixiJS v8 构建和调试 2D 浏览器游戏渲染：异步初始化、资源加载、容器和 Sprite 场景图、指针拖动以及 v7 到 v8 迁移。当游戏或可玩广告使用 pixi.js，或在空白画布上，点击未触发或拖动停止在精灵边缘时使用。不适用于仪表板或图表、Phaser (`phaser-core`) 或 3D (` Threejs-scene-setup`)。"
+description_zh: "用 PixiJS v8 构建并调试 2D 浏览器游戏渲染：异步初始化、Assets 加载、Container 与 Sprite 场景图、指针拖拽，以及 v7 到 v8 的迁移。适用于游戏或可玩广告使用 pixi.js，或画布空白、点击不触发、拖拽停在精灵边缘的情况。不适用于仪表盘或图表、Phaser（`phaser-core`）或 3D（`threejs-scene-setup`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

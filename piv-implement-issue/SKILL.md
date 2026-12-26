@@ -1,8 +1,8 @@
 ---
 name: "piv-implement-issue"
-name_zh: "Piv 实施问题"
+name_zh: "实现问题修复"
 description: "Implement the fix for a GitHub issue from its RCA artifact (created by piv-investigate-issue) — drift-check the plan, branch, implement, add regression tests, and validate. Use after the investigation artifact exists and you're ready to fix the issue."
-description_zh: "从 RCA 工件（由 piv-investigate-issue 创建）实施 GitHub 问题的修复 — 对计划进行漂移检查、分支、实施、添加回归测试并验证。在调查工件存在并且您准备好解决问题后使用。"
+description_zh: "根据 RCA 产物（由 piv-investigate-issue 创建）实施 GitHub issue 的修复——对计划做漂移检查、建分支、实施、补充回归测试并验证。适用于调查产物已存在、你准备修复该 issue 时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

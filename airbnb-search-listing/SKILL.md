@@ -1,8 +1,8 @@
 ---
 name: "airbnb-search-listing"
-name_zh: "Airbnb 搜索上市"
+name_zh: "《Airbnb》搜索房源提取"
 description: "Extracts Airbnb accommodation search results from a destination query via SSR-embedded data, returning listing ID, URL, name, coordinates, rating, price, photos, and badge info for each result, plus pagination cursors for multi-page retrieval. Use when user mentions Airbnb search results, Airbnb listings, vacation rental search, short-term rental listings, scrape Airbnb, get Airbnb data, find rentals on Airbnb, Airbnb destination search, Airbnb property list, Airbnb stays search, Airbnb accommodation results, pull Airbnb listings, collect Airbnb search data, Airbnb scraper, Airbnb search page extraction, Airbnb search by destination."
-description_zh: "通过 SSR 嵌入数据从目的地查询中提取 Airbnb 住宿搜索结果，返回每个结果的列表 ID、URL、名称、坐标、评级、价格、照片和徽章信息，以及用于多页检索的分页光标。当用户提及 Airbnb 搜索结果、Airbnb 列表、度假租赁搜索、短期租赁列表、抓取 Airbnb、获取 Airbnb 数据、在 Airbnb 上查找出租屋、Airbnb 目的地搜索、Airbnb 房产列表、Airbnb 住宿搜索、Airbnb 住宿结果、拉取 Airbnb 列表、收集 Airbnb 搜索数据、Airbnb 抓取、Airbnb 搜索页面提取、按目的地进行 Airbnb 搜索时使用。"
+description_zh: "通过 SSR 内嵌数据，按目的地查询提取 Airbnb 住宿搜索结果，为每条结果返回房源 ID、URL、名称、坐标、评分、价格、照片与徽章信息，并附带用于多页抓取的分页游标。当用户提到 Airbnb search results、Airbnb listings、vacation rental search、short-term rental listings、scrape Airbnb、get Airbnb data、find rentals on Airbnb、Airbnb destination search、Airbnb property list、Airbnb stays search、Airbnb accommodation results、pull Airbnb listings、collect Airbnb search data、Airbnb scraper、Airbnb search page extraction、Airbnb search by destination 时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "compare-site-configurations"
-name_zh: "比较站点 Configurations"
+name_zh: "《Power Pages》站点配置对比"
 description: "Compare Power Pages site configurations between two environments, such as dev, test and production, or between a local download and the live site, and explain which differences change site behavior. Use when a site works in one environment but not another (for example, works in dev but fails in test), to check configuration drift before promoting or deploying, or to see what changed between two sites. Produces a shareable HTML report and a JSON file that VS Code can import."
-description_zh: "比较两种环境（例如开发、测试和生产）之间或本地下载和实时站点之间的 Power Pages 站点配置，并解释哪些差异会改变站点行为。当站点在一种环境中工作但在另一种环境中工作时（例如，在开发中工作但在测试中失败）时使用，以在升级或部署之前检查配置偏差，或查看两个站点之间发生了什么变化。生成可共享的 HTML 报告和 VS Code 可以导入的 JSON 文件。"
+description_zh: "对比两个环境之间的 Power Pages 站点配置，例如 dev、test 与生产环境之间，或本地下载与线上站点之间，并说明哪些差异会改变站点行为。适用于站点在一个环境正常、在另一个环境异常（例如 dev 正常但 test 失败）、在提升或部署前检查配置漂移，或想了解两个站点之间有什么变化时。产出可分享的 HTML 报告和可由 VS Code 导入的 JSON 文件。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

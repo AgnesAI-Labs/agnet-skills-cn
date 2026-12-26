@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-rigging"
-name_zh: "Scenario Blender 索具"
+name_zh: "《Scenario》Blender 绑定"
 description: "Use when rigging a character, creature or prop in Blender through Python: \"rig this character\", Rigify metarig fitting or generation errors, automatic weights or \"Bone Heat Weighting failed\", weight painting fixes, clothes that do not follow, IK/FK switch, foot roll, twist bones, drivers and custom properties, corrective shape keys, a stylized face rig, ARKit 52 blend shapes or viseme shape keys for face capture, lip sync or a game engine, a mechanical or hard-surface rig, or testing how a rig deforms."
-description_zh: "通过 Python 在 Blender 中装备角色、生物或道具时使用：“装备此角色”、Rigify 元装备拟合或生成错误、自动权重或“骨骼热加权失败”、权重绘制修复、不跟随的衣服、IK/FK 开关、脚滚动、扭曲骨骼、驱动程序和自定义属性、校正形状键、风格化的面部装备、ARKit 52 混合形状或用于面部捕捉的视位形状键、唇形同步或游戏引擎、机械或硬表面装备，或测试装备如何变形。"
+description_zh: "当要通过 Python 在 Blender 中为角色、生物或道具绑定时使用：「rig this character」、Rigify metarig 适配或生成报错、自动权重或「Bone Heat Weighting failed」、权重绘制修复、衣服不跟随、IK/FK 切换、脚部滚动、扭转骨骼、驱动器与自定义属性、修正形态键、风格化面部绑定、用于面部捕捉/口型同步/游戏引擎的 ARKit 52 blend shapes 或 viseme 形态键、机械或硬表面绑定，或测试绑定的变形效果。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

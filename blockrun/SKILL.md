@@ -1,8 +1,8 @@
 ---
 name: "blockrun"
-name_zh: "Blockrun"
+name_zh: "《BlockRun》外部模型调用"
 description: "Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models (\"blockrun\", \"use grok\", \"use gpt\", \"dall-e\", \"deepseek\")"
-description_zh: "当用户需要 Claude 缺乏的功能（图像生成、实时 X/Twitter 数据）或明确请求外部模型（“blockrun”、“use grok”、“use gpt”、“dall-e”、“deepseek”）时使用"
+description_zh: "在用户需要 Claude 不具备的能力（图像生成、实时 X/Twitter 数据），或明确要求使用外部模型（“blockrun”、“use grok”、“use gpt”、“dall-e”、“deepseek”）时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "factory-recover"
-name_zh: "工厂恢复"
+name_zh: "《Factory》中断恢复"
 description: "Experimental workflow for finding and resuming interrupted coding runs. Use after an agent host restart or an interrupted automation."
-description_zh: "用于查找和恢复中断的编码运行的实验工作流程。在代理主机重新启动或自动化中断后使用。"
+description_zh: "用于找出并恢复被中断的编码运行的实验性工作流。适用于智能体宿主机重启或自动化被中断之后。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

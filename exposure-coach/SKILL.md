@@ -1,8 +1,8 @@
 ---
 name: "exposure-coach"
-name_zh: "曝光教练"
+name_zh: "市场敞口教练"
 description: "Generate a one-page Market Posture summary with net exposure ceiling, growth-vs-value bias, participation breadth, and new-entry-allowed vs cash-priority recommendation by integrating signals from breadth, regime, and flow analysis skills."
-description_zh: "通过整合来自广度、制度和流量分析技能的信号，生成一页市场态势摘要，其中包括净敞口上限、增长与价值偏差、参与广度以及新进入允许与现金优先推荐。"
+description_zh: "整合宽度、市场状态和资金流分析技能发出的信号，生成一页纸的市场姿态摘要，包含净敞口上限、成长与价值偏好、参与广度，以及允许新开仓还是优先保留现金的建议。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

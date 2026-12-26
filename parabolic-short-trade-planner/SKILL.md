@@ -1,8 +1,8 @@
 ---
 name: "parabolic-short-trade-planner"
-name_zh: "抛物线短交易规划器"
+name_zh: "抛物线做空计划器"
 description: "Screen US equities for parabolic exhaustion patterns and generate conditional pre-market short plans, then evaluate intraday trigger fires from live 5-min bars. Phase 1 daily 5-factor scorer (MA extension / acceleration / volume climax / range expansion / liquidity), Phase 2 per-candidate plans for ORL break / first-red 5-min / VWAP fail with explicit borrow / SSR / manual-confirmation gating, Phase 3 one-shot intraday FSM that detects trigger fires and resolves concrete share counts. Covers Phase 1 + Phase 2 + Phase 3."
-description_zh: "筛选美国股市的抛物线耗尽模式并制定有条件的盘前空头计划，然后评估实时 5 分钟柱线的盘中触发点。第一阶段每日 5 因素记分器（MA 扩展/加速/交易量高潮/范围扩展/流动性），第二阶段每个候选人的 ORL 突破/第一红 5 分钟/VWAP 计划因显式借用/SSR/手动确认门控而失败，第三阶段一次性盘中 FSM 检测触发触发并解决具体份额计数。涵盖第一期+第二期+第三期。"
+description_zh: "在美股中筛选抛物线式衰竭形态，生成有条件限制的盘前做空计划，并根据实时 5 分钟 K 线评估盘中触发。第 1 阶段为日线 5 因子评分（均线乖离 / 加速度 / 成交量高潮 / 振幅扩张 / 流动性）；第 2 阶段为每个候选生成计划，涵盖 ORL 跌破 / 首根 5 分钟阴线 / VWAP 跌破，并明确施加借券、SSR 和人工确认等门槛；第 3 阶段为一次性的盘中 FSM，检测触发是否发生并确定具体股数。涵盖第 1、2、3 阶段。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

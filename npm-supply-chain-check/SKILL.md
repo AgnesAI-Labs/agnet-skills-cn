@@ -1,8 +1,8 @@
 ---
 name: "npm-supply-chain-check"
-name_zh: "NPM 供应链链检查"
+name_zh: "npm 供应链安全检查"
 description: "Check whether an npm package is safe to install before adding or upgrading it — known malware, vulnerabilities for the exact version, recent publisher or maintainer changes (the account-takeover pattern behind ua-parser-js, event-stream and the 2025 chalk/debug compromise), missing or mismatched publish provenance, install scripts, and typosquat names. Use when the user or the agent is about to run npm/pnpm/yarn/bun install or add a dependency, asks \"is X safe,\" \"was X compromised,\" \"can I trust this package,\" or names a package that looks suspicious. Works with plain npm and curl; uses the free npmscan MCP server for deeper checks when it is connected."
-description_zh: "在添加或升级之前检查 npm 软件包是否可以安全安装 - 已知的恶意软件、确切版本的漏洞、最近的发布者或维护者更改（ua-parser-js、事件流和 2025 chalk/debug 泄露背后的帐户接管模式）、丢失或不匹配的发布来源、安装脚本和误植名称。当用户或代理即将运行 npm/pnpm/yarn/bun install 或添加依赖项、询问“X 是否安全”、“X 是否受到威胁”、“我可以信任此包”或命名看起来可疑的包时使用。适用于普通 npm 和curl；连接时使用免费的 npmsca​​n MCP 服务器进行更深入的检查。"
+description_zh: "在添加或升级之前检查 npm 包是否安全可安装——包括已知恶意软件、精确版本对应的漏洞、近期发布者或维护者变更（ua-parser-js、event-stream 以及 2025 年 chalk/debug 被入侵事件背后的账号接管模式）、缺失或不匹配的发布来源证明、安装脚本和仿冒包名（typosquat）。当用户或智能体即将执行 npm/pnpm/yarn/bun install 或 add 依赖、询问 “is X safe”、“was X compromised”、“can I trust this package”，或提到看似可疑的包名时使用。纯 npm 和 curl 即可工作；连上后可借助免费的 npmscan MCP 服务器做更深入检查。"
 author: "salemalem"
 version: "1.0"
 license: MIT

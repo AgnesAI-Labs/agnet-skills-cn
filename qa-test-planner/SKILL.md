@@ -1,8 +1,8 @@
 ---
 name: "qa-test-planner"
-name_zh: "QA 测试规划器"
+name_zh: "QA 测试规划"
 description: "Generate comprehensive test plans, manual test cases, regression test suites, and bug reports for QA engineers. Includes Figma MCP integration for design validation."
-description_zh: "为 QA 工程师生成全面的测试计划、手动测试用例、回归测试套件和错误报告。包括用于设计验证的 Figma MCP 集成。"
+description_zh: "为 QA 工程师生成全面的测试计划、手工测试用例、回归测试套件和缺陷报告。包含用于设计校验的 Figma MCP 集成。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

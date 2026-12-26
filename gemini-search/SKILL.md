@@ -1,8 +1,8 @@
 ---
 name: "gemini-search"
-name_zh: "Gemini 搜索"
+name_zh: "《Gemini》文献搜索"
 description: "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes."
-description_zh: "通过 Gemini 搜索研究论文以发现广泛的文献。当用户说“Gemini 搜索”、“Gemini 论文”、“使用 Gemini 搜索”，或者想要在 arXiv/Semantic Sc​​holar 索引之外进行人工智能驱动的文献发现时使用。"
+description_zh: "通过 Gemini 搜索研究论文，用于广泛文献发现。当用户说 \"gemini search\"、\"gemini papers\"、\"search with gemini\"，或想要超越 arXiv/Semantic Scholar 索引的 AI 驱动文献发现时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

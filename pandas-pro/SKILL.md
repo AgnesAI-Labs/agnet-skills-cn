@@ -1,8 +1,8 @@
 ---
 name: "pandas-pro"
-name_zh: "Pandas 亲"
+name_zh: "《Pandas》数据分析"
 description: "Performs pandas DataFrame operations for data analysis, manipulation, and transformation. Use when working with pandas DataFrames, data cleaning, aggregation, merging, or time series analysis. Invoke for data manipulation tasks such as joining DataFrames on multiple keys, pivoting tables, resampling time series, handling NaN values with interpolation or forward-fill, groupby aggregations, type conversion, or performance optimization of large datasets."
-description_zh: "执行 pandas DataFrame 操作以进行数据分析、操作和转换。在使用 pandas DataFrame、数据清理、聚合、合并或时间序列分析时使用。调用数据操作任务，例如在多个键上连接 DataFrame、数据透视表、时间序列重采样、通过插值或前向填充处理 NaN 值、groupby 聚合、类型转换或大型数据集的性能优化。"
+description_zh: "对 Pandas DataFrame 执行数据分析、数据加工与转换操作。适用于使用 Pandas DataFrame 做数据清洗、聚合、合并或时间序列分析的场景。调用后可处理多键 join、透视表、时间序列重采样、用插值或前向填充处理 NaN、groupby 聚合、类型转换，以及大数据集性能优化等数据操作任务。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

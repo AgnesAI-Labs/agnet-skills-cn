@@ -1,8 +1,8 @@
 ---
 name: "migrate-webapi-selectall"
-name_zh: "迁移 Web API Selectall"
+name_zh: "《Power Pages》Web API 通配符迁移"
 description: "Reviews and migrates deprecated wildcard (*) values in Power Pages Web API fields site settings to least-privilege explicit Dataverse columns. Use whenever a user mentions Web API wildcard or select-all remediation, fields settings containing *, data-exposure review, wildcard deprecation readiness, or Web API failures after wildcard retirement. Applies to both non-SPA sites using HTML, CSS, JavaScript, Liquid, and downloaded YAML, and SPA sites using React, Vue, Angular, Astro, or TypeScript. The agent must inspect every source Web API call and consumer, report exact fixes for every wildcard, report every already-explicit configuration, apply approved edits, and verify no wildcard remains."
-description_zh: "检查 Power Pages Web API 字段站点设置中已弃用的通配符 (*) 值并将其迁移到权限最低的显式 Dataverse 列。每当用户提到 Web API 通配符或全选修复、包含 * 的字段设置、数据暴露审查、通配符弃用准备情况或通配符停用后 Web API 失败时使用。适用于使用 HTML、CSS、JavaScript、Liquid 和下载的 YAML 的非 SPA 网站，以及使用 React、Vue、Angular、Astro 或 TypeScript 的 SPA 网站。代理必须检查每个源 Web API 调用和使用者，报告每个通配符的确切修复，报告每个已经显式的配置，应用批准的编辑，并验证没有保留通配符。"
+description_zh: "审查并迁移 Power Pages Web API 的 fields 站点设置中已弃用的通配符（*）值，改为最小权限的显式 Dataverse 列。适用于用户提及 Web API 通配符或全选（select-all）整改、包含 * 的 fields 设置、数据暴露审查、通配符弃用准备，或通配符退役后 Web API 失败时。适用于使用 HTML、CSS、JavaScript、Liquid 和已下载 YAML 的非 SPA 站点，以及使用 React、Vue、Angular、Astro 或 TypeScript 的 SPA 站点。智能体必须检查每一个源 Web API 调用及调用方，为每个通配符报告确切的修复方案，报告所有已显式配置的地方，应用已批准的修改，并验证未残留任何通配符。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

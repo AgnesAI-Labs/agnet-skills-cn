@@ -1,8 +1,8 @@
 ---
 name: "experiment-audit"
-name_zh: "实验审计"
+name_zh: "实验诚信审计"
 description: "Audit experiment integrity before claiming results. Uses cross-model review (external reviewer backend) to check for fake ground truth, score normalization fraud, phantom results, and insufficient scope. Use when user says \"审计实验\", \"check experiment integrity\", \"audit results\", \"实验诚实度\", or after experiments complete before writing claims."
-description_zh: "在声明结果之前审核实验的完整性。使用跨模型审核（外部审核者后端）来检查虚假事实、分数标准化欺诈、虚假结果和范围不足。当用户说出“审计实验”、“检查实验完整性”、“审计结果”、“实验诚实度”时或实验完成后撰写索赔之前使用。"
+description_zh: "在声称结果之前审计实验完整性。使用跨模型评审（外部评审后端）检查虚假 ground truth、分数归一化作弊、幽灵结果和范围不足。当用户说 \"审计实验\"、\"check experiment integrity\"、\"audit results\"、\"实验诚实度\"，或实验完成后撰写声明之前使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "pb-api-rules"
-name_zh: "PB API Rules"
+name_zh: "《PocketBase》API 规则"
 description: "API rules and filter expressions for PocketBase access control. Use when setting permissions, writing filter expressions, configuring who can access what, or debugging 403/404 responses. Covers all 5 rule types, filter syntax, operators, request/collection macros, and field modifiers."
-description_zh: "PocketBase 访问控制的 API 规则和过滤器表达式。在设置权限、编写过滤器表达式、配置谁可以访问什么或调试 403/404 响应时使用。涵盖所有 5 种规则类型、过滤器语法、运算符、请求/集合宏和字段修饰符。"
+description_zh: "PocketBase 访问控制的 API 规则与过滤表达式。适用于设置权限、编写过滤表达式、配置谁能访问什么，或排查 403/404 响应时。涵盖全部 5 种规则类型、过滤语法、运算符、request/collection 宏与字段修饰符。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

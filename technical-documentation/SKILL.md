@@ -1,8 +1,8 @@
 ---
 name: "technical-documentation"
-name_zh: "技术性的文档"
+name_zh: "技术文档撰写"
 description: "Load before you write, fix or review developer docs: a README, how-to, tutorial, API reference, changelog or migration guide, even when the user supplies all the facts. Use for \"write a README\", \"rewrite this page\" or \"our docs are confusing\". Marketing copy: storybrand-messaging."
-description_zh: "在编写、修复或查看开发人员文档之前加载：自述文件、操作方法、教程、API 参考、变更日志或迁移指南，即使用户提供了所有事实。用于“编写自述文件”、“重写此页面”或“我们的文档令人困惑”。营销文案：storybrand-messaging。"
+description_zh: "在撰写、修复或评审开发者文档——README、操作指南、教程、API 参考、changelog 或迁移指南——之前加载，即使用户已给出全部事实也应加载。适用于「写个 README」「重写这一页」「我们的文档让人看不懂」。营销文案请参考 storybrand-messaging。"
 author: "wondelai"
 version: "1.3.1"
 license: MIT

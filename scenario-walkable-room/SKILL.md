@@ -1,8 +1,8 @@
 ---
 name: "scenario-walkable-room"
-name_zh: "Scenario 适合步行房间"
+name_zh: "《Scenario》可行走房间"
 description: "Use when one interior photo, uploaded or generated on Scenario, should become a room a visitor walks into in a web browser and plays with: props lifted out of the photo and rebuilt as 3D objects to grab, throw, and hear land, inside a Gaussian splat world, or restyled variants of one room. Keywords: image-blaster, walkable room, photo to 3D room, clean plate, object cut-out, splat world, physics props, grab and throw, impact sounds, heightfield collision."
-description_zh: "当在场景中上传或生成的一张室内照片应该成为访问者在网络浏览器中走进并玩耍的房间时使用：从照片中取出道具并重新构建为 3D 对象，以便在高斯溅射世界或一个房间的重新设计变体中抓取、投掷和听到地面声音。关键词：图像冲击器、可步行房间、照片到 3D 房间、干净的板、物体剪切、splat 世界、物理道具、抓取和投掷、冲击声音、高度场碰撞。"
+description_zh: "当一张上传到 Scenario 或由 Scenario 生成的室内照片要变成一个访客可在网页浏览器中走进去并互动的房间时使用：从照片中抠出道具并重建为可抓取、抛掷、落地有声的 3D 物体，置于高斯 splat 世界中，或制作同一房间的不同风格变体。关键词：image-blaster、可步行房间、照片转 3D 房间、干净背景板、物体抠图、splat 世界、物理道具、抓取与投掷、撞击音效、高度场碰撞。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "lean-ux"
-name_zh: "精益 UX"
+name_zh: "《Lean UX》设计方法"
 description: "Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for \"we keep arguing about designs\", \"nobody reads our specs\". Business idea or MVP: lean-startup."
-description_zh: "在解决设计辩论、将设计理念转变为快速测试、进行小组草图会议或将用户研究纳入冲刺之前加载，即使给出了所有事实。用于“我们一直在争论设计”、“没有人阅读我们的规格”。商业理念或 MVP：精益创业。"
+description_zh: "在结束设计争论、把设计想法做成快速验证、组织集体草绘，或把用户研究塞进 sprint 之前加载，即使已给出全部事实也应加载。适用于「我们总在设计上吵」「没人看我们的规格文档」。商业想法或 MVP 请参考 lean-startup。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

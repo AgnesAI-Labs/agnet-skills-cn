@@ -1,8 +1,8 @@
 ---
 name: "scenario-video"
-name_zh: "Scenario 视频"
+name_zh: "《Scenario》视频生成与编辑"
 description: "Use when generating or editing video on Scenario via MCP: text-to-video, a music video from a song, image-to-video (still animation, frame anchors), motion prompting, lipsync and talking avatars, dubbing a clip, video upscale to 4K, prompt-based editing, trim, split, concat, extend, reframe, resize, background removal, frame or audio extraction, long video jobs, or a clip over a duration limit. Keywords: txt2video, img2video, video2video, audio2video, I2V, T2V, V2V, localization."
-description_zh: "通过 MCP 在场景上生成或编辑视频时使用：文本到视频、歌曲的音乐视频、图像到视频（静态动画、帧锚点）、动作提示、口型同步和说话化身、配音剪辑、视频升级到 4K、基于提示的编辑、修剪、分割、连接、扩展、重构、调整大小、背景删除、帧或音频提取、长视频作业或超过持续时间限制的剪辑。关键词：txt2video、img2video、video2video、audio2video、I2V、T2V、V2V、本地化。"
+description_zh: "当需要通过 MCP 在 Scenario 上生成或编辑视频时使用：文生视频、用一首歌做音乐视频、图生视频（静帧动画、帧锚点）、运动提示、对口型与说话头像、给片段配音、视频放大到 4K、基于提示词的编辑、裁剪、分割、拼接、延长、重新构图、调整尺寸、去背景、抽帧或抽音频、长视频任务，或片段超出时长限制。关键词：txt2video、img2video、video2video、audio2video、I2V、T2V、V2V、本地化。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

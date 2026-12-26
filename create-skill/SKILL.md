@@ -2,7 +2,7 @@
 name: "create-skill"
 name_zh: "创建技能"
 description: "Scaffolds new agent skills for the dotnet/skills repository. Use when creating a new skill, generating SKILL.md files, writing a skill description that the runtime will actually route to, or setting up skill directory structures. Handles frontmatter generation, section templates, and validation guidance. Do not use for fixing a skill that already fails its evaluation (use improve-skill-quality) or for writing eval.yaml (use create-skill-test)."
-description_zh: "为 dotnet/skills 存储库搭建新的代理技能。在创建新技能、生成 SKILL.md 文件、编写运行时实际路由到的技能描述或设置技能目录结构时使用。处理前言生成、章节模板和验证指南。请勿用于修复已失败评估的技能（使用 Improve-skill-quality）或编写 eval.yaml（使用 create-skill-test）。"
+description_zh: "为 dotnet/skills 仓库搭建新的智能体技能脚手架。适用于创建新技能、生成 SKILL.md 文件、撰写运行时真正会路由到的技能描述，或搭建技能目录结构。处理 frontmatter 生成、章节模板与校验指引。不适用于修复已经评测失败的技能（改用 improve-skill-quality），也不适用于编写 eval.yaml（改用 create-skill-test）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

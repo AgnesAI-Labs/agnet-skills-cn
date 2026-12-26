@@ -1,8 +1,8 @@
 ---
 name: "align-diagonal-guides"
-name_zh: "对齐对角线指南"
+name_zh: "斜向辅助线对齐"
 description: "Align vertical guide lines to responsive content edges. Join them with mirrored SVG diagonals, precisely centered outline squares and unobtrusive line entrances."
-description_zh: "将垂直引导线与响应内容边缘对齐。将它们与镜像 SVG 对角线、精确居中的轮廓方块和不显眼的线条入口结合起来。"
+description_zh: "把垂直辅助线对齐到响应式内容的边缘。用镜像的 SVG 斜线连接它们，并加入精确居中的描边方块和不打扰视线的线条入场动画。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

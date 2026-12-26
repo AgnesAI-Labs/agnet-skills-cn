@@ -1,8 +1,8 @@
 ---
 name: "comic-book-style"
-name_zh: "漫画书风格"
+name_zh: "美漫风格"
 description: "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing."
-description_zh: "Blender 的漫画书和图画小说艺术指导，具有墨线强调、半色调提示和高对比度框架。"
+description_zh: "用于 Blender 的漫画与图像小说美术指导，强调墨线、半调网点线索和高对比构图。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

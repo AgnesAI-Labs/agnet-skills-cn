@@ -1,8 +1,8 @@
 ---
 name: "cloud-run-basics"
-name_zh: "云跑 Basics"
+name_zh: "《Cloud Run》基础"
 description: "Manages Cloud Run services, jobs, and worker pools. Use when you need to deploy applications responding to HTTP requests (services), run event-triggered or scheduled tasks (jobs), or handle always-on pull-based background processing (worker pools)."
-description_zh: "管理 Cloud Run 服务、作业和工作人员池。当您需要部署响应 HTTP 请求（服务）的应用程序、运行事件触发或计划任务（作业）或处理始终在线的基于拉取的后台处理（工作池）时使用。"
+description_zh: "管理 Cloud Run 服务、作业和 worker 池。适用于需要部署响应 HTTP 请求的应用（services）、运行事件触发或定时任务（jobs），或处理常驻的拉取式后台处理（worker pools）时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

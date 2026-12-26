@@ -2,7 +2,7 @@
 name: "tdd-workflow"
 name_zh: "TDD 工作流"
 description: "Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle."
-description_zh: "测试驱动开发工作流程原则。红-绿-重构循环。"
+description_zh: "测试驱动开发（TDD）工作流原则，即 RED-GREEN-REFACTOR 循环。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

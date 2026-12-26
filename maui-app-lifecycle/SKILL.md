@@ -1,8 +1,8 @@
 ---
 name: "maui-app-lifecycle"
-name_zh: "MAUI 应用 Lifecycle"
+name_zh: "《.NET MAUI》应用生命周期"
 description: ".NET MAUI app lifecycle guidance — the four app states, cross-platform Window lifecycle events (Created, Activated, Deactivated, Stopped, Resumed, Destroying), platform-specific lifecycle mapping, backgrounding and resume behavior, and state-preservation patterns. USE FOR: \"app lifecycle\", \"window lifecycle events\", \"save state on background\", \"resume app\", \"OnStopped\", \"OnResumed\", \"backgrounding\", \"deactivated event\", \"ConfigureLifecycleEvents\", \"platform lifecycle hooks\". DO NOT USE FOR: navigation events (use maui-shell-navigation), dependency injection setup (use maui-dependency-injection), platform API invocation (use conditional compilation and partial classes)."
-description_zh: ".NET MAUI 应用程序生命周期指南 — 四种应用程序状态、跨平台窗口生命周期事件（创建、激活、停用、停止、恢复、销毁）、特定于平台的生命周期映射、后台和恢复行为以及状态保存模式。用于：“应用程序生命周期”、“窗口生命周期事件”、“在后台保存状态”、“恢复应用程序”、“OnStopped”、“OnResumed”、“后台”、“停用事件”、“ConfigureLifecycleEvents”、“平台生命周期挂钩”。请勿用于：导航事件（使用 maui-shell-navigation）、依赖项注入设置（使用 maui-dependency-injection）、平台 API 调用（使用条件编译和部分类）。"
+description_zh: ".NET MAUI 应用生命周期指导——四种应用状态、跨平台的 Window 生命周期事件（Created、Activated、Deactivated、Stopped、Resumed、Destroying）、平台特定的生命周期映射、进入后台与恢复行为，以及状态保存模式。适用：“app lifecycle”、“window lifecycle events”、“save state on background”、“resume app”、“OnStopped”、“OnResumed”、“backgrounding”、“deactivated event”、“ConfigureLifecycleEvents”、“platform lifecycle hooks”。不适用于：导航事件（改用 maui-shell-navigation）、依赖注入配置（改用 maui-dependency-injection）、平台 API 调用（改用条件编译与 partial 类）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

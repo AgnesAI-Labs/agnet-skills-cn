@@ -1,8 +1,8 @@
 ---
 name: "earningswhispers"
-name_zh: "Earningswhispers"
+name_zh: "《EarningsWhispers》财报电话会记录"
 description: "Earnings transcripts completos via API publica de EarningsWhispers. Sin anti-bot, sin auth. 33,500+ stocks globales trackeados. Test ok en mas de 60 tickers, AAPL, MSFT, GGAL, SHEL, TM, VALE etc"
-description_zh: "收益记录通过 API publica de EarningsWhispers 完成。反机器人之罪，认证之罪。全球跟踪超过 33,500 只股票。测试 60 个股票代码、AAPL、MSFT、GGAL、SHEL、TM、VALE 等均正常"
+description_zh: "通过 EarningsWhispers 公开 API 获取完整财报电话会记录。无 anti-bot、无需认证。跟踪全球 33,500+ 只股票。已在 60 多个 ticker 上测试通过，如 AAPL、MSFT、GGAL、SHEL、TM、VALE 等。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

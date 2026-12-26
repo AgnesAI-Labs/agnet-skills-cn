@@ -1,8 +1,8 @@
 ---
 name: "web-performance-optimization"
-name_zh: "网页性能优化"
+name_zh: "Web 性能优化"
 description: "Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime performance"
-description_zh: "优化网站和 Web 应用程序性能，包括加载速度、Core Web Vitals、包大小、缓存策略和运行时性能"
+description_zh: "优化网站和 Web 应用的性能，包括加载速度、Core Web Vitals、包体积、缓存策略和运行时性能。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

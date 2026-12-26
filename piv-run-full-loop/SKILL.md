@@ -1,8 +1,8 @@
 ---
 name: "piv-run-full-loop"
-name_zh: "Piv 跑完整循环"
+name_zh: "全流程功能开发"
 description: "Autonomously develops a complete feature from priming through planning, execution, and commit by chaining the four core PIV-loop skills. Use when you want a full hands-off feature build from a single description."
-description_zh: "通过链接四个核心 PIV 循环技能，自主开发从启动到规划、执行和提交的完整功能。当您想要从单个描述构建完全不干涉的功能时使用。"
+description_zh: "通过串联四个核心 PIV 循环技能，自主完成一个功能的完整开发流程：从预热、规划、执行到提交。适用于你希望仅凭一段描述就完成完整、无需人工干预的功能构建时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

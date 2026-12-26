@@ -1,8 +1,8 @@
 ---
 name: "nosql-expert"
-name_zh: "Nosql 专家"
+name_zh: "NoSQL 专家模式"
 description: "Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scale systems."
-description_zh: "分布式 NoSQL 数据库（Cassandra、DynamoDB）的专家指南。重点关注心理模型、查询优先建模、单表设计以及避免大规模系统中的热分区。"
+description_zh: "面向分布式 NoSQL 数据库（Cassandra、DynamoDB）的专家指导。聚焦心智模型、查询优先建模、单表设计，以及在高规模系统中避免热点分区。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

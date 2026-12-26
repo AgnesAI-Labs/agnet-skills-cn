@@ -1,8 +1,8 @@
 ---
 name: "embedded-systems"
-name_zh: "Embedded Systems"
+name_zh: "嵌入式系统开发"
 description: "Use when developing firmware for microcontrollers, implementing RTOS applications, or optimizing power consumption. Invoke for STM32, FreeRTOS, bare-metal, power optimization, real-time systems, configure peripherals, write interrupt handlers, implement DMA transfers, debug timing issues."
-description_zh: "在开发微控制器固件、实施 RTOS 应用程序或优化功耗时使用。调用 STM32、FreeRTOS、裸机、功耗优化、实时系统、配置外设、编写中断处理程序、实现 DMA 传输、调试时序问题。"
+description_zh: "适用于开发微控制器固件、实现 RTOS 应用或优化功耗时。可用于 STM32、FreeRTOS、裸机开发、功耗优化、实时系统、配置外设、编写中断处理程序、实现 DMA 传输以及调试时序问题。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

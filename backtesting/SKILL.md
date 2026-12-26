@@ -1,8 +1,8 @@
 ---
 name: "backtesting"
-name_zh: "回测"
+name_zh: "量化回测框架"
 description: "Academic backtesting framework for quantitative research. ~30 risk and performance ratios, 10 classes of indicators, event-driven engine with 6+ strategies, MPT optimizer, forward-looking simulation with Johnson SU + t-Copula, walk-forward CV, stress testing, fundamental analysis (Altman Z, Piotroski, DuPont). All flat Python + numpy."
-description_zh: "定量研究的学术回测框架。约 30 个风险和绩效比率、10 类指标、具有 6 种以上策略的事件驱动引擎、MPT 优化器、Johnson SU + t-Copula 的前瞻性模拟、前瞻 CV、压力测试、基本面分析（Altman Z、Piotroski、DuPont）。全部都是扁平化的Python + numpy。"
+description_zh: "用于量化研究的学术级回测框架。约 30 个风险与绩效比率、10 类指标、支持 6+ 策略的事件驱动引擎、MPT 优化器、基于 Johnson SU + t-Copula 的前瞻模拟、walk-forward 交叉验证、压力测试、基本面分析（Altman Z、Piotroski、DuPont）。全部基于纯 Python + numpy。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

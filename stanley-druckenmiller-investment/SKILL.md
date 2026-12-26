@@ -1,8 +1,8 @@
 ---
 name: "stanley-druckenmiller-investment"
-name_zh: "斯坦利 Druckenmiller 投资"
+name_zh: "《Druckenmiller》策略综合"
 description: "Druckenmiller Strategy Synthesizer - Integrates 8 upstream skill outputs (Market Breadth, Uptrend Analysis, Market Top, Macro Regime, FTD Detector, VCP Screener, Theme Detector, CANSLIM Screener) into a unified conviction score (0-100), pattern classification, and allocation recommendation. Use when user asks about overall market conviction, portfolio positioning, asset allocation, strategy synthesis, or Druckenmiller-style analysis. Triggers on queries like \"What is my conviction level?\", \"How should I position?\", \"Run the strategy synthesizer\", \"Druckenmiller analysis\", \"総合的な市場判断\", \"確信度スコア\", \"ポートフォリオ配分\", \"ドラッケンミラー分析\"."
-description_zh: "Druckenmiller 策略合成器 - 将 8 个上游技能输出（市场广度、上升趋势分析、市场顶部、宏观制度、FTD 检测器、VCP 筛选器、主题检测器、CANSLIM 筛选器）集成为统一的信念评分 (0-100)、模式分类和配置推荐。当用户询问整体市场信念、投资组合定位、资产配置、策略综合或德鲁肯米勒式分析时使用。触发诸如“我的信念水平是多少？”、“我应该如何定位？”、“运行策略合成器”、“德鲁肯米勒分析”、“総合的な市场判断”、“相信度sukoa”、“ポートロォリオ配分”、“ドラッケンミラー分析”等查询。"
+description_zh: "Druckenmiller 策略综合器——整合 8 个上游技能输出（Market Breadth、Uptrend Analysis、Market Top、Macro Regime、FTD Detector、VCP Screener、Theme Detector、CANSLIM Screener），汇总为统一的信心评分（0–100）、形态分类和配置建议。适用于用户询问整体市场信心、组合定位、资产配置、策略综合或 Druckenmiller 式分析时。触发查询如 \"What is my conviction level?\"、\"How should I position?\"、\"Run the strategy synthesizer\"、\"Druckenmiller analysis\"、\"総合的な市場判断\"、\"確信度スコア\"、\"ポートフォリオ配分\"、\"ドラッケンミラー分析\"。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

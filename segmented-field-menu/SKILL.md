@@ -1,8 +1,8 @@
 ---
 name: "segmented-field-menu"
-name_zh: "分段的领域菜单"
+name_zh: "分段字段菜单"
 description: "Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer dock for an editorial landing page."
-description_zh: "创建一个嵌入的右上角导航底座，其中包含紧凑的图标和标签段、浅色选定段以及用于编辑登录页面的匹配页脚底座。"
+description_zh: "为编辑风格落地页创建内嵌于右上角的导航停靠栏，包含紧凑的图标与文字分段、浅色选中分段，以及配套的底部停靠栏。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

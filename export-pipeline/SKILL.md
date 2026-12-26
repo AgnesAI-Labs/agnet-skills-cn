@@ -1,8 +1,8 @@
 ---
 name: "export-pipeline"
-name_zh: "出口流水线"
+name_zh: "导出管线"
 description: "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP."
-description_zh: "将产品从 Blender 导出到 FBX、GLTF、OBJ、USD 和 Alembic，并通过 MCP 进行缩放、枢轴、旋转、法线、材质、动画和碰撞验证。"
+description_zh: "通过 MCP 将 Blender 资产导出为 FBX、GLTF、OBJ、USD 与 Alembic 的生产级管线，并校验缩放、轴心、旋转、法线、材质、动画与碰撞。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

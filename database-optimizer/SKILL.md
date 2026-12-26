@@ -1,8 +1,8 @@
 ---
 name: "database-optimizer"
-name_zh: "数据库优化器"
+name_zh: "数据库性能优化"
 description: "Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures."
-description_zh: "专业数据库优化器，专门从事现代性能调优、查询优化和可扩展架构。"
+description_zh: "资深数据库优化专家，专精现代性能调优、查询优化和可扩展架构。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "tanstack-query-expert"
-name_zh: "Tanstack 查询专家"
+name_zh: "《TanStack》Query 专家"
 description: "Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuration, mutations, optimistic updates, and Next.js App Router (SSR) integration."
-description_zh: "TanStack Query (React Query) 专家——异步状态管理。涵盖数据获取、过时时间配置、突变、乐观更新和 Next.js App Router (SSR) 集成。"
+description_zh: "TanStack Query（React Query）异步状态管理专家，涵盖数据获取、stale time 配置、mutation、乐观更新，以及 Next.js App Router（SSR）集成。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

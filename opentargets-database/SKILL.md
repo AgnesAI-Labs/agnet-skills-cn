@@ -1,8 +1,8 @@
 ---
 name: "opentargets-database"
-name_zh: "OpenTargets 数据库"
+name_zh: "《Open Targets》靶点数据库"
 description: "Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification."
-description_zh: "查询开放目标平台，用于目标疾病关联、药物目标发现、易处理性/安全性数据、遗传学/组学证据、已知药物，用于治疗目标识别。"
+description_zh: "查询 Open Targets Platform 的靶点-疾病关联、药物靶点发现、可成药性/安全性数据、遗传学/组学证据和已知药物，用于治疗靶点识别。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "query-expert"
-name_zh: "查询专家"
+name_zh: "SQL 查询优化"
 description: "Master SQL and database queries across multiple systems. Generate optimized queries, analyze performance, design indexes, and troubleshoot slow queries for PostgreSQL, MySQL, MongoDB, and more."
-description_zh: "掌握跨多个系统的 SQL 和数据库查询。为 PostgreSQL、MySQL、MongoDB 等生成优化查询、分析性能、设计索引并对慢速查询进行故障排除。"
+description_zh: "精通多系统的 SQL 与数据库查询。为 PostgreSQL、MySQL、MongoDB 等生成优化查询、分析性能、设计索引并排查慢查询。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

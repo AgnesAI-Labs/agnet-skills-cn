@@ -1,8 +1,8 @@
 ---
 name: "vcp-screener"
-name_zh: "VCP 筛选器"
+name_zh: "VCP 波动收缩形态筛选"
 description: "Screen S&P 500 or all US-listed stocks for Mark Minervini's Volatility Contraction Pattern (VCP), with a broader setup-candidate tier (relaxed VCP, cup with handle, short base), a Focus List and breakouts-today flags, and detect historical VCPs in a single ticker's price path. Identifies Stage 2 uptrend stocks forming tight bases with contracting volatility near breakout pivot points; in historical single-ticker mode walks a multi-year history and emits every VCP that formed with forward-outcome stats (breakout / stop-hit / timeout). Use when user requests VCP screening, Minervini-style setups, tight base patterns, volatility contraction breakout candidates, Stage 2 momentum stock scanning, or historical VCP pattern study on a specific ticker (e.g. FIX, TSLA)."
-description_zh: "筛选标准普尔 500 指数或所有美国上市股票，寻找马克·米勒维尼 (Mark Minervini) 的波动率收缩模式 (VCP)，其中包含更广泛的设置候选层级（宽松的 VCP、带柄杯、空基）、焦点列表和今日突破标志，并检测单个股票价格路径中的历史 VCP。确定第二阶段上升趋势股票形成紧密的基础，并且在突破枢轴点附近波动性收缩；在历史单代码模式下，会遍历多年历史并发出由前瞻性结果统计数据（突破/止损/超时）形成的每个 VCP。当用户请求 VCP 筛选、米勒维尼式设置、紧底模式、波动性收缩突破候选、第二阶段动量股票扫描或特定股票（例如 FIX、TSLA）的历史 VCP 模式研究时使用。"
+description_zh: "在 S&P 500 或全部美股中筛选符合 Mark Minervini 波动收缩形态（VCP）的标的，并提供更宽松的形态候选层级（放宽的 VCP、杯柄形态、短底部）、关注清单和当日突破标记，还能在单个标的的价格路径中检测历史 VCP。识别正在形成紧密底部、波动率收缩且接近突破枢轴的 Stage 2 上升趋势股票；在历史单标的模式下会遍历多年历史，输出每一个形成的 VCP 及其后续结果统计（突破 / 触及止损 / 超时）。适用于用户请求 VCP 筛选、Minervini 式形态、紧密底部形态、波动收缩突破候选、Stage 2 动量股扫描，或针对特定标的（例如 FIX、TSLA）做历史 VCP 形态研究时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

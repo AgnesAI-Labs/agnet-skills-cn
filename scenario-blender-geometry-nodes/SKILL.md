@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-geometry-nodes"
-name_zh: "Scenario Blender 几何学 Nodes"
+name_zh: "《Scenario》Blender 几何节点"
 description: "Use when building or debugging Geometry Nodes, headless or live: procedural modeling, scattering objects on a surface, arrays along a curve, repeat or for-each loops, simulation zones, 5.2 physics (cloth, colliders, forces, effectors), closures, bundles, matrices, node-group assets with gizmos. Also when a GN script links nothing, shows red links, ignores modifier inputs, loses instances in a bounding box, or a simulation resets or jumps."
-description_zh: "在构建或调试几何节点（无头或实时）时使用：程序建模、表面上的散射对象、沿曲线的阵列、重复或 for-each 循环、模拟区域、5.2 物理（布料、碰撞器、力、效应器）、闭包、束、矩阵、带有小控件的节点组资产。此外，当 GN 脚本不链接任何内容、显示红色链接、忽略修改器输入、丢失边界框中的实例或模拟重置或跳转时。"
+description_zh: "当要在 Blender 中搭建或调试 Geometry Nodes（无头或实时）时使用：程序化建模、在表面散布物体、沿曲线做阵列、repeat 或 for-each 循环、模拟区域、5.2 物理（布料、碰撞体、力、效应器）、closures、bundles、矩阵、带 gizmo 的节点组资产。也适用于 GN 脚本没连上任何东西、显示红色连线、忽略修改器输入、在包围盒中丢失实例，或模拟重置/跳变的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

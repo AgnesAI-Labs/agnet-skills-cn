@@ -1,8 +1,8 @@
 ---
 name: "stitched-full-page-capture"
-name_zh: "Stitched 完整页面捕获"
+name_zh: "拼接整页截图"
 description: "Capture or repair reliable full-page screenshots for lazy-loaded, scroll-animated, Framer, WebGL/canvas, or reveal-heavy web pages. Use when full-page screenshots are blank, gray, white, sparse, show a tiny content strip, disagree with a working scroll video, or when article evidence/section crops must be derived from a trustworthy full-page image."
-description_zh: "为延迟加载、滚动动画、Framer、WebGL/canvas 或显示量大的网页捕获或修复可靠的全页屏幕截图。当全页屏幕截图为空白、灰色、白色、稀疏、显示很小的内容条、与工作滚动视频不一致时，或者当文章证据/部分裁剪必须来自可靠的全页图像时使用。"
+description_zh: "为懒加载、滚动动画、Framer、WebGL/canvas 或大量揭示动效的网页采集或修复可靠的整页截图。适用于整页截图出现空白、灰色、纯白、内容稀疏、只有一小条内容，或与正常工作的滚动录屏不一致，以及需要从可信整页图裁出文章证据图或段落截图的场合。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

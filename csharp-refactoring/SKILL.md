@@ -1,8 +1,8 @@
 ---
 name: "csharp-refactoring"
-name_zh: "C# 重构"
+name_zh: "《C#》行为保持式重构"
 description: "Safely refactors C#/.NET code without changing behavior. USE FOR any request to refactor, rename, move, extract, inline, merge, consolidate, deduplicate, split, or modernize C# code, even a small extract, inline, or rename, or merging near-identical types; green builds miss drift in #if branches, generated partials, and reflection/config names. When a changed member is visible outside the assembly (PublicAPI.*.txt, InternalsVisibleTo, shipped package), also invoke dotnet-breaking-changes; local/private renames do not need it. Also use when a request calls a feature, bug fix, package/framework upgrade, or public nullability change a refactor and the behavior-changing part must be separated or declined. DO NOT USE FOR ordinary feature or bug fixes not presented as refactoring; standalone upgrades after reclassification (use dotnet-upgrade); adding tests; or formatting-only work."
-description_zh: "安全地重构 C#/.NET 代码而不改变行为。用于重构、重命名、移动、提取、内联、合并、合并、删除重复、拆分或现代化 C# 代码的任何请求，甚至是小型提取、内联或重命名，或合并几乎相同的类型；绿色构建会错过 #if 分支、生成的部分和反射/配置名称中的漂移。当更改的成员在程序集外部可见时（PublicAPI.*.txt、InternalsVisibleTo、发货包），还调用 dotnet-breaking-changes；本地/私有重命名不需要它。当请求调用功能、错误修复、包/框架升级或公共可空性更改重构并且必须分离或拒绝行为更改部分时，也可使用。请勿用于未作为重构呈现的普通功能或错误修复；重新分类后独立升级（使用 dotnet-upgrade）；添加测试；或仅格式化工作。"
+description_zh: "在不改变行为的前提下安全地重构 C#/.NET 代码。适用场景：任何重构、重命名、移动、抽取、内联、合并、整合、去重、拆分或现代化 C# 代码的请求，哪怕只是小小的抽取、内联或重命名，或合并近乎相同的类型；绿色构建会漏掉 #if 分支、生成的部分类以及反射/配置名称中的漂移。当被改动的成员在程序集之外可见（PublicAPI.*.txt、InternalsVisibleTo、已发布包）时，还需调用 dotnet-breaking-changes；局部/私有重命名则不需要。若请求把某项特性、Bug 修复、包/框架升级或公共可空性变更称为重构，且其中改变行为的部分需要拆分或拒绝，也使用本技能。不适用于未以重构名义提出的普通特性或 Bug 修复、重新归类后的独立升级（用 dotnet-upgrade）、添加测试或仅做格式化。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

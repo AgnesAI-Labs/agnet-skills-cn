@@ -1,8 +1,8 @@
 ---
 name: "ecommerce-listing"
-name_zh: "电商上市"
+name_zh: "电商商品列表提取"
 description: "Extract product list from any e-commerce category page, search results page, or keyword search with filters. Returns paginated product arrays with URL, name, price, currency, image, rating, review count per item. Supports URL input, keyword search, and site-scoped search with filters: price range, brand, category, minimum rating, in-stock only, and sort order. Works on Amazon, eBay, Walmart, Shopify collections, WooCommerce shops, Google Shopping, and any public product listing page. Use when: category listing, product search results, ecommerce search, search for products, filter products by price, list products from a site, price range filter, brand filter, keyword search with filters, scrape product list, product catalog extraction, get all products from category, bulk product URLs, product list scraping, category page scraper, search results scraper, multi-page product extraction."
-description_zh: "从任何电子商务类别页面、搜索结果页面或带有过滤器的关键字搜索中提取产品列表。返回分页产品数组，其中包含 URL、名称、价格、货币、图像、评级、每个项目的评论计数。支持 URL 输入、关键字搜索和带过滤器的站点范围搜索：价格范围、品牌、类别、最低评级、仅限库存和排序顺序。适用于 Amazon、eBay、Walmart、Shopify 系列、WooCommerce 商店、Google Shopping 和任何公共产品列表页面。使用场合：类别列表、产品搜索结果、电子商务搜索、搜索产品、按价格过滤产品、列出网站中的产品、价格范围过滤器、品牌过滤器、带过滤器的关键字搜索、抓取产品列表、产品目录提取、从类别中获取所有产品、批量产品 URL、产品列表抓取、类别页面抓取、搜索结果抓取、多页产品提取。"
+description_zh: "从任意电商分类页、搜索结果页或带筛选条件的关键词搜索中提取商品列表。返回分页的商品数组，每条含 URL、名称、价格、币种、图片、评分、评价数。支持 URL 输入、关键词搜索以及带筛选条件的站内搜索，筛选条件包括：价格区间、品牌、品类、最低评分、仅看有货、排序方式。适用于 Amazon、eBay、Walmart、Shopify collections、WooCommerce 商店、Google Shopping 以及任意公开的商品列表页。适用场景：品类列表、商品搜索结果、电商搜索、搜索商品、按价格筛选商品、列出某站点的商品、价格区间筛选、品牌筛选、带筛选的关键词搜索、抓取商品列表、提取商品目录、获取某品类的全部商品、批量商品 URL、商品列表抓取、分类页抓取、搜索结果抓取、多页商品提取。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

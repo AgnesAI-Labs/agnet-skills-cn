@@ -1,8 +1,8 @@
 ---
 name: "patent-review"
-name_zh: "专利审查"
+name_zh: "专利审查员评审"
 description: "Get an external patent examiner review of a patent application. Use when user says \"专利审查\", \"patent review\", \"审查意见\", \"examiner review\", or wants critical feedback on patent claims and specification."
-description_zh: "让外部专利审查员对专利申请进行审查。当用户说“专利审查”、“专利审查”、“审查意见”、“审查员审查”或希望对专利权利要求和说明书提出批评性反馈时使用。"
+description_zh: "获取专利审查员对专利申请的外部评审意见。当用户说 \"专利审查\"、\"patent review\"、\"审查意见\"、\"examiner review\"，或想要对专利权利要求与说明书的批评性反馈时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

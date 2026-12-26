@@ -1,8 +1,8 @@
 ---
 name: "deploy-site"
-name_zh: "部署站点"
+name_zh: "《Power Pages》站点部署"
 description: "Deploys an existing Power Pages site to a Power Pages environment using PAC CLI. Routes SPA sites to the existing build and upload-code-site workflow, and PAC-downloaded non-SPA (classic) sites to an isolated upload workflow with explicit data-model and website-identity checks. Handles tooling verification, authentication, environment confirmation, upload approval, and verification. Use when the user wants to deploy, upload, publish, or push either site type."
-description_zh: "使用 PAC CLI 将现有 Power Pages 站点部署到 Power Pages 环境。将 SPA 站点路由到现有的构建和上传代码站点工作流程，并将 PAC 下载的非 SPA（经典）站点路由到具有显式数据模型和网站身份检查的隔离上传工作流程。处理工具验证、身份验证、环境确认、上传批准和验证。当用户想要部署、上传、发布或推送任一网站类型时使用。"
+description_zh: "使用 PAC CLI 将现有 Power Pages 站点部署到 Power Pages 环境。SPA 站点走既有的构建并上传代码站点工作流；PAC 下载的非 SPA（经典）站点走独立的上传工作流，并带有显式的数据模型与网站标识检查。涵盖工具校验、身份验证、环境确认、上传审批和验证。适用于用户想部署、上传、发布或推送任一类站点时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

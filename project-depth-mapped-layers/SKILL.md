@@ -1,8 +1,8 @@
 ---
 name: "project-depth-mapped-layers"
-name_zh: "项目深度 Mapped Layers"
+name_zh: "深度映射图层投影"
 description: "Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Blender scenes with foreground subjects, occlusion, parallax and camera-matched material passes."
-description_zh: "从静止和注册的深度、法线、粗糙度和主题遮罩构建相机投影的 2.5D 场景。用于具有前景主体、遮挡、视差和相机匹配材质通道的图像到 Blender 场景。"
+description_zh: "用一张静帧以及配准好的深度、法线、粗糙度和主体遮罩，构建相机投影的 2.5D 场景。适用于把图像转成 Blender 场景，带前景主体、遮挡、视差以及与相机匹配的材质通道。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

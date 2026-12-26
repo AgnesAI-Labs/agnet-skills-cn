@@ -1,8 +1,8 @@
 ---
 name: "image-enhancer"
-name_zh: "图像增强子"
+name_zh: "图像增强"
 description: "Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts."
-description_zh: "通过增强分辨率、清晰度和清晰度来提高图像质量，尤其是屏幕截图的质量。非常适合为演示文稿、文档或社交媒体帖子准备图像。"
+description_zh: "通过提升分辨率、锐度与清晰度来改善图像质量，尤其适用于截图。非常适合为演示文稿、文档或社交媒体帖子准备图片。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

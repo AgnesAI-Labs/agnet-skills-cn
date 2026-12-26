@@ -1,8 +1,8 @@
 ---
 name: "genre-metroidvania-roguelike"
-name_zh: "流派 Metroidvania Roguelike"
+name_zh: "类银河恶魔城与 Roguelike 品类"
 description: "Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props."
-description_zh: "Blender 中的银河恶魔城、roguelike 和 roguelite 游戏的艺术指导，包括生物群落门、房间模块和可运行的道具。"
+description_zh: "为类银河恶魔城（metroidvania）、roguelike 与 roguelite 游戏提供 Blender 美术指导，包含生物群系关卡门、房间模块与一局游戏内可读的道具。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

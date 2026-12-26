@@ -1,8 +1,8 @@
 ---
 name: "binlog-generation"
-name_zh: "Binlog 生成"
+name_zh: "《MSBuild》二进制日志生成"
 description: "Generate MSBuild binary logs (binlogs) for build diagnostics and analysis. USE FOR: adding /bl:{} to any dotnet build, test, pack, publish, or restore command to capture a full build execution trace, prerequisite for binlog-failure-analysis and build-perf-diagnostics skills, enabling post-build investigation of errors or performance. Requires MSBuild 17.8+ / .NET 8 SDK+ for {} placeholder; PowerShell must quote the complete switch as '-bl:{}'. DO NOT USE FOR: non-MSBuild build systems (npm, Maven, CMake), analyzing an existing binlog (use binlog-failure-analysis instead), binlog MCP startup failures (use troubleshoot-binlog-mcp)."
-description_zh: "生成 MSBuild 二进制日志 (binlog) 以进行构建诊断和分析。用途：将 /bl:{} 添加到任何 dotnet 构建、测试、打包、发布或恢复命令中，以捕获完整的构建执行跟踪，这是 binlog-failure-analysis 和 build-perf-diagnostics 技能的先决条件，从而能够对错误或性能进行构建后调查。 {} 占位符需要 MSBuild 17.8+ / .NET 8 SDK+； PowerShell 必须将完整的开关引用为“-bl:{}”。请勿用于：非 MSBuild 构建系统（npm、Maven、CMake）、分析现有 binlog（改为使用 binlog-failure-analysis）、binlog MCP 启动失败（使用 Troubleshoot-binlog-mcp）。"
+description_zh: "生成 MSBuild 二进制日志（binlog）用于构建诊断与分析。适用：为任意 dotnet build、test、pack、publish 或 restore 命令添加 /bl:{}，以捕获完整的构建执行轨迹；这是 binlog-failure-analysis 与 build-perf-diagnostics 技能的前置条件；也用于构建后排查错误或性能。使用 {} 占位符需要 MSBuild 17.8+ / .NET 8 SDK+；PowerShell 中必须把整个开关加引号写成 “-bl:{}”。不适用于：非 MSBuild 构建系统（npm、Maven、CMake）、分析已有 binlog（改用 binlog-failure-analysis）、binlog MCP 启动失败（改用 troubleshoot-binlog-mcp）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

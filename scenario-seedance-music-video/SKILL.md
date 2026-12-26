@@ -1,8 +1,8 @@
 ---
 name: "scenario-seedance-music-video"
-name_zh: "Scenario Seedance 音乐视频"
+name_zh: "《Scenario》Seedance 音乐视频"
 description: "Use when turning a song, track, or audio master into a finished music video with Scenario and Seedance: planning shots against beats and sections, transcribing lyrics, generating clips that cut to music, keeping the shots' own sound while the song stays the only score, assembling a delivery over the untouched master soundtrack, or verifying the final cut. Keywords: music video, beat sync, shot list, lyric transcription, reference frames, ffmpeg assembly, Seedance."
-description_zh: "使用 Scenario 和 Seedance 将歌曲、曲目或音频母带转换为完成的音乐视频时使用：根据节拍和部分规划镜头、抄写歌词、生成切入音乐的剪辑、在歌曲保留唯一乐谱的同时保留镜头本身的声音、在未修改的主配乐上组合交付或验证最终剪辑。关键词：音乐视频、节拍同步、镜头列表、歌词转录、参考帧、ffmpeg 组件、Seedance。"
+description_zh: "当要用 Scenario 和 Seedance 把一首歌、音轨或母带做成完整音乐视频时使用：按节拍和段落规划镜头、转写歌词、生成与音乐剪辑点吻合的片段、保留镜头自身的音效而让歌曲成为唯一配乐、在未改动的母带音轨上组装成片，或校验最终剪辑。关键词：音乐视频、节拍同步、镜头清单、歌词转写、参考帧、ffmpeg 组装、Seedance。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

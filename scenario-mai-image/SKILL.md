@@ -1,8 +1,8 @@
 ---
 name: "scenario-mai-image"
-name_zh: "Scenario Mai 图像"
+name_zh: "《Scenario》MAI 图像生成"
 description: "Use when generating or editing images with Microsoft MAI Image models on Scenario via MCP: photoreal or stylized text-to-image with legible in-image typography, posters, packaging, magazine covers, ads, key art, or instruction-based editing such as text swaps, recoloring, object removal or replacement, background swaps, lighting changes, and full restyles. Keywords: MAI Image 2.5, 2.5 Pro, 2.5 Edit, 2.5 Pro Edit, Microsoft, txt2img, img2img, typography, text rendering, image edit."
-description_zh: "通过 MCP 在场景上使用 Microsoft MAI 图像模型生成或编辑图像时使用：真实照片或风格化的文本到图像，具有清晰的图像内排版、海报、包装、杂志封面、广告、关键艺术或基于指令的编辑，例如文本交换、重新着色、对象删除或替换、背景交换、照明更改和完全重新设计。关键词：MAI Image 2.5、2.5 Pro、2.5 Edit、2.5 Pro Edit、Microsoft、txt2img、img2img、排版、文本渲染、图像编辑。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Microsoft MAI Image 模型生成或编辑图像：带清晰可读图内文字排版的写实或风格化 text-to-image，海报、包装、杂志封面、广告、关键美术，或基于指令的编辑，如换文字、改色、物体移除或替换、换背景、改光照以及整体换风格。关键词：MAI Image 2.5、2.5 Pro、2.5 Edit、2.5 Pro Edit、Microsoft、txt2img、img2img、typography、text rendering、image edit。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

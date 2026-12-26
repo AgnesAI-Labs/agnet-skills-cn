@@ -1,8 +1,8 @@
 ---
 name: "algolia-search"
-name_zh: "Algolia 搜索"
+name_zh: "《Algolia》搜索集成"
 description: "Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use when: adding search to, algolia, instantsearch, search api, search functionality."
-description_zh: "Algolia 搜索实现、索引策略、React InstantSearch 和相关性调整的专家模式 使用时机：添加搜索、algolia、instantsearch、搜索 api、搜索功能。"
+description_zh: "Algolia 搜索实现的专家模式、索引策略、React InstantSearch 和相关性调优。适用场景：为项目添加搜索、algolia、instantsearch、search api、搜索功能。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

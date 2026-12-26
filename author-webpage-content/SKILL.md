@@ -1,8 +1,8 @@
 ---
 name: "author-webpage-content"
-name_zh: "作者 Webpage 内容"
+name_zh: "《Power Pages》网页内容编写"
 description: "Generates and fills the localized HTML body of an existing webpage in a PAC CLI-downloaded non-SPA Power Pages site from a resolved page-content specification. Use whenever a caller has resolved the existing webpage metadata and asks to compose, replace, append, or modify the exact localized `.webpage.copy.html` file with Design Studio-compatible sections, columns, flex containers, text, images, buttons, videos, iframes, Generative AI Search components, basic forms, lists, multistep forms, or spacers. This skill owns only HTML generation and the supplied target file; the coordinator's webpage reference workflow owns discovery, records, metadata, languages, routes, templates, navigation, and companion-file creation. Do not use for React, Angular, Vue, or Astro SPA sites."
-description_zh: "根据解析的页面内容规范生成并填充 PAC CLI 下载的非 SPA Power Pages 站点中现有网页的本地化 HTML 正文。每当调用者解析现有网页元数据并要求使用 Design Studio 兼容的部分、列、弹性容器、文本、图像、按钮、视频、iframe、生成式 AI 搜索组件、基本表单、列表、多步表单或间隔符来撰写、替换、附加或修改确切的本地化“.webpage.copy.html”文件时，即可使用。该技能仅拥有 HTML 生成和提供的目标文件；协调员的网页参考工作流程拥有发现、记录、元数据、语言、路线、模板、导航和伴随文件创建。请勿用于 React、Angular、Vue 或 Astro SPA 网站。"
+description_zh: "根据已解析的页面内容规格，为 PAC CLI 下载的非 SPA Power Pages 站点中已有网页生成并填充本地化 HTML 正文。适用于调用方已解析好现有网页元数据，并要求用兼容 Design Studio 的区块、列、弹性容器、文本、图片、按钮、视频、iframe、Generative AI Search 组件、基本窗体、列表、多步窗体或间隔符，编写、替换、追加或修改精确的本地化 `.webpage.copy.html` 文件时。本技能只负责 HTML 生成和给定目标文件；发现、记录、元数据、语言、路由、模板、导航及配套文件创建由协调方的 webpage reference 工作流负责。不适用于 React、Angular、Vue 或 Astro SPA 站点。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

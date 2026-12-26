@@ -1,8 +1,8 @@
 ---
 name: "codex-gpt-image-2-5-flare"
-name_zh: "Codex GPT 图像 2 5 耀斑"
+name_zh: "《Codex GPT Image 2.5 Flare》图像生成"
 description: "Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare, /codex-gpt-image-2-5-flare, or this built-in transparent-asset workflow. Includes alpha verification, prompt preservation, and optional project integration."
-description_zh: "使用内置 Codex 图像生成器生成或编辑图稿，尤其是透明 PNG 装饰品、游戏精灵、徽章和 UI 图形。当用户请求 GPT 2.5 Flare、/codex-gpt-image-2-5-flare 或此内置透明资产工作流程时使用。包括 alpha 验证、提示保存和可选的项目集成。"
+description_zh: "使用 Codex 内置图像生成功能生成或编辑美术作品，尤其适合透明 PNG 装饰元素、游戏精灵图、徽章和 UI 图形。适用于用户提到 GPT 2.5 Flare、/codex-gpt-image-2-5-flare，或这套内置透明素材工作流。包含 alpha 通道校验、提示词保留以及可选的项目集成。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

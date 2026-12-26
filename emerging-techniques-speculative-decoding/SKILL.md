@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-speculative-decoding"
-name_zh: "Emerging Techniques 投机的 Decoding"
+name_zh: "投机解码"
 description: "Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use when optimizing inference speed (1.5-3.6× speedup), reducing latency for real-time applications, or deploying models with limited compute. Covers draft models, tree-based attention, Jacobi iteration, parallel token generation, and production deployment strategies."
-description_zh: "使用推测性解码、Medusa 多头和前瞻解码技术加速 LLM 推理。在优化推理速度（1.5-3.6 倍加速）、减少实时应用程序的延迟或部署计算有限的模型时使用。涵盖草稿模型、基于树的注意力、雅可比迭代、并行令牌生成和生产部署策略。"
+description_zh: "使用投机解码、Medusa 多头和 lookahead 解码技术加速 LLM 推理。适用于优化推理速度（1.5-3.6× 加速）、降低实时应用延迟，或在算力有限的情况下部署模型。涵盖草稿模型、树状注意力、Jacobi 迭代、并行 token 生成和生产部署策略。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

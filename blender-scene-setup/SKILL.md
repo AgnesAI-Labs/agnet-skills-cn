@@ -1,8 +1,8 @@
 ---
 name: "blender-scene-setup"
-name_zh: "Blender 场景配置"
+name_zh: "《Blender》场景设置"
 description: "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs."
-description_zh: "按单位、命名约定、起源和集合组织 Blender 场景。审核转换和丢失的文件、附加或链接库、管理覆盖并构建资产库目录。"
+description_zh: "按单位、命名规范、原点和集合整理 Blender 场景。审计变换与丢失文件、追加或链接资产库、管理覆盖，并构建资产库目录。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

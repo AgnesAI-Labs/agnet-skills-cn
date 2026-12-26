@@ -1,8 +1,8 @@
 ---
 name: "content-brief-generator"
-name_zh: "内容简要生成器"
+name_zh: "内容简报生成"
 description: "Generate comprehensive content briefs for writers, ensuring clarity, alignment, and strategic content creation across all formats."
-description_zh: "为作者生成全面的内容简介，确保跨所有格式的清晰度、一致性和战略性内容创建。"
+description_zh: "为写作者生成全面的内容简报，确保各类内容创作方向清晰、目标对齐且具策略性。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

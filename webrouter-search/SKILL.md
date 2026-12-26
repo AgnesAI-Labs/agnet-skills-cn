@@ -1,8 +1,8 @@
 ---
 name: "webrouter-search"
-name_zh: "Webrouter 搜索"
+name_zh: "《WebRouter》网页搜索"
 description: "Search the web through WebRouter's keyless backends or read a linked public page or paper PDF as Markdown. Use on explicit request for WebRouter."
-description_zh: "通过 WebRouter 的无密钥后端搜索网络，或以 Markdown 形式阅读链接的公共页面或纸质 PDF。用于 WebRouter 的明确请求。"
+description_zh: "通过 WebRouter 的免密钥后端搜索网页，或把链接指向的公开页面、论文 PDF 读成 Markdown。仅在用户明确要求使用 WebRouter 时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

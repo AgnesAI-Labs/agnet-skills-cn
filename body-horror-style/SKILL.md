@@ -1,8 +1,8 @@
 ---
 name: "body-horror-style"
-name_zh: "身体恐怖风格"
+name_zh: "肉体恐怖风格"
 description: "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling."
-description_zh: "Blender 的身体恐怖艺术指导专注于肉体的错误、变异、融合和内心材料的故事讲述。"
+description_zh: "用于 Blender 的肉体恐怖美术指导，聚焦肉体错位感、变异、融合和内脏质感的材质叙事。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

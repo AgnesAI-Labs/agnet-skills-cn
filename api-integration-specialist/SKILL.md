@@ -2,7 +2,7 @@
 name: "api-integration-specialist"
 name_zh: "API 集成专家"
 description: "Expert in integrating third-party APIs with proper authentication, error handling, rate limiting, and retry logic. Use when integrating REST APIs, GraphQL endpoints, webhooks, or external services. Specializes in OAuth flows, API key management, request/response transformation, and building robust API clients."
-description_zh: "擅长将第三方 API 与适当的身份验证、错误处理、速率限制和重试逻辑集成。在集成 REST API、GraphQL 端点、Webhook 或外部服务时使用。专注于 OAuth 流程、API 密钥管理、请求/响应转换以及构建强大的 API 客户端。"
+description_zh: "集成第三方 API 的专家，具备合理的认证、错误处理、限流和重试逻辑。适用于集成 REST API、GraphQL 端点、webhook 或外部服务。专精 OAuth 流程、API 密钥管理、请求/响应转换和构建健壮的 API 客户端。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

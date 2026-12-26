@@ -1,8 +1,8 @@
 ---
 name: "setup-solution"
-name_zh: "配置解决方案"
+name_zh: "《Power Pages》解决方案创建"
 description: "Creates a Dataverse publisher and solution, then adds Power Pages site components to the solution for ALM and deployment management. Use when asked to: \"create solution\", \"set up solution\", \"add to solution\", \"package site into solution\", \"create publisher\", \"solutionize my site\", or \"set up ALM for my site\"."
-description_zh: "创建 Dataverse 发布者和解决方案，然后将 Power Pages 站点组件添加到解决方案以进行 ALM 和部署管理。当要求执行以下操作时使用：“创建解决方案”、“设置解决方案”、“添加到解决方案”、“将网站打包到解决方案中”、“创建发布者”、“解决我的网站问题”或“为我的网站设置 ALM”。"
+description_zh: "创建 Dataverse 发布者和解决方案，然后把 Power Pages 站点组件加入该解决方案，以便 ALM 和部署管理。适用于用户要求：\"create solution\"、\"set up solution\"、\"add to solution\"、\"package site into solution\"、\"create publisher\"、\"solutionize my site\" 或 \"set up ALM for my site\"。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "kanchi-dividend-us-tax-accounting"
-name_zh: "Kanchi 股息 Us 税务会计"
+name_zh: "《Kanchi》美股股息税务"
 description: "Provide US dividend tax and account-location workflow for Kanchi-style income portfolios. Use when users ask about qualified vs ordinary dividends, 1099-DIV interpretation, REIT/BDC distribution treatment, holding-period checks, or taxable-vs-IRA account placement decisions for dividend assets."
-description_zh: "为 Kanchi 式收入投资组合提供美国股息税和账户定位工作流程。当用户询问合格股息与普通股息、1099-DIV 解释、REIT/BDC 分配处理、持有期检查或股息资产的应税与 IRA 账户配置决策时使用。"
+description_zh: "为 Kanchi 式收益型组合提供美股股息税务与账户配置工作流。适用于用户询问合格股息与普通股息的区分、1099-DIV 解读、REIT/BDC 分派的税务处理、持有期检查，或股息资产放在应税账户还是 IRA 账户的配置决策时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

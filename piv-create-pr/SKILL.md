@@ -1,8 +1,8 @@
 ---
 name: "piv-create-pr"
-name_zh: "Piv 创建 PR"
+name_zh: "创建 PR"
 description: "Push the current feature branch and open a pull request, ready for review. Use after a ticket's implementation is committed on its own branch — it detects the base branch, pushes, opens the PR with a clear body (summary · what changed · validation status), and returns the URL to hand to a reviewer."
-description_zh: "推送当前功能分支并打开拉取请求，准备进行审核。在票证的实现在其自己的分支上提交后使用 - 它检测基础分支，推送，打开带有清晰正文的 PR（摘要·更改内容·验证状态），然后将 URL 返回给审阅者。"
+description_zh: "推送当前功能分支并创建一个待评审的 pull request。适用于某个工单的实现已提交到其独立分支之后——它会检测基础分支、推送、用清晰的正文（摘要 · 变更内容 · 验证状态）创建 PR，并返回 URL 交给评审人。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

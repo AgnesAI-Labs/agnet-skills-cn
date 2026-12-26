@@ -1,8 +1,8 @@
 ---
 name: "direct-procedural-short-films"
-name_zh: "直接程序性的短 Films"
+name_zh: "程序化短片导演"
 description: "Plan and edit a code-rendered 3D short around character intent, visual motifs, shot order and sound. Use when individually convincing shots need to tell one story."
-description_zh: "围绕角色意图、视觉主题、镜头顺序和声音规划和编辑代码渲染的 3D 短片。当单个令人信服的镜头需要讲述一个故事时使用。"
+description_zh: "围绕角色意图、视觉母题、镜头顺序和声音，规划并剪辑一部代码渲染的 3D 短片。适用于单个镜头都足够可信、却需要讲成一个故事时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

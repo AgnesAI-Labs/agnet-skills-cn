@@ -1,8 +1,8 @@
 ---
 name: "retro"
-name_zh: "Retro"
+name_zh: "迭代复盘主持"
 description: "Facilitate a structured sprint retrospective — what went well, what didn't, and prioritized action items with owners and deadlines. Use when running a retrospective, reflecting on a sprint, creating action items from team feedback, or learning how to run effective retros."
-description_zh: "促进结构化的冲刺回顾——哪些进展顺利，哪些进展不佳，并与负责人和截止日期确定行动项目的优先顺序。在进行回顾、反思冲刺、根据团队反馈创建行动项目或学习如何进行有效的回顾时使用。"
+description_zh: "主持一场结构化的 sprint 回顾会——做得好的是什么、哪里出了问题，以及带负责人和截止时间、按优先级排序的行动项。适用于组织回顾会、总结一个 sprint、根据团队反馈提炼行动项，或学习如何开好回顾会。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

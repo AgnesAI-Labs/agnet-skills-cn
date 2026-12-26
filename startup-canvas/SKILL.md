@@ -1,8 +1,8 @@
 ---
 name: "startup-canvas"
-name_zh: "Startup 画布"
+name_zh: "Startup Canvas 生成"
 description: "Generate a Startup Canvas combining Product Strategy (9 sections) and Business Model (costs + revenue) for a new product. An alternative to BMC and Lean Canvas that separates strategy from business model. Use when launching a new product or evaluating a startup concept."
-description_zh: "生成一个结合新产品的产品策略（9 个部分）和商业模式（成本 + 收入）的创业画布。 BMC 和 Lean Canvas 的替代方案，将战略与业务模型分开。在推出新产品或评估启动概念时使用。"
+description_zh: "生成 Startup Canvas，把产品战略（9 个部分）与商业模式（成本 + 收入）结合起来，用于新产品。它是 BMC 和 Lean Canvas 的替代方案，把战略与商业模式分开陈述。适用于发布新产品或评估创业概念。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

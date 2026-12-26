@@ -1,8 +1,8 @@
 ---
 name: "tailwind-patterns"
-name_zh: "Tailwind Patterns"
+name_zh: "《Tailwind》CSS 模式"
 description: "Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture."
-description_zh: "Tailwind CSS v4 原理。 CSS 优先配置、容器查询、现代模式、设计令牌架构。"
+description_zh: "Tailwind CSS v4 原则。CSS 优先配置、容器查询、现代模式和设计令牌架构。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

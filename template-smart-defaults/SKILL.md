@@ -1,8 +1,8 @@
 ---
 name: "template-smart-defaults"
-name_zh: "模板智能 Defaults"
+name_zh: "模板智能默认值"
 description: "Applies cross-parameter default rules when creating .NET projects with dotnet new, filling gaps consistently without overriding values the user set explicitly. USE FOR: choosing which target framework to pair with native AOT, deciding whether to keep HTTPS when authentication is enabled, recognizing that controllers and minimal-API flags are mutually exclusive, filling unset related parameters during project creation, explaining why a default was applied and ensuring an explicit user value is never overridden. DO NOT USE FOR: creating the project itself (use template-instantiation), finding or comparing templates (use template-discovery and template-comparison), authoring or validating custom templates (use template-authoring and template-validation)."
-description_zh: "使用 dotnet new 创建 .NET 项目时应用跨参数默认规则，一致地填补空白，而不会覆盖用户显式设置的值。用途：选择与本机 AOT 配对的目标框架，决定启用身份验证时是否保留 HTTPS，认识到控制器和最小 API 标志是互斥的，在项目创建期间填充未设置的相关参数，解释为什么应用默认值并确保永远不会覆盖显式用户值。请勿用于：创建项目本身（使用模板实例化）、查找或比较模板（使用模板发现和模板比较）、创作或验证自定义模板（使用模板创作和模板验证）。"
+description_zh: "在 dotnet new 创建 .NET 项目时应用跨参数默认规则，一致地补全未设置项，同时不覆盖用户明确指定的值。适用场景：为原生 AOT 选择搭配的目标框架、启用身份验证时决定是否保留 HTTPS、识别 controllers 与 minimal-API 标志互斥、创建项目时补全未设置的相关参数、解释默认值为何生效并确保用户明确指定的值永不被覆盖。不适用：创建项目本身（用 template-instantiation）、查找或对比模板（用 template-discovery 和 template-comparison）、编写或校验自定义模板（用 template-authoring 和 template-validation）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

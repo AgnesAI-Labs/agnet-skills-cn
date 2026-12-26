@@ -1,8 +1,8 @@
 ---
 name: "taobao-shop-catalog"
-name_zh: "Taobao 商店 Catalog"
+name_zh: "淘宝店铺商品目录"
 description: "Browse a Taobao or Tmall shop's product catalog by shopId, returning paginated product listings with itemId and title. Use when user asks to scrape a Taobao shop, get all products from a store, list items in a Taobao/Tmall shop, fetch shop catalog by userId or shopId, 采集淘宝店铺商品, 抓取淘宝店铺所有商品, 获取天猫店铺商品列表, 淘宝店铺目录, 按店铺ID采集商品. Also applies to shop inventory monitoring, competitor store analysis, and bulk itemId collection from a specific seller."
-description_zh: "通过shopId浏览淘宝或天猫商店的产品目录，返回带itemId和标题的分页产品列表。当用户请求抓取淘宝店铺、获取店铺所有商品、列出淘宝/天猫店铺商品、通过userId或shopId获取店铺目录、采集淘宝店铺商品、抓取淘宝店铺所有商品、获取天猫店铺商品列表、淘宝店铺目录、按店铺ID采集商品时使用。还适用于商店库存监控、竞争对手商店分析以及来自特定卖家的批量 itemId 收集。"
+description_zh: "按 shopId 浏览淘宝或天猫店铺的商品目录，返回分页商品列表，含 itemId 与标题。当用户要求抓取淘宝店铺、获取店铺全部商品、列出淘宝/天猫店铺商品、按 userId 或 shopId 获取店铺目录时使用，例如：采集淘宝店铺商品、抓取淘宝店铺所有商品、获取天猫店铺商品列表、淘宝店铺目录、按店铺ID采集商品。也适用于店铺库存监控、竞对店铺分析，以及从特定卖家批量收集 itemId。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "lowpoly-style"
-name_zh: "Lowpoly 风格"
+name_zh: "低多边形风格"
 description: "Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere."
-description_zh: "Blender 的低多边形艺术指导受到 PS1/PS2、Lethal Company、Mouthwashing 和 Fear to Fathom 的启发。用于可读的轮廓、最小的多边形、简单的材料和强烈的氛围。"
+description_zh: "受 PS1/PS2、《Lethal Company》、《Mouthwashing》与《Fear to Fathom》启发的 Blender 低多边形美术指导。适用于清晰的轮廓、极简多边形、简单材质与强烈的氛围。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

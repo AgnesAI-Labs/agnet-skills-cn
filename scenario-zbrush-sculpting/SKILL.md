@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-sculpting"
-name_zh: "Scenario Zbrush Sculpting"
+name_zh: "《Scenario》ZBrush 雕刻"
 description: "Use when an agent sculpts organic forms in ZBrush 2026 (sculpt a head, bust or creature in ZBrush from a sphere, ZSpheres or primitives); when blocking primary and secondary forms, choosing DynaMesh, Sculptris Pro or subdivision levels, or setting ClayBuildup, Dam_Standard, Move or TrimDynamic; when using masks, polygroups, Morph Targets or layers; or when scripted strokes miss, do nothing, come out too strong or leave marks, or a re-DynaMesh does nothing or loses polygroups."
-description_zh: "当代理在 ZBrush 2026 中雕刻有机形态时使用（在 ZBrush 中从球体、ZSphere 或图元雕刻头部、半身像或生物）；当阻挡主要和次要形式时，选择DynaMesh、Sculptris Pro或细分级别，或设置ClayBuildup、Dam_Standard、Move或TrimDynamic；使用蒙版、多边形组、变形目标或图层时；或者当脚本化的笔画丢失、不执行任何操作、表现得太强或留下痕迹时，或者重新动态网格不执行任何操作或丢失多边形组时。"
+description_zh: "智能体在 ZBrush 2026 中雕刻有机造型时使用（从球体、ZSpheres 或基本体雕刻头部、胸像或生物）；也用于铺大形与次要形体、选择 DynaMesh、Sculptris Pro 或细分级别、设置 ClayBuildup、Dam_Standard、Move 或 TrimDynamic；使用蒙版、polygroup、Morph Target 或图层；或脚本笔触偏离、无效果、过强、留下痕迹，以及重新 DynaMesh 无效果或丢失 polygroup 时。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "status"
-name_zh: "状态"
+name_zh: "《Railway》部署状态"
 description: "Check current Railway project status for this directory. Use when user asks \"railway status\", \"is it running\", \"what's deployed\", \"deployment status\", or about uptime. NOT for variables or configuration queries - use railway-environment skill for those."
-description_zh: "检查此目录当前的铁路项目状态。当用户询问“铁路状态”、“是否正在运行”、“部署了什么”、“部署状态”或有关正常运行时间时使用。不适用于变量或配置查询 - 使用铁路环境技能。"
+description_zh: "查看当前目录对应的 Railway 项目状态。当用户询问 “railway status”、“is it running”、“what's deployed”、“deployment status” 或运行时长时使用。不用于查询变量或配置——这类问题请使用 railway-environment 技能。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

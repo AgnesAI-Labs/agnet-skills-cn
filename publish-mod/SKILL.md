@@ -1,8 +1,8 @@
 ---
 name: "publish-mod"
-name_zh: "发布模组"
+name_zh: "发布源码模组"
 description: "Package and publish a source mod as a pinned Git reference. Use when someone wants to share an edit or release a new version of a mod."
-description_zh: "将源 mod 打包并发布为固定的 Git 参考。当有人想要分享编辑或发布新版本的模组时使用。"
+description_zh: "把源码 mod 打包并发布为固定版本的 Git 引用。适用于有人想分享一次改动，或发布某个 mod 的新版本时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

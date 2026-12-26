@@ -2,7 +2,7 @@
 name: "create-app"
 name_zh: "创建应用"
 description: "Load before you start a new app, test demand for it, choose its first features and structure, or judge an MVP or launch plan, even when the user supplies all the facts. Use for \"I have an app idea\" or \"help me build my app the right way\". App already live but clumsy: improve-app."
-description_zh: "在启动新应用程序、测试需求、选择其第一个功能和结构或判断 MVP 或启动计划之前进行加载，即使用户提供了所有事实。用于“我有一个应用程序想法”或“帮助我以正确的方式构建我的应用程序”。应用程序已经上线，但很笨拙：improve-app。"
+description_zh: "在启动一个新应用、验证其需求、挑选首批功能与整体结构，或评估 MVP 与上线计划之前加载，即使用户已给出全部事实也应加载。适用于「我有个应用点子」「帮我用正确的方式把我的应用做出来」。应用已上线但体验笨拙，请参考 improve-app。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

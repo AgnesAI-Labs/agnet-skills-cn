@@ -1,8 +1,8 @@
 ---
 name: "minimalist-style"
-name_zh: "极简主义风格"
+name_zh: "极简风格"
 description: "Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space."
-description_zh: "Blender 的极简主义和抽象倾向的艺术方向，具有简化的形式、有限的调色板和负空间。"
+description_zh: "为 Blender 提供极简与偏抽象的美术指导，包含简化的形态、受限的配色与留白。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

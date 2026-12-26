@@ -1,8 +1,8 @@
 ---
 name: "rag-pinecone"
-name_zh: "RAG Pinecone"
+name_zh: "《Pinecone》向量数据库"
 description: "Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + sparse), metadata filtering, and namespaces. Low latency (<100ms p95). Use for production RAG, recommendation systems, or semantic search at scale. Best for serverless, managed infrastructure."
-description_zh: "用于生产人工智能应用程序的托管矢量数据库。完全托管、自动扩展，具有混合搜索（密集 + 稀疏）、元数据过滤和命名空间。低延迟（<100ms p95）。用于大规模生产 RAG、推荐系统或语义搜索。最适合无服务器、托管基础设施。"
+description_zh: "面向生产 AI 应用的托管向量数据库。全托管、自动扩缩，支持混合检索（稠密 + 稀疏）、元数据过滤和命名空间。延迟低（p95 <100ms）。适用于生产级 RAG、推荐系统或大规模语义搜索。最适合无服务器、托管式基础设施。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "abc-xyz-segmentation"
-name_zh: "Abc Xyz 细分"
+name_zh: "ABC-XYZ 库存分类"
 description: "Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, and reallocate planner attention accordingly. Use when the user mentions ABC analysis, inventory segmentation, SKU rationalization, stok segmentasyonu, envanter sınıflandırma, or asks which items deserve forecasting effort. Differentiator - ABC alone is treated as half an answer; policy lives in the value x variability combination."
-description_zh: "根据价值 (ABC) 和需求可变性 (XYZ) 对 SKU 组合进行细分，生成每个单元格包含规划策略的 9 框，并相应地重新分配规划人员的注意力。当用户提及 ABC 分析、库存细分、SKU 合理化、库存细分、envanter sınıflandırma 或询问哪些商品值得进行预测时使用。微分器 - ABC 单独被视为一半答案；政策存在于价值 x 可变性的组合中。"
+description_zh: "按价值（ABC）与需求波动性（XYZ）对 SKU 组合进行分群，产出 9 宫格并为每个格子给出计划策略，据此重新分配计划员的精力。当用户提到 ABC 分析、库存分群、SKU 合理化，或询问哪些物品值得投入预测精力时使用。差异点——单独的 ABC 只算半个答案；策略存在于价值 × 波动性的组合之中。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

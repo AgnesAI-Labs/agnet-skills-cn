@@ -1,8 +1,8 @@
 ---
 name: "factory-human-digest"
-name_zh: "工厂人类的摘要"
+name_zh: "《Factory》人工决策摘要"
 description: "Experimental workflow for summarizing work that still needs human judgment across configured pull requests, issues, feedback, errors, and delivery signals. Use for a human decision queue or bounded review."
-description_zh: "用于总结仍然需要人工判断配置的拉取请求、问题、反馈、错误和交付信号的工作的实验工作流程。用于人工决策队列或有限审查。"
+description_zh: "用于汇总已配置的 pull request、issue、反馈、错误与交付信号中仍需要人工判断的工作的实验性工作流。适用于人工决策队列或范围有限的审查。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

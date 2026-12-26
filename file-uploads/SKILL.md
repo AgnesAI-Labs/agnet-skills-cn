@@ -1,8 +1,8 @@
 ---
 name: "file-uploads"
-name_zh: "文件 Uploads"
+name_zh: "文件上传与云存储"
 description: "Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization. Knows how to handle large files without blocking. Use when: file upload, S3, R2, presigned URL, multipart."
-description_zh: "处理文件上传和云存储的专家。涵盖 S3、Cloudflare R2、预签名 URL、分段上传和图像优化。知道如何在不阻塞的情况下处理大文件。使用场合：文件上传、S3、R2、预签名 URL、多部分。"
+description_zh: "擅长处理文件上传和云存储，涵盖 S3、Cloudflare R2、预签名 URL、分片上传和图片优化，能在不阻塞的情况下处理大文件。适用于：文件上传、S3、R2、预签名 URL、分片上传。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

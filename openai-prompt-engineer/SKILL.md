@@ -1,8 +1,8 @@
 ---
 name: "openai-prompt-engineer"
-name_zh: "OpenAI 提示词工程师"
+name_zh: "《OpenAI》提示词工程"
 description: "Generate and improve prompts using best practices for OpenAI GPT-5 and other LLMs. Apply advanced techniques like chain-of-thought, few-shot prompting, and progressive disclosure."
-description_zh: "使用 OpenAI GPT-5 和其他法学硕士的最佳实践生成和改进提示。应用先进的技术，如思维链、少量提示和渐进式披露。"
+description_zh: "使用 OpenAI GPT-5 及其他 LLM 的最佳实践生成和改进提示词，应用思维链、少样本提示和渐进披露等高级技巧。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

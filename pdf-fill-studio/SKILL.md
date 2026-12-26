@@ -1,8 +1,8 @@
 ---
 name: "pdf-fill-studio"
-name_zh: "PDF 填写工作室"
+name_zh: "PDF 表单填写"
 description: "Fill any PDF locally and place each value precisely in a visual editor. Use when the user wants to fill out a PDF form, enter data into a PDF, complete a tax/insurance/bank form, or position text on a flat/scanned PDF. Handles flat (field-less) PDFs, per-character (comb) fields, and native AcroForm fields; leaves the signature blank for the user to sign."
-description_zh: "本地填充任何 PDF 并将每个值精确地放置在可视化编辑器中。当用户想要填写 PDF 表单、在 PDF 中输入数据、填写税务/保险/银行表单或在平面/扫描 PDF 上放置文本时使用。处理平面（无字段）PDF、按字符（梳状）字段和本机 AcroForm 字段；将签名留空以供用户签名。"
+description_zh: "在本地填写任意 PDF，并通过可视化编辑器精确定位每个值。适用于填写 PDF 表单、向 PDF 录入数据、填写税务/保险/银行表单，或在扁平/扫描版 PDF 上定位文本。可处理扁平（无字段）PDF、逐字符（comb）字段和原生 AcroForm 字段；会保留签名栏空白由用户签署。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-pose-print"
-name_zh: "Scenario Zbrush 姿势打印"
+name_zh: "《Scenario》ZBrush 摆姿与 3D 打印"
 description: "Use when posing a sculpt or preparing it for 3D printing in ZBrush: \"pose this character\", Transpose Master, TPoseMesh, Gizmo posing with masks, ZSphere rig, Proxy Pose, weapon in the hand, stretching after posing, \"3D print this\", 1/6 scale statue, miniature, resin or FDM, hollowing, wall thickness, drain holes, keys and pins, cutting into parts, 3D Print Hub, Scale Master, Decimation Master, STL or 3MF, size in millimeters."
-description_zh: "在 ZBrush 中摆出雕塑姿势或准备进行 3D 打印时使用：“摆出这个角色的姿势”、Transpose Master、TPoseMesh、Gizmo 带面具摆姿势、ZSphere 装备、代理姿势、手中的武器、摆姿势后拉伸、“3D 打印这个”、1/6 比例雕像、微型、树脂或 FDM、空心、壁厚、排水孔、钥匙和销钉、切割成零件、3D 打印中心、Scale Master、抽取Master、STL 或 3MF，尺寸以毫米为单位。"
+description_zh: "在 ZBrush 中给雕刻摆姿或准备 3D 打印时使用：「pose this character」、Transpose Master、TPoseMesh、结合蒙版用 Gizmo 摆姿、ZSphere 绑定、Proxy Pose、手持武器、摆姿后的拉伸、「3D print this」、1/6 比例雕像、微缩模型、树脂或 FDM、抽壳、壁厚、排液孔、定位键与销、切分成零件、3D Print Hub、Scale Master、Decimation Master、STL 或 3MF、毫米尺寸。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

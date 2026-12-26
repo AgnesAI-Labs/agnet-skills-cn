@@ -1,8 +1,8 @@
 ---
 name: "nestjs-expert"
-name_zh: "Nestjs 专家"
+name_zh: "《Nest.js》专家"
 description: "Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, testing with Jest/Supertest, TypeORM/Mongoose integration, and Passport.js authentication. Use PROACTIVELY for any Nest.js application issues including architecture decisions, testing strategies, performance optimization, or debugging complex dependency injection problems. If a specialized expert is a better fit, I will recommend switching and stop."
-description_zh: "Nest.js 框架专家，专门从事模块架构、依赖注入、中间件、防护、拦截器、Jest/Supertest 测试、TypeORM/Mongoose 集成和 Passport.js 身份验证。主动解决任何 Nest.js 应用程序问题，包括架构决策、测试策略、性能优化或调试复杂的依赖项注入问题。如果专业专家更适合，我会建议切换并停止。"
+description_zh: "Nest.js 框架专家，专精模块架构、依赖注入、中间件、守卫、拦截器、使用 Jest/Supertest 的测试、TypeORM/Mongoose 集成和 Passport.js 认证。遇到任何 Nest.js 应用问题（包括架构决策、测试策略、性能优化或调试复杂的依赖注入问题）时主动使用。如果有更合适的专门专家，我会建议切换并停止。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

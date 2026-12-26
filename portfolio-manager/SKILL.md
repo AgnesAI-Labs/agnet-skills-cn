@@ -1,8 +1,8 @@
 ---
 name: "portfolio-manager"
-name_zh: "投资组合管理器"
+name_zh: "投资组合管理"
 description: "Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations. Use when user requests portfolio review, position analysis, risk assessment, performance evaluation, or rebalancing suggestions for their brokerage account."
-description_zh: "使用 Alpaca MCP 服务器集成进行全面的投资组合分析，获取持仓和仓位，然后分析资产配置、风险指标、个股仓位、多元化，并生成再平衡建议。当用户请求为其经纪账户进行投资组合审查、头寸分析、风险评估、绩效评估或重新平衡建议时使用。"
+description_zh: "通过集成 Alpaca MCP Server 获取持仓和头寸，进行全面组合分析，包括资产配置、风险指标、个股仓位、分散度，并生成再平衡建议。适用于用户要求对其券商账户做组合复查、持仓分析、风险评估、业绩评估或再平衡建议时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

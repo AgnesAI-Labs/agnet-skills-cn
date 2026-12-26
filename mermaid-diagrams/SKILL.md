@@ -1,8 +1,8 @@
 ---
 name: "mermaid-diagrams"
-name_zh: "美人鱼图表"
+name_zh: "《Mermaid》图表"
 description: "Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams including class diagrams (domain modeling, object-oriented design), sequence diagrams (application flows, API interactions, code execution), flowcharts (processes, algorithms, user journeys), entity relationship diagrams (database schemas), C4 architecture diagrams (system context, containers, components), state diagrams, git graphs, pie charts, gantt charts, or any other diagram type. Triggers include requests to \"diagram\", \"visualize\", \"model\", \"map out\", \"show the flow\", or when explaining system architecture, database design, code structure, or user/application flows."
-description_zh: "使用 Mermaid 语法创建软件图表的综合指南。当用户需要通过图表创建、可视化或记录软件时使用，这些图表包括类图（领域建模、面向对象的设计）、序列图（应用程序流、API 交互、代码执行）、流程图（流程、算法、用户旅程）、实体关系图（数据库模式）、C4 架构图（系统上下文、容器、组件）、状态图、git 图、饼图、甘特图或任何其他图表类型。触发器包括“图表”、“可视化”、“模型”、“映射”、“显示流程”的请求，或者解释系统架构、数据库设计、代码结构或用户/应用程序流程时的请求。"
+description_zh: "使用 Mermaid 语法创建软件图表的综合指南。适用于需要通过图表创建、可视化或记录软件的场景，涵盖类图（领域建模、面向对象设计）、时序图（应用流程、API 交互、代码执行）、流程图（流程、算法、用户旅程）、实体关系图（数据库模式）、C4 架构图（系统上下文、容器、组件）、状态图、Git 图、饼图、甘特图或任何其他图表类型。触发场景包括要求“diagram”“visualize”“model”“map out”“show the flow”，或在解释系统架构、数据库设计、代码结构或用户/应用流程时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

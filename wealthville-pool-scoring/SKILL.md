@@ -1,8 +1,8 @@
 ---
 name: "wealthville-pool-scoring"
-name_zh: "Wealthville 泳池得分"
+name_zh: "《WealthVille》流动性池评分"
 description: "Score DeFi liquidity pools before providing liquidity. Returns a 0-100 pool score and an Enter/Hold/Exit/Reduce/Avoid verdict with calibrated confidence for ~68,800 Solana pools and 575 EVM pools, plus a public miss-inclusive track record. Use when asked whether a pool is worth LPing into, which pools look best right now, or how accurate the scores have actually been."
-description_zh: "在提供流动性之前对 DeFi 流动性池进行评分。返回 0-100 池分数和进入/保留/退出/减少/避免判决，并为约 68,800 个 Solana 池和 575 个 EVM 池进行校准置信度，以及公开的错过包含跟踪记录。当被问及某个池是否值得 LPing、目前哪个池看起来最好或者分数实际有多准确时使用。"
+description_zh: "在提供流动性之前为 DeFi 流动性池打分。给出 0-100 的池评分以及 Enter/Hold/Exit/Reduce/Avoid 结论和校准后的置信度，覆盖约 68,800 个 Solana 池和 575 个 EVM 池，并提供包含失误记录的公开成绩单。当被问到某个池是否值得做 LP、当前哪些池看起来最好，或这些评分实际有多准时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "skill-idea-miner"
-name_zh: "技能想法矿工"
+name_zh: "技能创意挖掘器"
 description: "Mine Claude Code session logs for skill idea candidates. Use when running the weekly skill generation pipeline to extract, score, and backlog new skill ideas from recent coding sessions."
-description_zh: "我为技能创意候选者挖掘克劳德代码会话日志。在运行每周技能生成管道时使用，以从最近的编码会话中提取、评分和积压新技能想法。"
+description_zh: "从 Claude Code 会话日志中挖掘技能创意候选。适用于运行每周技能生成流水线，从近期编码会话中提取、评分并归档新的技能创意。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

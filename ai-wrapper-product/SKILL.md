@@ -1,8 +1,8 @@
 ---
 name: "ai-wrapper-product"
-name_zh: "AI 包装纸产品"
+name_zh: "AI 套壳产品"
 description: "Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc.) into focused tools people will pay for. Not just 'ChatGPT but different' - products that solve specific problems with AI. Covers prompt engineering for products, cost management, rate limiting, and building defensible AI businesses. Use when: AI wrapper, GPT product, AI tool, wrap AI, AI SaaS."
-description_zh: "擅长构建将 AI API（OpenAI、Anthropic 等）包装成人们愿意付费的重点工具的产品。不仅仅是“ChatGPT，而是不同的”——利用人工智能解决特定问题的产品。涵盖产品的快速工程、成本管理、速率限制以及构建可防御的人工智能业务。使用场合：AI 包装器、GPT 产品、AI 工具、包装 AI、AI SaaS。"
+description_zh: "擅长构建把 AI API（OpenAI、Anthropic 等）封装成人们愿意付费的聚焦工具的产品的专家。不是仅仅换皮的 ChatGPT，而是用 AI 解决具体问题的产品。涵盖面向产品的提示工程、成本管理、限流，以及构建有护城河的 AI 业务。适用于：AI wrapper、GPT product、AI tool、wrap AI、AI SaaS。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

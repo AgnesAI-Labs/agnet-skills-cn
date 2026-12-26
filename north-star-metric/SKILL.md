@@ -1,8 +1,8 @@
 ---
 name: "north-star-metric"
-name_zh: "北明星指标"
+name_zh: "北极星指标"
 description: "Define a North Star Metric and 3-5 supporting input metrics that form a metrics constellation. Classify the business game (Attention, Transaction, Productivity) and validate against 7 criteria for an effective North Star. Use when choosing a North Star Metric, setting up a metrics framework, learning about the North Star Framework, or deciding what to measure."
-description_zh: "定义一个北极星指标和 3-5 个支持输入指标，形成指标星座。对商业游戏（注意力、交易、生产力）进行分类，并根据有效北极星的 7 个标准进行验证。在选择北极星指标、设置指标框架、了解北极星框架或决定衡量什么时使用。"
+description_zh: "定义北极星指标和 3-5 个支撑性的输入指标，共同构成指标星座。判定业务类型（Attention、Transaction、Productivity），并用有效北极星的 7 条标准做校验。适用于选择北极星指标、搭建指标体系、了解北极星框架，或决定该衡量什么。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

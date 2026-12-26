@@ -1,8 +1,8 @@
 ---
 name: "address-github-comments"
-name_zh: "地址 GitHub Comments"
+name_zh: "处理 GitHub 评论"
 description: "Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI."
-description_zh: "当您需要使用 gh CLI 对开放的 GitHub Pull 请求进行审核或发布评论时使用。"
+description_zh: "当你需要用 gh CLI 处理开放的 GitHub Pull Request 上的 review 评论或 issue 评论时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "idea-discovery"
-name_zh: "想法发现"
+name_zh: "研究创意发现流程"
 description: "Workflow 1: Full idea discovery pipeline to go from a broad research direction to validated, pilot-tested ideas. Use when user says \"找idea全流程\", \"idea discovery pipeline\", \"从零开始找方向\", or wants the complete idea exploration workflow."
-description_zh: "工作流程 1：完整的想法发现流程，从广泛的研究方向到经过验证的、经过试点测试的想法。当用户说“寻找想法全流程”、“想法发现管道”、“从零开始找方向”或想要完整的想法探索工作流程时使用。"
+description_zh: "Workflow 1：完整的 idea 发现流水线，从宽泛的研究方向走到经过验证、做过试点测试的 idea。当用户说 \"找idea全流程\"、\"idea discovery pipeline\"、\"从零开始找方向\"，或想要完整的 idea 探索工作流时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "vantajs"
-name_zh: "Vantajs"
+name_zh: "《Vanta.js》动画 WebGL 背景"
 description: "Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js)."
-description_zh: "使用 Vanta.js 添加动画 WebGL 背景效果（设置、参数、调整大小、性能、React/Next.js 中的集成）时使用。"
+description_zh: "适用于用 Vanta.js 添加动画 WebGL 背景效果时（配置、参数、尺寸调整、性能和 React/Next.js 集成）。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

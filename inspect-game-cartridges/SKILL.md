@@ -1,8 +1,8 @@
 ---
 name: "inspect-game-cartridges"
-name_zh: "检查游戏 Cartridges"
+name_zh: "游戏卡带检视"
 description: "Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for molded cases, gold finishes, printed labels and drag inspection."
-description_zh: "在 Three.js 中构建一个可收藏的游戏卡带，可以从架子上提起，旋转 360 度并返回到其插槽中。用于模制外壳、金色饰面、印刷标签和拖动检查。"
+description_zh: "在 Three.js 中构建一张可收藏的游戏卡带，能从架子上抬起、360 度旋转，再放回卡槽。适用于注塑外壳、金色表面处理、印刷标签和拖拽检视。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

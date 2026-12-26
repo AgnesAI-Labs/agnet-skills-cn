@@ -1,8 +1,8 @@
 ---
 name: "environment-artist"
-name_zh: "环境艺术家"
+name_zh: "环境美术师"
 description: "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP."
-description_zh: "模块化套件、建筑物、地形、植被、建筑和场景组合的 AAA 环境艺术。用于游戏优化的环境、通过空间讲述故事以及通过 MCP 在 Blender 中进行模块化资产管道。"
+description_zh: "AAA 级环境美术，涵盖模块化套件、建筑、地形、植被、建筑架构与场景构图。适用于通过 MCP 在 Blender 中制作面向游戏优化的环境、以空间叙事，以及搭建模块化资产管线。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

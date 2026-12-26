@@ -1,8 +1,8 @@
 ---
 name: "salesforce-developer"
-name_zh: "Salesforce 开发者"
+name_zh: "《Salesforce》应用开发"
 description: "Writes and debugs Apex code, builds Lightning Web Components, optimizes SOQL queries, implements triggers, batch jobs, platform events, and integrations on the Salesforce platform. Use when developing Salesforce applications, customizing CRM workflows, managing governor limits, bulk processing, or setting up Salesforce DX and CI/CD pipelines."
-description_zh: "编写和调试 Apex 代码，构建 Lightning Web 组件，优化 SOQL 查询，在 Salesforce 平台上实施触发器、批处理作业、平台事件和集成。在开发 Salesforce 应用程序、自定义 CRM 工作流程、管理调控器限制、批量处理或设置 Salesforce DX 和 CI/CD 管道时使用。"
+description_zh: "在 Salesforce 平台上编写并调试 Apex 代码、构建 Lightning Web Components、优化 SOQL 查询，并实现触发器、批处理任务、平台事件与集成。适用于开发 Salesforce 应用、定制 CRM 工作流、管理 governor limits、批量处理，或搭建 Salesforce DX 与 CI/CD 流水线。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

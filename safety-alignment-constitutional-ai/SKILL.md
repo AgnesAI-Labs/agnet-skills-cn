@@ -1,8 +1,8 @@
 ---
 name: "safety-alignment-constitutional-ai"
-name_zh: "安全对准宪政的 AI"
+name_zh: "《Constitutional AI》安全对齐"
 description: "Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with self-critique/revision, then RLAIF (RL from AI Feedback). Use for safety alignment, reducing harmful outputs without human labels. Powers Claude's safety system."
-description_zh: "Anthropic 通过自我完善来训练无害人工智能的方法。两阶段方法 - 通过自我批评/修改进行监督学习，然后是 RLAIF（来自 AI 反馈的 RL）。用于安全对齐，减少有害输出，无需人工标记。为克劳德的安全系统提供动力。"
+description_zh: "Anthropic 通过自我改进训练无害 AI 的方法。分两阶段：以自我批评/修订进行监督学习，然后是 RLAIF（基于 AI 反馈的强化学习）。适用于安全对齐、在无需人工标注的情况下减少有害输出。支撑着 Claude 的安全系统。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

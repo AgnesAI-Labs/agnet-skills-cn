@@ -1,8 +1,8 @@
 ---
 name: "retro-16bit-style"
-name_zh: "Retro 16bit 风格"
+name_zh: "16 位复古风格"
 description: "Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity."
-description_zh: "复古 16 位艺术指导，实现 Blender 辅助的 SNES/Genesis 时代色彩丰富度、抖动提示和精灵般的清晰度。"
+description_zh: "面向 Blender 辅助制作的 16 位复古美术指导，呈现 SNES/Genesis 时代的色彩丰富度、抖动（dither）暗示与精灵般的清晰度。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

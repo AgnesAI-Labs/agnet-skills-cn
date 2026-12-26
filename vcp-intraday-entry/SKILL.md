@@ -1,8 +1,8 @@
 ---
 name: "vcp-intraday-entry"
-name_zh: "VCP Intraday 条目"
+name_zh: "VCP 盘中入场"
 description: "Check a frozen daily VCP trade plan against completed US regular-session 5-minute bars and same-slot relative volume. Use for breakout alerts, paper review, or historical next-bar execution modeling; never submit orders."
-description_zh: "根据已完成的美国常规交易时段 5 分钟柱线和同一时段相对交易量检查冻结的每日 VCP 交易计划。用于突破警报、论文审查或历史下一柱执行建模；从不提交订单。"
+description_zh: "用已完成的美国常规交易时段 5 分钟 K 线和同时段相对成交量，核对已冻结的日线 VCP 交易计划。适用于突破提醒、模拟复核或历史下一根 K 线执行建模；从不下单。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

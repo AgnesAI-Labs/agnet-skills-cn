@@ -1,8 +1,8 @@
 ---
 name: "one-problem-prd"
-name_zh: "一问题 PRD"
+name_zh: "单一问题 PRD"
 description: "Focus the next release on ONE problem for ONE user, with how you'll measure success in production decided before anything gets built. Works from a brain dump for a new app, from an existing app (its PRD, code, backlog, feedback and data), or from a PRD you already have that needs priorities, a target user and a measure. Writes the one problem and its measure at the top of PRD.md and moves everything else under Later. Use when starting an app, an MVP or the next release, when a PRD or backlog has too much in it, or when the user says \"plan this\", \"what should we build next\", \"prioritise this PRD\", \"who is this for\" or \"I keep adding features and never ship\". For a full product PRD with evidence and hypotheses, use plan-create-prd instead."
-description_zh: "将下一个版本的重点放在一个用户的一个问题上，以及在构建任何东西之前决定如何衡量生产中的成功。从新应用程序的大脑转储、现有应用程序（其 PRD、代码、待办事项、反馈和数据）或您已有的需要优先级、目标用户和度量的 PRD 开始工作。将一个问题及其度量写在 PRD.md 的顶部，并将其他所有内容移至“稍后”下。当启动应用程序、MVP 或下一个版本时，当 PRD 或积压的内容太多时，或者当用户说“计划这个”、“我们下一步应该构建什么”、“优先考虑这个 PRD”、“这是为了谁”或“我不断添加功能但从不发布”时使用。对于包含证据和假设的完整产品 PRD，请改用 plan-create-prd。"
+description_zh: "让下一个发布聚焦到一个用户的一个问题上，并在动工之前就定好如何在生产环境衡量成功。输入可以是对新应用的一通头脑风暴，也可以来自现有应用（其 PRD、代码、backlog、反馈与数据），或来自一份已有、但需要确定优先级、目标用户和衡量指标的 PRD。把这个问题及其衡量指标写在 PRD.md 顶部，其余内容移到 Later 下。适用于启动一个应用、MVP 或下一个发布，PRD 或 backlog 里内容过多，或用户说 “plan this”、“what should we build next”、“prioritise this PRD”、“who is this for”、“I keep adding features and never ship” 时。需要带证据和假设的完整产品 PRD，请改用 plan-create-prd。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

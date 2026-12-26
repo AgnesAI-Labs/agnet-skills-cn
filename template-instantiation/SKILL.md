@@ -1,8 +1,8 @@
 ---
 name: "template-instantiation"
-name_zh: "模板 Instantiation"
+name_zh: "dotnet new 模板实例化"
 description: "Creates .NET projects from templates with validated parameters, smart defaults, Central Package Management adaptation, and latest NuGet version resolution. USE FOR: creating new dotnet projects, scaffolding solutions with multiple projects, installing or uninstalling template packages, creating projects that respect Directory.Packages.props (CPM), composing multi-project solutions (API + tests + library), getting latest NuGet package versions in newly created projects. DO NOT USE FOR: finding templates (use template-discovery), producing a detailed side-by-side comparison of templates (use template-comparison), authoring custom templates (use template-authoring), deciding cross-parameter defaults such as which framework to pair with native AOT or whether to keep HTTPS when auth is enabled (use template-smart-defaults), modifying existing projects or adding NuGet packages to existing projects."
-description_zh: "从具有经过验证的参数、智能默认值、中央包管理适应和最新 NuGet 版本解析的模板创建 .NET 项目。用途：创建新的 dotnet 项目、使用多个项目搭建解决方案、安装或卸载模板包、创建尊重 Directory.Packages.props (CPM) 的项目、编写多项目解决方案（API + 测试 + 库）、在新创建的项目中获取最新的 NuGet 包版本。请勿用于：查找模板（使用 template-discovery）、生成模板的详细并排比较（使用 template-comparison）、创作自定义模板（使用 template-authoring）、决定跨参数默认值，例如与本机 AOT 配对的框架或在启用身份验证时是否保留 HTTPS（使用 template-smart-defaults）、修改现有项目或将 NuGet 包添加到现有项目。"
+description_zh: "按模板创建 .NET 项目，校验参数、智能补全默认值、适配中央包管理（CPM）并解析最新 NuGet 版本。适用场景：新建 dotnet 项目、搭建多项目解决方案骨架、安装或卸载模板包、创建遵循 Directory.Packages.props（CPM）的项目、组合多项目解决方案（API + 测试 + 类库）、在新项目中获取最新 NuGet 包版本。不适用：查找模板（用 template-discovery）、生成模板的详细并排对比（用 template-comparison）、编写自定义模板（用 template-authoring）、决定跨参数默认值（例如原生 AOT 搭配哪个目标框架、启用身份验证时是否保留 HTTPS，用 template-smart-defaults）、修改现有项目或向现有项目添加 NuGet 包。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

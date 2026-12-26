@@ -1,6 +1,6 @@
 ---
 name: "fastapi-pro"
-name_zh: "Fastapi 亲"
+name_zh: "《FastAPI》开发专家"
 description: "Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns."
 description_zh: "使用 FastAPI、SQLAlchemy 2.0 和 Pydantic V2 构建高性能异步 API。掌握微服务、WebSocket 和现代 Python 异步模式。"
 author: "davila7"

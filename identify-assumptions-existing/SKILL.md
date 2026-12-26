@@ -1,8 +1,8 @@
 ---
 name: "identify-assumptions-existing"
-name_zh: "识别 Assumptions Existing"
+name_zh: "现有产品假设识别"
 description: "Identify risky assumptions for a feature idea in an existing product across Value, Usability, Viability, and Feasibility. Uses multi-perspective devil's advocate thinking. Use when stress-testing a feature idea, doing risk assessment, or preparing for assumption mapping."
-description_zh: "确定现有产品中功能理念的价值、可用性、可行性和可行性的风险假设。采用多视角魔鬼代言人思维。在对功能想法进行压力测试、进行风险评估或准备假设映射时使用。"
+description_zh: "从价值、可用性、商业可行性与技术可行性四个维度，识别现有产品某项功能创意存在的风险假设，采用多视角的“魔鬼代言人”式思考。适用于压力测试功能创意、开展风险评估，或为假设映射做准备。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

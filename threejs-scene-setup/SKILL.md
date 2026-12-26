@@ -1,8 +1,8 @@
 ---
 name: "threejs-scene-setup"
-name_zh: "Three.js 场景配置"
+name_zh: "《three.js》场景搭建"
 description: "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber."
-description_zh: "设置和调试普通的 Three.js r187 游戏或 3D 场景：导入地图、场景、PerspectiveCamera 和 WebGLRenderer、带有计时器的 setAnimationLoop、调整大小、OrbitControls 和 WebGPURenderer。使用“无法解析模块说明符三”、黑色画布或无动画。不适用于 GLB 加载（` Threejs-gltf-loading`）、材质（` Threejs-materials-lighting`）或 React Three Fiber。"
+description_zh: "搭建并调试普通 three.js r187 游戏或 3D 场景：import map、Scene、PerspectiveCamera 与 WebGLRenderer、基于 Timer 的 setAnimationLoop、窗口缩放、OrbitControls 与 WebGPURenderer。适用于「Failed to resolve module specifier three」、画布全黑或没有任何动画。不适用于 GLB 加载（`threejs-gltf-loading`）、材质（`threejs-materials-lighting`）或 React Three Fiber。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

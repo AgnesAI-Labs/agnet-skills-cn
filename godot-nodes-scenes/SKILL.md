@@ -1,8 +1,8 @@
 ---
 name: "godot-nodes-scenes"
-name_zh: "Godot Nodes Scenes"
+name_zh: "《Godot》节点与场景"
 description: "Godot 4 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. Use when spawning bullets or enemies, or on \"Node not found\", \"previously freed instance\" or scenes broken after files moved, even if the user only says the project broke. Not for GDScript syntax (`godot-gdscript`) or signals (`godot-signals-groups`)."
-description_zh: "Godot 4 场景树结构：可重用的 .tscn 场景、instantiate()、自动加载以及损坏的 res:// 路径和 uid 的检查器。在生成子弹或敌人时使用，或者在“未找到节点”、“先前释放的实例”或文件移动后场景损坏时使用，即使用户只是说项目损坏了。不适用于 GDScript 语法（`godot-gdscript`）或信号（`godot-signals-groups`）。"
+description_zh: "Godot 4 的场景树结构：可复用的 .tscn 场景、instantiate()、autoload，以及检查损坏 res:// 路径与 uid 的工具。适用于生成子弹或敌人时，或遇到「Node not found」「previously freed instance」、文件移动后场景损坏的情况，即使用户只说项目坏了。不适用于 GDScript 语法（`godot-gdscript`）或信号（`godot-signals-groups`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

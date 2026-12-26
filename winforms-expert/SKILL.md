@@ -1,8 +1,8 @@
 ---
 name: "winforms-expert"
-name_zh: "WinForms 专家"
+name_zh: "《WinForms》专家"
 description: "Create, modify, debug, or review Windows Forms applications only when the request contains a concrete Windows Forms marker. USE FOR: WinForms, Windows Forms, System.Windows.Forms, WinForms Form or UserControl designer files (*.Designer.cs or *.Designer.vb), Visual Studio WinForms Designer, TableLayoutPanel, BindingSource, DataGridView, Control.InvokeAsync, component-tray ownership, or custom control serialization. DO NOT USE FOR: WPF or WPF XAML, including Window.InputBindings, KeyBinding, commands, or DataContext; .NET MAUI; Avalonia; or any request where none of the listed Windows Forms markers is present."
-description_zh: "仅当请求包含具体的 Windows 窗体标记时，才创建、修改、调试或查看 Windows 窗体应用程序。用于：WinForms、Windows 窗体、System.Windows.Forms、WinForms Form 或 UserControl 设计器文件（*.Designer.cs 或 *.Designer.vb）、Visual Studio WinForms 设计器、TableLayoutPanel、BindingSource、DataGridView、Control.InvokeAsync、组件托盘所有权或自定义控件序列化。请勿用于：WPF 或 WPF XAML，包括 Window.InputBindings、KeyBinding、命令或 DataContext； .NET 毛伊岛；阿瓦洛尼亚；或任何不存在列出的 Windows 窗体标记的请求。"
+description_zh: "仅当请求包含明确的 Windows Forms 标记时，才用于创建、修改、调试或审查 Windows Forms 应用。适用场景：WinForms、Windows Forms、System.Windows.Forms、WinForms Form 或 UserControl 设计器文件（*.Designer.cs 或 *.Designer.vb）、Visual Studio WinForms Designer、TableLayoutPanel、BindingSource、DataGridView、Control.InvokeAsync、component-tray 归属或自定义控件序列化。不适用：WPF 或 WPF XAML，包括 Window.InputBindings、KeyBinding、commands 或 DataContext；.NET MAUI；Avalonia；以及未出现上述任何 Windows Forms 标记的请求。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

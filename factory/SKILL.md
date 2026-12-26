@@ -1,8 +1,8 @@
 ---
 name: "factory"
-name_zh: "工厂"
+name_zh: "《Factory》自主交付工厂"
 description: "Experimental workflow for configuring an autonomous software delivery factory. Use when choosing feedback sources, schedules, worktree behavior, autonomy gates, or host automations."
-description_zh: "配置自主软件交付工厂的实验工作流程。在选择反馈源、计划、工作树行为、自治门或主机自动化时使用。"
+description_zh: "用于配置自主软件交付工厂的实验性工作流。适用于选择反馈来源、调度、worktree 行为、自主性关卡或宿主机自动化时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

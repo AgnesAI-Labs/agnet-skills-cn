@@ -1,8 +1,8 @@
 ---
 name: "scenario-seedance-drafts"
-name_zh: "Scenario Seedance Drafts"
+name_zh: "《Scenario》Seedance 草稿模式"
 description: "Use when exploring several Seedance video takes before paying for a final: cheap 480p previews, variations of one shot to compare, reviewing and ranking takes before a pick, or finalizing a chosen preview to 1080p without regenerating it, including within its 7-day window. Keywords: Seedance draft, draft mode, draft complete, finalize, 480p preview, variations, takes, review, rank, pick, Seedance 2.5."
-description_zh: "在支付最终费用之前探索多个 Seedance 视频片段时使用：便宜的 480p 预览、要比较的一个镜头的变体、在选择之前对片段进行审查和排名，或者将选定的预览最终确定为 1080p 而无需重新生成（包括在 7 天的窗口内）。关键词：Seedance 草稿、草稿模式、草稿完成、最终确定、480p 预览、变体、拍摄、审核、排名、挑选、Seedance 2.5。"
+description_zh: "当要在为最终成片付费之前先探索多个 Seedance 视频版本时使用：低价的 480p 预览、同一镜头的多个变体对比、挑选前审阅并排序各版本，或把选中的预览定稿为 1080p 而无需重新生成（需在其 7 天有效期内）。关键词：Seedance 草稿、草稿模式、草稿完成、定稿、480p 预览、变体、备选镜头、审查、排序、挑选、Seedance 2.5。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

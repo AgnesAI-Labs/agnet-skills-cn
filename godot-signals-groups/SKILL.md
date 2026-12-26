@@ -1,8 +1,8 @@
 ---
 name: "godot-signals-groups"
-name_zh: "Godot Signals Groups"
+name_zh: "《Godot》信号与分组"
 description: "Godot 4 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts. Use when nodes must talk without hard references, a handler fires twice or never, or the log says \"already connected\". Not for GDScript syntax (`godot-gdscript`) or autoload setup (`godot-nodes-scenes`)."
-description_zh: "Godot 4 信号和节点组：类型化信号、带有 Callables 的 connect()、一次性和延迟连接、事件总线自动加载和 call_group 广播。当节点必须在没有硬引用的情况下进行通信、处理程序触发两次或从不触发或日志显示“已连接”时使用。不适用于 GDScript 语法（`godot-gdscript`）或自动加载设置（`godot-nodes-scenes`）。"
+description_zh: "Godot 4 的信号与节点分组：类型化信号、connect() 与 Callable、一次性连接与延迟连接、事件总线 autoload 以及 call_group 广播。适用于节点间需要在不硬引用的情况下通信、回调触发两次或从不触发，或日志显示「already connected」时。不适用于 GDScript 语法（`godot-gdscript`）或 autoload 配置（`godot-nodes-scenes`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

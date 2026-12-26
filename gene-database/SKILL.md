@@ -1,8 +1,8 @@
 ---
 name: "gene-database"
-name_zh: "基因数据库"
+name_zh: "NCBI Gene 基因数据库"
 description: "Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation and functional analysis."
-description_zh: "通过电子实用程序/数据集 API 查询 NCBI 基因。按符号/ID 搜索，检索基因信息（RefSeqs、GO、位置、表型）、批量查找，以进行基因注释和功能分析。"
+description_zh: "通过 E-utilities / Datasets API 查询 NCBI Gene。按符号或 ID 搜索，获取基因信息（RefSeqs、GO、位置、表型），支持批量查询，用于基因注释和功能分析。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

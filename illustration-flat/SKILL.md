@@ -1,8 +1,8 @@
 ---
 name: "illustration-flat"
-name_zh: "插画扁平"
+name_zh: "扁平插画"
 description: "Draws flat vector illustrations as SVG cards (480x360): slim, long-limbed people acting out one design or coding moment with one hero prop. Identified by no outlines on big shapes, thin white fold strokes as the only shading, navy only for hair, sneakers and a few hairlines, small heads (about 1:7) with big hands and white sneakers, and sparse floating confetti with no ground line, in lavender, indigo, sunshine yellow, coral and mint. Covers the measured palette, stroke numbers, character construction (tapered limbs, separated fingers, thumb side), poses, props, composition and a tested parts kit. Use when asked for flat illustrations, flat vector people, outline-free or no-outline characters, modern or corporate flat art, empty states, onboarding screens, 404 or error pages, coming-soon pages, blog headers, feature spots or marketing cards."
-description_zh: "将平面矢量插图绘制为 SVG 卡 (480x360)：苗条、四肢修长的人用一个英雄道具表演一种设计或编码时刻。大形状上没有轮廓，细细的白色折叠笔触是唯一的阴影，海军蓝只代表头发，运动鞋和一些发际线，小头（大约1:7）有大手和白色运动鞋，稀疏的漂浮五彩纸屑没有地线，颜色有薰衣草色、靛蓝、阳光黄、珊瑚色和薄荷色。涵盖测量的调色板、笔划数、角色结构（锥形四肢、分离的手指、拇指侧）、姿势、道具、构图和经过测试的零件套件。当需要平面插图、平面矢量人物、无轮廓或无轮廓人物、现代或企业平面艺术、空状态、入门屏幕、404 或错误页面、即将推出的页面、博客标题、特色点或营销卡时使用。"
+description_zh: "以扁平矢量风格绘制 SVG 卡片插画（480x360）：四肢修长纤细的人物用一个主道具演绎某个设计或编程瞬间。识别特征：大形状无描边，仅用细白色折线作为阴影，海军蓝只用于头发、运动鞋和少数细线，小头部（约 1:7）配大手和白色运动鞋，稀疏漂浮的彩纸屑且无地面线，配色为薰衣草紫、靛蓝、阳光黄、珊瑚色和薄荷绿。涵盖精确配色、描边数值、人物构造（渐细四肢、分开的手指、拇指朝向）、姿势、道具、构图和一个经过测试的部件工具包。适用于用户需要扁平插画、扁平矢量人物、无描边人物、现代或企业风扁平美术，或用于空状态、引导页、404 或错误页、即将上线页面、博客头图、功能点睛图和营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

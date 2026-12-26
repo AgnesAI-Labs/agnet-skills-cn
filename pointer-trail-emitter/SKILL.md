@@ -1,8 +1,8 @@
 ---
 name: "pointer-trail-emitter"
-name_zh: "指针踪迹发射器"
+name_zh: "指针拖尾发射器"
 description: "Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled rather than on a timer, so a flick draws the same continuous ribbon as a crawl instead of breaking into scattered dots. Covers sub-segment placement, the ring-buffer ordering trap, the idle breath a distance emitter needs, anchoring the trail to the screen in a 3-D scene, scaling scatter against the plane it hangs on, coasting instead of stopping dead, touch and reduced-motion fallbacks, and why moving the emitter to a DOM overlay to raise its z-index costs more than it buys. Use for cursor wisps, pointer sparks, embers, magic trails, comet tails, plankton, dust, or any mote trail that must stay legible however fast the hand moves."
-description_zh: "通过每移动单位距离发射微粒而不是计时器来构建光标轨迹，其间距在任何手速下都保持恒定，因此轻弹会画出与爬行相同的连续丝带，而不是分解成分散的点。涵盖子段放置、环形缓冲区排序陷阱、距离发射器所需的空闲呼吸、在 3D 场景中将轨迹锚定到屏幕、根据其悬挂的平面缩放散射、滑行而不是停止不动、触摸和减少运动后备，以及为什么将发射器移动到 DOM 覆盖层以提高其 z-index 的成本高于购买的成本。用于光标缕、指针火花、余烬、魔法轨迹、彗尾、浮游生物、灰尘或任何无论手移动多快都必须保持清晰的微粒轨迹。"
+description_zh: "构建光标拖尾：按移动距离而非计时器发射微粒，使间距在任何手势速度下都保持恒定，因此轻甩能画出和慢移一样连续的带状轨迹，而不是碎成散点。涵盖子段定位、环形缓冲排序陷阱、距离式发射器所需的空闲呼吸、在 3D 场景中把拖尾锚定到屏幕、按所在平面缩放散布、缓停而不是骤停、触摸与减少动效回退，以及为什么把发射器移到 DOM 覆盖层以提高 z-index 得不偿失。适用于光标丝缕、指针火花、余烬、魔法拖尾、彗尾、浮游生物、尘埃，或任何无论手多快都必须保持清晰的微粒拖尾。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

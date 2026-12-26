@@ -1,8 +1,8 @@
 ---
 name: "dotnet-testability"
-name_zh: ".NET Testability"
+name_zh: ".NET 可测试性"
 description: "ALWAYS USE for C#/.NET (.cs/.csproj/.sln) testability audits or production seams: locating or replacing DateTime.Now/UtcNow, DateTimeOffset, Task.Delay, File.*, Environment.*, Guid, Random, HttpClient, Console, or Process calls; adopting TimeProvider, IFileSystem, IHttpClientFactory, minimal wrappers, or AsyncLocal seams that preserve static APIs and nested/parallel scopes; migrating static calls with constructor injection, DI wiring, DateTimeKind preservation, and replacing temp-file/real-I/O tests with fakes; unblocking a deterministic test with the smallest production seam. Production edits require explicit opt-in. DO NOT USE for calls already using an injected dependency (IFileSystem, TimeProvider, IHttpClientFactory), even if asked to \"generate a wrapper\" (use test-authoring for tests); non-C#/.NET code; runs (dotnet-test-runner); reviews (test-review); framework migration."
-description_zh: "始终用于 C#/.NET (.cs/.csproj/.sln) 可测试性审核或生产接缝：查找或替换 DateTime.Now/UtcNow、DateTimeOffset、Task.Delay、File.*、Environment.*、Guid、Random、HttpClient、Console 或 Process 调用；采用 TimeProvider、IFileSystem、IHttpClientFactory、最小包装器或保留静态 API 和嵌套/并行作用域的 AsyncLocal 接缝；通过构造函数注入、DI 接线、DateTimeKind 保存迁移静态调用，并用假值替换临时文件/真实 I/O 测试；以最小的生产接缝解锁确定性测试。制作编辑需要明确的选择加入。…"
+description_zh: "涉及 C#/.NET（.cs/.csproj/.sln）可测试性审计或生产代码接缝时一律使用：定位或替换 DateTime.Now/UtcNow、DateTimeOffset、Task.Delay、File.*、Environment.*、Guid、Random、HttpClient、Console 或 Process 调用；采用 TimeProvider、IFileSystem、IHttpClientFactory、最小包装器或 AsyncLocal 接缝，同时保留静态 API 以及嵌套/并行作用域；用构造函数注入、DI 接线、保留 DateTimeKind 来迁移静态调用，并用 fake 替换临时文件/真实 I/O 测试；用最小的生产代码接缝解除确定性测试的阻塞。修改生产代码需用户明确同意。不适用于已使用注入依赖（IFileSystem、TimeProvider、IHttpClientFactory）的调用，即使对方要求“generate a wrapper”也一样（测试相关用 test-authoring）；也不适用于非 C#/.NET 代码、执行测试（dotnet-test-runner）、审查（test-review）或框架迁移。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

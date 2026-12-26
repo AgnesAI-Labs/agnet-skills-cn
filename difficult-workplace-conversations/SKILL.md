@@ -1,8 +1,8 @@
 ---
 name: "difficult-workplace-conversations"
-name_zh: "困难工作场所 Conversations"
+name_zh: "职场艰难对话"
 description: "Structured approach to workplace conflicts, performance discussions, and challenging feedback using preparation-delivery-followup framework. Use when preparing for tough conversations, addressing conflicts, giving critical feedback, or navigating sensitive workplace discussions."
-description_zh: "使用准备-交付-跟进框架，采用结构化方法处理工作场所冲突、绩效讨论和具有挑战性的反馈。在准备艰难的对话、解决冲突、提供批评性反馈或引导敏感的工作场所讨论时使用。"
+description_zh: "应对职场冲突、绩效讨论和棘手提反馈的结构化方法，采用「准备—表达—跟进」框架。适用于准备艰难对话、处理冲突、给出批评性反馈或应对敏感的职场讨论时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

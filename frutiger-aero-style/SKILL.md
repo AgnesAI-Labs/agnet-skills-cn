@@ -1,8 +1,8 @@
 ---
 name: "frutiger-aero-style"
-name_zh: "Frutiger 空气动力风格"
+name_zh: "Frutiger Aero 风格"
 description: "Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism."
-description_zh: "Frutiger Aero 为 Blender 提供艺术指导，具有光泽拟物化、水绿色 UI 提示、自然科技乐观主义和 2000 年代中期的未来主义。"
+description_zh: "为 Blender 提供 Frutiger Aero 美术指导，包含高光拟物、水元素 UI 暗示、自然科技乐观主义与 2000 年代中期的未来主义。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

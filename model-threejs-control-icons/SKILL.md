@@ -1,8 +1,8 @@
 ---
 name: "model-threejs-control-icons"
-name_zh: "模型 Three.js 控制图标"
+name_zh: "《Three.js》控件图标建模"
 description: "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas."
-description_zh: "用于小型界面控件的模型和灯光详细 Three.js 图标。用于微型物体、基于物理的材料和可重复使用的高密度图标图集。"
+description_zh: "为小型界面控件建模并布光的精细 Three.js 图标。适用于微缩物件、基于物理的材质，以及可复用的高密度图标图集。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

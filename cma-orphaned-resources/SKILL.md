@@ -1,8 +1,8 @@
 ---
 name: "cma-orphaned-resources"
-name_zh: "Cma Orphaned Resources"
+name_zh: "CMA 孤立资源审计"
 description: "Find orphaned resources in a Claude Managed Agents (CMA) account: audit it for orphaned and unused agents, environments, sessions, files, vaults and skills, and write a Markdown report. Use when the user asks about orphaned resources, or wants to audit, inventory or clean up Claude Managed Agents resources; find duplicate agents or environments, duplicate uploaded files, orphaned or stale sessions, archived agents, unused vaults or skills; or asks what is left over in their CMA account or the Console. The audit is read-only (list calls only); cleanup is a separate step that needs the user's explicit confirmation."
-description_zh: "查找 Claude Managed Agents (CMA) 帐户中的孤立资源：审核其中是否有孤立和未使用的代理、环境、会话、文件、保管库和技能，并编写 Markdown 报告。当用户询问孤立资源，或想要审核、清点或清理 Claude Managed Agents 资源时使用；查找重复的代理或环境、重复上传的文件、孤立或过时的会话、已存档的代理、未使用的保管库或技能；或者询问他们的 CMA 帐户或控制台中还剩下什么。审计是只读的（仅列出调用）；清理是一个单独的步骤，需要用户的明确确认。"
+description_zh: "查找 Claude Managed Agents（CMA）账号中的孤立资源：审计账号中孤立和未使用的智能体、环境、会话、文件、vault 和技能，并写出 Markdown 报告。适用于用户询问孤立资源，或想审计、盘点、清理 Claude Managed Agents 资源；查找重复的智能体或环境、重复的上传文件、孤立或过期的会话、已归档的智能体、未使用的 vault 或技能；或询问其 CMA 账号或 Console 中还剩下什么。审计是只读的（仅调用 list）；清理是单独的步骤，需要用户明确确认。"
 author: "claude-code-templates"
 version: "1.0.0"
 license: MIT

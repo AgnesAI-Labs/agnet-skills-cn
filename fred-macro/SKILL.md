@@ -1,8 +1,8 @@
 ---
 name: "fred-macro"
-name_zh: "弗雷德宏"
+name_zh: "《FRED》宏观数据"
 description: "API gratuita de la Reserva Federal (FRED): 840K+ series macroeconómicas (GDP, CPI, tasas, empleo, M2, VIX, treasuries)."
-description_zh: "API gratuita de la Reserva Federal (FRED)：840K+ 系列宏观经济数据（GDP、CPI、tasas、empleo、M2、VIX、国债）。"
+description_zh: "美联储（FRED）的免费 API：84 万+ 宏观经济序列（GDP、CPI、利率、就业、M2、VIX、国债）。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

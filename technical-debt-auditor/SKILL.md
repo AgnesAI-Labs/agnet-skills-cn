@@ -1,8 +1,8 @@
 ---
 name: "technical-debt-auditor"
-name_zh: "技术性的债务审计器"
+name_zh: "技术债务审计"
 description: "Scans a codebase and produces a quantified technical debt report with a prioritized remediation plan. Analyzes dead code, TODO/FIXME/HACK markers, dependency staleness, complexity hotspots, code duplication signals, test coverage gaps, unused exports, and outdated patterns. Use this skill when the user asks to audit their codebase for tech debt, wants a health check of their code quality, says things like \"where should I focus refactoring\", \"find code smells\", \"audit my codebase\", \"what technical debt do we have\", \"prioritize cleanup work\", or asks about code quality metrics. Also trigger when the user mentions \"code rot\", \"legacy cleanup\", \"refactoring priorities\", or wants to understand the overall health of a project before a major effort. Trigger even if the user doesn't say \"technical debt\" explicitly — any request to systematically assess code quality and identify improvement priorities belongs here."
-description_zh: "扫描代码库并生成量化的技术债务报告以及优先修复计划。分析死代码、TODO/FIXME/HACK 标记、依赖性陈旧性、复杂性热点、代码重复信号、测试覆盖范围差距、未使用的导出和过时的模式。当用户要求审核其代码库的技术债务、想要对其代码质量进行健康检查、说出诸如“我应该在哪里关注重构”、“查找代码异味”、“审核我的代码库”、“我们有哪些技术债务”、“优先考虑清理工作”或询问代码质量指标等内容时，请使用此技能。当用户提到“代码腐烂”、“遗留清理”、“重构优先级”或想要在进行重大工作之前了解项目的整体运行状况时也会触发。即使用户没有明确说出“技术债务”，也会触发 - 任何系统评估代码质量并确定改进优先级的请求都属于此处。"
+description_zh: "扫描代码库并生成量化的技术债务报告，附按优先级排序的整改计划。分析死代码、TODO/FIXME/HACK 标记、依赖陈旧度、复杂度热点、代码重复信号、测试覆盖缺口、未使用的导出与过时模式。当用户要求审计代码库的技术债务、做代码质量健康检查，或说出 \"where should I focus refactoring\"、\"find code smells\"、\"audit my codebase\"、\"what technical debt do we have\"、\"prioritize cleanup work\" 之类的话，或询问代码质量指标时使用。用户提到 \"code rot\"、\"legacy cleanup\"、\"refactoring priorities\"，或在重大工作前想了解项目整体健康状况时，同样触发。即使没有明说 \"technical debt\"，凡是要系统评估代码质量并确定改进优先级的请求都归本 skill。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

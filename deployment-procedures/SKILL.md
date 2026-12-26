@@ -1,8 +1,8 @@
 ---
 name: "deployment-procedures"
-name_zh: "部署 Procedures"
+name_zh: "部署流程"
 description: "Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts."
-description_zh: "生产部署原则和决策。安全部署工作流程、回滚策略和验证。教的是思考，而不是脚本。"
+description_zh: "生产部署原则与决策。安全的部署流程、回滚策略和验证。传授的是思考方式，而不是脚本。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

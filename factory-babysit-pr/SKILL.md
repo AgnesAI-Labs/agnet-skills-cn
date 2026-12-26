@@ -1,8 +1,8 @@
 ---
 name: "factory-babysit-pr"
-name_zh: "工厂 Babysit PR"
+name_zh: "《Factory》PR 看护"
 description: "Experimental workflow for babysitting one explicitly authorized pull or merge request. Use to monitor its live review state and checks, fix actionable in-scope findings, and apply separate reply, approval, merge, and soak gates."
-description_zh: "用于照顾一个明确授权的拉取或合并请求的实验工作流程。用于监控其实时审核状态和检查，修复范围内可操作的发现，并应用单独的回复、批准、合并和浸泡门。"
+description_zh: "用于看护一个被明确授权的 pull request 或 merge request 的实验性工作流。用于监控其实时评审状态与检查、修复范围内可执行的发现，并应用彼此独立的回复、批准、合并与观察期关卡。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

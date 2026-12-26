@@ -1,8 +1,8 @@
 ---
 name: "prompt-engineering-guidance"
-name_zh: "提示词工程 指导"
+name_zh: "《Guidance》受限生成"
 description: "Control LLM output with regex and grammars, guarantee valid JSON/XML/code generation, enforce structured formats, and build multi-step workflows with Guidance - Microsoft Research's constrained generation framework"
-description_zh: "使用正则表达式和语法控制 LLM 输出，保证有效的 JSON/XML/代码生成，强制执行结构化格式，并使用 Guidance（微软研究院的约束生成框架）构建多步骤工作流程"
+description_zh: "使用 Guidance（Microsoft Research 的受限生成框架）以正则和文法控制 LLM 输出，保证 JSON/XML/代码生成有效，强制结构化格式并构建多步骤工作流。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

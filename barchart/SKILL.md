@@ -1,8 +1,8 @@
 ---
 name: "barchart"
-name_zh: "Barchart"
+name_zh: "《Barchart》金融数据抓取"
 description: "Quotes, fundamentals, insider, analyst ratings, earnings estimates, financial summary, income/balance/cashflow detail y company profile (delayed 15-20min). 30K+ stocks US y ADRs globales. Sin API key."
-description_zh: "行情、基本面、内幕消息、分析师评级、盈利预测、财务摘要、收入/余额/现金流详细信息 y 公司简介（延迟 15-20 分钟）。超过 30,000 只美国股票和全球 ADR。 Sin API 密钥。"
+description_zh: "抓取报价、基本面、内部人交易、分析师评级、盈利预测、财务摘要、利润表/资产负债表/现金流量表明细以及公司概况（延迟 15-20 分钟）。覆盖 3 万+ 美股及全球 ADR。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

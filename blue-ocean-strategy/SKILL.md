@@ -1,8 +1,8 @@
 ---
 name: "blue-ocean-strategy"
-name_zh: "蓝色海洋策略"
+name_zh: "《Blue Ocean Strategy》战略框架"
 description: "Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for \"our market is too crowded\" or \"everyone offers the same thing\". To position an existing product: obviously-awesome."
-description_zh: "在逃避价格战、寻找未开发的买家、削减或增加部分报价、或判断新市场计划之前加载，即使用户提供了所有事实。用于“我们的市场太拥挤”或“每个人都提供相同的东西”。对现有产品的定位：显然很棒。"
+description_zh: "在摆脱价格战、寻找尚未开发的买家、增删一项产品/服务的内容，或评估新市场计划之前加载，即使用户已给出全部事实也应加载。适用于「我们所在的市场太拥挤」「大家都卖一样的东西」。为现有产品做定位请参考 obviously-awesome。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

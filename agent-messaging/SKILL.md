@@ -1,8 +1,8 @@
 ---
 name: "agent-messaging"
-name_zh: "智能体 Messaging"
+name_zh: "AMP 智能体消息协议"
 description: "Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). Use when the user asks to \"send a message to an agent\", \"check agent inbox\", \"message another agent\", \"reply to a message\", \"notify an agent\", or any inter-agent communication task."
-description_zh: "使用代理消息协议 (AMP) 在 AI 代理之间发送和接收加密签名消息。当用户请求“向代理发送消息”、“检查代理收件箱”、“向另一个代理发送消息”、“回复消息”、“通知代理”或任何代理间通信任务时使用。"
+description_zh: "使用 Agent Messaging Protocol（AMP）在 AI 智能体之间收发带加密签名的消息。适用于用户说 “send a message to an agent”、“check agent inbox”、“message another agent”、“reply to a message”、“notify an agent”，或任何智能体间通信任务时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "options-strategy-advisor"
 name_zh: "期权策略顾问"
 description: "Options trading strategy analysis and simulation tool. Provides theoretical pricing using Black-Scholes model, Greeks calculation, strategy P/L simulation, and risk management guidance. Use when user requests options strategy analysis, covered calls, protective puts, spreads, iron condors, earnings plays, or options risk management. Includes volatility analysis, position sizing, and earnings-based strategy recommendations. Educational focus with practical trade simulation."
-description_zh: "期权交易策略分析和模拟工具。使用 Black-Scholes 模型、Greeks 计算、策略损益模拟和风险管理指导提供理论定价。当用户请求期权策略分析、备兑看涨期权、保护性看跌期权、价差、铁秃鹰、收益分析或期权风险管理时使用。包括波动性分析、头寸规模和基于收益的策略建议。以实际贸易模拟为重点的教育。"
+description_zh: "期权交易策略分析与模拟工具。提供基于 Black-Scholes 模型的理论定价、Greeks 计算、策略盈亏模拟和风险管理指导。适用于用户请求期权策略分析、备兑看涨、保护性看跌、价差组合、铁鹰式、财报事件策略或期权风险管理时。包含波动率分析、仓位计算以及基于财报的策略建议。侧重教学，并提供贴近实务的交易模拟。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

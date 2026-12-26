@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-hair"
-name_zh: "Scenario Blender 头发"
+name_zh: "《Scenario》Blender 毛发梳理"
 description: "Use when grooming hair or fur in Blender with hair curves, such as a character hairstyle, animal fur, procedural fur in geometry nodes, or hair cards and mesh hair for games. Also covers the Essentials hair node assets (Interpolate, Clump, Curl, Frizz, Noise, Trim), density masks, bald spots, parting lines, strand shading in Cycles or EEVEE, and slow grooms. Use it too when a hair script misbehaves headless, for example stale modifier inputs or curve sculpt brushes that do nothing."
-description_zh: "在 Blender 中使用头发曲线修饰头发或毛皮时使用，例如角色发型、动物毛皮、几何节点中的程序毛皮或游戏的发卡和网格头发。还涵盖 Essentials 头发节点资源（插值、丛集、卷曲、卷曲、噪点、修剪）、密度蒙版、秃点、分型线、Cycles 或 EEVEE 中的股线着色以及慢速修饰。当头发脚本行为不当时，也可以使用它，例如陈旧的修改器输入或曲线雕刻笔刷不执行任何操作。"
+description_zh: "当要用 hair curves 在 Blender 中梳理头发或毛发时使用：角色发型、动物毛发、几何节点中的程序化毛发，或游戏用的 hair cards 与网格毛发。还涵盖 Essentials 头发节点资产（Interpolate、Clump、Curl、Frizz、Noise、Trim）、密度遮罩、秃斑、分缝、Cycles 或 EEVEE 中的毛发着色，以及梳理过慢的问题。头发脚本在无头模式下行为异常时也可使用，例如修改器输入失效或曲线雕刻笔刷毫无作用。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

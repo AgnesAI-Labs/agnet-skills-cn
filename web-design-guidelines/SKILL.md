@@ -1,8 +1,8 @@
 ---
 name: "web-design-guidelines"
-name_zh: "网页设计 Guidelines"
+name_zh: "Web 界面设计规范"
 description: "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
-description_zh: "检查 UI 代码是否符合 Web 界面指南。当被要求“检查我的 UI”、“检查可访问性”、“审核设计”、“检查 UX”或“根据最佳实践检查我的网站”时使用。"
+description_zh: "检查 UI 代码是否符合《Web Interface Guidelines》。当用户要求“review my UI”“check accessibility”“audit design”“review UX”或“check my site against best practices”时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

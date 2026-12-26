@@ -1,8 +1,8 @@
 ---
 name: "position-sizer"
-name_zh: "位置尺寸测定器"
+name_zh: "仓位计算器"
 description: "Calculate risk-based position sizes for long stock trades. Use when user asks about position sizing, how many shares to buy, risk per trade, Kelly criterion, ATR-based sizing, fractional-share sizing, or portfolio risk allocation. Supports stop-loss distance calculation, volatility scaling, and sector concentration checks."
-description_zh: "计算多头股票交易的基于风险的头寸规模。当用户询问头寸规模、购买多少股票、每笔交易的风险、凯利标准、基于 ATR 的规模、部分股份规模或投资组合风险分配时使用。支持止损距离计算、波动率缩放和行业集中度检查。"
+description_zh: "为股票多头交易计算基于风险的仓位规模。适用于用户询问仓位计算、该买多少股、每笔交易风险、Kelly 准则、基于 ATR 的仓位、碎股仓位或组合风险分配时。支持止损距离计算、波动率缩放和行业集中度检查。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

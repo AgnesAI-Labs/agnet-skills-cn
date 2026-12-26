@@ -1,8 +1,8 @@
 ---
 name: "skills-create"
-name_zh: "技能创建"
+name_zh: "技能创建元技能"
 description: "Author a new Claude Code skill the house way, or refactor a fat skill into a lean SKILL.md + references/. Use when you want to \"create a skill\", \"write a new skill\", \"turn a prompt or command into a skill\", \"split a skill into references\", \"trim a SKILL.md\", or invoke /skills-create. The meta-skill — a skill that builds skills."
-description_zh: "以内部方式编写新的 Claude Code 技能，或将繁重的技能重构为精简的 SKILL.md +references/。当您想要“创建技能”、“编写新技能”、“将提示或命令转换为技能”、“将技能拆分为引用”、“修剪 SKILL.md”或调用 /skills-create 时使用。元技能——一种培养技能的技能。"
+description_zh: "按本仓库的规范编写新的 Claude Code 技能，或把臃肿的技能重构为精简的 SKILL.md + references/。适用于你想 “create a skill”、“write a new skill”、“turn a prompt or command into a skill”、“split a skill into references”、“trim a SKILL.md”，或调用 /skills-create 时。这是一个元技能——用来构建技能的技能。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

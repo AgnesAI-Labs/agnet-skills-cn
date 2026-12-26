@@ -1,8 +1,8 @@
 ---
 name: "serverless-modal"
-name_zh: "无服务器弹窗"
+name_zh: "《Modal》云 GPU 训练与推理"
 description: "Run GPU workloads on Modal — training, fine-tuning, inference, batch processing. Zero-config serverless: no SSH, no Docker, auto scale-to-zero. Use when user says \"modal run\", \"modal training\", \"modal inference\", \"deploy to modal\", \"need a GPU\", \"run on modal\", \"serverless GPU\", or needs remote GPU compute."
-description_zh: "在 Modal 上运行 GPU 工作负载 — 训练、微调、推理、批处理。零配置无服务器：无 SSH、无 Docker、自动缩放至零。当用户说“模态运行”、“模态训练”、“模态推理”、“部署到模态”、“需要 GPU”、“在模态上运行”、“无服务器 GPU”或需要远程 GPU 计算时使用。"
+description_zh: "在 Modal 上运行 GPU 工作负载——训练、微调、推理、批处理。零配置无服务器：无需 SSH、无需 Docker，自动缩容到零。当用户说 \"modal run\"、\"modal training\"、\"modal inference\"、\"deploy to modal\"、\"need a GPU\"、\"run on modal\"、\"serverless GPU\"，或需要远程 GPU 算力时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

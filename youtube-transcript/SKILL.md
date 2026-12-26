@@ -1,8 +1,8 @@
 ---
 name: "youtube-transcript"
-name_zh: "YouTube 成绩单"
+name_zh: "《YouTube》字幕提取与改写"
 description: "YouTube transcript extraction and content reformatting: given a YouTube video URL, opens the video's transcript panel, extracts all timestamped segments, and transforms the raw transcript into summaries, chapter outlines, Twitter/X threads, blog posts, or notable quotes. Use when the user shares a YouTube URL or video link, asks to summarize a video, get a transcript, extract content from a YouTube video, get YouTube captions, extract YouTube captions, download YouTube captions, transcribe YouTube video, YouTube video to text, make a thread from YouTube, YouTube to blog post, YouTube to article, pull transcript from YouTube, YouTube content extraction, convert YouTube to text, video to transcript. Also applies when user wants to reformat any YouTube video content into structured output (chapters, threads, blog articles, key quotes)."
-description_zh: "YouTube 转录提取和内容重新格式化：给定 YouTube 视频 URL，打开视频的转录面板，提取所有带时间戳的片段，并将原始转录转换为摘要、章节大纲、Twitter/X 线程、博客文章或值得注意的引用。当用户共享 YouTube URL 或视频链接、要求总结视频、获取文字记录、从 YouTube 视频中提取内容、获取 YouTube 字幕、提取 YouTube 字幕、下载 YouTube 字幕、转录 YouTube 视频、YouTube 视频到文本、从 YouTube 建立话题、从 YouTube 到博客文章、从 YouTube 到文章、从 YouTube 提取文字记录、YouTube 内容提取、将 YouTube 转换为文本、将视频转换为文字记录时使用。当用户想要将任何 YouTube 视频内容重新格式化为结构化输出（章节、主题、博客文章、关键引用）时也适用。"
+description_zh: "YouTube 字幕提取与内容改写：给定一个 YouTube 视频 URL，打开视频的字幕面板，提取所有带时间戳的片段，并把原始字幕改写为摘要、章节大纲、Twitter/X 推文串、博客文章或重点金句。当用户分享 YouTube URL 或视频链接、要求总结视频、获取字幕、提取 YouTube 视频内容、获取 YouTube 字幕、提取或下载 YouTube 字幕、转写 YouTube 视频、YouTube 视频转文字、把 YouTube 内容做成推文串、把 YouTube 转为博客文章或文章、从 YouTube 提取字幕、YouTube 内容提取、YouTube 转文本、视频转字幕时使用。也适用于用户想把任意 YouTube 视频内容改写成结构化输出（章节、推文串、博客文章、关键金句）的场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

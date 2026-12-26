@@ -1,8 +1,8 @@
 ---
 name: "analyze-drivers"
-name_zh: "分析 Drivers"
+name_zh: "流程驱动因素分析"
 description: "Use when seeking explanatory attributes or hypotheses for differences in process duration, waiting, utilization or rework."
-description_zh: "在寻找流程持续时间、等待、利用率或返工差异的解释属性或假设时使用。"
+description_zh: "适用于为流程时长、等待、利用率或返工等方面的差异寻找解释性属性或假设时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

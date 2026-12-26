@@ -1,8 +1,8 @@
 ---
 name: "uspto-database"
-name_zh: "Uspto 数据库"
+name_zh: "《USPTO》专利商标数据库"
 description: "Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSDR, for IP analysis and prior art searches."
-description_zh: "访问 USPTO API 进行专利/商标检索、审查历史 (PEDS)、作业、引文、审查意见通知书、TSDR、知识产权分析和现有技术检索。"
+description_zh: "访问 USPTO API，进行专利/商标检索，查询审查历史（PEDS）、转让、引用、审查意见通知书（office actions）、TSDR，用于知识产权分析和现有技术检索。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

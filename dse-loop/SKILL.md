@@ -1,8 +1,8 @@
 ---
 name: "dse-loop"
-name_zh: "Dse 循环"
+name_zh: "设计空间探索循环"
 description: "Autonomous design space exploration loop for computer architecture and EDA. Runs a program, analyzes results, tunes parameters, and iterates until objective is met or timeout. Use when user says \"DSE\", \"design space exploration\", \"sweep parameters\", \"optimize\", \"find best config\", or wants iterative parameter tuning."
-description_zh: "计算机体系结构和 EDA 的自主设计空间探索循环。运行程序、分析结果、调整参数并迭代，直到达到目标或超时。当用户说“DSE”、“设计空间探索”、“扫描参数”、“优化”、“查找最佳配置”或想要迭代参数调整时使用。"
+description_zh: "面向计算机体系结构与 EDA 的自主设计空间探索循环。运行程序、分析结果、调整参数并迭代，直到达成目标或超时。当用户说 \"DSE\"、\"design space exploration\"、\"sweep parameters\"、\"optimize\"、\"find best config\"，或想要迭代调参时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

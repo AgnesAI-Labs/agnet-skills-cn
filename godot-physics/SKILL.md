@@ -1,8 +1,8 @@
 ---
 name: "godot-physics"
-name_zh: "Godot 物理"
+name_zh: "《Godot》物理"
 description: "Godot 4 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fires or a raycast hits itself. Not for engine-neutral jitter and tunnelling (`physics-tuning`) or CharacterBody movement (`godot-2d-movement`)."
-description_zh: "2D 和 3D 中的 Godot 4 物理 API：主体和区域类型、碰撞层和掩码位、伤害盒的区域信号、RayCast 和空间查询以及 Jolt（自 4.6 起默认为 3D）。当对象相互穿过时使用，body_entered 永远不会触发或光线投射会击中自身。不适用于与引擎无关的抖动和隧道（“物理调整”）或角色身体运动（“godot-2d-movement”）。"
+description_zh: "Godot 4 的 2D 与 3D 物理 API：各类 body 与 Area、collision_layer 与 mask 位、用 Area 信号处理受击框、RayCast 与空间查询，以及 Jolt（4.6 起为 3D 默认）。适用于物体互相穿透、body_entered 从不触发或射线检测打到自身。不适用于与引擎无关的抖动与穿透问题（`physics-tuning`）或 CharacterBody 移动（`godot-2d-movement`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

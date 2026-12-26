@@ -1,8 +1,8 @@
 ---
 name: "forecast-accuracy-review"
-name_zh: "预测准确度审查"
+name_zh: "预测准确度评估"
 description: "Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rolling-origin backtest. Use when the user mentions forecast accuracy, MAPE, demand planning performance, tahmin doğruluğu, talep tahmini, or asks whether a forecasting process or tool is worth it. Differentiator - judges the process (value added vs doing nothing), not just the model."
-description_zh: "诚实地评估需求预测质量 - WMAPE、偏差和预测增值，对照滚动源回测的朴素基准。当用户提及预测准确性、MAPE、需求计划绩效、tahmin doğruluğu、talep tahmini，或询问预测流程或工具是否值得时使用。差异化因素 - 判断过程（增值与无所作为），而不仅仅是模型。"
+description_zh: "如实评估需求预测质量——在滚动起点回测中，相对朴素基准计算 WMAPE、偏差与预测增值（FVA）。当用户提到预测准确度、MAPE、需求计划绩效，或询问某个预测流程或工具是否值得时使用。差异点——评判的是流程（相对什么都不做是否有增值），而不只是模型。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

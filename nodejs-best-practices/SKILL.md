@@ -1,8 +1,8 @@
 ---
 name: "nodejs-best-practices"
-name_zh: "Node.js 最佳 Practices"
+name_zh: "《Node.js》最佳实践"
 description: "Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying."
-description_zh: "Node.js 开发原则和决策。框架选择、异步模式、安全性和架构。教的是思考，而不是模仿。"
+description_zh: "Node.js 开发原则与决策。框架选型、异步模式、安全与架构。传授的是思考方式，而不是照搬。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

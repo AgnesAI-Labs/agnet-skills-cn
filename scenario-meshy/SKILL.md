@@ -1,8 +1,8 @@
 ---
 name: "scenario-meshy"
-name_zh: "Scenario 网状的"
+name_zh: "《Scenario》Meshy 3D 建模"
 description: "Use when creating or refining 3D assets with Meshy models on Scenario via MCP: image-to-3D from one photo or 1-4 angles, text-to-3D, retexturing a GLB, remeshing to a target polycount, UV unwrapping, auto-rigging a humanoid or four-legged character (dog, horse), or applying a library animation clip. Keywords: Meshy 7.1, Meshy T2.5 Smart Topology, Ultra 2K or 4K geometry, PBR maps, texture prompt, triangle or quad topology, low-poly game-ready mesh, biped, quadruped, A-pose, T-pose, GLB."
-description_zh: "通过 MCP 在场景上使用 Meshy 模型创建或优化 3D 资源时使用：从一张照片或 1-4 个角度将图像转为 3D、文本转为 3D、重新纹理 GLB、重新网格化到目标多边形数、UV 展开、自动装配人形或四足角色（狗、马）或应用库动画剪辑。关键词：Mesy 7.1、Mesy T2.5 智能拓扑、Ultra 2K 或 4K 几何体、PBR 贴图、纹理提示、三角形或四边形拓扑、低多边形游戏就绪网格、两足动物、四足动物、A 姿势、T 姿势、GLB。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Meshy 模型创建或细化 3D 资产时使用：从单张照片或 1-4 个视角做图生 3D、文生 3D、给 GLB 重新贴图、按目标面数重网格化、UV 展开、自动为人形或四足角色（狗、马）绑定骨骼，或套用素材库动画片段。关键词：Meshy 7.1、Meshy T2.5 Smart Topology、Ultra 2K 或 4K 几何体、PBR 贴图、贴图提示词、三角面或四边面拓扑、低多边形游戏可用网格、双足、四足、A-pose、T-pose、GLB。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

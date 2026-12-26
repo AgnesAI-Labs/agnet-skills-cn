@@ -1,8 +1,8 @@
 ---
 name: "requirements-clarity"
-name_zh: "Requirements 清晰度"
+name_zh: "需求澄清"
 description: "Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve cross-team coordination. Ask two core questions - Why? (YAGNI check) and Simpler? (KISS check) - to ensure clarity before coding."
-description_zh: "在实施前通过有针对性的对话澄清不明确的要求。当需求不明确、功能复杂（>2 天）或涉及跨团队协调时使用。问两个核心问题——为什么？ （YAGNI 检查）更简单吗？ （KISS 检查）- 确保编码前的清晰度。"
+description_zh: "在实施前通过聚焦对话澄清含糊的需求。适用于需求不清晰、功能复杂（超过 2 天）或涉及跨团队协调时。提出两个核心问题——Why?（YAGNI 检查）和 Simpler?（KISS 检查）——以确保编码前达成清晰。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-lighting-rendering"
-name_zh: "Scenario Blender 照明渲染"
+name_zh: "《Scenario》Blender 灯光渲染"
 description: "Use when lighting, rendering or compositing in Blender: light a character, product or hero shot, interior at dusk or night, three-point or motivated lighting, sun and sky, HDRI, EEVEE vs Cycles settings, light leaks or noise, flat or muddy renders, subject not standing out, AgX/ACES color management, render passes, EXR, light groups, bloom and vignette in the 5.x compositor, rule of thirds and value checks, toon/NPR looks, or judging a render like a lighter."
-description_zh: "在 Blender 中进行照明、渲染或合成时使用：照亮角色、产品或英雄镜头、黄昏或夜晚的室内、三点或激励照明、太阳和天空、HDRI、EEVEE 与 Cycles 设置、漏光或噪音、平坦或浑浊的渲染、主体不突出、AgX/ACES 颜色管理、渲染通道、EXR、灯光组、5.x 合成器中的绽放和晕影、三分法和值检查、卡通/NPR看起来，或者像打火机一样判断渲染。"
+description_zh: "当要在 Blender 中打光、渲染或合成时使用：为角色、产品或主视觉打光，黄昏或夜晚的室内，三点布光或动机光、太阳与天空、HDRI、EEVEE 与 Cycles 设置、漏光或噪点、平淡或发灰的渲染、主体不突出、AgX/ACES 色彩管理、渲染通道、EXR、灯光组、5.x 合成器中的 bloom 和暗角、三分法与明度检查、卡通/NPR 风格，或像灯光师一样审片子。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

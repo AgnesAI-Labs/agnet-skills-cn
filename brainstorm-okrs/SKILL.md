@@ -1,8 +1,8 @@
 ---
 name: "brainstorm-okrs"
-name_zh: "Brainstorm OKR"
+name_zh: "OKR 头脑风暴"
 description: "Brainstorm team-level OKRs aligned with company objectives — qualitative objectives with measurable key results. Use when setting quarterly OKRs, aligning team goals with company strategy, drafting objectives, or learning how to write effective OKRs."
-description_zh: "集体讨论与公司目标（具有可衡量的关键结果的定性目标）相一致的团队级 OKR。在设置季度 OKR、将团队目标与公司战略保持一致、起草目标或学习如何编写有效的 OKR 时使用。"
+description_zh: "头脑风暴与公司目标对齐的团队级 OKR——定性目标搭配可衡量的关键结果。适用于制定季度 OKR、让团队目标对齐公司战略、起草目标，或学习如何写出有效的 OKR。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

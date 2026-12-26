@@ -1,8 +1,8 @@
 ---
 name: "network-101"
-name_zh: "网络 101"
+name_zh: "网络基础入门"
 description: "This skill should be used when the user asks to \"set up a web server\", \"configure HTTP or HTTPS\", \"perform SNMP enumeration\", \"configure SMB shares\", \"test network services\", or needs guidance on configuring and testing network services for penetration testing labs."
-description_zh: "当用户要求“设置 Web 服务器”、“配置 HTTP 或 HTTPS”、“执行 SNMP 枚举”、“配置 SMB 共享”、“测试网络服务”或需要为渗透测试实验室配置和测试网络服务的指导时，应使用此技能。"
+description_zh: "当用户提出 “set up a web server”、“configure HTTP or HTTPS”、“perform SNMP enumeration”、“configure SMB shares”、“test network services”，或需要为渗透测试实验室配置和测试网络服务的指导时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "game-docs"
-name_zh: "游戏文档"
+name_zh: "游戏设计文档"
 description: "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. Use for \"draft a GDD\", \"spec out this mechanic\", or updating docs after a playtest or code change. Not for building a game when no docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`)."
-description_zh: "编写和维护游戏的设计文档：一页的 GDD，其中包含功能索引和简短的功能注释，通过链接和状态检查器保持代码真实性。用于“起草 GDD”、“指定此机制”或在游戏测试或代码更改后更新文档。不适用于在没有要求文档（“prototype-fast”、“game-jam”）、自述文件或关卡布局（“level-design”）的情况下构建游戏。"
+description_zh: "撰写并维护游戏设计文档：一页式 GDD 加上功能索引与简短功能说明，并通过链接与状态检查器保持与代码一致。适用于「draft a GDD」「spec out this mechanic」，或在试玩或代码变更后更新文档。不适用于未要求文档时的游戏开发（`prototype-fast`、`game-jam`）、README 或关卡布局（`level-design`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

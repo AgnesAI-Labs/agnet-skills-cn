@@ -1,8 +1,8 @@
 ---
 name: "llm-app-patterns"
-name_zh: "LLM 应用 Patterns"
+name_zh: "LLM 应用模式"
 description: "Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI applications, implementing RAG, building agents, or setting up LLM observability."
-description_zh: "用于构建 LLM 应用程序的生产就绪模式。涵盖 RAG 管道、代理架构、提示 IDE 和 LLMOps 监控。在设计 AI 应用程序、实施 RAG、构建代理或设置 LLM 可观察性时使用。"
+description_zh: "构建 LLM 应用的生产级模式。涵盖 RAG 流水线、智能体架构、提示 IDE 和 LLMOps 监控。适用于设计 AI 应用、实现 RAG、构建智能体或搭建 LLM 可观测性时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

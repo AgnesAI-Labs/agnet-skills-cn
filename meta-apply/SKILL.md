@@ -1,8 +1,8 @@
 ---
 name: "meta-apply"
-name_zh: "Meta 应用"
+name_zh: "元优化补丁落地"
 description: "Privileged applier that LANDS meta-optimize / corpus-audit patches the user approved — the ONLY skill permitted to mutate the skill corpus from a self-modification proposal, with cross-model jury and human approval at landing. Use when the user says \"meta apply\", \"/meta-apply\", \"land the staged patches\", \"应用优化\", after a /meta-optimize run."
-description_zh: "特权应用者可以对用户批准的元优化/语料库审计补丁进行着陆——这是唯一允许从自我修改提案中变异技能语料库的技能，并在着陆时得到跨模型陪审团和人类的批准。当用户在 /meta-optimize 运行后说“meta apply”、“/meta-apply”、“land the staged patch”、“应用优化”时使用。"
+description_zh: "特权应用器，用于落地用户已批准的 meta-optimize / corpus-audit 补丁——这是唯一被允许根据自我修改提案改动技能语料的技能，落地时需经过跨模型评审团与人工批准。当用户说 \"meta apply\"、\"/meta-apply\"、\"land the staged patches\"、\"应用优化\"，或在一次 /meta-optimize 运行之后使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

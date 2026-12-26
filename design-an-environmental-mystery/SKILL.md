@@ -1,8 +1,8 @@
 ---
 name: "design-an-environmental-mystery"
-name_zh: "设计环境神秘"
+name_zh: "环境解谜设计"
 description: "Design and implement a fair exploration puzzle whose physical clues lead to a deduction, a final input and an optional Easter egg. Use for escape rooms, interactive portfolios and first-person adventure scenes."
-description_zh: "设计并实现一个公平的探索谜题，其物理线索导致推论、最终输入和可选的复活节彩蛋。用于密室逃脱、互动作品集和第一人称冒险场景。"
+description_zh: "设计并实现一个公平的探索解谜：物理线索导向一个推理、一次最终输入，以及可选的彩蛋。适用于密室逃脱、交互式作品集和第一人称冒险场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

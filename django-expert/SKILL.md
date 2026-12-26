@@ -1,8 +1,8 @@
 ---
 name: "django-expert"
-name_zh: "Django 专家"
+name_zh: "《Django》开发专家"
 description: "Use when building Django web applications or REST APIs with Django REST Framework. Invoke when working with settings.py, models.py, manage.py, or any Django project file. Creates Django models with proper indexes, optimizes ORM queries using select_related/prefetch_related, builds DRF serializers and viewsets, and configures JWT authentication. Trigger terms: Django, DRF, Django REST Framework, Django ORM, Django model, serializer, viewset, Python web."
-description_zh: "在使用 Django REST Framework 构建 Django Web 应用程序或 REST API 时使用。使用 settings.py、models.py、manage.py 或任何 Django 项目文件时调用。使用适当的索引创建 Django 模型，使用 select_lated/prefetch_lated 优化 ORM 查询，构建 DRF 序列化器和视图集，并配置 JWT 身份验证。触发术语：Django、DRF、Django REST Framework、Django ORM、Django 模型、序列化器、视图集、Python web。"
+description_zh: "适用于构建 Django Web 应用或使用 Django REST Framework 构建 REST API 时。在操作 settings.py、models.py、manage.py 或任何 Django 项目文件时可调用。可创建带适当索引的 Django 模型，使用 select_related/prefetch_related 优化 ORM 查询，构建 DRF 序列化器和 viewset，并配置 JWT 认证。触发词：Django、DRF、Django REST Framework、Django ORM、Django model、serializer、viewset、Python web。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

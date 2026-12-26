@@ -1,8 +1,8 @@
 ---
 name: "camera-cinematography"
-name_zh: "相机电影摄影"
+name_zh: "镜头摄影语言"
 description: "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP."
-description_zh: "Blender 中的电影摄影机工作包括取景、镜头、构图、摄影机动画和镜头语言（超出通过 MCP 进行的基本渲染设置）。"
+description_zh: "在 Blender 中进行电影感镜头工作，包括取景、镜头焦段、构图、镜头动画，以及超出基础渲染设置的镜头语言，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

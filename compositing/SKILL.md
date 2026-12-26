@@ -1,8 +1,8 @@
 ---
 name: "compositing"
-name_zh: "Compositing"
+name_zh: "合成"
 description: "Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP."
-description_zh: "Blender 合成器工作流程用于美感堆栈、渲染通道、颜色等级、眩光和通过 ​​MCP 的交付输出。"
+description_zh: "用于 Blender 的合成器工作流，涵盖成片叠加栈、渲染通道、调色、辉光合成和交付输出，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

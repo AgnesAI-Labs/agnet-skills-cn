@@ -1,8 +1,8 @@
 ---
 name: "vercel-deploy"
-name_zh: "Vercel 部署"
+name_zh: "《Vercel》部署"
 description: "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
-description_zh: "将应用程序和网站部署到 Vercel。当用户请求“部署我的应用程序”、“部署并给我链接”、“实时推送”或“创建预览部署”等部署操作时使用。"
+description_zh: "将应用和网站部署到 Vercel。当用户要求部署操作，例如 \"deploy my app\"、\"deploy and give me the link\"、\"push this live\" 或 \"create a preview deployment\" 时使用。"
 author: "openai"
 version: "1.0.0"
 license: MIT

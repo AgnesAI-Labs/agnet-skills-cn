@@ -1,8 +1,8 @@
 ---
 name: "3d-kasumidera-ultra-realism"
-name_zh: "3D Kasumidera 超现实主义"
+name_zh: "《Kasumidera》超写实风格"
 description: "Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathered architecture, layered mountain scenery, volumetric light, and close-up materials that hold up at player height and 200% optical zoom."
-description_zh: "以 Kasumidera 的绘画超现实主义风格构建或艺术指导可步行的 Three.js 环境。用于温暖风化的建筑、分层的山景、体积光以及在玩家高度和 200% 光学变焦下保持的特写材质。"
+description_zh: "以 Kasumidera 的绘画式超写实风格构建或指导可漫游的 Three.js 环境。适用于温暖做旧的建筑、层叠的山景、体积光，以及在玩家视角高度和 200% 光学变焦下依然经得起推敲的近景材质。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

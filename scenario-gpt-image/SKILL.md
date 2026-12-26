@@ -1,8 +1,8 @@
 ---
 name: "scenario-gpt-image"
-name_zh: "Scenario GPT 图像"
+name_zh: "《Scenario》GPT Image 图像生成"
 description: "Use when generating or editing images with OpenAI's GPT Image models on Scenario via MCP: text-to-image, edits from reference images, inpainting with an alpha mask, in-image text for logos and infographics, transparent cutouts, pixel sizing up to 4K, quality tiers up to xhigh and max, input fidelity for product or face detail, or choosing between Flare, Sunburst, GPT Image 2 and 1.5. Keywords: GPT Image 2.5, GPT Image 2, OpenAI, DALL-E, gpt-image, ChatGPT image, txt2img, img2img, background."
-description_zh: "通过 MCP 在场景上使用 OpenAI 的 GPT 图像模型生成或编辑图像时使用：文本到图像、参考图像编辑、使用 alpha 蒙版修复、徽标和信息图表的图像内文本、透明剪切、像素大小高达 4K、质量等级高达 xhigh 和 max、产品或面部细节的输入保真度，或在 Flare、Sunburst、GPT Image 2 和 1.5 之间进行选择。关键词：GPT 图像 2.5、GPT 图像 2、OpenAI、DALL-E、gpt-image、ChatGPT 图像、txt2img、img2img、背景。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 OpenAI 的 GPT Image 模型生成或编辑图像：text-to-image、基于参考图像的编辑、用 alpha 蒙版做 inpainting、logo 与信息图所需的图内文字、透明抠图、最高 4K 的像素尺寸、最高 xhigh 与 max 的质量档、用于保留产品与面部细节的 input fidelity，或在 Flare、Sunburst、GPT Image 2 与 1.5 之间选择。关键词：GPT Image 2.5、GPT Image 2、OpenAI、DALL-E、gpt-image、ChatGPT image、txt2img、img2img、background。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

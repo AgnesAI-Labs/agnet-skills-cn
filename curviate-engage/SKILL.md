@@ -1,8 +1,8 @@
 ---
 name: "curviate-engage"
-name_zh: "Curviate 参与"
+name_zh: "《Curviate》帖子互动"
 description: "Create and engage with LinkedIn content using the Curviate CLI. Covers `post` (get, create, react, unreact, reactions, delete, save, saved, unsave, user-posts, user-reactions), `comment` (list, add, reply, edit, delete, replies, react, unreact, reactions, user), `feed home` and `notification`. Carries the write-versus-read reaction vocabularies, post-identifier forms, and the pagination trap on reaction lists. Use when posting, commenting, reacting, reading the home feed, or working through notifications."
-description_zh: "使用 Curviate CLI 创建并参与 LinkedIn 内容。涵盖“发布”（获取、创建、反应、不反应、反应、删除、保存、保存、取消保存、用户帖子、用户反应）、“评论”（列表、添加、回复、编辑、删除、回复、反应、不反应、反应、用户）、“反馈主页”和“通知”。携带写与读反应词汇、后标识符形式以及反应列表上的分页陷阱。在发帖、评论、回复、阅读主页或处理通知时使用。"
+description_zh: "使用 Curviate CLI 创建并参与 LinkedIn 内容互动。涵盖 `post`（get、create、react、unreact、reactions、delete、save、saved、unsave、user-posts、user-reactions）、`comment`（list、add、reply、edit、delete、replies、react、unreact、reactions、user）、`feed home` 和 `notification`。包含写入与读取两类 reaction 词汇、帖子标识形式，以及 reaction 列表上的分页陷阱。用于发帖、评论、reaction、阅读首页 feed 或处理通知时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

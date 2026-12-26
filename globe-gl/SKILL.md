@@ -1,8 +1,8 @@
 ---
 name: "globe-gl"
-name_zh: "地球仪 GL"
+name_zh: "《globe.gl》3D 地球可视化"
 description: "Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data layers (points, arcs, polygons, labels), and integration patterns in plain HTML or React."
-description_zh: "在通过 WebGL/ThreeJS 实现 3D 地球数据可视化的 Globe.gl (Globe.GL) 时使用，包括设置、数据层（点、弧、多边形、标签）以及纯 HTML 或 React 中的集成模式。"
+description_zh: "适用于用 globe.gl（Globe.GL）实现基于 WebGL/ThreeJS 的 3D 地球数据可视化时，包括配置、数据图层（点、弧线、多边形、标签），以及在纯 HTML 或 React 中的集成模式。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

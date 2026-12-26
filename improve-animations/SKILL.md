@@ -1,8 +1,8 @@
 ---
 name: "improve-animations"
-name_zh: "改善 Animations"
+name_zh: "动画改进审计"
 description: "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
-description_zh: "作为高级运动顾问调查代码库的动画和运动代码，然后制定优先审核和独立的实施计划，供其他代理（或更便宜的模型）执行。源代码只读——它计划改进，但不应用它们。当用户要求“改进动画”、“审核动作”、“让这个应用程序感觉更好”，或者想要动画修复的路线图而不是审查单个差异时使用。"
+description_zh: "以资深动效顾问的视角审视代码库的动画与动效代码，产出按优先级排序的审计报告，以及供其他智能体（或更便宜的模型）执行的自包含实施计划。对源代码只读——它规划改进，不直接施加。适用于用户要求「improve the animations」「audit the motion」「make this app feel better」，或想要动画修复路线图而非对单个 diff 的审查时。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

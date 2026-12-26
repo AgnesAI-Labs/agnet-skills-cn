@@ -1,8 +1,8 @@
 ---
 name: "playwright-recording-processor"
-name_zh: "剧作家录音处理器"
+name_zh: "《Playwright》录制转测试"
 description: "Transforms raw Playwright codegen recordings into production-ready E2E tests through trimming, classification, and assertion injection. Use when processing codegen session recordings, trimming recorded browser sessions to a marker URL, classifying recordings as happy-path or bug-repro flows, or injecting diagnostic capture into reproduction tests. Invoke to convert a raw codegen recording into a maintainable test file or to build a bug reproduction test with console/network/state diagnostics."
-description_zh: "通过修剪、分类和断言注入，将原始 Playwright 代码生成记录转换为生产就绪的 E2E 测试。在处理代码生成会话记录、将记录的浏览器会话修剪为标记 URL、将记录分类为快乐路径或错误重现流或将诊断捕获注入重现测试时使用。调用将原始代码生成记录转换为可维护的测试文件，或使用控制台/网络/状态诊断构建错误再现测试。"
+description_zh: "通过裁剪、分类和注入断言，把 Playwright codegen 的原始录制转成可投产的 E2E 测试。适用于处理 codegen 会话录制、按标记 URL 裁剪录制的浏览器会话、把录制归类为 happy-path 或 bug 复现流程，或往复现测试中注入诊断捕获。调用后可把原始录制转为可维护的测试文件，或构建带 console、网络与状态诊断的 bug 复现测试。"
 author: "https://github.com/dheerajc8073"
 version: "1.0.0"
 license: MIT

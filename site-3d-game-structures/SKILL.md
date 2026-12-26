@@ -1,8 +1,8 @@
 ---
 name: "site-3d-game-structures"
-name_zh: "站点 3D 游戏 Structures"
+name_zh: "3D 游戏建筑结构"
 description: "Build placeable houses, castles, walls and bridges for a 3D game. Use for a modular building kit, terrain fitting, upgrades or a structure whose visual footprint needs to match its walkable space."
-description_zh: "为 3D 游戏建造可放置的房屋、城堡、墙壁和桥梁。用于模块化建筑套件、地形拟合、升级或视觉足迹需要与其步行空间相匹配的结构。"
+description_zh: "为 3D 游戏构建可放置的房屋、城堡、城墙和桥梁。适用于模块化建筑套件、地形贴合、升级，以及视觉占地需要与可行走空间一致的结构。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "brainstorm-experiments-existing"
-name_zh: "Brainstorm 实验 Existing"
+name_zh: "现有产品实验设计"
 description: "Design experiments to test assumptions for an existing product — prototypes, A/B tests, spikes, and other low-effort validation methods. Use when validating assumptions, testing feature ideas cheaply, or planning product experiments."
-description_zh: "设计实验来测试现有产品的假设—​​—原型、A/B 测试、峰值和其他省力验证方法。在验证假设、廉价测试功能想法或规划产品实验时使用。"
+description_zh: "为现有产品设计用于验证假设的实验——原型、A/B 测试、技术探针（spike）以及其他低成本的验证方式。适用于验证假设、低成本测试功能想法，或规划产品实验。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

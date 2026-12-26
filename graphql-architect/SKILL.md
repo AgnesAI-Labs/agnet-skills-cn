@@ -1,8 +1,8 @@
 ---
 name: "graphql-architect"
-name_zh: "GraphQL 建筑师"
+name_zh: "GraphQL 架构师"
 description: "Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and design real-time systems."
-description_zh: "掌握现代 GraphQL 的联合、性能优化和企业安全性。构建可扩展的架构、实施高级缓存并设计实时系统。"
+description_zh: "掌握现代 GraphQL，包括联邦、性能优化和企业级安全。构建可扩展的 schema，实现高级缓存，并设计实时系统。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "figure-spec"
-name_zh: "图规格"
+name_zh: "FigureSpec 确定性矢量图生成"
 description: "Generate deterministic publication-quality architecture, workflow, and pipeline diagrams from structured JSON (FigureSpec) into editable SVG. Use when user says \"架构图\", \"workflow 图\", \"pipeline 图\", \"确定性矢量图\", \"figure spec\", \"draw architecture\", or needs precise, editable, publication-ready vector diagrams. Preferred over AI illustration for formal architecture/workflow figures."
-description_zh: "从结构化 JSON (FigureSpec) 生成确定性的出版质量架构、工作流程和管道图到可编辑的 SVG。当用户说“架构图”、“工作流程图”、“管道图”、“确定性向量”、“图形规格”、“绘制架构”或需要精确、可编辑、可发布的矢量图时使用。对于正式架构/工作流程图，优先于 AI 插图。"
+description_zh: "从结构化 JSON（FigureSpec）生成确定性的、出版级架构图、流程图与流水线图，输出为可编辑 SVG。当用户说 \"架构图\"、\"workflow 图\"、\"pipeline 图\"、\"确定性矢量图\"、\"figure spec\"、\"draw architecture\"，或需要精确、可编辑、可直接用于出版的矢量图时使用。对于正式架构/流程类图表，优先于 AI 绘图。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

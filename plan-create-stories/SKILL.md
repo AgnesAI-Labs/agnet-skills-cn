@@ -1,8 +1,8 @@
 ---
 name: "plan-create-stories"
-name_zh: "计划创建 Stories"
+name_zh: "PRD 拆解工单"
 description: "Decomposes a PRD into well-formed, engineer-ready tickets — Jira issues or GitHub issues. Use after a PRD exists, to turn its phases and user stories into a structured backlog. Works for a new codebase (MVP scope) or an existing one (epic scope)."
-description_zh: "将 PRD 分解为格式良好、可供工程师使用的票据 - Jira 问题或 GitHub 问题。在 PRD 存在后使用，将其阶段和用户故事转变为结构化的积压工作。适用于新的代码库（MVP 范围）或现有代码库（epic 范围）。"
+description_zh: "把 PRD 拆解为格式规范、工程师可直接开工的工单——Jira issue 或 GitHub issue。适用于 PRD 已存在时，把它的阶段与用户故事转成结构化的 backlog。对新代码库（MVP 范围）和已有代码库（epic 范围）都适用。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

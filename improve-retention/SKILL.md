@@ -1,8 +1,8 @@
 ---
 name: "improve-retention"
-name_zh: "改善保留"
+name_zh: "行为设计与留存改进"
 description: "Load before you find out why users quit or churn, fix onboarding or a first session, or make a key step easier, even with all the facts given. Use for \"people sign up but don't stick around\" or \"they ignore our notifications\". Streaks, rewards, engagement loops: hooked-ux."
-description_zh: "在找出用户退出或流失的原因、修复入职或第一次会话或使关键步骤变得更容易之前加载，即使给出了所有事实。用于“人们注册但不留下来”或“他们忽略我们的通知”。连胜、奖励、参与循环：hooked-ux。"
+description_zh: "在查明用户为何退出或流失、修复新手引导或首次使用体验、简化关键步骤之前加载，即使已给出全部事实也应加载。适用于「用户注册了却留不住」「他们无视我们的通知」。连续打卡、奖励、参与度循环请参考 hooked-ux。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

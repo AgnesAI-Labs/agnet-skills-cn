@@ -1,8 +1,8 @@
 ---
 name: "edit-app"
-name_zh: "编辑应用"
+name_zh: "编辑移动应用"
 description: "Use when the user wants to iterate on an existing generated Power Apps mobile app after /create-mobile-app: update Application Insights configuration, the plan, data model, native capabilities, design, screens, generated app code, and preview without restarting the full project flow. Natural-language triggers include 'the app already exists', 'edit my app', 'change this screen', and 'add a feature to this app'."
-description_zh: "当用户想要在 /create-mobile-app 之后迭代现有生成的 Power Apps 移动应用时使用：更新 Application Insights 配置、计划、数据模型、本机功能、设计、屏幕、生成的应用代码和预览，而无需重新启动整个项目流程。自然语言触发器包括“应用程序已存在”、“编辑我的应用程序”、“更改此屏幕”和“向此应用程序添加功能”。"
+description_zh: "当用户想在 /create-mobile-app 之后迭代已有的 Power Apps 移动应用时使用：更新 Application Insights 配置、计划、数据模型、原生能力、设计、屏幕、生成的 app 代码，并预览，而无需重启整个项目流程。自然语言触发包括 'the app already exists'、'edit my app'、'change this screen' 和 'add a feature to this app'。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

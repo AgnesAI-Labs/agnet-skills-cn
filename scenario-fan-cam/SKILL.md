@@ -1,8 +1,8 @@
 ---
 name: "scenario-fan-cam"
-name_zh: "Scenario 风扇凸轮"
+name_zh: "《Scenario》现场观众镜头"
 description: "Use when putting a person from a photo into live-broadcast crowd footage with Scenario: a stadium or arena fan-cam reaction, a jumbotron or kiss-cam moment, a spectator cutaway at a match or concert, a courtside or front-row sighting, or a personalized sports-TV still that then animates into video. Keywords: fan cam, crowd reaction, jumbotron, stadium screen, kiss cam, broadcast cutaway, spectator, crowd shot, sports TV, courtside, arena."
-description_zh: "使用场景将照片中的人物放入现场直播的人群镜头中时使用：体育场或竞技场球迷摄像机的反应、大屏幕或接吻镜头时刻、比赛或音乐会中的观众切镜头、场边或前排观看，或者随后动画化为视频的个性化体育电视剧照。关键词：球迷摄像机、人群反应、大屏幕、体育场屏幕、亲吻摄像机、广播切角、观众、人群拍摄、体育电视、场边、竞技场。"
+description_zh: "适用于用 Scenario 把照片中的人物放进直播人群素材中：球场或体育馆的 fan-cam 反应、大屏幕或 kiss-cam 时刻、比赛或演唱会中的观众镜头切换、场边或前排亮相，或可进一步生成动画视频的个性化体育电视静帧。关键词：fan cam、crowd reaction、jumbotron、stadium screen、kiss cam、broadcast cutaway、spectator、crowd shot、sports TV、courtside、arena。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

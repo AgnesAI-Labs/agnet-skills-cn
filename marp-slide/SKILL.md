@@ -1,8 +1,8 @@
 ---
 name: "marp-slide"
-name_zh: "Marp 幻灯片"
+name_zh: "《Marp》幻灯片制作"
 description: "Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentations, or Marp documents. Supports custom themes, image layouts, and \"make it look good\" requests with automatic quality improvements."
-description_zh: "创建具有 7 个精美主题（默认、简约、彩色、深色、渐变、科技、商业）的专业 Marp 演示幻灯片。当用户请求创建幻灯片、演示文稿或 Marp 文档时使用。支持自定义主题、图像布局和“使其看起来不错”的请求，并自动提高质量。"
+description_zh: "创建专业的 Marp 演示幻灯片，提供 7 种精美主题（default、minimal、colorful、dark、gradient、tech、business）。当用户要求创建幻灯片、演示文稿或 Marp 文档时使用。支持自定义主题、图片版式，并能自动优化质量以满足“make it look good”这类请求。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

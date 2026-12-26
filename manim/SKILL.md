@@ -1,8 +1,8 @@
 ---
 name: "manim"
-name_zh: "Manim"
+name_zh: "Manim 数学动画引擎"
 description: "Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos with programmatic control"
-description_zh: "Manim 社区综合指南 - 用于通过编程控制创建数学动画和教育视频的 Python 框架"
+description_zh: "Manim Community 的完整指南——用 Python 框架以编程方式制作数学动画和教学视频。"
 author: "manim-community"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "add-aspire-to-blazor"
-name_zh: "添加 Aspire Blazor"
+name_zh: "《.NET Aspire》接入 Blazor 应用"
 description: "Add or complete .NET Aspire integration for an existing browser-hosted Blazor WebAssembly app or ASP.NET Core Blazor Web App. DO NOT USE FOR: .NET MAUI, Blazor Hybrid, BlazorWebView, or native-process telemetry, even if the request mentions Aspire or the Aspire dashboard. USE FOR: \"add Aspire to my Blazor app\", wiring a standalone WebAssembly gateway or a Blazor Web App into an AppHost, configuring service discovery and same-origin API proxying, or exporting OpenTelemetry from these web apps. Also exclude creating a new Blazor app (use create-blazor-project), general HTTP data loading (use fetch-and-send-data), non-Blazor apps, Azure/Kubernetes deployment, or AppHost databases/containers/messaging unrelated to the Blazor front end."
-description_zh: "为现有浏览器托管的 Blazor WebAssembly 应用或 ASP.NET Core Blazor Web 应用添加或完成 .NET Aspire 集成。请勿用于：.NET MAUI、Blazor Hybrid、BlazorWebView 或本机进程遥测，即使请求提及 Aspire 或 Aspire 仪表板。用途：“将 Aspire 添加到我的 Blazor 应用程序”，将独立的 WebAssembly 网关或 Blazor Web 应用程序连接到 AppHost，配置服务发现和同源 API 代理，或从这些 Web 应用程序导出 OpenTelemetry。…"
+description_zh: "为已有的浏览器宿主 Blazor WebAssembly 应用或 ASP.NET Core Blazor Web App 添加或补全 .NET Aspire 集成。适用：add Aspire to my Blazor app、把独立 WebAssembly 网关或 Blazor Web App 接入 AppHost、配置服务发现与同源 API 代理，或从这些 Web 应用导出 OpenTelemetry。不适用于：.NET MAUI、Blazor Hybrid、BlazorWebView 或原生进程遥测（即使请求中提到 Aspire 或 Aspire dashboard）；也不适用于创建新的 Blazor 应用（改用 create-blazor-project）、通用 HTTP 数据加载（改用 fetch-and-send-data）、非 Blazor 应用、Azure/Kubernetes 部署，或与 Blazor 前端无关的 AppHost 数据库/容器/消息组件。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

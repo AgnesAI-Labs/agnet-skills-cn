@@ -1,8 +1,8 @@
 ---
 name: "control-camera-lenses"
-name_zh: "控制相机 Lenses"
+name_zh: "相机镜头控制"
 description: "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports."
-description_zh: "将摄影焦距、传感器适配、主题跟踪和深度感知浅焦添加到 Three.js 场景中。用于镜头选择器、移动摄影机和变焦镜头、眼睛对焦以及清晰的确定性胶片导出。"
+description_zh: "为 Three.js 场景添加摄影级焦距、传感器适配、主体跟踪和景深感知的浅焦效果。适用于镜头选择器、推拉与变焦镜头、眼部对焦，以及锐利、可确定的影片导出。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

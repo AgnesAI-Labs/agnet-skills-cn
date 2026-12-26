@@ -1,8 +1,8 @@
 ---
 name: "including-generated-files"
-name_zh: "包含生成文件"
+name_zh: "《MSBuild》生成文件纳入构建"
 description: "Own MSBuild generated-artifact integration. USE FOR: a target that creates or should create source, Content, None, or another physical file but the artifact is missing from compilation or output; target timing; evaluation-time glob misses; $(IntermediateOutputPath) placement; and FileWrites clean tracking. The prompt may describe the generated artifact without naming the producing task. DO NOT USE when the primary defect is general Include/Remove/Update semantics, item metadata or batching, duplicate/overlapping declarations, or a generated-item identity relationship; use item-management. Exclude Roslyn source-generator internals and non-MSBuild systems."
-description_zh: "自己的 MSBuild 生成工件集成。用于：创建或应该创建源、内容、无或其他物理文件的目标，但编译或输出中缺少工件；目标时间；评估时全局未命中； $(IntermediateOutputPath) 放置；和 FileWrites 干净的跟踪。提示可以描述生成的工件而不命名生成任务。当主要缺陷是一般的包含/删除/更新语义、项目元数据或批处理、重复/重叠声明或生成的项目身份关系时，请勿使用；使用项目管理。排除 Roslyn 源生成器内部结构和非 MSBuild 系统。"
+description_zh: "负责 MSBuild 生成产物的集成。适用：某个 target 创建（或应创建）source、Content、None 或其他物理文件，但该产物在编译或输出中缺失；target 时序；求值期 glob 漏匹配；$(IntermediateOutputPath) 放置；以及 FileWrites 清理跟踪。提示词可能只描述生成产物而未点明生成它的 task。不适用于：主要缺陷是通用 Include/Remove/Update 语义、项元数据或批处理、重复/重叠声明，或生成项身份关系——此类请用 item-management。不包括 Roslyn source generator 内部实现和非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

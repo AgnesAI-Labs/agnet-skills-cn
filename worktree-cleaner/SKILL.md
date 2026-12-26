@@ -1,8 +1,8 @@
 ---
 name: "worktree-cleaner"
-name_zh: "Worktree 清洁工"
+name_zh: "Worktree 清理"
 description: "Inventory the git worktrees of the current repository, classify each one with evidence (merged, PR state, uncommitted or unpushed work, locked, stale, in use by a running session) and remove them one at a time or by group, always asking the user first and verifying every removal. Use when worktrees have piled up (for example one per Claude Code task or thread), when `git worktree list` is long, or when the user asks to clean up, prune or tidy worktrees."
-description_zh: "清点当前存储库的 git 工作树，用证据对每个工作树进行分类（合并、PR 状态、未提交或未推送的工作、锁定、陈旧、正在由正在运行的会话使用），并一次删除一个或按组删除它们，始终首先询问用户并验证每次删除。当工作树堆积时（例如每个 Claude Code 任务或线程一个），当“git worktree list”很长时，或者当用户要求清理、修剪或整理工作树时使用。"
+description_zh: "盘点当前仓库的 git worktree，基于证据（已合并、PR 状态、有未提交或未推送的改动、已锁定、陈旧、正被运行中的会话使用）对每个进行分类，然后逐个或按组移除，每次移除前都会先询问用户并验证结果。适用于 worktree 堆积（例如每个 Claude Code 任务或线程一个）、`git worktree list` 输出很长，或用户要求清理、修剪、整理 worktree 时。"
 author: "claude-code-templates"
 version: "1.0.0"
 license: MIT

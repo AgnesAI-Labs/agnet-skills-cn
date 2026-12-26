@@ -1,8 +1,8 @@
 ---
 name: "alpha-vantage"
-name_zh: "阿尔法优势"
+name_zh: "《Alpha Vantage》金融数据"
 description: "API de datos financieros de EE.UU.: acciones, forex, crypto, indicadores técnicos, fundamental data."
-description_zh: "EE.UU. 金融数据 API：货币、外汇、加密货币、技术指标、基本数据。"
+description_zh: "美国金融数据 API：股票、外汇、crypto、技术指标、基本面数据。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "dream-weirdcore-style"
-name_zh: "梦想 Weirdcore 风格"
+name_zh: "梦核怪核风格"
 description: "Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces."
-description_zh: "Blender 受 Dreamcore、怪异核和创伤核启发的艺术指导，带有怀旧的错误、阈限的怀旧和超现实的童年空间。"
+description_zh: "为 Blender 提供 Dreamcore、Weirdcore 与 Traumacore 风格的美术指导，营造怀旧而违和的观感、阈限怀旧体验与超现实的童年空间。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

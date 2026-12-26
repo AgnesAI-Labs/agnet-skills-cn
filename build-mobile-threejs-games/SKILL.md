@@ -1,8 +1,8 @@
 ---
 name: "build-mobile-threejs-games"
-name_zh: "构建移动 Three.js 游戏"
+name_zh: "移动端 Three.js 游戏"
 description: "Build, tune, or test a Three.js game for mobile web. Use for touch movement, action controls, target selection, touch inventory, safe areas, portrait/landscape layouts, responsive HUD, battery/performance budgets, and real mobile browser QA."
-description_zh: "构建、调整或测试适用于移动网络的 Three.js 游戏。用于触摸移动、动作控制、目标选择、触摸库存、安全区域、纵向/横向布局、响应式 HUD、电池/性能预算和真实的移动浏览器 QA。"
+description_zh: "为移动端 Web 构建、调优或测试 Three.js 游戏。适用于触屏移动、动作操控、目标选择、触屏背包、安全区域、横竖屏布局、响应式 HUD、电量/性能预算，以及真实移动浏览器上的 QA。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

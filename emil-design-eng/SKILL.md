@@ -1,8 +1,8 @@
 ---
 name: "emil-design-eng"
-name_zh: "埃米尔设计 Eng"
+name_zh: "《Emil》设计工程"
 description: "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits."
-description_zh: "Emil Kowalski 的设计工程哲学涉及 UI 优化、组件设计、动画决策以及使软件感觉很棒的隐形细节。在构建或审查 UI 组件的交互和润色（按下和悬停状态、弹出框原点、工具提示计时、过渡与关键帧、剪辑路径技术、拖动细节）时使用，并且没有更窄的技能适合范围。"
+description_zh: "Emil Kowalski 的设计工程哲学，涵盖 UI 打磨、组件设计、动画决策，以及让软件手感出色的那些不起眼的细节。适用于构建或审查 UI 组件的交互与打磨（按压与悬停状态、popover 起点、tooltip 时机、transition 与 keyframes 的取舍、clip-path 技巧、拖拽细节），且没有更窄的适配技能时。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

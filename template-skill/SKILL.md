@@ -1,8 +1,8 @@
 ---
 name: "template-skill"
-name_zh: "模板技能"
+name_zh: "技能模板"
 description: "Replace with description of the skill and when Claude should use it."
-description_zh: "替换为技能的描述以及克劳德何时应该使用它。"
+description_zh: "此处替换为该技能的描述以及 Claude 何时应使用它。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

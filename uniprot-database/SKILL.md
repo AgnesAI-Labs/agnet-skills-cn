@@ -1,8 +1,8 @@
 ---
 name: "uniprot-database"
-name_zh: "Uniprot 数据库"
+name_zh: "《UniProt》蛋白质数据库"
 description: "Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflows with multiple databases, prefer bioservices (unified interface to 40+ services). Use this for direct HTTP/REST work or UniProt-specific control."
-description_zh: "直接 REST API 访问 UniProt。蛋白质搜索、FASTA 检索、ID 作图、Swiss-Prot/TrEMBL。对于具有多个数据库的 Python 工作流程，首选生物服务（40 多个服务的统一接口）。将其用于直接 HTTP/REST 工作或 UniProt 特定控制。"
+description_zh: "直接通过 REST API 访问 UniProt。支持蛋白质搜索、FASTA 获取、ID 映射、Swiss-Prot/TrEMBL。用 Python 处理多数据库工作流时优先使用 bioservices（统一访问 40+ 服务）；本技能用于直接 HTTP/REST 调用或 UniProt 专属控制。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

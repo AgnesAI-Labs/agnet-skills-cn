@@ -1,8 +1,8 @@
 ---
 name: "improve-code-quality"
-name_zh: "改善代码质量"
+name_zh: "代码质量改进"
 description: "Load before you judge if an AI-built app is safe to launch, add tests before changing it, or make a prototype production-ready, even with all the facts given. Use for \"I'm scared to change it\" or \"is it safe to launch\". Old, large codebase nobody dares touch: remove-technical-debt."
-description_zh: "在判断人工智能构建的应用程序是否可以安全启动之前进行加载，在更改之前添加测试，或者在给出所有事实的情况下使原型做好生产准备。用于“我害怕更改它”或“启动是否安全”。没人敢碰旧的大型代码库：删除技术债务。"
+description_zh: "在判断 AI 搭出来的应用是否可以安全上线、改动前先补测试，或把原型做到可投产之前加载，即使已给出全部事实也应加载。适用于「我不敢改它」「它上线安全吗」。庞大又没人敢碰的老代码库请参考 remove-technical-debt。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

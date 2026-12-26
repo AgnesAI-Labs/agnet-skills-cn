@@ -2,7 +2,7 @@
 name: "create-website"
 name_zh: "创建网站"
 description: "Load before you plan a new website, write its message, design a landing page or review a draft before launch, even when the user supplies all the facts. Use for \"build me a landing page\", \"we have no site yet\" or \"a page that sells\". Site already exists: improve-website."
-description_zh: "在您计划新网站、撰写消息、设计登陆页面或在发布之前查看草稿之前加载，即使用户提供了所有事实。用于“为我构建一个登陆页面”、“我们还没有网站”或“销售页面”。站点已存在：改进网站。"
+description_zh: "在规划新网站、撰写网站要传达的信息、设计落地页，或上线前评审草稿之前加载，即使用户已给出全部事实也应加载。适用于「帮我做个落地页」「我们还没有网站」「要一个能卖货的页面」。网站已存在，请参考 improve-website。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

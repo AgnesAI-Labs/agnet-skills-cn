@@ -1,8 +1,8 @@
 ---
 name: "scenario-seedance"
-name_zh: "Scenario Seedance"
+name_zh: "《Scenario》Seedance 视频生成"
 description: "Use when generating or editing video with Seedance models on Scenario via MCP: text-to-video, image-to-video, first and last frame anchors, reference-to-video from identity, product, or world references, prompt-based editing, extending a clip, audio-conditioned motion or voice, shot sound without music, first-frame versus reference conditioning, or an output blocked by moderation. Keywords: Seedance 2.5 and 2.0, ByteDance, T2V, I2V, V2V, native audio, OutputVideoSensitiveContentDetected."
-description_zh: "通过 MCP 在场景上使用 Seedance 模型生成或编辑视频时使用：文本到视频、图像到视频、第一帧和最后一帧锚点、来自身份、产品或世界参考的视频参考、基于提示的编辑、扩展剪辑、音频调节的运动或语音、没有音乐的镜头声音、第一帧与参考调节或因审核而阻止的输出。关键词：Seedance 2.5 和 2.0、字节跳动、T2V、I2V、V2V、原生音频、OutputVideoSensitiveContentDetected。"
+description_zh: "当需要通过 MCP 在 Scenario 上用 Seedance 模型生成或编辑视频时使用：文生视频、图生视频、首尾帧锚点、基于身份/产品或世界参考的参考转视频、基于提示词的编辑、延长片段、音频驱动的运动或人声、不含音乐的镜头音效、首帧条件与参考条件的选择，或输出被内容审核拦截。关键词：Seedance 2.5 与 2.0、ByteDance、T2V、I2V、V2V、原生音频、OutputVideoSensitiveContentDetected。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

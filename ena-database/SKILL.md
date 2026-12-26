@@ -1,8 +1,8 @@
 ---
 name: "ena-database"
-name_zh: "Ena 数据库"
+name_zh: "《ENA》核苷酸序列数据库"
 description: "Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats."
-description_zh: "通过 API/FTP 访问欧洲核苷酸档案。检索 DNA/RNA 序列、原始读取 (FASTQ)、按登记号进行基因组组装，用于基因组学和生物信息学管道。支持多种格式。"
+description_zh: "通过 API/FTP 访问 European Nucleotide Archive（ENA）。按登录号获取 DNA/RNA 序列、原始读段（FASTQ）和基因组组装结果，用于基因组学和生物信息学流程。支持多种数据格式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

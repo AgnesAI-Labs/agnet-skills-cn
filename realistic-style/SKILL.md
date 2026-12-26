@@ -1,8 +1,8 @@
 ---
 name: "realistic-style"
-name_zh: "现实的风格"
+name_zh: "写实风格"
 description: "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism."
-description_zh: "Blender 的真实感 AAA 艺术指导，包括摄影测量清理、真实世界比例、高多边形工作流程、PBR 准确性和扫描优化。用于电影和 AAA 游戏的真实感。"
+description_zh: "面向 Blender 的照片级写实 AAA 美术指导，包含摄影测量模型清理、真实世界尺度、高模工作流、PBR 准确性与扫描模型优化。适用于影视与 AAA 游戏的写实需求。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

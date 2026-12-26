@@ -1,8 +1,8 @@
 ---
 name: "notion-meeting-intelligence"
-name_zh: "Notion 会议智力"
+name_zh: "《Notion》会议智能"
 description: "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees."
-description_zh: "准备包含概念背景和法典研究的会议材料；在收集背景、起草议程/预读以及为与会者定制材料时使用。"
+description_zh: "结合 Notion 上下文与 Codex 研究来准备会议材料；适用于收集上下文、起草议程/会前阅读材料，以及针对参会者定制材料时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

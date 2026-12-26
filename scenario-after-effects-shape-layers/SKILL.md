@@ -1,8 +1,8 @@
 ---
 name: "scenario-after-effects-shape-layers"
-name_zh: "Scenario After Effects 形状 Layers"
+name_zh: "《Scenario》After Effects 形状图层"
 description: "Use when building or fixing shape layers in After Effects: line icons, logo reveals from Illustrator or SVG, Trim Paths draw-ons, Repeater bursts, ripples and rings, Merge Paths, taper and wave, path morphs, Lottie exports. Also for 'stroke thickens when scaled', 'trim draws in the wrong order', 'the morph collapses', 'ring has a gap', 'pattern spills', 'blurry vector', 'Lottie looks different'."
-description_zh: "在 After Effects 中构建或修复形状图层时使用：线条图标、Illustrator 或 SVG 中的徽标显示、修剪路径绘图、中继器突发、波纹和环、合并路径、锥度和波浪、路径变形、Lottie 导出。还有“缩放时笔画变粗”、“以错误的顺序修剪绘制”、“变形折叠”、“环有间隙”、“图案溢出”、“模糊矢量”、“洛蒂看起来不同”。"
+description_zh: "当要在 After Effects 中搭建或修复形状图层时使用：线条图标、从 Illustrator 或 SVG 做 logo 揭示、Trim Paths 描边出现、Repeater 爆散、涟漪与圆环、Merge Paths、锥形与波浪、路径变形、Lottie 导出。也适用于「stroke thickens when scaled」、「trim draws in the wrong order」、「the morph collapses」、「ring has a gap」、「pattern spills」、「blurry vector」、「Lottie looks different」。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

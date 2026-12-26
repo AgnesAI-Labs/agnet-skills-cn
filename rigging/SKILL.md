@@ -1,8 +1,8 @@
 ---
 name: "rigging"
-name_zh: "索具"
+name_zh: "骨骼绑定"
 description: "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP."
-description_zh: "Blender 中的生产装备，包括电枢、IK/FK、约束、权重绘制、机械装备、面部装备和驱动器。通过 MCP 在变形资源上使用动画之前。"
+description_zh: "在 Blender 中进行生产级绑定，包含骨架、IK/FK、约束、权重绘制、机械绑定、面部绑定与驱动器。适用于通过 MCP 在动画制作前对可变形资产完成绑定。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

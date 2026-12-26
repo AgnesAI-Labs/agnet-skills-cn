@@ -1,8 +1,8 @@
 ---
 name: "discord-bot-architect"
-name_zh: "Discord 机器人建筑师"
+name_zh: "《Discord》机器人架构"
 description: "Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive components, rate limiting, and sharding."
-description_zh: "构建生产就绪的 Discord 机器人的专业技能。涵盖 Discord.js (JavaScript) 和 Pycord (Python)、网关意图、斜杠命令、交互式组件、速率限制和分片。"
+description_zh: "构建生产级 Discord 机器人的专业技能，涵盖 Discord.js（JavaScript）与 Pycord（Python）、gateway intents、斜杠命令、交互组件、限流与分片。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

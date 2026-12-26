@@ -1,8 +1,8 @@
 ---
 name: "novelty-check"
-name_zh: "新奇检查"
+name_zh: "研究新颖性查新"
 description: "Verify research idea novelty against recent literature. Use when user says \"查新\", \"novelty check\", \"有没有人做过\", \"check novelty\", or wants to verify a research idea is novel before implementing."
-description_zh: "根据最新文献验证研究想法的新颖性。当用户说“查新”、“新颖性检查”、“有没有人队伍”、“检查新颖性”，或者想要在实施之前验证一个研究想法是否新颖时使用。"
+description_zh: "对照近期文献核验研究 idea 的新颖性。当用户说 \"查新\"、\"novelty check\"、\"有没有人做过\"、\"check novelty\"，或在实现之前想确认研究 idea 是否新颖时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

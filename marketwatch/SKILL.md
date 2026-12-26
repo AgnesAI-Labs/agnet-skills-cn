@@ -1,8 +1,8 @@
 ---
 name: "marketwatch"
-name_zh: "Marketwatch"
+name_zh: "《MarketWatch》市场数据抓取"
 description: "Scraper de MarketWatch: quotes, financials (income/balance/cash flow), SEC filings, analyst estimates, options chain, historical OHLCV. Sin API key."
-description_zh: "MarketWatch 的 Scraper：报价、财务（收入/余额/现金流）、SEC 文件、分析师估计、期权链、历史 OHLCV。 Sin API 密钥。"
+description_zh: "抓取 MarketWatch：报价、财务数据（利润表/资产负债表/现金流量表）、SEC 申报文件、分析师预测、期权链、历史 OHLCV。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "email-composer"
-name_zh: "邮件作曲家"
+name_zh: "邮件撰写"
 description: "Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composing professional messages."
-description_zh: "为各种背景起草专业电子邮件，包括业务、技术和客户沟通。当用户需要帮助撰写电子邮件或撰写专业消息时使用。"
+description_zh: "为商务、技术、客户沟通等多种场景起草专业邮件。当用户需要帮助撰写邮件或编写专业消息时使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

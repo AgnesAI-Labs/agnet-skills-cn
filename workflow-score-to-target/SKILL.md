@@ -1,8 +1,8 @@
 ---
 name: "workflow-score-to-target"
-name_zh: "工作流分数目标"
+name_zh: "目标分数迭代工作流"
 description: "Score work out of 10 against a clear rubric, then improve it round by round until every item reaches the target score the user named (for example \"get it to 8 out of 10\", \"bring everything under 6 up to 6+\"). Covers anchored rubrics, measurable criteria, independent or blind judging, before/after scorecards, and honest reporting of anything still short. Use whenever the user asks to score, rate, grade or judge something out of 10, names a target score, or asks \"what would make this a 9?\"."
-description_zh: "根据明确的评分标准对作业进行评分（满分 10 分），然后逐轮改进，直到每个项目都达到用户指定的目标分数（例如“将其达到 10 分中的 8 分”、“将所有内容从 6 分提高到 6 以上”）。涵盖固定的标准、可衡量的标准、独立或盲目的判断、之前/之后的记分卡，以及对仍然不足的任何内容的诚实报告。每当用户要求对某个内容进行评分、评级、评级或判断（满分 10 分）、指定目标分数或询问“什么会使该分数达到 9 分？”时使用。"
+description_zh: "依照清晰量规为作品打 10 分制评分，然后逐轮改进直到每一项都达到用户指定的目标分（例如“get it to 8 out of 10”、“bring everything under 6 up to 6+”）。涵盖有锚点的量规、可度量的标准、独立或盲评、前后评分卡，以及对仍未达标项的如实汇报。适用于用户要求为某物打分、评级、评分或以 10 分制评判，指定目标分，或问“what would make this a 9?”时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

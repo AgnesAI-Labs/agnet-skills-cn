@@ -1,8 +1,8 @@
 ---
 name: "result-to-claim"
-name_zh: "结果索赔"
+name_zh: "结果到声明判定"
 description: "Use when experiments complete to judge what claims the results support, what they don't, and what evidence is still missing. Codex MCP evaluates results against intended claims and routes to next action (pivot, supplement, or confirm). Use after experiments finish — before writing the paper or running ablations."
-description_zh: "实验完成后可用来判断结果支持哪些主张、不支持哪些主张以及仍缺少哪些证据。 Codex MCP 根据预期主张评估结果并制定下一步行动（调整、补充或确认）。在实验完成后使用——在写论文或进行消融之前。"
+description_zh: "在实验完成后使用，判断结果能支撑哪些声明、不能支撑哪些，以及还缺什么证据。Codex MCP 会对照预期声明评估结果，并导向下一步动作（转向、补实验或确认）。请在实验结束后、写论文或做消融实验之前使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

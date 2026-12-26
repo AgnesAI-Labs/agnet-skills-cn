@@ -1,8 +1,8 @@
 ---
 name: "fable-review"
-name_zh: "寓言审查"
+name_zh: "《Fable》代码审查"
 description: "Launch an independent Fable code review and return it verbatim. Use for /fable-review, or when the user or another agent asks for a Fable review."
-description_zh: "启动独立的《神鬼寓言》代码审查并逐字返回。用于 /fable-review，或者当用户或其他代理要求进行 Fable 审查时。"
+description_zh: "启动一次独立的 Fable 代码审查，并原样返回结果。适用于 /fable-review，或用户/其他智能体要求进行 Fable 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

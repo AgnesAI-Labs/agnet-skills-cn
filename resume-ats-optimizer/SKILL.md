@@ -1,8 +1,8 @@
 ---
 name: "resume-ats-optimizer"
-name_zh: "简历 Ats 优化器"
+name_zh: "简历 ATS 优化"
 description: "Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user mentions ATS, applicant tracking, keyword optimization, parsing, or getting past resume screening software."
-description_zh: "优化申请人跟踪系统的简历、检查 ATS 兼容性并分析关键字匹配。当用户提及 ATS、申请人跟踪、关键字优化、解析或通过简历筛选软件时使用。"
+description_zh: "针对申请人跟踪系统（Applicant Tracking Systems）优化简历，检查 ATS 兼容性并分析关键词匹配。适用于用户提到 ATS、申请人跟踪、关键词优化、简历解析，或想通过简历筛选软件时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

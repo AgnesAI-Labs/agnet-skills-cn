@@ -2,7 +2,7 @@
 name: "server-management"
 name_zh: "服务器管理"
 description: "Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands."
-description_zh: "服务器管理原则和决策。流程管理、监控策略和扩展决策。教的是思考，而不是命令。"
+description_zh: "服务器管理原则与决策思路，涵盖进程管理、监控策略与扩容决策。传授的是思考方式，而不是具体命令。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

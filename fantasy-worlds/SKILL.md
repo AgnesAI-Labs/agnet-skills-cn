@@ -1,8 +1,8 @@
 ---
 name: "fantasy-worlds"
-name_zh: "幻想世界"
+name_zh: "奇幻世界"
 description: "Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language."
-description_zh: "Blender 的奇幻世界构建艺术指导涵盖中世纪、高级奇幻、黑暗奇幻和城市奇幻资产语言。"
+description_zh: "为 Blender 提供奇幻世界观构建的美术指导，涵盖中世纪、高奇幻、暗黑奇幻与都市奇幻的资产语言。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

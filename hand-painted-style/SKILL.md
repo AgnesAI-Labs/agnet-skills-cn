@@ -1,8 +1,8 @@
 ---
 name: "hand-painted-style"
-name_zh: "手画的风格"
+name_zh: "手绘风格"
 description: "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint."
-description_zh: "Blender 的手绘纹理艺术指导，具有笔触反照率、柔和的值过渡和风格化的 PBR 限制。"
+description_zh: "为 Blender 提供手绘贴图美术指导，包含笔触感反照率、柔和的明度过渡与风格化 PBR 的克制用色。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

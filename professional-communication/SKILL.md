@@ -1,8 +1,8 @@
 ---
 name: "professional-communication"
-name_zh: "专业沟通"
+name_zh: "职业沟通"
 description: "Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas, and adapting messages for technical vs non-technical audiences. Use when drafting professional messages, preparing meeting communications, or improving written communication."
-description_zh: "指导软件开发人员的技术沟通。涵盖电子邮件结构、团队消息传递礼仪、会议议程以及针对技术和非技术受众调整消息。在起草专业信息、准备会议通讯或改进书面沟通时使用。"
+description_zh: "为软件开发者的技术沟通提供指导，涵盖邮件结构、团队消息礼仪、会议议程，以及针对技术与非技术受众调整表达。适用于起草专业消息、准备会议沟通或提升书面表达时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scroll-fisheye-dolly-zoom"
-name_zh: "滚动鱼眼多莉变焦"
+name_zh: "滚动鱼眼推拉镜头"
 description: "Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed."
-description_zh: "用于卷轴或捏合相机，在骑手、车辆或肖像保持在画面中时，将普通镜头放大为温和的鱼眼镜头。"
+description_zh: "适用于滚动或捏合触发、从普通镜头逐渐过渡为轻度鱼眼的相机，同时让骑手、载具或人像始终保持在画面构图内。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

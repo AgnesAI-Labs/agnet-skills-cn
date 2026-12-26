@@ -1,8 +1,8 @@
 ---
 name: "genre-puzzle-platformer"
-name_zh: "流派拼图平台游戏"
+name_zh: "解谜平台跳跃品类"
 description: "Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language."
-description_zh: "Blender 中益智游戏和平台游戏的艺术指导，具有可读的交互内容、跳跃体积和清晰的危险语言。"
+description_zh: "为解谜与平台跳跃游戏提供 Blender 美术指导，包含可读的交互物、跳跃体块与清晰的危险提示语言。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "growth-loops"
-name_zh: "增长 Loops"
+name_zh: "增长循环分析"
 description: "Identify growth loops (flywheels) for sustainable traction. Evaluates 5 loop types: Viral, Usage, Collaboration, User-Generated, and Referral. Use when designing growth mechanisms, building product-led traction, or understanding how growth loops work."
-description_zh: "确定增长循环（飞轮）以实现可持续牵引。评估 5 种循环类型：病毒式循环、使用循环、协作循环、用户生成循环和推荐循环。在设计增长机制、建立以产品为主导的吸引力或了解增长循环如何运作时使用。"
+description_zh: "识别用于可持续增长的增长循环（飞轮）。评估 5 类循环：病毒传播（Viral）、使用（Usage）、协作（Collaboration）、用户生成内容（User-Generated）和推荐（Referral）。适用于设计增长机制、打造产品驱动的增长，或理解增长循环如何运作。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

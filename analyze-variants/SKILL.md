@@ -1,8 +1,8 @@
 ---
 name: "analyze-variants"
-name_zh: "分析 Variants"
+name_zh: "流程变体与返工分析"
 description: "Use when investigating common or slow variants, repeated work, unusual paths, or a specific Process Mining case."
-description_zh: "在调查常见或缓慢变体、重复工作、不寻常路径或特定流程挖掘案例时使用。"
+description_zh: "适用于调查常见或缓慢的变体、重复工作、异常路径，或某个具体的 Process Mining 案例时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

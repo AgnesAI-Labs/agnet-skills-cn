@@ -1,8 +1,8 @@
 ---
 name: "roguelike"
-name_zh: "Roguelike"
+name_zh: "Roguelike 游戏设计"
 description: "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. Use for NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon generation and `save-systems` for run vs meta saves. Not for roguelike deckbuilders (`card-game`)."
-description_zh: "在任何引擎中设计基于运行的 Roguelike 和 Roguelite：运行结构、永久死亡、元进程、种子运行和日常运行、回合顺序和对称视野。用于 NetHack 或 Hades 风格的游戏，或者感觉很便宜的运行。与“procedural-gen”配对用于地下城生成，与“save-systems”配对用于运行与元保存。不适合 Roguelike 牌组构建者（“卡牌游戏”）。"
+description_zh: "在任意引擎中设计以单局为核心的 roguelike 与 roguelite：单局结构、永久死亡、局外成长、种子与每日挑战、回合顺序以及对称视野。适用于《NetHack》或《Hades》风格的游戏，或单局体验不公的情况。地牢生成请配合 `procedural-gen`，单局存档与局外存档请配合 `save-systems`。不适用于 roguelike 构筑类卡牌游戏（`card-game`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

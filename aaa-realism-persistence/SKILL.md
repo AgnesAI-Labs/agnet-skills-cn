@@ -1,8 +1,8 @@
 ---
 name: "aaa-realism-persistence"
-name_zh: "Aaa 现实主义坚持"
+name_zh: "AAA 写实度持续推进"
 description: "Keep improving a playable 3D game or interactive scene until its camera, characters, lighting, weather, water, foliage and motion match a high-fidelity reference in normal play. Use for sustained AAA realism work, repeated visual QA, stubborn mismatches, regressions and resuming a long polish pass."
-description_zh: "不断改进可玩的 3D 游戏或互动场景，直到其摄像机、角色、灯光、天气、水、树叶和动作与正常游戏中的高保真参考相匹配。用于持续的 AAA 现实主义工作、重复的视觉 QA、顽固的不匹配、回归和恢复长时间的抛光过程。"
+description_zh: "持续改进可玩的 3D 游戏或交互场景，直到其相机、角色、光照、天气、水体、植被和动效在正常游玩中达到高保真参考的水准。适用于长期的 AAA 写实度推进、反复的视觉 QA、顽固的偏差、回归问题，以及接续长时间打磨的阶段。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

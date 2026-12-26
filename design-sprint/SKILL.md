@@ -1,8 +1,8 @@
 ---
 name: "design-sprint"
-name_zh: "设计迭代"
+name_zh: "《Design Sprint》设计冲刺框架"
 description: "Load before you plan or review a one-week sprint, settle a disputed product decision, prototype an idea or test it with five customers, even if the user gives all the facts. Use for \"we keep debating\" or \"test this before we build it\". Testing a live first version: lean-startup."
-description_zh: "在计划或审查为期一周的冲刺、解决有争议的产品决策、对想法进行原型设计或与五个客户进行测试之前加载，即使用户提供了所有事实。用于“我们不断辩论”或“在构建之前测试它”。测试实时第一个版本：精益启动。"
+description_zh: "在规划或评审一场为期一周的 sprints、拍板有争议的产品决策、把想法做成原型或用 5 位客户去验证之前加载，即使已给出全部事实也应加载。适用于「我们一直在争论」「在开工前先验证一下」。要测试已上线的首个版本，请参考 lean-startup。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

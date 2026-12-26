@@ -1,8 +1,8 @@
 ---
 name: "codex-review"
-name_zh: "Codex 审查"
+name_zh: "《Codex》代码审查"
 description: "Professional code review with auto CHANGELOG generation, integrated with Codex AI"
-description_zh: "专业代码审查，自动生成 CHANGELOG，与 Codex AI 集成"
+description_zh: "专业的代码审查，带自动生成的 CHANGELOG，并与 Codex AI 集成"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "kill-argument"
-name_zh: "杀论证"
+name_zh: "反驳论证对抗评审"
 description: "Two-thread adversarial review: a fresh reviewer constructs the strongest 200-word rejection memo, then a second fresh reviewer defends the paper point-by-point and surfaces still-unresolved critical issues. Use when user says \"kill argument\", \"adversarial review\", \"hostile review\", \"rebuttal preparation\", \"reviewer-2 simulation\", or before submitting a theory paper that has already passed standard review rounds."
-description_zh: "双线程对抗性审稿：一位新审稿人构建最有力的 200 字拒绝备忘录，然后第二位新审稿人逐点为论文辩护，并提出尚未解决的关键问题。当用户说“杀死论证”、“对抗性审查”、“敌意审查”、“反驳准备”、“审稿人 2 模拟”时或在提交已通过标准审阅轮次的理论论文之前使用。"
+description_zh: "双线程对抗评审：一位全新评审者先写出最强的 200 词拒稿意见，然后第二位全新评审者逐条为论文辩护，并指出仍未解决的关键问题。当用户说 \"kill argument\"、\"adversarial review\"、\"hostile review\"、\"rebuttal preparation\"、\"reviewer-2 simulation\"，或在向理论论文投稿且该论文已通过标准评审轮次后使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

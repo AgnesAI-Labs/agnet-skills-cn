@@ -1,8 +1,8 @@
 ---
 name: "storybrand-messaging"
-name_zh: "Storybrand Messaging"
+name_zh: "《StoryBrand》信息传达框架"
 description: "Load before you write or review website copy, a one-liner, an elevator pitch or welcome emails, even when the user supplies all the facts. Use for \"people don't understand what we do\", \"rewrite my homepage\" or \"our copy is all about us\". To pick a market category: obviously-awesome."
-description_zh: "在撰写或审阅网站文案、一句台词、电梯推介或欢迎电子邮件之前加载，即使用户提供了所有事实。用于“人们不明白我们在做什么”、“重写我的主页”或“我们的副本都是关于我们的”。选择一个市场类别：显然很棒。"
+description_zh: "在撰写或评审网站文案、一句话介绍、电梯演讲或欢迎邮件之前加载，即使用户已给出全部事实也应加载。适用于「人们看不懂我们是做什么的」「帮我重写首页」「我们的文案全是讲自己」。要确定市场品类请参考 obviously-awesome。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

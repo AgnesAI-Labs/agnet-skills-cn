@@ -1,8 +1,8 @@
 ---
 name: "enable-tables-offline"
-name_zh: "启用表格离线"
+name_zh: "启用表离线"
 description: "Internal mobile-app workflow read and executed only by /setup-offline-profile to enable Dataverse table prerequisites for a Mobile Offline Profile."
-description_zh: "内部移动应用程序工作流程仅由 /setup-offline-profile 读取和执行，以启用移动离线配置文件的 Dataverse 表先决条件。"
+description_zh: "内部移动应用工作流，仅由 /setup-offline-profile 读取和执行，用于为 Mobile Offline Profile 启用 Dataverse 表的前置条件。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

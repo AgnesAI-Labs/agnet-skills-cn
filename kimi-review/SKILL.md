@@ -1,8 +1,8 @@
 ---
 name: "kimi-review"
-name_zh: "Kimi 审查"
+name_zh: "《Kimi》代码审查"
 description: "Launch an independent Kimi K3.1 Pro Max code review and return it verbatim, falling back across harnesses and routes until one works. Use for /kimi-review, or when the user or another agent asks for a Kimi review."
-description_zh: "启动独立的 Kimi K3.1 Pro Max 代码审查并逐字返回，在线束和路线上进行回溯，直到其中一项工作正常。用于 /kimi-review，或者当用户或其他代理请求 Kimi 审核时。"
+description_zh: "启动独立的 Kimi K3.1 Pro Max 代码审查并原样返回结果；若失败，则在各个 harness 与路由之间依次回退，直到成功。适用于 /kimi-review，或用户/其他智能体要求进行 Kimi 审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

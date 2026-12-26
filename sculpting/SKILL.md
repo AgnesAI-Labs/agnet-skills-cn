@@ -1,8 +1,8 @@
 ---
 name: "sculpting"
-name_zh: "Sculpting"
+name_zh: "雕刻建模"
 description: "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP."
-description_zh: "使用 Dyntopo、多分辨率、画笔、Alpha 工作流程、皱纹和损坏进行有机和硬表面细节的搅拌机雕刻。在通过 MCP 在 Blender 中重新拓扑之前需要高频表面细节时使用。"
+description_zh: "使用 Blender 雕刻有机体与硬表面细节，借助 Dyntopo、多级细分（multiresolution）、笔刷、alpha 工作流、褶皱与破损效果。适用于通过 MCP 在重拓扑之前需要高频表面细节的场景。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

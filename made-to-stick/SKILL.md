@@ -1,8 +1,8 @@
 ---
 name: "made-to-stick"
-name_zh: "制作棍子"
+name_zh: "《Made to Stick》信息表达框架"
 description: "Load before you write or review a pitch, talk, tagline or announcement, explain an idea to non-experts, or make a dull message memorable, even with all the facts given. Use for \"nobody remembers our pitch\", \"my presentation is boring\". Overall website message: storybrand-messaging."
-description_zh: "在撰写或审查推介、演讲、标语或公告之前加载，向非专家解释想法，或者使枯燥的信息令人难忘，即使给出了所有事实。用于“没有人记得我们的推介”、“我的演示很无聊”。网站整体信息：storybrand-messaging。"
+description_zh: "在撰写或评审推介、演讲、宣传语或公告，向非专业人士解释一个想法，或让枯燥的信息令人记住之前加载，即使已给出全部事实也应加载。适用于「没人记得住我们的推介」「我的演示很无聊」。网站整体信息表达请参考 storybrand-messaging。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

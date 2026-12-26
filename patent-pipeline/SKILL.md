@@ -1,8 +1,8 @@
 ---
 name: "patent-pipeline"
-name_zh: "专利流水线"
+name_zh: "专利撰写全流程"
 description: "Full patent drafting pipeline from invention description to jurisdiction-formatted filing documents. Supports CN (CNIPA), US (USPTO), EP (EPO). Supports invention patents and utility models. Use when user says \"写专利\", \"patent pipeline\", \"专利申请\", \"draft patent\", \"写权利要求书\", or wants to draft a complete patent application."
-description_zh: "从发明描述到司法管辖区格式的申请文件的完整专利起草流程。支持中国（CNIPA）、美国（USPTO）、欧洲（EPO）。支持发明专利和实用新型专利。当用户说“写专利”、“专利管道”、“专利申请”、“草稿专利”、“写权利要求书”或想要起草完整的专利申请时使用。"
+description_zh: "从发明描述到按法域格式化提交文件的完整专利撰写流水线。支持 CN（CNIPA）、US（USPTO）、EP（EPO）。支持发明专利和实用新型。当用户说 \"写专利\"、\"patent pipeline\"、\"专利申请\"、\"draft patent\"、\"写权利要求书\"，或想要起草一份完整的专利申请时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

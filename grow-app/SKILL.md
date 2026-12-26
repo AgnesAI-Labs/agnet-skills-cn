@@ -1,8 +1,8 @@
 ---
 name: "grow-app"
-name_zh: "成长应用"
+name_zh: "应用留存增长"
 description: "Load before you work out why app users do not return, judge if a change hurt retention, fix their first days or build habits, even with all the facts given. Use for \"users sign up then disappear\", \"low day-30 retention\" or \"daily use is flat\". App feels clumsy or confusing: improve-app."
-description_zh: "在找出应用程序用户不回访的原因之前加载，判断更改是否会损害保留率，修复他们的第一天或养成习惯，即使给出了所有事实。用于“用户注册后消失”、“30 天留存率低”或“每日使用量持平”。应用程序感觉笨拙或令人困惑：改进应用程序。"
+description_zh: "在分析应用用户为何不再回来、判断某项改动是否伤害了留存、修复新用户最初几天的体验或培养习惯之前加载，即使已给出全部事实也应加载。适用于「用户注册后就消失了」「第 30 天留存很低」「日活一直持平」。应用体验笨拙或令人困惑请参考 improve-app。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

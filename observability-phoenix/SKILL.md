@@ -1,8 +1,8 @@
 ---
 name: "observability-phoenix"
-name_zh: "可观测性凤凰"
+name_zh: "《Phoenix》可观测性"
 description: "Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications with detailed traces, running evaluations on datasets, or monitoring production AI systems with real-time insights."
-description_zh: "用于 LLM 跟踪、评估和监控的开源 AI 可观察平台。在通过详细跟踪调试 LLM 应用程序、对数据集运行评估或通过实时洞察监控生产 AI 系统时使用。"
+description_zh: "开源 AI 可观测性平台，用于 LLM 追踪、评估和监控。适用于通过详细追踪调试 LLM 应用、在数据集上运行评估，或借助实时洞察监控生产 AI 系统。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

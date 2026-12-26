@@ -1,8 +1,8 @@
 ---
 name: "4x4"
-name_zh: "4X4"
+name_zh: "4x4 快速决策"
 description: "Pull 16 fast decisions out of the user with 4 sets of 4 open questions, then present an implementation plan. Only for risky changes, large product decisions, or large refactors. Run when the user types /4x4. Agents may suggest it in one line but never start it on their own."
-description_zh: "通过 4 组 4 个开放式问题，让用户快速做出 16 个决定，然后提出实施计划。仅适用于有风险的变更、大型产品决策或大型重构。当用户键入 /4x4 时运行。代理可能会在一行中提出建议，但绝不会自己开始。"
+description_zh: "通过 4 组、每组 4 个开放问题，从用户那里快速收集 16 个决策，然后给出实施计划。仅适用于高风险改动、重大产品决策或大型重构。当用户输入 /4x4 时运行。智能体可以用一行文字建议使用，但绝不能自行启动。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

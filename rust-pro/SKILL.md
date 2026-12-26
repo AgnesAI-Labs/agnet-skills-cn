@@ -1,8 +1,8 @@
 ---
 name: "rust-pro"
-name_zh: "Rust 亲"
+name_zh: "《Rust》开发专家"
 description: "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming."
-description_zh: "掌握 Rust 1.75+，了解现代异步模式、高级类型系统功能和生产就绪系统编程。"
+description_zh: "精通 Rust 1.75+，涵盖现代异步模式、高级类型系统特性与生产级系统编程。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

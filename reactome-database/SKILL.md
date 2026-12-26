@@ -1,8 +1,8 @@
 ---
 name: "reactome-database"
-name_zh: "Reactome 数据库"
+name_zh: "《Reactome》通路数据库"
 description: "Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interactions, expression analysis, for systems biology studies."
-description_zh: "查询 Reactome REST API，用于系统生物学研究的途径分析、富集、基因途径绘图、疾病途径、分子相互作用、表达分析。"
+description_zh: "查询 Reactome REST API，进行通路分析、富集分析、基因-通路映射、疾病通路、分子相互作用和表达分析，用于系统生物学研究。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "incident-reporting-navigator"
-name_zh: "事件 Reporting 导航器"
+name_zh: "事件报告导航（欧盟）"
 description: "Use when a security incident, data breach, or actively exploited vulnerability raises the question \"who must we notify, where, and by when?\" Screens one incident across the EU reporting regimes — NIS2, GDPR, DORA, and the Cyber Resilience Act — determines which duties fire for each involved entity's roles, resolves the receiving authority per regime and member state from served national law, and produces a deadline table in which every duty, authority, and deadline is cited from official publisher text fetched live through the Ansvar Gateway MCP connector. Never answers from model memory."
-description_zh: "当安全事件、数据泄露或被主动利用的漏洞引发“我们必须通知谁、在哪里以及何时通知”的问题时使用。筛选欧盟报告制度（NIS2、GDPR、DORA 和网络弹性法案）中的一个事件，确定每个相关实体的角色需要承担哪些职责，根据所服务的国家法律确定每个制度和成员国的接收权限，并生成一个截止日期表，其中每项职责、权限和截止日期均引用自通过 Ansvar Gateway MCP 连接器实时获取的官方发布者文本。永远不会从模型记忆中回答。"
+description_zh: "当发生安全事件、数据泄露或正被利用的漏洞，需要回答「该通知谁、到哪里通知、何时必须通知」时使用。本技能将单个事件对照 EU 的 NIS2、GDPR、DORA 和 Cyber Resilience Act 各报告制度进行筛查，判定每个相关实体按角色会触发哪些义务，依据已发布的国家法律确定各制度与成员国下的接收机构，并生成一份期限表，其中每项义务、机构和期限都引自通过 Ansvar Gateway MCP 连接器实时获取的官方发布文本。绝不依据模型记忆作答。"
 author: "Ansvar Systems AB"
 version: "1.1"
 license: MIT

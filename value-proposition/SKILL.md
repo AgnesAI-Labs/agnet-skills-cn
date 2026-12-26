@@ -1,8 +1,8 @@
 ---
 name: "value-proposition"
-name_zh: "值命题"
+name_zh: "价值主张设计"
 description: "Design a detailed value proposition using a 6-part JTBD template — Who, Why, What before, How, What after, Alternatives. Use when creating a value proposition, analyzing customer value delivery, or articulating why customers should choose your product."
-description_zh: "使用由 6 部分组成的 JTBD 模板设计详细的价值主张 — 谁、为什么、之前做什么、如何做、之后做什么、替代方案。在创建价值主张、分析客户价值交付或阐明客户应选择您的产品的原因时使用。"
+description_zh: "使用 6 部分 JTBD 模板设计详细的价值主张——Who、Why、What before、How、What after、Alternatives。适用于创建价值主张、分析客户价值交付，或阐明客户为何应选择你的产品。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

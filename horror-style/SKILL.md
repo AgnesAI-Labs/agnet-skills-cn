@@ -1,8 +1,8 @@
 ---
 name: "horror-style"
-name_zh: "恐怖风格"
+name_zh: "心理恐怖风格"
 description: "Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven lighting."
-description_zh: "Blender 资产的心理恐怖艺术指导，灵感来自《寂静岭》、《生化危机》、《Chilla's Art》、《Fear to Fathom》和《Iron Lung》。用于稀疏的工业环境、模拟美学和张力驱动的照明。"
+description_zh: "为 Blender 资产提供受《Silent Hill》、《Resident Evil》、《Chilla's Art》、《Fear to Fathom》与《Iron Lung》启发的心理恐怖美术指导。适用于稀疏的工业环境、模拟媒介美学（analog aesthetics）与由紧张感驱动的布光。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

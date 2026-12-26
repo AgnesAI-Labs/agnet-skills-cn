@@ -1,8 +1,8 @@
 ---
 name: "light-photorealistic-threejs-sets"
-name_zh: "光 Photorealistic Three.js Sets"
+name_zh: "《Three.js》写实场景布光"
 description: "Bring a Three.js film set toward photographic realism through scale, geometry, material wear, grounding and lighting. Use when props or background surfaces look synthetic in the final camera."
-description_zh: "通过比例、几何形状、材料磨损、接地和照明，将 Three.js 电影设置推向摄影现实主义。当道具或背景表面在最终相机中看起来是合成的时使用。"
+description_zh: "通过比例、几何、材质磨损、接地和光照，把 Three.js 电影场景推向照片级写实。适用于道具或背景表面在最终镜头中看起来像合成时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

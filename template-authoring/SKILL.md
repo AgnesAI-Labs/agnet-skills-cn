@@ -1,8 +1,8 @@
 ---
 name: "template-authoring"
-name_zh: "模板编写"
+name_zh: "dotnet new 模板编写"
 description: "Guides creation and validation of custom dotnet new templates from existing projects. Generates a .template.config/template.json that preserves the source project's conventions. USE FOR: creating a reusable dotnet new template from an existing project, bootstrapping .template.config/template.json with correct identity, shortName, parameters, and post-actions, adding parameters or conditional content to a template you are authoring, validating the template.json you are authoring before publishing, packaging templates as NuGet packages for distribution. DO NOT USE FOR: validating an existing template.json as a standalone task (use template-validation), finding or using existing templates (use template-discovery and template-instantiation), MSBuild project file issues unrelated to template authoring, NuGet package publishing (only template packaging structure)."
-description_zh: "指导从现有项目创建和验证自定义 dotnet 新模板。生成保留源项目约定的 .template.config/template.json。用途：从现有项目创建可重用的 dotnet 新模板，使用正确的标识、短名称、参数和后操作引导 .template.config/template.json，向您正在创作的模板添加参数或条件内容，在发布之前验证您正在创作的 template.json，将模板打包为 NuGet 包以供分发。请勿用于：将现有 template.json 作为独立任务进行验证（使用模板验证）、查找或使用现有模板（使用模板发现和模板实例化）、与模板创作无关的 MSBuild 项目文件问题、NuGet 包发布（仅限模板打包结构）。"
+description_zh: "指导基于现有项目创建并校验自定义 dotnet new 模板。生成 .template.config/template.json，并保留源项目的约定。适用：从现有项目创建可复用的 dotnet new 模板、以正确的 identity、shortName、parameters 与 post-actions 引导生成 .template.config/template.json、为正在编写的模板添加参数或条件内容、发布前校验正在编写的 template.json、把模板打包为 NuGet 包以便分发。不适用于：把校验已有 template.json 作为独立任务（改用 template-validation）、查找或使用已有模板（改用 template-discovery 与 template-instantiation）、与模板编写无关的 MSBuild 项目文件问题、NuGet 包发布（只涉及模板打包结构）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

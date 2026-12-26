@@ -1,8 +1,8 @@
 ---
 name: "writing-clearly-and-concisely"
-name_zh: "写作清楚地简洁地"
+name_zh: "清晰简明写作"
 description: "Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI text. Applies Strunk's timeless rules for clearer, stronger, more professional writing."
-description_zh: "在编写人们会阅读的散文时使用 - 文档、提交消息、错误消息、解释、报告或 UI 文本。应用斯特伦克的永恒规则，实现更清晰、更强、更专业的写作。"
+description_zh: "适用于撰写供人阅读的文字——文档、提交信息、错误消息、解释说明、报告或 UI 文案。应用 Strunk 的经典规则，让写作更清晰、更有力和更专业。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

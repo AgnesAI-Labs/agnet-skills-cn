@@ -1,8 +1,8 @@
 ---
 name: "folk-horror-style"
-name_zh: "民间恐怖风格"
+name_zh: "民俗恐怖风格"
 description: "Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling."
-description_zh: "Blender 的民间恐怖艺术指导，包括神秘的乡村仪式、田园日光下的恐惧和社区错误的故事讲述。"
+description_zh: "为 Blender 提供民俗恐怖美术指导，包含乡村仪式的诡异感、田园白昼中的恐怖氛围与集体违和的叙事。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

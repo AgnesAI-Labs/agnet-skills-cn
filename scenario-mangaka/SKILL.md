@@ -1,8 +1,8 @@
 ---
 name: "scenario-mangaka"
-name_zh: "Scenario Mangaka"
+name_zh: "《Scenario》日漫风格创作"
 description: "Use when a comic must read and look like manga, made with Scenario: a manga one-shot or chapter, right-to-left pages and spreads, screentone, speed lines and focus lines, Japanese or localized lettering and sound effects, a 4-koma strip, a shonen, shojo, seinen, josei, sports, horror or gag look, or a full-color manga. Keywords: manga, mangaka, video to manga, right to left, RTL, screentone, halftone, speed lines, 4-koma, yonkoma, one-shot, manga SFX, vertical text."
-description_zh: "当漫画必须读起来并且看起来像漫画时使用，并使用场景制作：漫画单镜头或章节、从右到左的页面和跨页、屏幕色调、速度线和焦点线、日语或本地化的文字和声音效果、4 驹连环画、少年、少女、青春、女性、体育、恐怖或搞笑外观，或全彩漫画。关键词：漫画、漫画卡、视频到漫画、从右到左、RTL、屏幕色调、半色调、速度线、4-koma、yonkoma、one-shot、漫画 SFX、垂直文本。"
+description_zh: "适用于需要用 Scenario 让漫画读出并呈现出 manga 质感时：manga 单篇或连载章节、从右到左的页面与跨页、网点纸（screentone）、速度线与集中线、日文或本地化的对白字与音效字、4 格漫画、少年/少女/青年/女性向/运动/恐怖/搞笑风格，或全彩 manga。关键词：manga、mangaka、video to manga、right to left、RTL、screentone、halftone、speed lines、4-koma、yonkoma、one-shot、manga SFX、vertical text。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

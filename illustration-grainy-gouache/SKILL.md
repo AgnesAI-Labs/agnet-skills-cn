@@ -1,8 +1,8 @@
 ---
 name: "illustration-grainy-gouache"
-name_zh: "插画有颗粒感的 Gouache"
+name_zh: "颗粒水粉插画"
 description: "Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Identifying traits are flat shapes with no outlines on a hot-pink card; soft 3-4 stop gradient shading on every rounded form, darker toward edges and base; a fine dark multiply grain that gathers at each shape's edges; a chalky purple-pink shadow pooled under the group; and big glossy eyes with cream star highlights, framed by grained autumn leaves and sparse cream sparkles. It covers design and coding moments with one cute animal at a laptop, monitor, desk, window, mug or book stack. Use when someone asks for grainy, gouache, riso, risograph, textured, cosy, cozy, autumn, hygge, storybook or children's-book style animal art, or for an empty state, onboarding step, 404 page, blog header, feature spot or marketing card with a warm handmade feel."
-description_zh: "以颗粒状水粉画、类似立体画的风格，将原始舒适的动物场景绘制为手工创作的 SVG 卡 (480x360)。识别特征是亮粉色卡片上没有轮廓的扁平形状；每个圆形形状上都有柔和的 3-4 级渐变阴影，边缘和底部颜色较深；细小的深色多重纹理聚集在每个形状的边缘；一群白垩色的紫粉色阴影聚集在人群下面；闪亮的大眼睛带有奶油色星光亮点，周围是颗粒状的秋叶和稀疏的奶油色闪光。它涵盖了在笔记本电脑、显示器、桌子、窗户、杯子或书架上与一只可爱的动物一起设计和编码的时刻。当有人要求颗粒状、水粉画、riso、risograph、纹理、舒适、温馨、秋季、hygge、故事书或儿童读物风格的动物艺术，或需要空状态、入门步骤、404页面、博客标题、特色点或具有温暖手工感觉的营销卡时使用。"
+description_zh: "以带颗粒的水粉、类孔版印刷风格绘制原创温馨动物场景，手工编写为 SVG 卡片（480x360）。识别特征：玫粉色卡片上的形状无描边；每个圆润形体都带柔和的 3–4 段渐变着色，越靠边缘和底部越深；一层细微的深色正片叠底颗粒在每个形状边缘聚集；整组下方有一滩粉笔质感的紫粉色阴影；大眼睛带奶油色星形高光，周围有带颗粒的秋叶和零星的奶油色闪光。覆盖一只可爱动物在笔记本电脑、显示器、书桌、窗边、马克杯或书堆旁的设计与编程瞬间。适用于用户需要颗粒感、水粉、riso、孔版、有纹理、温馨、秋季、hygge、故事书或童书风格的动物美术，或需要带温暖手工感的空状态、引导步骤、404 页、博客头图、功能点睛图或营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

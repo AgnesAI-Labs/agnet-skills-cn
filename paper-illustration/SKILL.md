@@ -1,8 +1,8 @@
 ---
 name: "paper-illustration"
-name_zh: "论文插画"
+name_zh: "论文插图生成"
 description: "Generate publication-quality AI illustrations for academic papers using Gemini image generation. Creates architecture diagrams, method illustrations with Claude-supervised iterative refinement loop. Use when user says \"生成图表\", \"画架构图\", \"AI绘图\", \"paper illustration\", \"generate diagram\", or needs visual figures for papers."
-description_zh: "使用 Gemini 图像生成为学术论文生成出版质量的 AI 插图。使用 Claude 监督的迭代细化循环创建架构图、方法插图。当用户说“生成图表”、“画架构图”、“AI绘图”、“论文插图”、“生成图表”或需要论文的可视化图表时使用。"
+description_zh: "使用 Gemini 图像生成，为学术论文生成出版级质量的 AI 插图。可创建架构图和方法示意图，并带有 Claude 监督的迭代改进循环。当用户说 \"生成图表\"、\"画架构图\"、\"AI绘图\"、\"paper illustration\"、\"generate diagram\"，或需要论文用的可视化配图时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

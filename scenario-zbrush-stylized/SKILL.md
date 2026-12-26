@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-stylized"
-name_zh: "Scenario Zbrush Stylized"
+name_zh: "《Scenario》ZBrush 风格化角色"
 description: "Use when sculpting a stylized or cartoon character, bust, collectible or toy in ZBrush (Overwatch, Fortnite, Disney look), judging shape language (S and C curves, parallel lines, 70/30, silhouette read at a distance), exaggerating proportions on purpose, keeping stylized planes crisp through subdivision, sculpting stylized hair (chunky clumps, curve tube strands, ClayPolish), or designing a figure for toy production (articulation, wall thickness, scale)."
-description_zh: "在 ZBrush 中雕刻风格化或卡通人物、半身像、收藏品或玩具（《守望先锋》、《堡垒之夜》、迪士尼外观）、判断形状语言（S 和 C 曲线、平行线、70/30、远距离读取剪影）、故意夸大比例、通过细分保持风格化平面清晰、雕刻风格化头发（粗块、曲线管股、ClayPolish）或设计人物时使用玩具生产（关节、壁厚、尺寸）。"
+description_zh: "在 ZBrush 中雕刻风格化或卡通角色、胸像、手办或玩具时使用（《Overwatch》《Fortnite》、Disney 风格），也用于判断造型语言（S 形与 C 形曲线、平行线、70/30 比例、远距离剪影可读性）、有意夸张比例、在细分后保持风格化块面清晰、雕刻风格化头发（粗发束、曲线管状发丝、ClayPolish），或为玩具生产设计角色（可动关节、壁厚、比例）。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

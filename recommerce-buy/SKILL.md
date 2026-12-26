@@ -1,8 +1,8 @@
 ---
 name: "recommerce-buy"
-name_zh: "Recommerce 买"
+name_zh: "二手交易选购"
 description: "Find and compare new and pre-owned listings against the buyer's needs, complete cost, compatibility, and collection or delivery constraints. Use for item searches, supplied shortlists, and rechecking options before a decision. Produces an evidence-backed shortlist; does not contact sellers or transact."
-description_zh: "根据买家的需求、完整成本、兼容性以及收集或交付限制查找并比较新的和二手的列表。用于项目搜索、提供的候选名单以及在做出决定之前重新检查选项。产生有证据支持的候选名单；不联系卖家或进行交易。"
+description_zh: "按买家需求寻找并比较新品和二手商品的挂牌信息，综合考量完整成本、兼容性，以及自提或配送约束。适用于物品搜索、给定候选清单，以及在决策前复核选项。产出有证据支撑的候选清单；不联系卖家，也不进行交易。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

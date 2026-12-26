@@ -1,8 +1,8 @@
 ---
 name: "scorecard-marketing"
-name_zh: "Scorecard 营销"
+name_zh: "《Scorecard Marketing》测评获客"
 description: "Load before you plan, write or review a quiz, assessment or calculator that wins leads, score its answers or word its result page, even when given all the facts. Use for \"build a quiz for my website\" or \"nobody downloads our PDF\". To fix a normal landing page, see cro-methodology."
-description_zh: "在计划、编写或审查测验、评估或计算器之前加载，即使提供了所有事实，也能赢得线索、对其答案进行评分或在结果页上写字。用于“为我的网站构建测验”或“没有人下载我们的 PDF”。要修复正常的登陆页面，请参阅 cro-methodology。"
+description_zh: "在规划、撰写或评审用于获取线索的测验、测评或计算器，为其答案打分或撰写结果页文案之前加载，即使已给出全部事实也应加载。适用于「给网站做个测验」「没人下载我们的 PDF」。要改进普通落地页请参考 cro-methodology。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

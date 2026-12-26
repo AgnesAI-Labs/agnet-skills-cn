@@ -1,8 +1,8 @@
 ---
 name: "x-bookmark-quote-posts"
-name_zh: "X 书签报价帖子"
+name_zh: "X 书签引用帖"
 description: "Check a user's latest X/Twitter bookmarks and turn recent saved posts into source-backed quote-post drafts calibrated against the user's latest 100 authored posts. Use when asked to review X bookmarks, create quote posts from bookmarks, refresh a bookmark quote queue, run a bookmark quote automation, study a user's X voice, or write first-person quote posts from X sources."
-description_zh: "检查用户最新的 X/Twitter 书签，并将最近保存的帖子转换为根据用户最新的 100 个撰写的帖子进行校准的有来源支持的引用帖子草稿。当被要求查看 X 书签、从书签创建引用帖子、刷新书签引用队列、运行书签引用自动化、研究用户的 X 声音或从 X 来源编写第一人称引用帖子时使用。"
+description_zh: "检查用户最新的 X/Twitter 书签，把近期收藏的帖子变成有来源依据的引用帖草稿，并以用户最近 100 条原创帖子校准语气。适用于用户要求查看 X 书签、用书签创作引用帖、刷新书签引用队列、运行书签引用自动化，研究用户的 X 文风，或基于 X 来源撰写第一人称引用帖。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

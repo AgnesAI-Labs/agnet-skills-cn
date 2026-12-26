@@ -1,8 +1,8 @@
 ---
 name: "taobao-keyword-search"
-name_zh: "Taobao Keyword 搜索"
+name_zh: "淘宝关键词搜索"
 description: "Search Taobao and Tmall product listings by keyword, returning paginated product cards with title, price, shop, image, sales, and tags. Use when user asks to search Taobao, find products on Taobao/Tmall, scrape Taobao search results, get product listings from Taobao, collect Taobao items by keyword, 搜索淘宝, 淘宝关键词搜索, 采集淘宝商品, 抓取淘宝搜索结果, 淘宝天猫商品列表. Also applies to bulk keyword searches, price monitoring across keywords, and competitive product research on Taobao."
-description_zh: "按关键字搜索淘宝和天猫产品列表，返回带有标题、价格、商店、图片、销售和标签的分页产品卡。当用户要求搜索淘宝、在淘宝/天猫上查找商品、抓取淘宝搜索结果、从淘宝获取商品列表、按关键字收集淘宝商品、搜索淘宝、淘宝关键词搜索、采集淘宝商品、抓取淘宝搜索结果、淘宝天猫商品列表时使用。也适用于批量关键词搜索、跨关键词价格监控、淘宝竞品研究等。"
+description_zh: "按关键词搜索淘宝和天猫的商品列表，返回分页商品卡片，含标题、价格、店铺、图片、销量与标签。当用户要求搜索淘宝、在淘宝/天猫查找商品、抓取淘宝搜索结果、获取淘宝商品列表、按关键词采集淘宝商品时使用，例如：搜索淘宝、淘宝关键词搜索、采集淘宝商品、抓取淘宝搜索结果、淘宝天猫商品列表。也适用于批量关键词搜索、跨关键词的价格监控，以及淘宝上的竞品调研。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

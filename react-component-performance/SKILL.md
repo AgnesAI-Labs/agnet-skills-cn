@@ -1,8 +1,8 @@
 ---
 name: "react-component-performance"
-name_zh: "React 组件性能"
+name_zh: "《React》组件性能诊断"
 description: "Diagnose slow React components and suggest targeted performance fixes."
-description_zh: "诊断缓慢的 React 组件并提出有针对性的性能修复建议。"
+description_zh: "诊断变慢的 React 组件并给出有针对性的性能修复建议。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

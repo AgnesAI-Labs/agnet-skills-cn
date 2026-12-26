@@ -2,7 +2,7 @@
 name: "ml-engineer"
 name_zh: "ML 工程师"
 description: "Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring."
-description_zh: "使用 PyTorch 2.x、TensorFlow 和现代 ML 框架构建生产 ML 系统。实现模型服务、特征工程、A/B 测试和监控。"
+description_zh: "使用 PyTorch 2.x、TensorFlow 和现代 ML 框架构建生产级 ML 系统。实现模型服务、特征工程、A/B 测试和监控。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scroll-progress-timeline"
-name_zh: "滚动进展 Timeline"
+name_zh: "滚动进度时间线"
 description: "Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active step states, responsive collapse, semantic fallback, and reduced-motion behavior. Use for onboarding, checkout, roadmaps, recipes, case studies, service processes, histories, or narratives where progress through the sequence should become visible while scrolling."
-description_zh: "将任何有序流程转变为数据驱动的垂直或水平滚动故事，具有基线、进度填充、活动步骤状态、响应式折叠、语义回退和简化运动行为。用于入职、结帐、路线图、菜谱、案例研究、服务流程、历史或叙述，在滚动时应显示序列的进度。"
+description_zh: "把任何有序流程变成数据驱动的纵向或横向滚动故事，带基线、进度填充、当前步骤状态、响应式折叠、语义化回退和减少动效行为。适用于引导流程、结账、路线图、食谱、案例研究、服务流程、历史或叙事，且希望滚动时能看见在序列中的进度。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

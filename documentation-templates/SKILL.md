@@ -2,7 +2,7 @@
 name: "documentation-templates"
 name_zh: "文档模板"
 description: "Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation."
-description_zh: "文档模板和结构指南。自述文件、API 文档、代码注释和 AI 友好文档。"
+description_zh: "文档模板与结构指南，涵盖 README、API 文档、代码注释以及面向 AI 友好的文档。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "spark-engineer"
-name_zh: "火花工程师"
+name_zh: "《Spark》大数据开发"
 description: "Use when writing Spark jobs, debugging performance issues, or configuring cluster settings for Apache Spark applications, distributed data processing pipelines, or big data workloads. Invoke to write DataFrame transformations, optimize Spark SQL queries, implement RDD pipelines, tune shuffle operations, configure executor memory, process .parquet files, handle data partitioning, or build structured streaming analytics."
-description_zh: "在编写 Spark 作业、调试性能问题或为 Apache Spark 应用程序、分布式数据处理管道或大数据工作负载配置集群设置时使用。调用以编写 DataFrame 转换、优化 Spark SQL 查询、实施 RDD 管道、调整洗牌操作、配置执行器内存、处理 .parquet 文件、处理数据分区或构建结构化流分析。"
+description_zh: "在为 Apache Spark 应用、分布式数据处理流水线或大数据负载编写 Spark 作业、排查性能问题，或配置集群参数时使用。调用场景：编写 DataFrame 转换、优化 Spark SQL 查询、实现 RDD 流水线、调优 shuffle、配置 executor 内存、处理 .parquet 文件、管理数据分区，或构建结构化流式分析。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

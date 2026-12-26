@@ -1,8 +1,8 @@
 ---
 name: "configure-canvas-mcp"
-name_zh: "配置画布 MCP"
+name_zh: "配置 Canvas Authoring MCP"
 description: "Configure the Canvas Authoring MCP server for the current coauthoring session. Use before starting to edit a canvas app with the /canvas-app skill if not already connected. USE WHEN \"configure MCP\", \"set up MCP server\", \"MCP not working\", \"connect Canvas Apps MCP\", \"canvas-authoring not available\", \"MCP not configured\", \"set up canvas apps\"."
-description_zh: "为当前共同创作会话配置 Canvas 创作 MCP 服务器。如果尚未连接，请在开始使用 /canvas-app 技能编辑画布应用程序之前使用。在“配置 MCP”、“设置 MCP 服务器”、“MCP 不工作”、“连接 Canvas 应用程序 MCP”、“画布创作不可用”、“MCP 未配置”、“设置画布应用程序”时使用。"
+description_zh: "为当前协同创作会话配置 Canvas Authoring MCP 服务器。如果尚未连接，在用 /canvas-app 技能编辑 canvas app 之前先使用。适用场景：\"configure MCP\"、\"set up MCP server\"、\"MCP not working\"、\"connect Canvas Apps MCP\"、\"canvas-authoring not available\"、\"MCP not configured\"、\"set up canvas apps\"。"
 author: "Microsoft Corporation"
 version: "2.1.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "game-development"
 name_zh: "游戏开发"
 description: "Use when building, fixing or tuning any video game. Invoke it before writing or changing game code (game loop, movement, physics, input, enemies, levels), in any engine (Godot, Unity, Unreal, Phaser, PixiJS, Three.js, Babylon.js, raw Canvas/WebGL) or platform (web, mobile, PC/console, VR/AR). Covers the game loop, fixed timestep, input mapping, frame budgets, AI, collision and game feel, and points to reference guides for 2D, 3D, game design, multiplayer, art and audio."
-description_zh: "在构建、修复或调整任何视频游戏时使用。在任何引擎（Godot、Unity、Unreal、Phaser、PixiJS、Three.js、Babylon.js、原始 Canvas/WebGL）或平台（Web、移动、PC/控制台、VR/AR）中编写或更改游戏代码（游戏循环、移动、物理、输入、敌人、关卡）之前调用它。涵盖游戏循环、固定时间步长、输入映射、帧预算、AI、碰撞和游戏感觉，并指出 2D、3D、游戏设计、多人游戏、艺术和音频的参考指南。"
+description_zh: "构建、修复或调优任何电子游戏时使用。在编写或修改游戏代码（游戏循环、移动、物理、输入、敌人、关卡）之前调用，适用于任何引擎（Godot、Unity、Unreal、Phaser、PixiJS、Three.js、Babylon.js、原生 Canvas/WebGL）或平台（Web、移动端、PC/主机、VR/AR）。覆盖游戏循环、固定时间步长、输入映射、帧预算、AI、碰撞与游戏手感，并指向 2D、3D、游戏设计、多人游戏、美术和音频的参考指南。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

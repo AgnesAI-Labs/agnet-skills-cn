@@ -1,8 +1,8 @@
 ---
 name: "doordash-group-orders"
-name_zh: "Doordash 组 Orders"
+name_zh: "《DoorDash》团队拼单"
 description: "Group food ordering through the DoorDash CLI (dd-cli) from a persistent team roster. One request (\"lunch for the team\") fans out into a single merged cart with every line attributed to its eater via a person-to-cart-item-id ledger, per-person cost split with fee proration, payer rotation history, and a checkout gate that re-derives allergen conflicts against the roster live. Use when ordering for multiple people — team lunch, incident-response food, \"collect orders from the thread\" — or for /whose-turn payer rotation questions. Handles paste-a-thread intake: paste a Slack/chat thread and it builds the order ledger from it."
-description_zh: "通过 DoorDash CLI (dd-cli) 从持久团队名册中进行团体订餐。一个请求（“团队午餐”）分散到一个合并的购物车中，每一行都通过一个人到购物车项目 ID 分类账归因于其食用者，按比例分配每人成本，付款人轮换历史记录，以及重新导出与名册实时过敏原冲突的结帐门。在为多人订购时使用 - 团队午餐、事件响应食品、“从线程中收集订单” - 或轮流付款人轮换问题。处理粘贴线程摄入：粘贴 Slack/聊天线程，并从中构建订单分类帐。"
+description_zh: "基于持久化团队名册，通过 DoorDash CLI（dd-cli）进行团队点餐。一个请求（如 \"lunch for the team\"）会展开为单一合并购物车，每个条目都通过 person-to-cart-item-id 台账归属到对应就餐人，包含按人分摊费用（摊派手续费）、付款人轮换历史，以及结账闸门会实时对照名册重新推导过敏原冲突。适用于为多人点餐——团队午餐、事件响应餐、\"collect orders from the thread\"，或查询 /whose-turn 付款轮换。支持粘贴对话线程录入：粘贴 Slack/聊天线程即可生成订单台账。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

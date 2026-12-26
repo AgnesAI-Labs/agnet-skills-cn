@@ -1,8 +1,8 @@
 ---
 name: "performance"
-name_zh: "性能"
+name_zh: "Web 性能优化"
 description: "Optimize web performance for faster loading and better user experience. Use when asked to \"speed up my site\", \"optimize performance\", \"reduce load time\", \"fix slow loading\", \"improve page speed\", or \"performance audit\"."
-description_zh: "优化 Web 性能以实现更快的加载和更好的用户体验。当被要求“加速我的网站”、“优化性能”、“减少加载时间”、“修复加载缓慢”、“提高页面速度”或“性能审核”时使用。"
+description_zh: "优化 Web 性能以获得更快的加载和更好的用户体验。当用户要求“speed up my site”“optimize performance”“reduce load time”“fix slow loading”“improve page speed”或“performance audit”时使用。"
 author: "web-quality-skills"
 version: "1.0"
 license: MIT

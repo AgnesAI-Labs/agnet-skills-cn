@@ -1,8 +1,8 @@
 ---
 name: "daily-ui-inspiration-capture"
-name_zh: "每日 UI 灵感捕获"
+name_zh: "每日 UI 灵感采集"
 description: "Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs, Framer/Dribbble landing-page inspiration, motion-study screenshots/videos, AI-builder prompts, duplicate checking, or converting a project runbook into repeatable workflow."
-description_zh: "创建每日重复的 UI 灵感捕捉。当用户要求运行、刷新、打包或验证过时的 UI 灵感包时使用，尤其是“articles/YYYY-MM-DD-ui-inspiration-capture/”输出、Framer/Dribbble 登陆页面灵感、动作研究屏幕截图/视频、AI 构建器提示、重复检查或将项目运行手册转换为可重复的工作流程。"
+description_zh: "创建可周期性执行的每日 UI 灵感采集。适用于用户要求运行、刷新、打包或校验带日期的 UI 灵感包，尤其是 `articles/YYYY-MM-DD-ui-inspiration-capture/` 这类产出、Framer/Dribbble 落地页灵感、动效研究截图/视频、AI 构建器提示词、重复检测，或把项目 runbook 转成可重复执行的流程。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

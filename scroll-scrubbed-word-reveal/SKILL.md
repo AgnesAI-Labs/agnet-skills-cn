@@ -1,8 +1,8 @@
 ---
 name: "scroll-scrubbed-word-reveal"
-name_zh: "滚动擦洗过的 Word 揭示"
+name_zh: "滚动词级文字显现"
 description: "Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, responsive line wrapping, and reduced-motion readability. Use for headlines, quotes, manifestos, product statements, onboarding messages, or editorial passages where scrolling should pace comprehension rather than simulate typing."
-description_zh: "随着滚动进度的推进，逐字显示标记文本，同时保留语义内联链接、强调、响应式换行和简化运动可读性。用于标题、引言、宣言、产品声明、入门信息或编辑段落，其中滚动应加快理解速度，而不是模拟打字。"
+description_zh: "随滚动进度推进逐词显现带标记的文本，同时保留语义化的行内链接、强调、响应式换行和减少动效下的可读性。适用于标题、引语、宣言、产品陈述、引导信息或编辑段落，且希望由滚动来掌控理解节奏而不是模拟打字效果。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

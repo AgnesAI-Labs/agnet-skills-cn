@@ -1,8 +1,8 @@
 ---
 name: "manage-desktop-flows"
-name_zh: "管理桌面 Flows"
+name_zh: "《Power Automate》桌面流程管理"
 description: "Manage and run Power Automate Desktop (RPA) flows and machine groups. Use when the user asks about desktop flows, RPA, or machine groups."
-description_zh: "管理和运行 Power Automate Desktop (RPA) 流和计算机组。当用户询问桌面流程、RPA 或计算机组时使用。"
+description_zh: "管理和运行 Power Automate Desktop（RPA）流程及计算机组。适用于用户询问桌面流程、RPA 或计算机组时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

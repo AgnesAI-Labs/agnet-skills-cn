@@ -1,8 +1,8 @@
 ---
 name: "n8n-expression-syntax"
-name_zh: "N8N 表达语法"
+name_zh: "《n8n》表达式语法"
 description: "Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, or working with webhook data in workflows."
-description_zh: "验证 n8n 表达式语法并修复常见错误。在编写 n8n 表达式、使用 {{}} 语法、访问 $json/$node 变量、排除表达式错误或在工作流中使用 Webhook 数据时使用。"
+description_zh: "校验 n8n 表达式语法并修复常见错误。适用于编写 n8n 表达式、使用 {{}} 语法、访问 $json/$node 变量、排查表达式错误，或在工作流中处理 webhook 数据。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

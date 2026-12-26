@@ -1,8 +1,8 @@
 ---
 name: "cro-methodology"
-name_zh: "克罗方法论"
+name_zh: "CRO 转化率优化方法"
 description: "Load before you find why visitors don't buy or sign up, plan changes to a page or checkout, design an A/B test or judge its result, even if the user gives all the facts. Use for \"my landing page isn't converting\" or \"is this test result real?\". Confusing interface: ux-heuristics."
-description_zh: "在找出访问者不购买或注册的原因、计划对页面或结帐进行更改、设计 A/B 测试或判断其结果之前进行加载，即使用户提供了所有事实。用于“我的目标网页未转换”或“此测试结果是真实的吗？”。令人困惑的界面：用户体验启发式。"
+description_zh: "在查找访客为什么不购买或注册、规划对页面或结账流程的改动、设计 A/B 测试或评估测试结果之前加载，即使用户给出全部事实也应加载。适用于「我的落地页转化不行」「这个测试结果是真的吗」。界面让人困惑，请参考 ux-heuristics。"
 author: "wondelai"
 version: "1.7.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "research-implement-feature"
-name_zh: "研究实施特征"
+name_zh: "研究型功能实现"
 description: "Build a working artifact from a plain \"implement X for me\" request: a running end-to-end spine first, then one feature per rung, with every under-determined decision written to an assumption ledger BEFORE the code that depends on it and a cross-model sweep for the ones that slipped through undeclared. Use when user says \"给我实现\", \"implement X\", \"帮我做一个能跑的\", \"先搭个原型再加功能\", \"build this feature\", \"prototype then extend\", or hands over a capability description rather than an experiment plan."
-description_zh: "从简单的“为我实现 X”请求构建一个工作工件：首先运行端到端主干，然后每个梯级一个功能，将每个未确定的决策写入假设分类账，然后再依赖它的代码，并对未声明的代码进行跨模型扫描。当用户说“给我实现”，“实现X”，“帮我做一个能跑的”，“先搭个原型再加功能”，“构建这个功能”，“原型然后扩展”，或者交出功能描述而不是实验计划时使用。"
+description_zh: "从一个简单的 \"implement X for me\" 请求出发构建可用产物：先跑通端到端主干，再一级一级加功能；每个待定决策都要在依赖它的代码之前写入 assumption ledger，并对未声明就溜过的决策做跨模型排查。当用户说 \"给我实现\"、\"implement X\"、\"帮我做一个能跑的\"、\"先搭个原型再加功能\"、\"build this feature\"、\"prototype then extend\"，或给出的是一段能力描述而不是实验计划时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

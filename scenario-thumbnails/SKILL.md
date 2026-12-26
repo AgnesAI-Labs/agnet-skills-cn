@@ -1,8 +1,8 @@
 ---
 name: "scenario-thumbnails"
-name_zh: "Scenario Thumbnails"
+name_zh: "《Scenario》视频缩略图"
 description: "Use when creating or revising finished video thumbnails or cover images with Scenario: game trailers, boss reveals, patch updates, devlogs, or community videos needing readable composition, exact headline text and consistent characters. Not for title ideas or critique alone, in-video title cards, or a generic image without a thumbnail deliverable."
-description_zh: "在创建或修改完成的视频缩略图或封面图像时使用场景：游戏预告片、boss 揭示、补丁更新、开发日志或社区视频需要可读的构图、准确的标题文本和一致的字符。不适用于单独的标题创意或评论、视频标题卡或没有缩略图的通用图像。"
+description_zh: "当要用 Scenario 制作或修改成品视频缩略图或封面图时使用：游戏预告、Boss 揭晓、补丁更新、开发日志或社区视频，需要构图易读、标题文字精确、角色一致。不适用于只出标题创意或点评、视频内标题卡，或没有缩略图交付物的普通图片。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

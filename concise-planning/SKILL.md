@@ -1,8 +1,8 @@
 ---
 name: "concise-planning"
-name_zh: "简洁规划"
+name_zh: "精简规划"
 description: "Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist."
-description_zh: "当用户请求编码任务计划时使用，以生成清晰、可操作且原子的清单。"
+description_zh: "当用户为编码任务索要计划时使用，生成清晰、可执行、原子化的清单。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

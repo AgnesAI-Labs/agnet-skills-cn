@@ -1,8 +1,8 @@
 ---
 name: "varied-search"
-name_zh: "多种多样搜索"
+name_zh: "多源调研报告"
 description: "Research a topic across the web, GitHub, and X/Twitter with DeepAPI and produce a concise Markdown report. Use for varied-search or requests to compare web coverage, relevant repositories, and social discussion."
-description_zh: "使用 DeepAPI 在网络、GitHub 和 X/Twitter 上研究主题并生成简洁的 Markdown 报告。用于各种搜索或请求来比较网络覆盖范围、相关存储库和社交讨论。"
+description_zh: "使用 DeepAPI 在网页、GitHub 和 X/Twitter 上调研某个主题，并产出一份简明的 Markdown 报告。适用于 varied-search，或要求对比网页覆盖、相关仓库与社交讨论时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

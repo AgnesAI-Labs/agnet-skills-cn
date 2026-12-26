@@ -1,8 +1,8 @@
 ---
 name: "social-media-finder-skill"
-name_zh: "社交媒体 查找器技能"
+name_zh: "社交媒体账号查找"
 description: "This skill helps users automatically find social media profiles across platforms like Facebook, Twitter, Instagram, LinkedIn, etc. using the BrowserAct API. Agent should proactively apply this skill when users express needs like finding someone's social media accounts, discovering a brand's social media presence, tracking down social profiles of job candidates, finding contact info for sales prospects, researching a person's digital footprint, verifying the identity of someone met online, monitoring the social media reach of influencers, checking social accounts of business competitors, gathering public profiles for background research, locating official customer service accounts across platforms, or compiling contact databases for networking."
-description_zh: "此技能可帮助用户使用 BrowserAct API 自动查找 Facebook、Twitter、Instagram、LinkedIn 等平台上的社交媒体资料。当用户表达诸如查找某人的社交媒体帐户、发现品牌的社交媒体存在、追踪求职者的社交资料、查找销售前景的联系信息、研究人员的数字足迹、验证网上认识的人的身份、监控影响者的社交媒体范围、检查商业竞争对手的社交帐户、收集公众资料以进行背景研究、跨平台查找官方客户服务帐户或编译用于网络的联系人数据库等需求时，代理应主动应用此技能。"
+description_zh: "本 skill 借助 BrowserAct API，帮助用户自动查找 Facebook、Twitter、Instagram、LinkedIn 等平台上的社交媒体主页。当用户有以下需求时，Agent 应主动应用本 skill：查找某人的社交媒体账号、发现某品牌的社媒存在、追踪求职候选人的社交资料、为销售线索寻找联系方式、调研某人的数字足迹、核验网上结识对象的身份、监测网红的社媒影响力、查看商业竞争对手的社交账号、为背景调查收集公开资料、定位各平台的官方客服账号，或整理用于拓展人脉的联系人数据库。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

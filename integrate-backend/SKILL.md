@@ -1,8 +1,8 @@
 ---
 name: "integrate-backend"
-name_zh: "整合后端"
+name_zh: "《Power Pages》后端集成选型"
 description: "Analyzes the user's business problem and recommends the right backend integration approach — Web API, AI Web API (generative summaries / grounded search), Server Logic, Cloud Flows, or a combination — for a Power Pages site, then routes to the appropriate specialized skill. Use when the user wants to add backend integration, connect to data, add AI summaries, or needs help deciding which backend approach to use."
-description_zh: "分析用户的业务问题并为 Power Pages 站点推荐正确的后端集成方法 - Web API、AI Web API（生成摘要/基础搜索）、服务器逻辑、云流或组合，然后路由到适当的专业技能。当用户想要添加后端集成、连接到数据、添加 AI 摘要或需要帮助决定使用哪种后端方法时使用。"
+description_zh: "分析用户的业务问题，并为 Power Pages 站点推荐合适的后端集成方式——Web API、AI Web API（生成式摘要 / 基于 grounding 的搜索）、Server Logic、Cloud Flows 或组合——然后路由到相应的专用技能。适用于用户想添加后端集成、连接数据、添加 AI 摘要，或需要帮助决定采用哪种后端方案时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

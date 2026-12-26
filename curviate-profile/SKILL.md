@@ -1,8 +1,8 @@
 ---
 name: "curviate-profile"
-name_zh: "Curviate 配置"
+name_zh: "《Curviate》资料与筛选"
 description: "Read and write LinkedIn profiles and company pages with the Curviate CLI, and resolve human search terms into the opaque filter ids the search commands need. Covers `profile` (me, detail, sections, update, subscription, analytics, visitors, SSI), `company` (detail, employees, posts, jobs, followers, page inbox, follow-invite), `search parameters`, retrieval mode (`--mode`/`--max-age`), and the session/account commands (`login`, `config`, `account`). Use when fetching or updating a member or company profile, resolving a filter id, choosing between a stored copy and a live LinkedIn read, or connecting an account."
-description_zh: "使用 Curviate CLI 读取和写入 LinkedIn 个人资料和公司页面，并将人工搜索术语解析为搜索命令所需的不透明过滤器 ID。涵盖“个人资料”（我、详细信息、部分、更新、订阅、分析、访客、SSI）、“公司”（详细信息、员工、帖子、工作、关注者、页面收件箱、关注邀请）、“搜索参数”、检索模式（“--mode”/“--max-age”）以及会话/帐户命令（“登录”、“配置”、“帐户”）。在获取或更新成员或公司个人资料、解析过滤器 ID、在存储的副本和实时 LinkedIn 读取之间进行选择或连接帐户时使用。"
+description_zh: "使用 Curviate CLI 读写 LinkedIn 个人档案和公司页面，并把人类搜索词解析为搜索命令所需的不透明 filter id。涵盖 `profile`（me、detail、sections、update、subscription、analytics、visitors、SSI）、`company`（detail、employees、posts、jobs、followers、page inbox、follow-invite）、`search parameters`、检索模式（`--mode`/`--max-age`），以及会话/账号命令（`login`、`config`、`account`）。用于获取或更新成员、公司档案，解析 filter id，在存储副本与 LinkedIn 实时读取之间做选择，或连接账号时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

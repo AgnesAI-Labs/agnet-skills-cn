@@ -1,8 +1,8 @@
 ---
 name: "api-patterns"
-name_zh: "API Patterns"
+name_zh: "API 设计模式"
 description: "API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination."
-description_zh: "API设计原则和决策。 REST、GraphQL 与 tRPC 选择、响应格式、版本控制、分页。"
+description_zh: "API 设计原则与决策。REST、GraphQL 与 tRPC 的选型、响应格式、版本管理和分页。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

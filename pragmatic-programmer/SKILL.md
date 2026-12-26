@@ -1,8 +1,8 @@
 ---
 name: "pragmatic-programmer"
-name_zh: "务实的程序员"
+name_zh: "《The Pragmatic Programmer》工程实践框架"
 description: "Load before you estimate a software project, choose what to build first, judge whether a vendor or database choice locks you in, or review a technical plan, even when given all the facts. Use for \"how long will this take\" or \"are we locked in\". For code readability, see clean-code."
-description_zh: "在评估软件项目之前加载，选择首先构建什么，判断供应商或数据库选择是否将您锁定，或者审查技术计划，即使给出了所有事实。用于“这需要多长时间”或“我们被锁定了吗”。有关代码可读性，请参阅干净代码。"
+description_zh: "在估算软件项目、决定先做什么、判断某个供应商或数据库选择是否会造成锁定，或评审技术方案之前加载，即使已给出全部事实也应加载。适用于「这要多久」「我们是不是被绑死了」。代码可读性请参考 clean-code。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

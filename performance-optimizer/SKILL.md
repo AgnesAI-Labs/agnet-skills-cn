@@ -1,8 +1,8 @@
 ---
 name: "performance-optimizer"
-name_zh: "性能优化器"
+name_zh: "性能优化"
 description: "Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements."
-description_zh: "识别并修复代码、数据库和 API 中的性能瓶颈。前后采取措施以证明改进。"
+description_zh: "识别并修复代码、数据库和 API 中的性能瓶颈。通过测量优化前后的数据来证明改进效果。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

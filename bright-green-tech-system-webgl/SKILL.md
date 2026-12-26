@@ -1,8 +1,8 @@
 ---
 name: "bright-green-tech-system-webgl"
-name_zh: "明亮绿色科技系统 Webgl"
+name_zh: "亮绿科技系统 WebGL"
 description: "Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility labels, and a prominent WebGL visualization zone."
-description_zh: "创建一个亮绿色的​​技术设计系统，具有结构化的分割布局、硬框深色表面、单色实用标签和突出的 WebGL 可视化区域。"
+description_zh: "创建亮绿色科技设计系统，包含结构化分栏布局、硬边框深色表面、等宽工具标签，以及醒目的 WebGL 可视化区域。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

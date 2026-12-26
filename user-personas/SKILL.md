@@ -1,8 +1,8 @@
 ---
 name: "user-personas"
-name_zh: "用户 Personas"
+name_zh: "用户画像构建"
 description: "Create refined user personas from research data — 3 personas with JTBD, pains, gains, and unexpected insights. Use when building personas from survey data, creating user profiles from research, or segmenting users for product decisions."
-description_zh: "根据研究数据创建精致的用户角色 - 具有 JTBD、痛苦、收获和意外见解的 3 个角色。在根据调查数据构建角色、根据研究创建用户配置文件或对用户进行细分以进行产品决策时使用。"
+description_zh: "根据调研数据构建精细的用户画像——3 个角色，包含 JTBD、痛点、收益和意想不到的洞察。适用于从问卷数据构建画像、基于调研创建用户档案，或为产品决策划分用户群体。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

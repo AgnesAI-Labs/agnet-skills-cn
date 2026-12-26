@@ -1,8 +1,8 @@
 ---
 name: "webgl-landing-steering"
-name_zh: "Webgl 落地页转向"
+name_zh: "WebGL 落地页风格导向"
 description: "Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium, technical, playful, cinematic) while balancing conversion clarity, performance, and implementation complexity."
-description_zh: "在创建或完善大量 WebGL 的登陆页面时使用，并且您需要转向特定的视觉结果（高级、技术、有趣、电影），同时平衡转换清晰度、性能和实现复杂性。"
+description_zh: "适用于创建或打磨 WebGL 重度落地页时，需要把视觉导向某个具体结果（高端、技术感、趣味、电影感），同时平衡转化清晰度、性能和实现复杂度。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

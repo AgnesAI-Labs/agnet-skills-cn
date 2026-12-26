@@ -1,8 +1,8 @@
 ---
 name: "scenario-ad-variants"
-name_zh: "Scenario 广告 Variants"
+name_zh: "《Scenario》广告变体生成"
 description: "Use when making multiple independent ad or campaign edits from existing footage with Scenario: hook, CTA, copy, end-card, placement, or targeted visual variants. Also for revising one variant or resuming a partially completed batch. Not for a new commercial from a still image, ordinary single-clip grading, or automatic Cartesian combinations."
-description_zh: "在通过场景对现有素材进行多个独立广告或营销活动编辑时使用：挂钩、CTA、文案、结束卡、展示位置或目标视觉变体。也可用于修改一个变体或恢复部分完成的批次。不适用于静态图像、普通单剪辑分级或自动笛卡尔组合的新广告。"
+description_zh: "适用于用 Scenario 基于现有素材做多个相互独立的广告或营销活动改动：hook、CTA、文案、片尾卡、投放位置或定向视觉变体。也适用于修改单个变体或继续未完成的批次。不适用于从静态图生成全新商业广告、普通的单条素材调色，或自动的笛卡尔积式组合。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

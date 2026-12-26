@@ -1,8 +1,8 @@
 ---
 name: "react-native-expert"
-name_zh: "React Native 专家"
+name_zh: "《React Native》移动开发"
 description: "Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Implements navigation hierarchies (tabs, stacks, drawers), configures native modules, optimizes FlatList rendering with memo and useCallback, and handles platform-specific code for iOS and Android. Use when building a React Native or Expo mobile app, setting up navigation, integrating native modules, improving scroll performance, handling SafeArea or keyboard input, or configuring Expo SDK projects."
-description_zh: "使用 React Native 和 Expo 构建、优化和调试跨平台移动应用程序。实现导航层次结构（选项卡、堆栈、抽屉），配置本机模块，使用 memo 和 useCallback 优化 FlatList 渲染，并处理 iOS 和 Android 的平台特定代码。在构建 React Native 或 Expo 移动应用程序、设置导航、集成本机模块、提高滚动性能、处理 SafeArea 或键盘输入或配置 Expo SDK 项目时使用。"
+description_zh: "用 React Native 和 Expo 构建、优化并调试跨平台移动应用：实现导航层级（tabs、stacks、drawers）、配置原生模块、用 memo 和 useCallback 优化 FlatList 渲染，并处理 iOS 与 Android 的平台差异代码。适用于构建 React Native 或 Expo 移动应用、搭建导航、集成原生模块、提升滚动性能、处理 SafeArea 或键盘输入，或配置 Expo SDK 项目。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

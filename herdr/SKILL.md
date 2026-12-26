@@ -1,8 +1,8 @@
 ---
 name: "herdr"
-name_zh: "Herdr"
+name_zh: "Herdr 智能体协作"
 description: "Operate and coordinate AI agents in Herdr workspaces in Ghostty. Use when the user mentions Herdr or asks to inspect, message, wait for, or coordinate its agents. Excludes cmux and ordinary terminal sessions."
-description_zh: "在 Ghostty 的 Herdr 工作区中操作和协调 AI 代理。当用户提及 Herdr 或要求检查、发送消息、等待或协调其代理时使用。不包括 cmux 和普通终端会话。"
+description_zh: "在 Ghostty 的 Herdr 工作区中操作和协调 AI 智能体。适用于用户提到 Herdr，或要求查看、给其中的智能体发消息、等待或协调它们时。不包含 cmux 和普通终端会话。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

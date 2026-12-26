@@ -1,8 +1,8 @@
 ---
 name: "rig-modular-characters"
-name_zh: "钻机模块化 Characters"
+name_zh: "模块化角色绑定"
 description: "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding feet, twisted wrists and cloth clipping."
-description_zh: "将现有的角色设计转变为模块化的动画 3D 角色，该角色具有独立的脸部和头发、合身的盔甲、Blender 控制装置、烘焙的头发和布料、Three.js 查看器和原生 4K 动作审查。用于完整构建、重新定位运动库或修复滑脚、手腕扭曲和布料剪裁等问题。"
+description_zh: "把现有角色设计变成模块化、可动画的 3D 角色：分离的脸部和头发、贴合盔甲、Blender 控制绑定、烘焙好的头发与布料、Three.js 查看器以及原生 4K 动作审查。适用于完整制作、动作库重定向，或修复脚底打滑、手腕扭曲、布料穿模等问题。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

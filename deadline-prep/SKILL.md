@@ -1,8 +1,8 @@
 ---
 name: "deadline-prep"
-name_zh: "截止日期准备"
+name_zh: "截止日演示准备"
 description: "Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-ready talking points for end-of-day demos, standups, or delivery deadlines."
-description_zh: "从会话的更改日志和 git 历史记录生成结构化演示大纲。读取 .claude/ritic_log_changes.csv 和 git log，为日终演示、站立会议或交付截止日期生成可供演示的谈话要点。"
+description_zh: "根据本次会话的变更日志与 git 历史生成结构化的演示提纲。读取 .claude/critical_log_changes.csv 和 git log，产出可直接用于报告的要点，适合日终演示、站会或交付截止节点。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

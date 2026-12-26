@@ -1,8 +1,8 @@
 ---
 name: "anti-sleep"
-name_zh: "反睡眠"
+name_zh: "macOS 防休眠"
 description: "Keep a Mac awake for a set duration or while a process runs. Use only when the user explicitly invokes /anti-sleep."
-description_zh: "让 Mac 在设定的时间内或进程运行时保持唤醒状态。仅当用户显式调用 /anti-sleep 时使用。"
+description_zh: "让 Mac 在指定时长内或某个进程运行期间保持唤醒。仅在用户明确调用 /anti-sleep 时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

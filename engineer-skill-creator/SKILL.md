@@ -1,8 +1,8 @@
 ---
 name: "engineer-skill-creator"
-name_zh: "工程师 技能创建器"
+name_zh: "工程师技能生成"
 description: "Transform extracted engineer expertise into an actionable skill with progressive disclosure, allowing agents to find and apply relevant patterns for specific tasks."
-description_zh: "通过逐步披露，将提取的工程师专业知识转化为可操作的技能，使代理能够找到并应用特定任务的相关模式。"
+description_zh: "把提取出的工程师专长转化为可执行的技能，采用渐进披露，让智能体能针对具体任务查找并应用相关模式。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

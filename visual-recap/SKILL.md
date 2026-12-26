@@ -1,8 +1,8 @@
 ---
 name: "visual-recap"
-name_zh: "视觉回顾"
+name_zh: "变更视觉回顾"
 description: "Turn a PR, branch, commit, or git diff into an interactive visual recap with diagrams, file maps, API/schema summaries, annotated diffs, and focused review notes."
-description_zh: "将 PR、分支、提交或 git diff 转换为包含图表、文件映射、API/架构摘要、带注释的差异和重点审查注释的交互式视觉回顾。"
+description_zh: "把一个 PR、分支、提交或 git diff 转成交互式视觉回顾，包含图表、文件地图、API/schema 摘要、带注释的 diff，以及聚焦的评审要点。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

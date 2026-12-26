@@ -1,8 +1,8 @@
 ---
 name: "tiktok-hashtag-videos"
-name_zh: "TikTok Hashtag 视频"
+name_zh: "《TikTok》话题标签视频抓取"
 description: "TikTok hashtag video scraper: input a hashtag name → output paginated video list with full metadata (author profile, engagement stats, music, video meta, hashtag list). Use when user mentions TikTok hashtag scraping, TikTok tag videos, scrape TikTok by hashtag, extract TikTok hashtag data, TikTok challenge videos, get videos from a TikTok tag, bulk collect TikTok hashtag posts, TikTok video collection by tag, TikTok topic videos, collect TikTok tag data, batch fetch TikTok videos by hashtag, tiktok tag scraper, tiktok challenge scraper. Also applies to competitive research on TikTok trending topics, influencer discovery by hashtag, content monitoring for specific TikTok tags, or any task requiring video lists from a specific TikTok hashtag or challenge."
-description_zh: "TikTok 主题标签视频抓取工具：输入主题标签名称 → 输出包含完整元数据（作者简介、参与度统计数据、音乐、视频元、主题标签列表）的分页视频列表。当用户提及 TikTok 标签抓取、TikTok 标签视频、按标签抓取 TikTok、提取 TikTok 标签数据、TikTok 挑战视频、从 TikTok 标签获取视频、批量收集 TikTok 标签帖子、按标签收集 TikTok 视频、TikTok 主题视频、收集 TikTok 标签数据、按标签批量获取 TikTok 视频、tiktok 标签抓取器、tiktok 挑战抓取器时使用。也适用于 TikTok 趋势主题的竞争性研究、通过主题标签发现影响者、特定 TikTok 标签的内容监控，或任何需要特定 TikTok 主题标签或挑战的视频列表的任务。"
+description_zh: "TikTok 话题标签视频抓取器：输入话题标签名 → 输出分页视频列表及完整元数据（作者资料、互动数据、音乐、视频元数据、话题标签列表）。适用于用户提到 TikTok hashtag scraping、TikTok tag videos、scrape TikTok by hashtag、extract TikTok hashtag data、TikTok challenge videos、get videos from a TikTok tag、bulk collect TikTok hashtag posts、TikTok video collection by tag、TikTok topic videos、collect TikTok tag data、batch fetch TikTok videos by hashtag、tiktok tag scraper、tiktok challenge scraper 等场景。也适用于对 TikTok 热门话题做竞品调研、按话题标签发现网红、监控特定 TikTok 标签的内容，或任何需要从某个 TikTok 话题标签或挑战中获取视频列表的任务。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

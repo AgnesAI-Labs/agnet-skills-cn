@@ -1,8 +1,8 @@
 ---
 name: "scenario-chatgpt-pet-create"
-name_zh: "Scenario Chatgpt 宠物创建"
+name_zh: "《Scenario》ChatGPT 宠物创建"
 description: "Use when creating a ChatGPT pet or Codex pet with Scenario: hatching an animated companion from a text idea, a character, mascot or brand cue, or reference photos and art; making the 1536x2288 v2 pet sprite sheet with nine animation states and sixteen look directions, the 1536x1872 v1 sheet ChatGPT web uploads, a pixel-perfect pixel-art pet, an animated GIF of the pet, or a Codex pet.json package."
-description_zh: "在通过场景创建 ChatGPT 宠物或 Codex 宠物时使用：根据文本创意、角色、吉祥物或品牌提示，或参考照片和艺术孵化动画伴侣；制作具有 9 个动画状态和 16 个外观方向的 1536x2288 v2 宠物精灵表、ChatGPT 网络上传的 1536x1872 v1 表、像素完美的像素艺术宠物、宠物的动画 GIF 或 Codex pet.json 包。"
+description_zh: "适用于用 Scenario 创建 ChatGPT 宠物或 Codex 宠物：根据文本创意、角色、吉祥物、品牌线索，或参考照片与美术素材孵化动画伙伴；制作 1536x2288 v2 宠物精灵表（九个动画状态和十六个注视方向）、可由 ChatGPT 网页上传的 1536x1872 v1 精灵表、像素级完美的像素画宠物、宠物动图 GIF，或 Codex 宠物 pet.json 包。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

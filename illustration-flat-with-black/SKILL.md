@@ -1,8 +1,8 @@
 ---
 name: "illustration-flat-with-black"
-name_zh: "插画扁平黑色"
+name_zh: "黑色扁平插画"
 description: "Draws flat vector spot illustrations of tall, long-legged people doing design and coding things, with solid black as a main colour. Traits: no outlines on coloured fills; black as big solid shapes (hair, trousers, shoes, devices) and as thin detail lines; denim blue, leaf green, sun yellow and tomato red on cream skin; dot eyes, round glasses and blush; big shoes on one thin black ground line; two stars and two plus-sparkles as the only decor. Covers palette, line weights, characters, heads, hands, props, composition and a parts helper for limbs, shoes, heads, hands and paper props. Use when someone asks for flat illustration with black, flat people or character illustration, friendly product or SaaS illustration, or art for empty states, onboarding, 404 and error pages, blog headers, feature spots, marketing cards or app screens in this style."
-description_zh: "绘制高大、长腿的人正在做设计和编码的平面矢量点插图，以纯黑色作为主色。特征：彩色填充上没有轮廓；黑色作为大的实体形状（头发、裤子、鞋子、设备）和细细的细节线；奶油色皮肤上有牛仔蓝、叶绿、太阳黄和番茄红；圆点眼睛、圆框眼镜和腮红；大鞋子放在一条细细的黑色地线上；两颗星星和两颗闪光作为唯一的装饰。涵盖调色板、线宽、角色、头部、手部、道具、构图以及四肢、鞋子、头部、手部和纸道具的零件助手。当有人要求使用黑色平面插图、平面人物或人物插图、友好的产品或 SaaS 插图，或这种风格的空状态艺术、入门、404 和错误页面、博客标题、功能点、营销卡或应用程序屏幕时使用。"
+description_zh: "绘制扁平矢量点缀插画：高挑长腿的人物做设计与编程的事，以纯黑作为主要颜色。特征：彩色填充无描边；黑色用于大块实心形状（头发、裤子、鞋、设备）和细部线条；奶油色皮肤配牛仔蓝、叶绿、阳光黄和番茄红；圆点眼睛、圆框眼镜和腮红；大鞋子踩在一条细黑色地面线上；仅以两颗星和两个十字闪光作装饰。涵盖配色、线宽、人物、头部、手部、道具、构图，以及用于四肢、鞋、头、手和纸制道具的部件辅助工具。适用于用户需要带黑色的扁平插画、扁平人物或角色插画、友好的产品/SaaS 插画，或该风格的空状态、引导页、404 与错误页、博客头图、功能点睛图、营销卡片或应用页面美术。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

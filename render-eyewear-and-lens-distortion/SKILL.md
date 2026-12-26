@@ -1,8 +1,8 @@
 ---
 name: "render-eyewear-and-lens-distortion"
-name_zh: "渲染眼镜镜头失真"
+name_zh: "眼镜与透镜畸变渲染"
 description: "Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use when putting on glasses should visibly change the view through the lenses."
-description_zh: "构建第一人称眼镜、折射玻璃和周边视觉效果并为其制作动画。戴上眼镜时使用应明显改变镜片的视野。"
+description_zh: "构建并制作第一人称眼镜、折射玻璃和周边视觉效果的动画。适用于戴上眼镜时应能明显改变透过镜片看到的画面时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

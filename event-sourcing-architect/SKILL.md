@@ -1,8 +1,8 @@
 ---
 name: "event-sourcing-architect"
-name_zh: "活动 Sourcing 建筑师"
+name_zh: "事件溯源架构"
 description: "Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consistency patterns. Use PROACTIVELY for event-sourced systems, audit trail requirements, or complex domain modeling with temporal queries."
-description_zh: "事件溯源、CQRS 和事件驱动架构模式方面的专家。掌握活动商店设计、投影构建、传奇编排和最终一致性模式。主动用于事件溯源系统、审计跟踪要求或带有临时查询的复杂域建模。"
+description_zh: "事件溯源、CQRS 和事件驱动架构模式的专家。精通事件存储设计、投影构建、saga 编排和最终一致性模式。遇到事件溯源系统、审计追踪需求，或需要带时间维度查询的复杂领域建模时主动使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

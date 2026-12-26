@@ -1,8 +1,8 @@
 ---
 name: "business-model"
-name_zh: "商业模型"
+name_zh: "商业模式画布生成"
 description: "Generate a Business Model Canvas with all 9 building blocks. Use when creating a business model, documenting how a business creates value, or analyzing an existing business model."
-description_zh: "生成包含所有 9 个构建块的业务模型画布。在创建业务模型、记录业务如何创造价值或分析现有业务模型时使用。"
+description_zh: "生成包含全部 9 个构件的商业模式画布（Business Model Canvas）。适用于创建商业模式、记录业务如何创造价值，或分析现有商业模式。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

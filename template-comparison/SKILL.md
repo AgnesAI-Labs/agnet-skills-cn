@@ -1,8 +1,8 @@
 ---
 name: "template-comparison"
-name_zh: "模板比较"
+name_zh: "dotnet new 模板对比"
 description: "Compares two or more dotnet new templates side by side to help users choose between them based on parameters, feature support, frameworks, and classifications. USE FOR: deciding between similar templates (webapi vs webapp, blazor vs blazorwasm, console vs worker), producing a side-by-side comparison of parameters and feature support, understanding how templates differ before creating a project. DO NOT USE FOR: creating a project from a template (use template-instantiation), authoring or validating custom templates (use template-authoring and template-validation), general single-template discovery (use template-discovery)."
-description_zh: "并排比较两个或多个 dotnet 新模板，以帮助用户根据参数、功能支持、框架和分类在它们之间进行选择。用途：在相似的模板（webapi 与 webapp、blazor 与 blazorwasm、控制台与worker）之间做出决定，对参数和功能支持进行并排比较，在创建项目之前了解模板的不同之处。请勿用于：从模板创建项目（使用模板实例化）、创作或验证自定义模板（使用模板创作和模板验证）、一般单模板发现（使用模板发现）。"
+description_zh: "并排比较两个或多个 dotnet new 模板，帮助用户依据参数、功能支持、框架与分类做出选择。适用：在相似模板之间做选择（webapi 与 webapp、blazor 与 blazorwasm、console 与 worker）、生成参数与功能支持的并排对比、创建项目前了解模板差异。不适用于：从模板创建项目（改用 template-instantiation）、编写或校验自定义模板（改用 template-authoring 与 template-validation）、通用的单模板发现（改用 template-discovery）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

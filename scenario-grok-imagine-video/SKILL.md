@@ -1,8 +1,8 @@
 ---
 name: "scenario-grok-imagine-video"
-name_zh: "Scenario Grok 想象视频"
+name_zh: "《Scenario》Grok Imagine 视频"
 description: "Use when generating or editing video with Grok Imagine models on Scenario via MCP: text-to-video, image-to-video from a first frame, reference-to-video with @image tags for consistent people, products, or clothing, prompt-based editing, extending a clip from its last frame, native audio with lip-synced dialogue and sound effects, or choosing between first-frame and reference conditioning. Keywords: Grok Imagine Video 1.5, R2V, Grok Edit Video, Grok Extend Video, xAI, T2V, I2V, V2V."
-description_zh: "通过 MCP 在 Scenario 上使用 Grok Imagine 模型生成或编辑视频时使用：从第一帧开始的文本到视频、图像到视频、带有 @image 标签的参考视频以实现一致的人物、产品或服装、基于提示的编辑、从最后一帧扩展剪辑、具有口型同步对话和音效的本机音频，或者在第一帧和参考调节之间进行选择。关键词：Grok Imagine Video 1.5、R2V、Grok 编辑视频、Grok 扩展视频、xAI、T2V、I2V、V2V。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Grok Imagine 模型生成或编辑视频：text-to-video、以首帧做 image-to-video、用 @image 标签保持人物、产品或服装一致的 reference-to-video、基于提示词的编辑、从末帧延长片段、带口型同步对白与音效的原生音频，或在首帧条件与参考条件之间选择。关键词：Grok Imagine Video 1.5、R2V、Grok Edit Video、Grok Extend Video、xAI、T2V、I2V、V2V。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

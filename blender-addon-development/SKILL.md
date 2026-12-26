@@ -1,8 +1,8 @@
 ---
 name: "blender-addon-development"
-name_zh: "Blender Addon 开发"
+name_zh: "《Blender》插件开发"
 description: "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests."
-description_zh: "使用操作符、面板、bpy.props、首选项或模态工具编写或调试 Blender 附加组件或扩展。用于注册错误、清单验证、包构建、捆绑轮子和重新加载测试。"
+description_zh: "编写或调试 Blender 插件（add-on）或扩展，涉及 operator、面板、bpy.props、偏好设置或模态工具。适用于注册错误、manifest 校验、打包构建、内置 wheels 和重载测试。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

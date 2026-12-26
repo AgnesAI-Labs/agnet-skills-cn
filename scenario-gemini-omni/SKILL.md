@@ -1,8 +1,8 @@
 ---
 name: "scenario-gemini-omni"
-name_zh: "Scenario Gemini Omni"
+name_zh: "《Scenario》Gemini Omni 视频"
 description: "Use when generating, extending, editing, or upscaling video with Gemini Omni models on Scenario via MCP: text-to-video, image-to-video from first and last frames, reference-to-video keeping a character, product, or place consistent, appending footage to a clip, restyling footage by prompt, native audio with dialogue and ambience, or replacing a retired Gemini Omni member. Keywords: Gemini Omni 1.2 Flash, 1.1 Flash, Omni Flash, Google, T2V, I2V, R2V, V2V, extend, upscale, 4K."
-description_zh: "通过 MCP 在场景上使用 Gemini Omni 模型生成、扩展、编辑或升级视频时使用：文本到视频、第一帧和最后一帧的图像到视频、参考视频保持角色、产品或位置一致、将素材附加到剪辑、通过提示重新设计素材、带有对话和氛围的原生音频，或替换退休的 Gemini Omni 成员。关键词：Gemini Omni 1.2 Flash、1.1 Flash、Omni Flash、Google、T2V、I2V、R2V、V2V、扩展、高档、4K。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Gemini Omni 模型生成、延长、编辑或放大视频：text-to-video、以首尾帧做 image-to-video、保持角色/产品/地点一致的 reference-to-video、向片段追加素材、按提示词为素材换风格、带对白与环境音的原生音频，或替换已退役的 Gemini Omni 型号。关键词：Gemini Omni 1.2 Flash、1.1 Flash、Omni Flash、Google、T2V、I2V、R2V、V2V、extend、upscale、4K。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

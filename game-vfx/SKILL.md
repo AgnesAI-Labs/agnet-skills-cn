@@ -1,8 +1,8 @@
 ---
 name: "game-vfx"
-name_zh: "游戏 VFX"
+name_zh: "游戏视觉特效"
 description: "Build realistic, interacting spells and combat effects in three.js, including translating Muse Video 2 motion studies into playable effects. Use when a strike must follow a weapon or a wet surface, elemental combinations must affect the right targets, or creature impacts, weather, light and sound must agree in live gameplay. Includes a runnable lightning and water example."
-description_zh: "在 Three.js 中构建逼真的交互咒语和战斗效果，包括将 Muse Video 2 运动研究转换为可玩的效果。当攻击必须跟随武器或潮湿的表面时使用，元素组合必须影响正确的目标，或者生物影响、天气、光线和声音必须在实时游戏中一致。包括可运行的闪电和水示例。"
+description_zh: "在 three.js 中构建写实且能相互作用的法术与战斗特效，包括把 Muse Video 2 的动作研究转化为可玩特效。适用于打击需要跟随武器或湿润表面的场景、元素组合需要作用于正确的目标，或生物冲击、天气、光照与声音在实时游玩中必须保持一致。附带一个可运行的闪电与水效果示例。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

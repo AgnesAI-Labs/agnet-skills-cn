@@ -1,8 +1,8 @@
 ---
 name: "terraform-specialist"
-name_zh: "Terraform 专家"
+name_zh: "《Terraform/OpenTofu》专家"
 description: "Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns."
-description_zh: "Terraform/OpenTofu 专家掌握先进的 IaC 自动化、状态管理和企业基础设施模式。"
+description_zh: "精通 Terraform/OpenTofu 的专家，掌握高级 IaC 自动化、状态管理与企业级基础设施模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

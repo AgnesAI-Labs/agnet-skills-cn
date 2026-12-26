@@ -1,8 +1,8 @@
 ---
 name: "total-review"
-name_zh: "总计审查"
+name_zh: "多方联合审查"
 description: "Run five independent max-effort reviews (Fable 5.1, Opus 5.5, GPT-6 Astra, GPT-6.1 Sol, Muse Wonder), merge their findings, and fix only what the user approves. Use for /total-review, or when the user or another agent asks for a total review."
-description_zh: "运行五个独立的最大努力审查（Fable 5.1、Opus 5.5、GPT-6 Astra、GPT-6.1 Sol、Muse Wonder），合并他们的发现，并仅修复用户批准的内容。用于 /total-review，或者当用户或其他代理要求进行全面审核时。"
+description_zh: "运行五场独立的、最高推理强度审查（Fable 5.1、Opus 5.5、GPT-6 Astra、GPT-6.1 Sol、Muse Wonder），合并它们的发现，并且只修复用户批准的部分。适用于 /total-review，或用户/其他智能体要求进行总审查时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

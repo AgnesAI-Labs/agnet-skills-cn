@@ -1,8 +1,8 @@
 ---
 name: "post-training-trl-fine-tuning"
-name_zh: "帖子训练 TRL 微调微调"
+name_zh: "《TRL》强化学习微调"
 description: "Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and reward model training. Use when need RLHF, align model with preferences, or train from human feedback. Works with HuggingFace Transformers."
-description_zh: "使用强化学习对法学硕士进行微调，TRL - SFT 用于指令调整，DPO 用于偏好调整，PPO/GRPO 用于奖励优化，以及奖励模型训练。在需要 RLHF 时使用，根据偏好调整模型，或根据人类反馈进行训练。与 HuggingFace 变形金刚一起使用。"
+description_zh: "使用 TRL 通过强化学习微调 LLM：用 SFT 做指令微调、用 DPO 做偏好对齐、用 PPO/GRPO 做奖励优化，以及奖励模型训练。适用于需要 RLHF、让模型对齐人类偏好，或基于人类反馈训练时。可与 HuggingFace Transformers 配合使用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "paper-illustration-image2"
-name_zh: "论文插画 Image2"
+name_zh: "论文插图生成（Image2）"
 description: "Generate publication-quality academic illustrations through a local Codex app-server bridge that uses Codex native image generation. This is a separate experimental alternative to `paper-illustration`, intended for Claude Code users who want a GPT-image-style renderer without modifying the original skill."
-description_zh: "通过使用 Codex 本机图像生成的本地 Codex 应用程序服务器桥生成出版质量的学术插图。这是“paper-illustration”的一个单独的实验性替代方案，适用于想要 GPT 图像风格渲染器而不修改原始技能的 Claude Code 用户。"
+description_zh: "通过本地 Codex app-server 桥接、使用 Codex 原生图像生成能力，产出出版级学术插图。这是 `paper-illustration` 之外独立存在的实验性替代方案，面向希望获得 GPT-image 风格渲染器、又不想改动原有技能的 Claude Code 用户。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

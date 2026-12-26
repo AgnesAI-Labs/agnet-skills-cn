@@ -1,8 +1,8 @@
 ---
 name: "3d-high-resolution-textures"
-name_zh: "3D 高分辨率 Textures"
+name_zh: "3D 高分辨率贴图"
 description: "Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset delivery. Use for detailed wood, stone, fabric, foliage, and architectural close-ups without excessive download or GPU memory costs."
-description_zh: "使用适当的 PBR 贴图、纹素密度、UV 方向、mipmap、各向异性过滤和渐进式资源交付，构建清晰、物理连贯的高分辨率材质，用于 3D 渲染。用于详细的木材、石头、织物、树叶和建筑特写，无需过多的下载或 GPU 内存成本。"
+description_zh: "为 3D 渲染构建锐利且物理一致的高分辨率材质，配以恰当的 PBR 贴图、texel density、UV 方向、mipmap、各向异性过滤和渐进式资产交付。适用于细节丰富的木材、石材、布料、植被和建筑近景，同时避免过高的下载量和 GPU 显存开销。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

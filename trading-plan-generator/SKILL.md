@@ -1,8 +1,8 @@
 ---
 name: "trading-plan-generator"
-name_zh: "交易计划生成器"
+name_zh: "交易计划生成"
 description: "Generate comprehensive trading plans with risk management, position sizing, entry/exit strategies, and performance tracking to trade with discipline and consistency."
-description_zh: "制定全面的交易计划，包括风险管理、头寸规模、进场/出场策略和绩效跟踪，以保证交易的纪律性和一致性。"
+description_zh: "生成包含风险管理、仓位计算、入场/出场策略和绩效跟踪的完整交易计划，帮助有纪律且持续地交易。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

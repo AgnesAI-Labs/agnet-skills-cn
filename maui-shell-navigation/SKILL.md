@@ -1,8 +1,8 @@
 ---
 name: "maui-shell-navigation"
-name_zh: "MAUI Shell 导航"
+name_zh: "《.NET MAUI》Shell 导航"
 description: "Guide for implementing Shell-based navigation in .NET MAUI apps. Covers AppShell setup, visual hierarchy (FlyoutItem, TabBar, Tab, ShellContent), URI-based navigation with GoToAsync, route registration, query parameters, back navigation, flyout and tab configuration, navigation events, and navigation guards. Use when: setting up Shell navigation, adding tabs or flyout menus, navigating between pages with GoToAsync, passing parameters between pages, registering routes, customizing back button behavior, or guarding navigation with confirmation dialogs. Do not use for: deep linking from external URLs (see .NET MAUI deep linking documentation), data binding on pages (use maui-data-binding), dependency injection setup (use maui-dependency-injection), or NavigationPage-only apps that don't use Shell."
-description_zh: "在 .NET MAUI 应用程序中实现基于 Shell 的导航的指南。涵盖 AppShell 设置、视觉层次结构（FlyoutItem、TabBar、Tab、ShellContent）、使用 GoToAsync 的基于 URI 的导航、路由注册、查询参数、后退导航、浮出控件和选项卡配置、导航事件和导航防护。使用场合：设置 Shell 导航、添加选项卡或弹出菜单、使用 GoToAsync 在页面之间导航、在页面之间传递参数、注册路由、自定义后退按钮行为或使用确认对话框保护导航。请勿用于：来自外部 URL 的深度链接（请参阅 .NET MAUI 深度链接文档）、页面上的数据绑定（使用 maui-data-binding）、依赖项注入设置（使用 maui-dependency-injection）或不使用 Shell 的仅 NavigationPage 应用程序。"
+description_zh: "在 .NET MAUI 应用中实现基于 Shell 的导航的指南。涵盖 AppShell 设置、视觉层级（FlyoutItem、TabBar、Tab、ShellContent）、用 GoToAsync 的 URI 导航、路由注册、查询参数、返回导航、飞出菜单与标签页配置、导航事件与导航守卫。适用：设置 Shell 导航、添加标签页或飞出菜单、用 GoToAsync 在页面间导航、页面间传参、注册路由、自定义返回按钮行为，或用确认对话框做导航守卫。不适用于：从外部 URL 深链（见 .NET MAUI 深链文档）、页面数据绑定（改用 maui-data-binding）、依赖注入配置（改用 maui-dependency-injection），或不使用 Shell 的纯 NavigationPage 应用。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

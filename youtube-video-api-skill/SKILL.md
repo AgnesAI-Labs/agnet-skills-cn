@@ -1,8 +1,8 @@
 ---
 name: "youtube-video-api-skill"
-name_zh: "YouTube 视频 API 技能"
+name_zh: "《YouTube》频道视频提取"
 description: "This skill helps users automatically extract channel-level and video detail data from a specific YouTube channel via BrowserAct API. Agent should proactively apply this skill when users express needs like extracting channel video data, getting latest or popular videos from a YouTube channel, tracking competitor channel content, extracting video metrics such as views likes comments, retrieving subscriber count and channel info, monitoring posting cadence of a YouTube channel, gathering video data for content strategy analysis, getting earliest videos of a YouTube creator, analyzing engagement signals across a full channel, and downloading structured YouTube video details without manual scraping."
-description_zh: "该技能可帮助用户通过 BrowserAct API 自动从特定 YouTube 频道提取频道级别和视频详细数据。当用户表达以下需求时，代理应主动应用此技能：提取频道视频数据、从 YouTube 频道获取最新或热门视频、跟踪竞争对手频道内容、提取视频指标（例如评论等观看次数）、检索订阅者数量和频道信息、监控 YouTube 频道的发布节奏、收集视频数据以进行内容策略分析、获取 YouTube 创作者的最早视频、分析整个频道的参与信号以及下载结构化 YouTube 视频详细信息（无需手动抓取）。"
+description_zh: "该技能帮助用户通过 BrowserAct API 自动提取特定 YouTube 频道的频道级数据与视频详情数据。当用户提出以下需求时，Agent 应主动应用：提取频道视频数据、获取某 YouTube 频道最新或热门视频、追踪竞品频道内容、提取播放量、点赞数、评论数等视频指标、获取订阅者数与频道信息、监控某 YouTube 频道的发布频率、为内容策略分析收集视频数据、获取某 YouTube 创作者最早的视频、分析整个频道的互动信号，以及无需手动抓取即可下载结构化 YouTube 视频详情。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

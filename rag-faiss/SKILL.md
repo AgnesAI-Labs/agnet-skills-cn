@@ -1,8 +1,8 @@
 ---
 name: "rag-faiss"
-name_zh: "RAG Faiss"
+name_zh: "《FAISS》相似度检索"
 description: "Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and various index types (Flat, IVF, HNSW). Use for fast k-NN search, large-scale vector retrieval, or when you need pure similarity search without metadata. Best for high-performance applications."
-description_zh: "Facebook 的库，用于高效相似性搜索和密集向量聚类。支持数十亿个向量、GPU 加速和各种索引类型（Flat、IVF、HNSW）。用于快速 k-NN 搜索、大规模向量检索，或者当您需要无需元数据的纯相似性搜索时。最适合高性能应用。"
+description_zh: "Facebook 的稠密向量高效相似度搜索与聚类库。支持数十亿向量、GPU 加速以及多种索引类型（Flat、IVF、HNSW）。适用于快速 k-NN 搜索、大规模向量检索，或只需要纯相似度搜索而无需元数据时。最适合高性能应用。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

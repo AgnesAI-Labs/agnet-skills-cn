@@ -1,8 +1,8 @@
 ---
 name: "curviate-search"
-name_zh: "Curviate 搜索"
+name_zh: "《Curviate》搜索发现"
 description: "Find people, companies, posts, jobs, service providers and groups on LinkedIn with the Curviate CLI. Covers `search people|companies|posts|jobs|services|groups`, running a pasted LinkedIn search URL directly, the `group` read commands, pagination with `--all`, and the filter traps that silently return unfiltered results. Use when sourcing prospects or candidates, qualifying companies, finding posts or job postings to engage with, or resolving a group."
-description_zh: "使用 Curviate CLI 在 LinkedIn 上查找人员、公司、帖子、职位、服务提供商和群组。涵盖“搜索人员|公司|帖子|职位|服务|组”、直接运行粘贴的 LinkedIn 搜索 URL、“组”读取命令、使用“--all”分页以及静默返回未过滤结果的过滤器陷阱。在寻找潜在客户或候选人、对公司进行资格审查、查找要参与的职位或职位发布或解决小组问题时使用。"
+description_zh: "使用 Curviate CLI 在 LinkedIn 上查找人员、公司、帖子、职位、服务提供商和群组。涵盖 `search people|companies|posts|jobs|services|groups`、直接运行粘贴的 LinkedIn 搜索 URL、`group` 读取命令、用 `--all` 分页，以及会静默返回未过滤结果的筛选陷阱。用于寻找潜在客户或候选人、筛选公司、查找可互动的帖子或职位发布，或解析群组时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

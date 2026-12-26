@@ -1,8 +1,8 @@
 ---
 name: "scala-pro"
-name_zh: "斯卡拉亲"
+name_zh: "《Scala》专家"
 description: "Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and reactive architectures."
-description_zh: "通过函数式编程、分布式系统和大数据处理掌握企业级 Scala 开发。 Apache Pekko、Akka、Spark、ZIO/Cats Effect 和反应式架构方面的专家。"
+description_zh: "精通企业级 Scala 开发，涵盖函数式编程、分布式系统与大数据处理。专精于 Apache Pekko、Akka、Spark、ZIO/Cats Effect 与响应式架构。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

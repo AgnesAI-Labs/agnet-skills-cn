@@ -1,8 +1,8 @@
 ---
 name: "codex"
-name_zh: "Codex"
+name_zh: "《Codex》CLI 调用"
 description: "Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing. Uses GPT-5.2 by default for state-of-the-art software engineering."
-description_zh: "当用户要求运行 Codex CLI（codex exec、codexresume）或引用 OpenAI Codex 进行代码分析、重构或自动编辑时使用。默认情况下使用 GPT-5.2 进行最先进的软件工程。"
+description_zh: "当用户要求运行 Codex CLI（codex exec、codex resume），或提到 OpenAI Codex 用于代码分析、重构或自动编辑时使用。默认使用 GPT-5.2 以提供最先进的软件工程能力。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "x-dm-auto-chat"
-name_zh: "X DM 自动聊天"
+name_zh: "《X (Twitter)》私信自动对话"
 description: "X (Twitter) DM automated chat end-to-end Skill: scan DM inbox to identify pending-reply conversations, read message history, generate persona-based replies and send; also supports searching users and starting new conversations. Built-in E2E passcode unlock, DM permission filtering, and rate control. Use when user mentions X auto-reply DMs, Twitter DM automated chat, auto-handle unread DMs, reply to X private messages with persona, X DM outreach campaign, batch send DMs to Twitter users, auto-process pending DM replies, Twitter DM bot, automated Twitter outreach, X direct message automation."
-description_zh: "X (Twitter) DM 自动聊天端到端技能：扫描 DM 收件箱以识别待回复对话、读取消息历史记录、生成基于角色的回复并发送；还支持搜索用户和开始新对话。内置E2E密码解锁、DM权限过滤、码率控制。当用户提及 X 自动回复 DM、Twitter DM 自动聊天、自动处理未读 DM、使用角色回复 X 私人消息、X DM 外展活动、批量向 Twitter 用户发送 DM、自动处理待处理 DM 回复、Twitter DM 机器人、自动 Twitter 外展、X 直接消息自动化时使用。"
+description_zh: "X (Twitter) 私信自动聊天端到端 skill：扫描私信收件箱识别待回复会话，读取消息历史，生成基于人设的回复并发送；也支持搜索用户和发起新对话。内置端到端口令解锁、私信权限过滤和频率控制。适用于用户提到 X auto-reply DMs、Twitter DM automated chat、auto-handle unread DMs、reply to X private messages with persona、X DM outreach campaign、batch send DMs to Twitter users、auto-process pending DM replies、Twitter DM bot、automated Twitter outreach、X direct message automation 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

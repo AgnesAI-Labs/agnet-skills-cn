@@ -1,8 +1,8 @@
 ---
 name: "fps-shooter"
-name_zh: "FPS 射手"
+name_zh: "FPS 射击游戏设计"
 description: "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`, `unity-physics`)."
-description_zh: "在任何引擎中设计第一人称射击战斗：命中扫描与射弹、击杀时间、伤害衰减、反冲模式、ADS 灵敏度和滞后补偿命中。用于《毁灭战士》或《反恐精英》类游戏，或感觉较弱的枪或射击不准的枪。不适用于相机装备（“相机系统”）、抖动和停止（“游戏感觉”）或光线投射 API（“godot-physicals”、“unity-physicals”）。"
+description_zh: "在任意引擎中设计第一人称射击战斗：hit-scan 与弹道投射物、击杀耗时、伤害衰减、后坐力模式、开镜（ADS）灵敏度与延迟补偿命中。适用于类《Doom》或类《Counter-Strike》的游戏，或枪械手感无力、命中不生效的情况。不适用于相机装置（`camera-systems`）、震动与 hit-stop（`game-feel`）或射线检测 API（`godot-physics`、`unity-physics`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

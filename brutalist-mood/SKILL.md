@@ -1,8 +1,8 @@
 ---
 name: "brutalist-mood"
-name_zh: "野兽派心情"
+name_zh: "粗野主义氛围"
 description: "Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition."
-description_zh: "Blender 建筑和场景的粗野主义和混凝土纪念碑情绪方向，具有原始混凝土、巨大的规模和朴素的构图。"
+description_zh: "用于 Blender 建筑与场景的粗野主义和混凝土纪念碑氛围指导，包含原始混凝土、纪念性尺度和冷峻构图。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "xiaohongshu-search"
-name_zh: "小红书搜索"
+name_zh: "小红书笔记搜索"
 description: "Search Xiaohongshu (RedNote / xhs) notes by keyword and return a paginated list with title, author, engagement stats (likes, collects, comments), cover image URL, and xsecToken for detail lookup. Use when user mentions find notes on xiaohongshu, search rednote, search xhs, scrape xiaohongshu search, xiaohongshu keyword search, rednote post search, xhs search results, monitor xiaohongshu topics, KOL content discovery via xiaohongshu, xiaohongshu note list, rednote scrape, xhs data collection, collect xiaohongshu posts, xiaohongshu topic search, xiaohongshu content monitoring, rednote post list, xhs keyword scrape."
-description_zh: "按关键字搜索小红书（RedNote / xhs）笔记，并返回一个分页列表，其中包含标题、作者、参与统计（点赞、收藏、评论）、封面图片 URL 和用于详细查找的 xsecToken。当用户提及在小红书上查找笔记、搜索rednote、搜索xhs、抓取小红书搜索、小红书关键词搜索、rednote帖子搜索、xhs搜索结果、监控小红书主题、通过小红书发现KOL内容、小红书笔记列表、rednote抓取、xhs数据收集、收集小红书帖子、小红书主题搜索、小红书内容监控、rednote帖子列表、xhs关键词抓取时使用。"
+description_zh: "按关键词搜索小红书（RedNote / xhs）笔记，返回分页列表，包含标题、作者、互动数据（点赞、收藏、评论）、封面图 URL，以及用于详情查询的 xsecToken。适用于用户提到 find notes on xiaohongshu、search rednote、search xhs、scrape xiaohongshu search、xiaohongshu keyword search、rednote post search、xhs search results、monitor xiaohongshu topics、KOL content discovery via xiaohongshu、xiaohongshu note list、rednote scrape、xhs data collection、collect xiaohongshu posts、xiaohongshu topic search、xiaohongshu content monitoring、rednote post list、xhs keyword scrape 等场景。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -2,7 +2,7 @@
 name: "tdd-orchestrator"
 name_zh: "TDD 编排器"
 description: "Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices."
-description_zh: "精通 TDD 协调器，专门从事红绿重构规则、多代理工作流程协调和全面的测试驱动开发实践。"
+description_zh: "精通 TDD 的编排器，专长于红-绿-重构纪律、多智能体工作流协调与全面的测试驱动开发实践。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

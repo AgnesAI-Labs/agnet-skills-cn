@@ -1,8 +1,8 @@
 ---
 name: "crypto-regime-analyzer"
-name_zh: "加密货币政权分析器"
+name_zh: "加密市场状态分析"
 description: "Quantifies crypto market regime health using free, keyless public data (CoinGecko + Binance funding). Generates a 0-100 composite score across 6 components (100 = risk-on) with a posture recommendation. No API key required. Use when user asks about crypto market conditions, whether it's alt season, BTC dominance, crypto risk-on vs risk-off, funding rates, or whether crypto exposure should be increased or reduced."
-description_zh: "使用免费、无密钥的公共数据（CoinGecko + Binance 资金）量化加密货币市场体系的健康状况。生成 6 个组件的 0-100 综合评分（100 = 风险）以及姿势建议。无需 API 密钥。当用户询问加密货币市场状况时使用，无论是山寨币季节、BTC 主导地位、加密货币风险承受与风险规避、融资利率，还是应该增加或减少加密货币敞口。"
+description_zh: "使用免费、免密钥的公开数据（CoinGecko + Binance funding）量化加密市场的状态健康度。对 6 个分项生成 0-100 的综合评分（100 = risk-on）并给出仓位姿态建议。无需 API key。当用户询问加密市场状况、是否处于 alt season、BTC 主导率、加密 risk-on 与 risk-off、资金费率，或是否应增加或减少加密资产敞口时使用。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

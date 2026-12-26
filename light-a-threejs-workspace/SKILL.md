@@ -1,8 +1,8 @@
 ---
 name: "light-a-threejs-workspace"
-name_zh: "光 Three.js Workspace"
+name_zh: "《Three.js》工作台布光"
 description: "Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets."
-description_zh: "使用带纹理的家具、窗户和百叶窗、阴影体积日光以及耦合的照明预设构建程序化 Three.js 办公桌内部。"
+description_zh: "用程序化方式构建 Three.js 的桌面室内场景，包含带纹理的家具、窗户与百叶窗、带阴影的体积日光，以及联动的一组光照预设。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

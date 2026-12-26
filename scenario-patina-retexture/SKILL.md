@@ -1,8 +1,8 @@
 ---
 name: "scenario-patina-retexture"
-name_zh: "Scenario 铜绿重新构造"
+name_zh: "《Scenario》PATINA 重新贴图"
 description: "Use when retexturing an existing 3D asset with PATINA PBR materials through the Scenario MCP server: a GLB or Blender scene (an image-to-3D result with flat colors, a prop, a diorama) whose surfaces need basecolor, normal, roughness, metalness, and height maps per material family with geometry untouched, or a matched before-and-after comparison film rendered in Blender with one camera path, lighting, and cut. Keywords: PATINA, PBR retexture, material families, Blender EEVEE, comparison video."
-description_zh: "通过场景 MCP 服务器使用 PATINA PBR 材质重新纹理化现有 3D 资源时使用：GLB 或 Blender 场景（具有平面颜色的图像到 3D 结果、道具、西洋镜），其表面需要每个材质族的基色、法线、粗糙度、金属度和高度图，且几何形状未受影响，或者在 Blender 中使用一个摄像机路径、照明和剪切渲染匹配的前后比较影片。关键词：PATINA、PBR 重新纹理、材质系列、Blender EEVEE、比较视频。"
+description_zh: "当需要通过 Scenario MCP 服务器用 PATINA PBR 材质为现有 3D 资产重新贴图时使用：对 GLB 或 Blender 场景（色彩平淡的图生 3D 结果、道具、立体场景）的表面，按材质类别生成 basecolor、normal、roughness、metalness 和 height 贴图且不改动几何体，或用同一机位路径、灯光和剪辑在 Blender 中渲染前后对比片。关键词：PATINA、PBR 重新贴图、材质类别、Blender EEVEE、对比视频。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "unsplash-asset-images"
-name_zh: "Unsplash 资产图像"
+name_zh: "《Unsplash》素材图片"
 description: "Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large website backgrounds, and abstract wallpapers) and output real Unsplash URLs plus practical instructions for producing the right resolutions and aspect ratios (1:1, 4:5, 3:4, 16:9, 9:16)."
-description_zh: "当您需要为产品/设计资产（头像、头像、肖像、大型网站背景和抽象壁纸）挑选高质量的 Unsplash 图像并输出真实的 Unsplash URL 以及生成正确分辨率和宽高比（1:1、4:5、3:4、16:9、9:16）的实用说明时使用。"
+description_zh: "当需要为产品/设计素材（头像、证件照、人像、大型网站背景和抽象壁纸）挑选高质量 Unsplash 图片，并输出真实的 Unsplash URL 以及生成正确分辨率和宽高比（1:1、4:5、3:4、16:9、9:16）的实用说明时使用。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

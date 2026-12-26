@@ -1,8 +1,8 @@
 ---
 name: "audit-accessibility"
-name_zh: "审计无障碍"
+name_zh: "《Power Pages》可访问性审计"
 description: "Audits a running or deployed Power Pages site for accessibility issues. Crawls the site, runs axe-core WCAG 2.2 A/AA rules on desktop and mobile layouts, checks keyboard focus, 320 px reflow, 200% text, reduced motion, and page titles, audits hidden UI such as menus, dialogs, and tabs, and can audit signed-in pages. Produces a prioritized report with WCAG mapping and optional source fixes. Use when the user wants to check, audit, or improve the accessibility (a11y, WCAG) of their site."
-description_zh: "审核正在运行或部署的 Power Pages 站点的可访问性问题。抓取网站，在桌面和移动布局上运行 axe-core WCAG 2.2 A/AA 规则，检查键盘焦点、320 像素回流、200% 文本、简化运动和页面标题，审核菜单、对话框和选项卡等隐藏 UI，并可以审核登录页面。生成包含 WCAG 映射和可选源修复的优先报告。当用户想要检查、审核或改进其站点的可访问性（a11y、WCAG）时使用。"
+description_zh: "审计运行中或已部署的 Power Pages 站点的可访问性问题。抓取站点，在桌面和移动布局下运行 axe-core WCAG 2.2 A/AA 规则，检查键盘焦点、320 px 重排、200% 文本缩放、减弱动效和页面标题，审计菜单、对话框、标签页等隐藏 UI，并支持审计已登录页面。产出带 WCAG 映射的优先级报告，可选提供源码修复。适用于用户想检查、审计或改进站点可访问性（a11y、WCAG）时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

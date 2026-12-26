@@ -1,8 +1,8 @@
 ---
 name: "global-agent-guardrails"
-name_zh: "全球智能体 Guardrails"
+name_zh: "全局智能体防护规则"
 description: "Configure the shared guard against catastrophic shell commands in local AI agents. Use when changing block patterns, adding an agent or machine, or investigating why a command was or wasn't blocked."
-description_zh: "在本地 AI 代理中配置针对灾难性 shell 命令的共享防护。在更改阻止模式、添加代理或计算机或调查命令被阻止或未被阻止的原因时使用。"
+description_zh: "配置本地 AI 智能体共用的防护，拦截灾难性 shell 命令。适用于修改拦截规则、新增智能体或机器，或排查某条命令为何被拦截或未被拦截。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

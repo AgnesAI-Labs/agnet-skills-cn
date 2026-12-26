@@ -1,8 +1,8 @@
 ---
 name: "executive-resume-writer"
-name_zh: "行政人员简历写作"
+name_zh: "高管简历撰写"
 description: "Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when the user mentions executive, C-suite, CEO, CFO, CTO, VP, director, or senior leadership resume."
-description_zh: "创建最高管理层和副总裁级别的简历，强调战略领导力、损益所有权和董事会级别的影响力。当用户提及高管、最高管理层、首席执行官、首席财务官、首席技术官、副总裁、总监或高级领导简历时使用。"
+description_zh: "撰写 C-suite 和 VP 级别简历，突出战略领导力、P&L 责任和董事会层面的影响力。适用于用户提到高管、C-suite、CEO、CFO、CTO、VP、总监或高级领导岗位简历时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

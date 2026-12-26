@@ -1,8 +1,8 @@
 ---
 name: "wordpress-pro"
-name_zh: "Wordpress 亲"
+name_zh: "《WordPress》主题插件开发"
 description: "Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures WooCommerce stores, implements WordPress REST API endpoints, applies security hardening (nonces, sanitization, escaping, capability checks), and optimizes performance through caching and query tuning. Use when building WordPress themes, writing plugins, customizing Gutenberg blocks, extending WooCommerce, working with ACF, using the WordPress REST API, applying hooks and filters, or improving WordPress performance and security."
-description_zh: "开发自定义 WordPress 主题和插件，创建和注册 Gutenberg 块和块模式，配置 WooCommerce 商店，实施 WordPress REST API 端点，应用安全强化（随机数、清理、转义、功能检查），并通过缓存和查询调整优化性能。在构建 WordPress 主题、编写插件、自定义 Gutenberg 块、扩展 WooCommerce、使用 ACF、使用 WordPress REST API、应用挂钩和过滤器或提高 WordPress 性能和安全性时使用。"
+description_zh: "开发自定义 WordPress 主题与插件，创建并注册 Gutenberg 区块和区块样式，配置 WooCommerce 商店，实现 WordPress REST API 端点，实施安全加固（nonce、净化、转义、权限检查），并通过缓存与查询调优优化性能。适用于构建 WordPress 主题、编写插件、定制 Gutenberg 区块、扩展 WooCommerce、使用 ACF、调用 WordPress REST API、应用钩子与过滤器，或提升 WordPress 性能与安全性。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

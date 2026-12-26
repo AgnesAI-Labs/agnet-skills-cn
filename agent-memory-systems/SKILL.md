@@ -1,8 +1,8 @@
 ---
 name: "agent-memory-systems"
-name_zh: "智能体记忆 Systems"
+name_zh: "智能体记忆系统"
 description: "Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of agent memory: short-term (context window), long-term (vector stores), and the cognitive architectures that organize them. Key insight: Memory isn't just storage - it's retrieval. A million stored facts mean nothing if you can't find the right one. Chunking, embedding, and retrieval strategies determine whether your agent remembers or forgets. The field is fragm"
-description_zh: "内存是智能代理的基石。没有它，每一次互动都从零开始。这项技能涵盖了智能体记忆的架构：短期（上下文窗口）、长期（向量存储）以及组织它们的认知架构。关键见解：记忆不仅仅是存储，更是检索。如果找不到正确的事实，一百万个存储的事实就毫无意义。分块、嵌入和检索策略决定您的代理是否记住或忘记。该字段为fragm"
+description_zh: "记忆是智能体的基石，没有记忆，每次交互都从零开始。本技能涵盖智能体记忆的架构：短期记忆（上下文窗口）、长期记忆（向量存储），以及组织这些记忆的认知架构。核心观点：记忆不只是存储，更在于检索——存了一百万条事实却找不到需要的那条，毫无意义。分块、嵌入和检索策略决定了你的智能体是记住还是遗忘。该领域目前仍较分散。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

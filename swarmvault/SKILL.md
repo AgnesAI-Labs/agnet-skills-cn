@@ -1,8 +1,8 @@
 ---
 name: "swarmvault"
-name_zh: "Swarmvault"
+name_zh: "《SwarmVault》知识库"
 description: "Use SwarmVault when the user needs a local-first knowledge vault that writes durable markdown, graph, search, dashboard, review, and MCP artifacts to disk from books, notes, transcripts, exports, datasets, slide decks, files, URLs, code, and recurring source workflows."
-description_zh: "当用户需要本地优先的知识库来将持久的 Markdown、图表、搜索、仪表板、评论和 MCP 工件从书籍、笔记、记录、导出、数据集、幻灯片、文件、URL、代码和重复源工作流写入磁盘时，请使用 SwarmVault。"
+description_zh: "当用户需要本地优先的知识库时使用 SwarmVault，它可从书籍、笔记、转录稿、导出数据、数据集、幻灯片、文件、URL、代码及周期性来源工作流中，将可长期保存的 markdown、图谱、搜索、仪表板、评审与 MCP 产物写入磁盘。"
 author: "davila7"
 version: "0.7.30"
 license: MIT

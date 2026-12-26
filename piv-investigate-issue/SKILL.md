@@ -1,8 +1,8 @@
 ---
 name: "piv-investigate-issue"
-name_zh: "Piv 调查问题"
+name_zh: "调查问题根因"
 description: "Investigate a GitHub issue — fan out parallel exploration, find the root cause (5 Whys, evidence-backed), and write a reviewable RCA artifact (then post a summary to the issue). The investigate step before piv-implement-issue. Use to diagnose a bug/issue before fixing it."
-description_zh: "调查 GitHub 问题 — 展开并行探索，找到根本原因（5 个为什么，有证据支持），并编写可审查的 RCA 工件（然后发布问题摘要）。 piv-implement-issue 之前的调查步骤。用于在修复错误/问题之前对其进行诊断。"
+description_zh: "调查一个 GitHub issue——并行发散探索、找出根本原因（采用 5 Whys，并以证据支撑），编写可评审的 RCA 产物，然后在 issue 上发布摘要。这是 piv-implement-issue 之前的调查步骤。适用于在修复 bug/issue 之前做诊断。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

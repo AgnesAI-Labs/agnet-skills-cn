@@ -1,8 +1,8 @@
 ---
 name: "value-prop-statements"
-name_zh: "值支柱 Statements"
+name_zh: "价值主张文案"
 description: "Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when writing marketing copy, creating sales messaging, or crafting onboarding messages."
-description_zh: "根据现有价值主张生成营销、销售和入职的价值主张声明。在撰写营销文案、创建销售消息或制作入职消息时使用。"
+description_zh: "基于现有的价值主张，生成面向营销、销售和新手引导的价值主张陈述。适用于撰写营销文案、制作销售话术，或撰写引导文案。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

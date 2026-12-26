@@ -2,7 +2,7 @@
 name: "trading-strategy-auditor"
 name_zh: "交易策略审计器"
 description: "Independently audit a completed backtest before forward testing. Records the claim, binds each evidence file to the run by SHA-256 and scope, recomputes metrics from dated NAV or return series, runs the A1 to A10 checks, and ends with one research disposition (INVALID_BACKTEST, INSUFFICIENT_EVIDENCE, ARCHIVE, HOLD or SHADOW_REVIEW_CANDIDATE) plus the smallest test that could change it. Use after a backtest or screener run when someone asks what the test actually established, whether a reported drawdown or CAGR reproduces, or whether a gain is explained by a simpler control. Works offline, accepts evidence from any tool, and never authorizes live trading. Do not use to run or build a backtest, to optimize parameters, or to size or place trades."
-description_zh: "在正向测试之前独立审核已完成的回测。记录声明，将每个证据文件绑定到 SHA-256 和范围的运行，从过时的 NAV 或回报系列重新计算指标，运行 A1 到 A10 检查，并以一项研究处置（INVALID_BACKTEST、INSUFFICIENT_EVIDENCE、ARCHIVE、HOLD 或 SHADOW_REVIEW_CANDIDATE）以及可能改变它的最小测试结束。在回溯测试或筛选器运行后，当有人询问测试实际建立了什么、报告的回撤或复合年增长率是否重现，或者收益是否可以通过更简单的控制来解释时使用。离线工作，接受任何工具的证据，并且从不授权实时交易。请勿用于运行或构建回测、优化参数、调整交易规模或进行交易。"
+description_zh: "在前向测试之前，对已完成的回测进行独立审计。记录所声称的结论，用 SHA-256 和作用范围把每个证据文件绑定到该次运行，从带日期的净值或收益序列重算指标，执行 A1 到 A10 检查，最后给出一个研究处置结论（INVALID_BACKTEST、INSUFFICIENT_EVIDENCE、ARCHIVE、HOLD 或 SHADOW_REVIEW_CANDIDATE）以及能改变该结论的最小测试。适用于回测或筛选器运行之后，有人询问该测试实际证明了什么、报告的回撤或 CAGR 能否复现，或某笔收益是否能由更简单的对照解释时。可离线工作，接受来自任意工具的证据，且从不授权实盘交易。不用于运行或构建回测、优化参数，或计算仓位与下单。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

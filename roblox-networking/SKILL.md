@@ -1,8 +1,8 @@
 ---
 name: "roblox-networking"
-name_zh: "Roblox Networking"
+name_zh: "《Roblox》网络通信"
 description: "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication. Use when a remote trusts the client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics (`roblox-luau`), saving (`roblox-datastores`) or force and raycast APIs (`roblox-physics`)."
-description_zh: "Roblox 客户端-服务器网络和反漏洞利用：RemoteEvent 和 RemoteFunction 合约、服务器权限、速率限制、命中验证和复制。当远程信任客户端、利用者向远程发送垃圾邮件或获取物品或错误地点击注册时使用。不适用于 Luau 基础知识 (`roblox-luau`)、保存 (`roblox-datastores`) 或力和光线投射 API (`roblox-physical`)。"
+description_zh: "Roblox 客户端-服务器通信与反作弊：RemoteEvent 与 RemoteFunction 约定、服务器权威、限流、命中校验与复制。适用于 remote 信任客户端、作弊者刷 remote 或刷物品，或命中判定错误的情况。不适用于 Luau 基础（`roblox-luau`）、存档（`roblox-datastores`）或力与射线检测 API（`roblox-physics`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

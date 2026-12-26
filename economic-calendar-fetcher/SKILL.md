@@ -1,8 +1,8 @@
 ---
 name: "economic-calendar-fetcher"
-name_zh: "经济的日历获取器"
+name_zh: "经济日历获取"
 description: "Fetch upcoming economic events and data releases using FMP API. Retrieve scheduled central bank decisions, employment reports, inflation data, GDP releases, and other market-moving economic indicators for specified date ranges (default: next 7 days). The script outputs raw JSON or text; the assistant filters, assesses impact, and generates the Markdown report."
-description_zh: "使用 FMP API 获取即将发生的经济事件和数据发布。检索指定日期范围（默认：未来 7 天）的预定央行决策、就业报告、通胀数据、GDP 发布以及其他影响市场的经济指标。脚本输出原始 JSON 或文本；助手进行过滤、评估影响并生成 Markdown 报告。"
+description_zh: "使用 FMP API 获取即将发布的经济事件与数据。可获取指定日期范围内（默认未来 7 天）的央行决议、就业报告、通胀数据、GDP 发布及其他影响市场的经济指标。脚本输出原始 JSON 或文本；由助手负责筛选、评估影响并生成 Markdown 报告。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

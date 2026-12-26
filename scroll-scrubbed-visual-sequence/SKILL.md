@@ -1,8 +1,8 @@
 ---
 name: "scroll-scrubbed-visual-sequence"
-name_zh: "滚动擦洗过的视觉序列"
+name_zh: "滚动驱动的视觉序列"
 description: "Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams, or photo sequences that must move forward and backward with native scrolling."
-description_zh: "使用固定或粘性阶段、规范化进度以及视频、图像序列、画布、SVG 或 DOM 渲染器构建可逆滚动控制的视觉转换。用于英雄转换、产品组装、界面状态演练、对象旋转、图表或必须通过本机滚动向前和向后移动的照片序列。"
+description_zh: "构建可逆的滚动控制视觉变换，带固定或粘性舞台、归一化进度，以及视频、图片序列、canvas、SVG 或 DOM 渲染器。适用于主视觉变形、产品组装、界面状态走查、物体旋转、图表或照片序列，且必须随原生滚动前进和后退。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

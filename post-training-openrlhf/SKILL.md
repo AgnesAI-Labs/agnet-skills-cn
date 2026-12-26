@@ -1,8 +1,8 @@
 ---
 name: "post-training-openrlhf"
-name_zh: "帖子训练 Openrlhf"
+name_zh: "《OpenRLHF》强化学习训练"
 description: "High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO, RLOO, DPO training of large models (7B-70B+). Built on Ray, vLLM, ZeRO-3. 2× faster than DeepSpeedChat with distributed architecture and GPU resource sharing."
-description_zh: "具有 Ray+vLLM 加速功能的高性能 RLHF 框架。用于大型模型（7B-70B+）的 PPO、GRPO、RLOO、DPO 训练。基于 Ray、vLLM、ZeRO-3 构建。比 DeepSpeedChat 快 2 倍，具有分布式架构和 GPU 资源共享。"
+description_zh: "由 Ray + vLLM 加速的高性能 RLHF 框架。适用于对大型模型（7B-70B+）进行 PPO、GRPO、RLOO、DPO 训练。基于 Ray、vLLM、ZeRO-3 构建，分布式架构加 GPU 资源共享，比 DeepSpeedChat 快 2×。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

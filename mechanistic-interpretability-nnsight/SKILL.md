@@ -1,8 +1,8 @@
 ---
 name: "mechanistic-interpretability-nnsight"
-name_zh: "机械论的可解释性 Nnsight"
+name_zh: "《nnsight》机制可解释性"
 description: "Provides guidance for interpreting and manipulating neural network internals using nnsight with optional NDIF remote execution. Use when needing to run interpretability experiments on massive models (70B+) without local GPU resources, or when working with any PyTorch architecture."
-description_zh: "提供使用 nnsight 和可选 NDIF 远程执行来解释和操作神经网络内部结构的指导。当需要在没有本地 GPU 资源的情况下在大规模模型 (70B+) 上运行可解释性实验或使用任何 PyTorch 架构时使用。"
+description_zh: "指导如何使用 nnsight 解释和操纵神经网络内部，可选 NDIF 远程执行。适用于在没有本地 GPU 资源的情况下对超大模型（70B+）运行可解释性实验，或处理任意 PyTorch 架构时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

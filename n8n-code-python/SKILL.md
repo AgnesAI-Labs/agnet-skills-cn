@@ -1,8 +1,8 @@
 ---
 name: "n8n-code-python"
-name_zh: "N8N 代码 Python"
+name_zh: "《n8n》Python 代码节点"
 description: "Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Python limitations in n8n Code nodes."
-description_zh: "在 n8n Code 节点中编写 Python 代码。在 n8n 中编写 Python、使用 _input/_json/_node 语法、使用标准库或需要了解 n8n 代码节点中的 Python 限制时使用。"
+description_zh: "在 n8n Code 节点中编写 Python 代码。适用于在 n8n 中写 Python、使用 _input/_json/_node 语法、使用标准库，或需要了解 Python 在 n8n Code 节点中的限制。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

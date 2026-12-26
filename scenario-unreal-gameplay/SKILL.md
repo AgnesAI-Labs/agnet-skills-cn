@@ -1,8 +1,8 @@
 ---
 name: "scenario-unreal-gameplay"
-name_zh: "Scenario Unreal 玩法"
+name_zh: "《Scenario》Unreal 玩法"
 description: "Use when building or debugging UE5 gameplay: a character with double jump or dash, abilities with cooldowns, enemy AI that patrols, chases and attacks, a health bar or HUD; choosing Blueprint vs C++, GAS or not, StateTree vs Behavior Tree, EQS or Mass; setting up Enhanced Input, Common UI or UMG; replication, RepNotify, save games, World Partition state; \"Blueprints are slow\", Tick, casts and hard references; \"ability won't activate\", \"enemy ignores the player\"; or writing automated gameplay tests with injected input."
-description_zh: "在构建或调试 UE5 游戏玩法时使用：具有双跳或冲刺的角色、具有冷却时间的能力、巡逻、追逐和攻击的敌人 AI、生命条或 HUD；选择 Blueprint 与 C++、GAS 与否、StateTree 与行为树、EQS 或 Mass；设置增强输入、通用 UI 或 UMG；复制、RepNotify、保存游戏、世界分区状态； “蓝图很慢”、Tick、强制转换和硬引用； “能力不会激活”，“敌人无视玩家”；或使用注入输入编写自动化游戏测试。"
+description_zh: "构建或调试 UE5 玩法时使用：带二段跳或冲刺的角色、带冷却的技能、会巡逻、追击和攻击的敌人 AI、血条或 HUD；在 Blueprint 与 C++、是否用 GAS、StateTree 与 Behavior Tree、EQS 与 Mass 之间选择；配置 Enhanced Input、Common UI 或 UMG；复制、RepNotify、存档、World Partition 状态；「Blueprints are slow」、Tick、cast 与硬引用；「ability won't activate」「enemy ignores the player」；或编写注入输入的自动化玩法测试。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

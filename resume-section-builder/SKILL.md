@@ -1,8 +1,8 @@
 ---
 name: "resume-section-builder"
-name_zh: "简历部分构建器"
+name_zh: "简历模块构建"
 description: "Create targeted resume sections optimized for different experience levels and roles. Use when the user wants to build or rewrite specific sections like summary, skills, experience, education, or projects."
-description_zh: "创建针对不同经验水平和角色进行优化的有针对性的简历部分。当用户想要构建或重写特定部分（例如摘要、技能、经验、教育或项目）时使用。"
+description_zh: "针对不同资历和岗位创建有针对性、经过优化的简历模块。适用于用户想构建或重写特定模块，如个人总结、技能、工作经历、教育背景或项目经验时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

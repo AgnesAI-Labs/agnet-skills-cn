@@ -1,8 +1,8 @@
 ---
 name: "author-game-foley"
-name_zh: "作者游戏 Foley"
+name_zh: "游戏音效制作"
 description: "Design and integrate short, synchronized gameplay sound effects for actions such as building, harvesting and mining. Use for cue briefs, recorded or synthesized variations, and in-engine playback and mixing."
-description_zh: "为建筑、收割和采矿等动作设计并集成简短、同步的游戏音效。用于提示简报、录制或合成的变体以及引擎内播放和混音。"
+description_zh: "为建造、采集、采矿等操作设计和集成简短、同步的游戏音效。适用于音效提示简报、录制或合成的多种变体，以及引擎内播放与混音。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

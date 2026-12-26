@@ -1,8 +1,8 @@
 ---
 name: "fastmcp-server"
-name_zh: "Fastmcp 服务器"
+name_zh: "《FastMCP》服务开发"
 description: "Complete guide for building MCP servers with FastMCP 3.0 - tools, resources, authentication, providers, middleware, and deployment. Use when creating Python MCP servers or integrating AI models with external tools and data."
-description_zh: "使用 FastMCP 3.0 构建 MCP 服务器的完整指南 - 工具、资源、身份验证、提供程序、中间件和部署。在创建 Python MCP 服务器或将 AI 模型与外部工具和数据集成时使用。"
+description_zh: "使用 FastMCP 3.0 构建 MCP 服务器的完整指南——工具、资源、认证、提供商、中间件和部署。适用于创建 Python MCP 服务器，或将 AI 模型与外部工具和数据集成时。"
 author: "FastMCP Community"
 version: "1.0.0"
 license: MIT

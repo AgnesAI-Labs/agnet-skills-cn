@@ -1,8 +1,8 @@
 ---
 name: "terraform-engineer"
-name_zh: "Terraform 工程师"
+name_zh: "《Terraform》基础设施即代码"
 description: "Use when implementing infrastructure as code with Terraform across AWS, Azure, or GCP. Invoke for module development (create reusable modules, manage module versioning), state management (migrate backends, import existing resources, resolve state conflicts), provider configuration, multi-environment workflows, and infrastructure testing."
-description_zh: "在跨 AWS、Azure 或 GCP 使用 Terraform 实施基础设施即代码时使用。调用模块开发（创建可重用模块、管理模块版本控制）、状态管理（迁移后端、导入现有资源、解决状态冲突）、提供程序配置、多环境工作流程和基础设施测试。"
+description_zh: "在 AWS、Azure 或 GCP 上用 Terraform 实现基础设施即代码时使用。调用场景：模块开发（创建可复用模块、管理模块版本）、状态管理（迁移 backend、导入现有资源、解决状态冲突）、provider 配置、多环境工作流，以及基础设施测试。"
 author: "https://github.com/Jeffallan"
 version: "1.2.0"
 license: MIT

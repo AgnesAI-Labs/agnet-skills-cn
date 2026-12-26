@@ -1,8 +1,8 @@
 ---
 name: "chibi-style"
-name_zh: "Chibi 风格"
+name_zh: "Q 版风格"
 description: "Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules."
-description_zh: "Chibi 和 SD 比例艺术指导为 Blender 角色提供超大头部、简化的解剖结构和可爱的轮廓规则。"
+description_zh: "用于 Blender 角色的 Q 版与 SD 比例美术指导，包含超大头部、简化解剖结构和可爱的剪影规则。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

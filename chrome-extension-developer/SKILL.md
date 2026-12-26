@@ -1,8 +1,8 @@
 ---
 name: "chrome-extension-developer"
-name_zh: "铬扩展开发者"
+name_zh: "《Chrome》扩展开发"
 description: "Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context communication."
-description_zh: "使用 Manifest V3 构建 Chrome 扩展的专家。涵盖后台脚本、服务工作者、内容脚本和跨上下文通信。"
+description_zh: "使用 Manifest V3 构建 Chrome 扩展的专家，涵盖后台脚本、service worker、内容脚本和跨上下文通信。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

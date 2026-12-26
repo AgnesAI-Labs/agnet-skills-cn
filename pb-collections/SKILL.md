@@ -1,8 +1,8 @@
 ---
 name: "pb-collections"
-name_zh: "PB Collections"
+name_zh: "《PocketBase》集合设计"
 description: "Collection and schema design for PocketBase. Use when creating collections, designing schemas, adding fields, setting up relations, or choosing between base/auth/view collection types. Prevents wrong field types, documents zero-default behavior, and covers relation cascading."
-description_zh: "PocketBase 的集合和模式设计。在创建集合、设计架构、添加字段、设置关系或在基本/身份验证/视图集合类型之间进行选择时使用。防止错误的字段类型，记录零默认行为，并涵盖关系级联。"
+description_zh: "PocketBase 的集合与 schema 设计。适用于创建集合、设计 schema、添加字段、设置关联，或在 base/auth/view 集合类型之间做选择时。可避免错误的字段类型，记录零值默认行为，并涵盖关联级联。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

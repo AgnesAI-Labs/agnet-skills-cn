@@ -1,8 +1,8 @@
 ---
 name: "microinteractions"
-name_zh: "Microinteractions"
+name_zh: "《Microinteractions》微交互设计"
 description: "Load before you design a button, toggle or loading state, show errors as people type, add undo, vibration or pull-to-refresh, or review how a control responds, even just one. Use for \"the interface feels dead\", \"what to show while it loads\". Static visual polish: refactoring-ui."
-description_zh: "在设计按钮、切换或加载状态之前进行加载，在人们键入时显示错误，添加撤消、振动或拉动刷新，或者检查控件的响应方式（即使只是一个）。用于“界面感觉死了”、“加载时显示什么”。静态视觉修饰：refactoring-ui。"
+description_zh: "在设计按钮、开关或加载状态、在用户输入时即时提示错误、加入撤销、震动或下拉刷新，或评审某个控件的反馈之前加载，哪怕只有一个控件也适用。适用于「界面感觉死气沉沉」「加载时该显示什么」。静态视觉打磨请参考 refactoring-ui。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

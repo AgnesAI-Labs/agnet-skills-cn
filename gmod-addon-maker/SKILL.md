@@ -1,8 +1,8 @@
 ---
 name: "gmod-addon-maker"
-name_zh: "Gmod Addon 创客"
+name_zh: "《Garry's Mod》插件制作"
 description: "A tool for creating and managing Garry's Mod addons, including Lua scripting, content creation, and addon packaging. Use when: developing new addons, writing Lua scripts for GMod, organizing addon files, or when user mentions Garry's Mod, GMod, Lua scripting, or addon development."
-description_zh: "用于创建和管理 Garry's Mod 插件的工具，包括 Lua 脚本、内容创建和插件打包。使用时间：开发新插件、为 GMod 编写 Lua 脚本、组织插件文件，或者当用户提到 Garry 的 Mod、GMod、Lua 脚本或插件开发时。"
+description_zh: "用于创建和管理 Garry's Mod 插件的工具，涵盖 Lua 脚本编写、内容制作与插件打包。适用于开发新插件、为 GMod 编写 Lua 脚本、整理插件文件，或用户提到 Garry's Mod、GMod、Lua 脚本或插件开发时。"
 author: "SLAR_Edge"
 version: "1.0"
 license: MIT

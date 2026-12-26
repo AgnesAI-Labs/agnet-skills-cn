@@ -1,8 +1,8 @@
 ---
 name: "dotnet-webapi"
-name_zh: ".NET Web API"
+name_zh: "《ASP.NET Core》Web API 开发"
 description: "Guides creation and modification of ASP.NET Core Web API endpoints with correct HTTP semantics, OpenAPI metadata, and error handling. USE FOR: adding new API endpoints (controllers or minimal APIs), wiring up OpenAPI/Swagger, creating .http test files, setting up global error handling middleware. DO NOT USE FOR: general C# coding style, EF Core data access or query optimization (use optimizing-ef-core-queries), frontend/Blazor work, gRPC services, or SignalR hubs."
-description_zh: "使用正确的 HTTP 语义、OpenAPI 元数据和错误处理来指导 ASP.NET Core Web API 端点的创建和修改。用途：添加新的 API 端点（控制器或最小 API）、连接 OpenAPI/Swagger、创建 .http 测试文件、设置全局错误处理中间件。请勿用于：通用 C# 编码风格、EF Core 数据访问或查询优化（使用 optimization-ef-core-queries）、前端/Blazor 工作、gRPC 服务或 SignalR 集线器。"
+description_zh: "指导创建与修改 ASP.NET Core Web API 端点，保证正确的 HTTP 语义、OpenAPI 元数据与错误处理。适用：新增 API 端点（controller 或 minimal API）、接入 OpenAPI/Swagger、创建 .http 测试文件、配置全局错误处理中间件。不适用于：通用 C# 编码风格、EF Core 数据访问或查询优化（改用 optimizing-ef-core-queries）、前端/Blazor 工作、gRPC 服务或 SignalR hub。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

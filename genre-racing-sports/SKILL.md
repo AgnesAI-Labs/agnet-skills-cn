@@ -1,8 +1,8 @@
 ---
 name: "genre-racing-sports"
-name_zh: "流派赛车体育"
+name_zh: "竞速运动品类"
 description: "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability."
-description_zh: "Blender 中赛车和体育比赛的艺术指导，包括赛道地标、体育场套件和高速可读性。"
+description_zh: "为竞速与体育游戏提供 Blender 美术指导，包含赛道地标、体育场套件与高速运动下的可读性。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

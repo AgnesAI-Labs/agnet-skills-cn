@@ -1,8 +1,8 @@
 ---
 name: "citation-crosscheck"
-name_zh: "引用 Crosscheck"
+name_zh: "引用交叉核对"
 description: "Double-blind bibliographic cross-check: one agent extracts each cited entry verbatim from the local .bib, a second independently re-fetches the same paper's record from the web while blind to the .bib, and a third extractor emits a mechanical field-by-field delta to catch dropped/re-ordered authors, wrong years, wrong venues, and bad DOIs/arXiv ids. The main agent (never a shard) assigns the MATCH/MINOR/MISMATCH verdict per reference, and exports a side-by-side spreadsheet. Use when user says \"citation crosscheck\", \"double-blind citation check\", \"verify bib against scholar\", \"bib field audit\", \"引用交叉核对\", or before submission when bibliography FIELD accuracy (not just existence) must be certified."
-description_zh: "双盲书目交叉检查：一个代理从本地 .bib 中逐字提取每个引用的条目，第二个代理在对 .bib 视而不见的情况下独立地从网络上重新获取同一论文的记录，第三个提取器发出机械的逐字段增量来捕获删除/重新排序的作者、错误的年份、错误的地点以及错误的 DOI/arXiv id。主代理（不是分片）为每个引用分配 MATCH/MINOR/MISMATCH 判决，并导出并排电子表格。当用户说“引文交叉检查”、“双盲引文检查”、“根据学者验证书目”、“书目字段审核”、“引用交叉核对”时使用，或者在提交之前必须证明书目字段准确性（不仅仅是存在）时使用。"
+description_zh: "双盲文献交叉核对：一个 agent 从本地 .bib 逐字提取每条被引条目，第二个 agent 在看不到 .bib 的情况下独立从网上重新获取同一篇论文的记录，第三个提取器输出逐字段的机械差异，用于发现作者遗漏或顺序变化、年份错误、发表场所错误以及错误 DOI/arXiv ID。由主 agent（绝不由分片）对每条引用给出 MATCH/MINOR/MISMATCH 判定，并导出并排对照表。当用户说 \"citation crosscheck\"、\"double-blind citation check\"、\"verify bib against scholar\"、\"bib field audit\"、\"引用交叉核对\"，或投稿前需要确认参考文献字段准确性（而非仅存在性）时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

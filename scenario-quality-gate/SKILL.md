@@ -1,8 +1,8 @@
 ---
 name: "scenario-quality-gate"
-name_zh: "Scenario 质量门"
+name_zh: "《Scenario》质量把关"
 description: "Use when a generated Scenario image needs a quality check or a brand-brief compliance verdict before it ships: pass/warn/fail scoring, on-brand review against a configured brief, QA gating a batch, pricing or refreshing a stored verdict, or iterating a generation until it clears the gate. Keywords: quality gate, quality check, QA, verdict, brief compliance, on-brand, brand brief, pass fail, score, review, asset_quality_gate_run."
-description_zh: "当生成的场景图像在发货前需要进行质量检查或品牌简介合规性判定时使用：通过/警告/失败评分、针对配置的简介进行品牌审查、对批次进行 QA 门控、定价或刷新存储的判定，或者迭代一代直至通过检查。关键词：质量门、质量检查、质量保证、判决、简要合规性、品牌上、品牌简介、通过失败、评分、审查、asset_quality_gate_run。"
+description_zh: "当生成的 Scenario 图片在发布前需要质量检查或按品牌简报做合规判定时使用：pass/warn/fail 评分、对照已配置的简报做品牌调性审查、批量做 QA 把关、查询或刷新已存储的判定结果，或反复迭代生成直到通过关卡。关键词：质量关卡、质量检查、QA、判定结果、简报合规、符合品牌调性、品牌简报、通过与失败、评分、审查、asset_quality_gate_run。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

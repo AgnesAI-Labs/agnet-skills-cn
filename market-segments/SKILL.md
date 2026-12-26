@@ -1,8 +1,8 @@
 ---
 name: "market-segments"
-name_zh: "市场 Segments"
+name_zh: "市场细分分析"
 description: "Identify 3-5 potential customer segments with demographics, JTBD, and product fit analysis. Use when exploring market segments, identifying target audiences, evaluating new markets, or learning how to segment a market."
-description_zh: "通过人口统计、JTBD 和产品适合度分析确定 3-5 个潜在客户群。在探索细分市场、确定目标受众、评估新市场或学习如何细分市场时使用。"
+description_zh: "识别 3-5 个潜在客户细分，并给出人口特征、JTBD 和产品契合度分析。适用于探索市场细分、确定目标受众、评估新市场，或学习如何做市场细分。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

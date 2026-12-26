@@ -1,8 +1,8 @@
 ---
 name: "drive-motivation"
-name_zh: "开车动机"
+name_zh: "《Drive》激励设计框架"
 description: "Load before you design or judge a bonus, commission or reward plan, revive a disengaged team, or fix failing points and badges, even with all the facts given. Use for \"the bonus backfired\" or \"motivate people without paying more\". For daily-habit product loops, see hooked-ux."
-description_zh: "即使给出了所有事实，在设计或判断奖金、佣金或奖励计划、重振脱离的团队或修复失败的分数和徽章之前加载。用于“奖金适得其反”或“激励人们而不付出更多”。对于日常习惯产品循环，请参阅 hooked-ux。"
+description_zh: "在设计或评估奖金、佣金或奖励方案，重新激活投入度低迷的团队，或修复失效的积分与徽章体系之前加载，即使已给出全部事实也应加载。适用于「奖金起了反作用」「不加钱怎么激励大家」。做日常习惯类的产品循环，请参考 hooked-ux。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

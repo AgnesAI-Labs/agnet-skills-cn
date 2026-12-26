@@ -1,8 +1,8 @@
 ---
 name: "genpage"
-name_zh: "GenPage"
+name_zh: "《Power Apps》生成式页面构建器"
 description: "Creates, updates, and deploys Power Apps generative pages for model-driven apps using React v17, TypeScript, and Fluent UI V9. Orchestrates specialist agents for planning, entity creation, and code generation. Use it when user asks to build, retrieve, or update a page in an existing Microsoft Power Apps model-driven app. Use it when user mentions \"generative page\", \"page in a model-driven\", or \"genux\". Do not use it for a generic or standalone React or web app, website, or dashboard (including a Power Apps code app), for Power Pages, canvas apps, or Power Automate, or when the user rules out Power Platform, Dataverse, or model-driven apps (for example \"no Power Platform\"). A generative page only runs inside a model-driven app, and this skill cannot scaffold a standalone project. This skill stands alone and does not require /app-builder — but if the user wants a whole app built (tables, forms, views, sitemap) rather than pages for an app that already exists, use /app-builder instead."
-description_zh: "使用 React v17、TypeScript 和 Fluent UI V9 为模型驱动应用创建、更新和部署 Power Apps 生成页面。协调专业代理进行规划、实体创建和代码生成。当用户要求在现有 Microsoft Power Apps 模型驱动应用程序中构建、检索或更新页面时使用它。当用户提到“生成页面”、“模型驱动中的页面”或“genux”时使用它。请勿将其用于通用或独立的 React 或 Web 应用程序、网站或仪表板（包括 Power Apps 代码应用程序）、Power Pages、画布应用程序或 Power Automate，或者当用户排除 Power Platform、Dataverse 或模型驱动应用程序时（例如“无 Power Platform”）。生成页面仅在模型驱动应用程序内运行，并且此技能无法构建独立项目。…"
+description_zh: "使用 React v17、TypeScript 和 Fluent UI V9 创建、更新并部署用于模型驱动应用的 Power Apps 生成式页面。编排负责规划、实体创建和代码生成的专家智能体。当用户要求在现有的 Microsoft Power Apps 模型驱动应用中构建、获取或更新页面时使用。用户提到 \"generative page\"、\"page in a model-driven\" 或 \"genux\" 时也使用。不适用于通用或独立的 React/Web 应用、网站或仪表板（包括 Power Apps code app），也不适用于 Power Pages、canvas app、Power Automate，或用户排除 Power Platform、Dataverse、模型驱动应用的情况（例如 \"no Power Platform\"）。生成式页面只能在模型驱动应用内运行，本技能无法搭建独立项目。本技能独立使用，不依赖 /app-builder——但如果用户想构建整个应用（表、表单、视图、站点地图）而非为已有应用制作页面，请改用 /app-builder。"
 author: "Microsoft Corporation"
 version: "2.3.1"
 license: MIT

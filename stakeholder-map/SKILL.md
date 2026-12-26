@@ -1,8 +1,8 @@
 ---
 name: "stakeholder-map"
-name_zh: "利益相关者地图"
+name_zh: "干系人地图"
 description: "Build a stakeholder map using a power/interest grid, identify communication strategies per quadrant, and generate a communication plan. Use when managing stakeholders, preparing for a launch, aligning cross-functional teams, or planning stakeholder engagement."
-description_zh: "使用权力/利益网格构建利益相关者地图，确定每个象限的沟通策略，并生成沟通计划。在管理利益相关者、准备启动、协调跨职能团队或规划利益相关者参与时使用。"
+description_zh: "用权力/利益方格构建干系人地图，为每个象限确定沟通策略，并生成沟通计划。适用于管理干系人、筹备发布、对齐跨职能团队，或规划干系人的参与方式。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

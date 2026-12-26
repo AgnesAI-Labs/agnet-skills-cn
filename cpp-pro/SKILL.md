@@ -1,8 +1,8 @@
 ---
 name: "cpp-pro"
-name_zh: "CPP 亲"
+name_zh: "《C++》现代开发"
 description: "Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization."
-description_zh: "使用现代功能、RAII、智能指针和 STL 算法编写惯用的 C++ 代码。处理模板、移动语义和性能优化。"
+description_zh: "编写符合惯用法、运用现代特性的 C++ 代码，包括 RAII、智能指针和 STL 算法。处理模板、移动语义和性能优化。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

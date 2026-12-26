@@ -1,8 +1,8 @@
 ---
 name: "curviate-jobs"
-name_zh: "Curviate 工作"
+name_zh: "《Curviate》职位管理"
 description: "Create, publish and manage classic LinkedIn job postings with the Curviate CLI, and read their applicants. Covers `job` (get, list, create, update, budget, publish, close) and `job applicants` / `job applicant get|resume`, the draft-then-publish flow, the subscription gate that stops a publish even on the free mode, and the read-back delay after an update. Use when drafting or updating a posting, pricing or publishing one, closing one, or pulling applicants and résumés."
-description_zh: "使用 Curviate CLI 创建、发布和管理经典 LinkedIn 职位发布，并阅读其申请人。涵盖“工作”（获取、列出、创建、更新、预算、发布、关闭）和“求职者”/“求职者获取|简历”、草稿然后发布流程、即使在免费模式下也会停止发布的订阅门，以及更新后的读回延迟。在起草或更新帖子、定价或发布帖子、关闭帖子或提取申请人和简历时使用。"
+description_zh: "使用 Curviate CLI 创建、发布和管理 LinkedIn 经典职位发布，并读取其求职者。涵盖 `job`（get、list、create、update、budget、publish、close）以及 `job applicants` / `job applicant get|resume`、先草稿后发布的流程、即使在免费模式下也会阻止发布的订阅门槛，以及更新后的回读延迟。用于起草或更新职位、为职位定价或发布、关闭职位，或拉取求职者与简历时。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

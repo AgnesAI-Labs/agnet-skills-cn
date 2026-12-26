@@ -1,8 +1,8 @@
 ---
 name: "3d-retina-resolution"
-name_zh: "3D 视网膜分辨率"
+name_zh: "3D Retina 高清渲染"
 description: "Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized renderer and post-processing sizes, correct pointer coordinates, and measured quality fallbacks. Use for blurry WebGL output, 2x rendering, high-resolution previews, and display-density changes."
-description_zh: "在 Retina 和 HiDPI 显示器上清晰地渲染 3D 画布，包括明确的 200% 分辨率、同步渲染器和后处理尺寸、正确的指针坐标以及测量的质量回退。用于模糊的 WebGL 输出、2x 渲染、高分辨率预览和显示密度更改。"
+description_zh: "在 Retina 和 HiDPI 屏幕上清晰渲染 3D 画布，包括显式 200% 分辨率、渲染器与后处理尺寸同步、正确的指针坐标以及经过实测的质量降级方案。适用于 WebGL 画面模糊、2x 渲染、高分辨率预览和显示密度变化等场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

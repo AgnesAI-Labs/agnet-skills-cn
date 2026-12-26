@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-knowledge-distillation"
-name_zh: "Emerging Techniques 知识蒸馏"
+name_zh: "知识蒸馏"
 description: "Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller models with retained performance, transferring GPT-4 capabilities to open-source models, or reducing inference costs. Covers temperature scaling, soft targets, reverse KLD, logit distillation, and MiniLLM training strategies."
-description_zh: "使用从教师模型到学生模型的知识蒸馏来压缩大型语言模型。在部署保留性能的较小模型、将 GPT-4 功能转移到开源模型或降低推理成本时使用。涵盖温度缩放、软目标、反向 KLD、logit 蒸馏和 MiniLLM 训练策略。"
+description_zh: "通过从教师模型到学生模型的知识蒸馏压缩大语言模型。适用于部署性能基本不变的小模型、将 GPT-4 能力迁移到开源模型，或降低推理成本。涵盖温度缩放、软目标、反向 KLD、logit 蒸馏和 MiniLLM 训练策略。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

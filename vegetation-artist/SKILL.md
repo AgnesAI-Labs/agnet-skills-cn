@@ -1,8 +1,8 @@
 ---
 name: "vegetation-artist"
-name_zh: "植被艺术家"
+name_zh: "植被美术师"
 description: "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP."
-description_zh: "通过 MCP 为 Blender 创作植被和树叶，包括树木、植物、草卡、冠层 LOD 和游戏友好的树叶图集。"
+description_zh: "通过 MCP 在 Blender 中制作植被与枝叶，包括树木、植物、草丛面片、树冠 LOD 与适合游戏的叶片图集。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

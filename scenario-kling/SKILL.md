@@ -1,8 +1,8 @@
 ---
 name: "scenario-kling"
-name_zh: "Scenario 克林"
+name_zh: "《Scenario》Kling 视频生成"
 description: "Use when generating or editing video with Kling models on Scenario via MCP: text-to-video, image-to-video with start and end frames, multi-shot scenes, reference-to-video with elements, images, and clips, prompt-based video editing, motion control, lipsync, talking avatars, native audio and dialogue, 4K tiers, or replacing a deprecated Kling member. Keywords: Kling V4, 4.0, Flash, V3, O1, 2.6, 2.5, Omni, Kuaishou, T2V, I2V, R2V, V2V."
-description_zh: "通过 MCP 在场景上使用 Kling 模型生成或编辑视频时使用：文本到视频、带有开始帧和结束帧的图像到视频、多镜头场景、包含元素、图像和剪辑的视频参考、基于提示的视频编辑、运动控制、口型同步、说话头像、本机音频和对话、4K 层或替换已弃用的 Kling 成员。关键词：克林V4、4.0、Flash、V3、O1、2.6、2.5、Omni、快手、T2V、I2V、R2V、V2V。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Kling 模型生成或编辑视频：text-to-video、带起始帧与结束帧的 image-to-video、多镜头场景、带元素/图像/片段的 reference-to-video、基于提示词的视频编辑、运动控制、口型同步、说话数字人、原生音频与对白、4K 档位，或替换已弃用的 Kling 型号。关键词：Kling V4、4.0、Flash、V3、O1、2.6、2.5、Omni、Kuaishou、T2V、I2V、R2V、V2V。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

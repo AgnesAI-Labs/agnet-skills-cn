@@ -1,8 +1,8 @@
 ---
 name: "figmamcp"
-name_zh: "Figmamcp"
+name_zh: "《Figma》MCP 集成"
 description: "Use when reading or editing a Figma file through the figmamcp server — inspecting nodes; creating or modifying shapes, frames, text, styles, variables, components, instances, annotations, or prototype reactions; and recovering from the server's structured errors. Explains the plugin's hard constraints (scope locking, name verification, batch validation) and how to pick the right tool."
-description_zh: "通过Figmamcp服务器读取或编辑Figma文件时使用——检查节点；创建或修改形状、框架、文本、样式、变量、组件、实例、注释或原型反应；并从服务器的结构化错误中恢复。解释插件的硬约束（范围锁定、名称验证、批量验证）以及如何选择正确的工具。"
+description_zh: "通过 figmamcp 服务读取或编辑 Figma 文件时使用——检查节点；创建或修改图形、画框、文本、样式、变量、组件、实例、注释或原型交互；并从服务的结构化错误中恢复。说明该插件的硬性约束（作用域锁定、名称校验、批量校验）以及如何选择正确的工具。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "blender-core"
-name_zh: "Blender 核心"
+name_zh: "《Blender》核心操作"
 description: "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot."
-description_zh: "通过 MCP 或无头 CLI 在 Blender 5.2 LTS 或 5.3 中运行 bpy。检查 .blend、查找工具、解决 API 错误或规划一个完整的项目，从遮挡或生成的网格到游戏就绪的角色、带有 LOD 的烘焙道具或完成的镜头。"
+description_zh: "通过 MCP 或无图形界面的 CLI，在 Blender 5.2 LTS 或 5.3 中运行 bpy。检查 .blend 文件、查找工具、解决 API 错误，或规划完整项目：从 blockout 或生成的网格，到可用于游戏的角色、带 LOD 的烘焙道具，或完成的镜头。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

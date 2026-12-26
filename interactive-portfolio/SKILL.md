@@ -1,8 +1,8 @@
 ---
 name: "interactive-portfolio"
-name_zh: "互动式投资组合"
+name_zh: "交互式作品集"
 description: "Expert in building portfolios that actually land jobs and clients - not just showing work, but creating memorable experiences. Covers developer portfolios, designer portfolios, creative portfolios, and portfolios that convert visitors into opportunities. Use when: portfolio, personal website, showcase work, developer portfolio, designer portfolio."
-description_zh: "擅长构建能够真正找到工作和客户的作品集——不仅展示作品，还创造难忘的体验。涵盖开发者作品集、设计师作品集、创意作品集以及将访客转化为机会的作品集。使用场合：作品集、个人网站、展示作品、开发者作品集、设计师作品集。"
+description_zh: "构建真正能带来工作机会和客户的个人作品集专家——不只展示作品，还创造令人难忘的体验。涵盖开发者作品集、设计师作品集、创意作品集，以及能把访客转化为机会的作品集。适用场景：portfolio、personal website、showcase work、developer portfolio、designer portfolio。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

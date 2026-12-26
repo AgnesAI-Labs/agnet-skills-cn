@@ -1,8 +1,8 @@
 ---
 name: "cobejs"
-name_zh: "Cobejs"
+name_zh: "《cobe》轻量 WebGL 地球"
 description: "Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next.js)."
-description_zh: "使用 cobe 添加轻量级交互式地球仪时使用（画布设置、标记、交互、性能、与 React/Next.js 集成）。"
+description_zh: "适用于用 cobe 添加轻量交互式地球（画布设置、标记、交互、性能和与 React/Next.js 的集成）时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

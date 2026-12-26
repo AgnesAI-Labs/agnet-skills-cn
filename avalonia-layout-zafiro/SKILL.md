@@ -1,8 +1,8 @@
 ---
 name: "avalonia-layout-zafiro"
-name_zh: "Avalonia 布局 Zafiro"
+name_zh: "《Avalonia》Zafiro 布局"
 description: "Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy."
-description_zh: "使用 Zafiro.Avalonia 的现代 Avalonia UI 布局指南，强调共享样式、通用组件并避免 XAML 冗余。"
+description_zh: "使用 Zafiro.Avalonia 的现代 Avalonia UI 布局指南，强调共享样式、通用组件，并避免 XAML 冗余。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

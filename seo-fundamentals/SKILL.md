@@ -1,8 +1,8 @@
 ---
 name: "seo-fundamentals"
-name_zh: "SEO Fundamentals"
+name_zh: "SEO 基础"
 description: "SEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles."
-description_zh: "SEO 基础知识、E-E-A-T、Core Web Vitals 和 Google 算法原理。"
+description_zh: "SEO 基础、E-E-A-T、Core Web Vitals 以及 Google 算法原则。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

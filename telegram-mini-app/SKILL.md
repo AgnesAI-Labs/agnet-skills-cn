@@ -1,8 +1,8 @@
 ---
 name: "telegram-mini-app"
-name_zh: "Telegram Mini 应用"
+name_zh: "《Telegram》小程序开发"
 description: "Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the TON ecosystem, Telegram Web App API, payments, user authentication, and building viral mini apps that monetize. Use when: telegram mini app, TWA, telegram web app, TON app, mini app."
-description_zh: "构建 Telegram Mini Apps (TWA) 的专家 - 在 Telegram 内运行并具有类似本机体验的 Web 应用程序。涵盖 TON 生态系统、Telegram Web App API、支付、用户身份验证以及构建可盈利的病毒式迷你应用程序。使用场合：telegram 迷你应用程序、TWA、telegram Web 应用程序、TON 应用程序、迷你应用程序。"
+description_zh: "构建 Telegram Mini Apps（TWA）的专家——这类 Web 应用运行在 Telegram 内，体验接近原生。涵盖 TON 生态、Telegram Web App API、支付、用户认证，以及构建可盈利的病毒式小程序。触发关键词：telegram mini app、TWA、telegram web app、TON app、mini app。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

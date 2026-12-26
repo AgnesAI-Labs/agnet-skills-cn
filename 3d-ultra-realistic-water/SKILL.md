@@ -1,8 +1,8 @@
 ---
 name: "3d-ultra-realistic-water"
-name_zh: "3D 超现实的水"
+name_zh: "3D 超写实水面"
 description: "Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar reflections, subsurface light through the crests, HDR sun glitter, Jacobian lace foam, a Kelvin wake, hull foam, buoyancy queries and aerial perspective into the sky's horizon haze. Use for shallow creeks, water around rocks, seas, oceans, sunset or daylight water, sun glitter paths, ship or boat scenes, wakes, coastal flyovers and any 3D scene with a moving camera and a water horizon. Includes the approved water from Pirate Ship Sunset as a reusable module and demo."
-description_zh: "在 Three.js 中构建超现实的开放海洋，使用来自分析导数的每个像素着色的深水格斯特纳光谱，每个波浪以其自己的像素足迹褪色，加上菲涅尔天空立方体和平面反射、穿过波峰的地下光、HDR 阳光闪烁、雅可比花边泡沫、开尔文尾迹、船体泡沫、浮力查询和天空地平线雾霾的空中透视。用于浅溪、岩石周围的水、大海、海洋、日落或日光水、阳光闪烁的路径、船舶或船只场景、尾流、沿海立交桥以及任何带有移动相机和水位线的 3D 场景。包括来自海盗船日落的经批准的水作为可重复使用的模块和演示。"
+description_zh: "在 Three.js 中构建超写实的开阔海面：基于解析导数逐像素着色的深水 Gerstner 波谱，每个波浪按其自身像素足迹淡出，并配合 Fresnel 天空立方体反射与平面反射、波峰次表面光、HDR 太阳波光、Jacobian 蕾丝泡沫、Kelvin 尾流、船体泡沫、浮力查询，以及与天空地平线雾霭衔接的空气透视。适用于浅溪、岩石周围的水体、大海与海洋、日落或日光下的水面、太阳波光路径、船舶场景、尾流、海岸飞越，以及任何带运动相机和水天线的 3D 场景。其中包含作为可复用模块和演示的 Pirate Ship Sunset 已验收水体。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

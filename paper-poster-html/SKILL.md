@@ -1,8 +1,8 @@
 ---
 name: "paper-poster-html"
-name_zh: "论文海报 HTML"
+name_zh: "论文海报 HTML 生成"
 description: "DEFAULT poster pipeline — build an academic conference poster (ICML/NeurIPS/ICLR/CVPR/...) as a single HTML/CSS file with measurement-driven hard gates, real paper figures, a two-hue design-token system, and print-ready PDF via headless Chromium. Use when the user says \"做海报\", \"poster\", \"conference poster\", \"paper poster\", or asks to design/redo a research poster. Supersedes the retired LaTeX /paper-poster."
-description_zh: "默认海报管道 - 将学术会议海报（ICML/NeurIPS/ICLR/CVPR/...）构建为单个 HTML/CSS 文件，具有测量驱动的硬门、真实的纸质图形、双色调设计令牌系统以及通过无头 Chromium 的可打印 PDF。当用户说“做海报”、“海报”、“会议海报”、“纸质海报”或要求设计/重做研究海报时使用。取代已退役的 LaTeX /paper-poster。"
+description_zh: "默认海报流水线——用单个 HTML/CSS 文件构建学术会议海报（ICML/NeurIPS/ICLR/CVPR/...），带测量驱动的硬性门禁、真实论文图表、双色相设计 token 系统，并通过无头 Chromium 输出可印刷的 PDF。当用户说 \"做海报\"、\"poster\"、\"conference poster\"、\"paper poster\"，或要求设计/重做研究海报时使用。取代已退役的 LaTeX 版 /paper-poster。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

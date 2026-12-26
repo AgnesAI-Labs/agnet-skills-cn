@@ -1,8 +1,8 @@
 ---
 name: "scenario-maya-groom"
-name_zh: "Scenario Maya 新郎"
+name_zh: "《Scenario》Maya 毛发梳理"
 description: "Use when grooming hair or fur in Maya with XGen (Interactive Groom splines or legacy descriptions): scalp hair, eyebrows, eyelashes, fur, guides, clumps, noise, parting, density maps, a fill layer, aiStandardHair shading, noisy or flickering hair renders, hair that must move (Linear Wire, nHair, Alembic caches), or a groom for Unreal (groom Alembic, cards). Also when XGen hair looks CG, clumps look uniform, the scalp shows through, or an XGen script fails."
-description_zh: "在使用 XGen（交互式修饰样条线或旧描述）在 Maya 中修饰头发或毛皮时使用：头皮毛发、眉毛、睫毛、毛皮、引导线、丛集、噪声、分型、密度贴图、填充层、aiStandardHair 着色、嘈杂或闪烁的毛发渲染、必须移动的毛发（线性线、nHair、Alembic 缓存）或虚幻修饰（修饰 Alembic、卡）。此外，当 XGen 头发看起来 CG 时、簇看起来均匀、头皮显示出来或 XGen 脚本失败时。"
+description_zh: "当要在 Maya 中用 XGen 梳理头发或毛发时使用（Interactive Groom splines 或旧版 descriptions）：头皮毛发、眉毛、睫毛、毛发、引导线、发簇、噪波、分缝、密度图、填充层、aiStandardHair 着色、噪点或闪烁的毛发渲染、需要运动的毛发（Linear Wire、nHair、Alembic 缓存），或用于 Unreal 的 groom（groom Alembic、cards）。也适用于 XGen 毛发看起来像 CG、发簇过于均匀、头皮透出，或 XGen 脚本失败的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

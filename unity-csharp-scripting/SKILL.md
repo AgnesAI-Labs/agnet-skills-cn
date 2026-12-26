@@ -1,8 +1,8 @@
 ---
 name: "unity-csharp-scripting"
-name_zh: "Unity C# Scripting"
+name_zh: "《Unity》C# 脚本开发"
 description: "Writes and fixes Unity 6.7 and 6.3 LTS C# gameplay scripts. Use for MonoBehaviour lifecycle, per-frame allocations and GC spikes, serialized fields, missing scripts, .meta/GUID issues or command-line tests. Not for physics (`unity-physics`), input (`unity-input-system`), data assets (`unity-scriptableobjects`) or builds (`unity-build-pipeline`)."
-description_zh: "编写并修复 Unity 6.7 和 6.3 LTS C# 游戏脚本。用于 MonoBehaviour 生命周期、每帧分配和 GC 峰值、序列化字段、缺少脚本、.meta/GUID 问题或命令行测试。不适用于物理 (`unity-physical`)、输入 (`unity-input-system`)、数据资产 (`unity-scriptableobjects`) 或构建 (`unity-build-pipeline`)。"
+description_zh: "编写并修复 Unity 6.7 与 6.3 LTS 的 C# 玩法脚本。适用于 MonoBehaviour 生命周期、每帧分配与 GC 尖峰、序列化字段、脚本丢失、.meta/GUID 问题或命令行测试。不适用于物理（`unity-physics`）、输入（`unity-input-system`）、数据资产（`unity-scriptableobjects`）或构建（`unity-build-pipeline`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

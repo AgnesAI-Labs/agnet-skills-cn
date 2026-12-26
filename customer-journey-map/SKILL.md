@@ -2,7 +2,7 @@
 name: "customer-journey-map"
 name_zh: "客户旅程地图"
 description: "Create an end-to-end customer journey map with stages, touchpoints, emotions, pain points, and opportunities. Use when mapping the customer experience, identifying friction points, improving onboarding, or visualizing the user journey."
-description_zh: "创建包含阶段、接触点、情感、痛点和机会的端到端客户旅程地图。在绘制客户体验、识别摩擦点、改进入职或可视化用户旅程时使用。"
+description_zh: "绘制端到端的客户旅程地图，涵盖阶段、触点、情绪、痛点和机会点。适用于梳理客户体验、找出摩擦点、改进新手引导，或可视化用户旅程。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

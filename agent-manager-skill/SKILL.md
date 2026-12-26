@@ -1,8 +1,8 @@
 ---
 name: "agent-manager-skill"
-name_zh: "智能体管理器技能"
+name_zh: "智能体管理器"
 description: "Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling."
-description_zh: "通过 tmux 会话（启动/停止/监视/分配）和 cron 友好的调度来管理多个本地 CLI 代理。"
+description_zh: "通过 tmux 会话管理多个本地 CLI 智能体（启动/停止/监控/分配任务），兼容 cron 定时调度。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

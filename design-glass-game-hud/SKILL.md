@@ -1,8 +1,8 @@
 ---
 name: "design-glass-game-hud"
-name_zh: "设计玻璃游戏平视显示器"
+name_zh: "玻璃质感游戏 UI"
 description: "Design translucent toolbars, anchored inspectors and upgrade menus over moving 3D gameplay. Use when controls need to feel like glass while labels, focus and the action underneath stay readable."
-description_zh: "在移动 3D 游戏中设计半透明工具栏、固定检查器和升级菜单。当控件需要感觉像玻璃一样，同时标签、焦点和下面的操作保持可读性时使用。"
+description_zh: "在动态 3D 玩法之上设计半透明的工具栏、锚定的属性检查器和升级菜单。适用于控件需要呈现玻璃质感，同时标签、焦点和其下的操作仍需保持可读的场景。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

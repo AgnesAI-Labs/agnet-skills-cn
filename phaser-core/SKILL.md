@@ -1,8 +1,8 @@
 ---
 name: "phaser-core"
-name_zh: "Phaser 核心"
+name_zh: "《Phaser》核心开发"
 description: "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders (`phaser-arcade-physics`), HUD layout (`game-ui-ux`) or PixiJS (`pixijs-rendering`)."
-description_zh: "设置和调试 Phaser 4 游戏（以及固定的 Phaser 3.90）：游戏配置、场景生命周期、加载器、场景转换和 Phaser 3 到 4 迁移。当代码导入移相器、黑屏、创建中未定义的资产或游戏背后的 HUD 场景时使用。不适用于碰撞器（“phaser-arcade-physicals”）、HUD 布局（“game-ui-ux”）或 PixiJS（“pixijs-rendering”）。"
+description_zh: "搭建并调试 Phaser 4 游戏（以及固定版本的 Phaser 3.90）：Game 配置、Scene 生命周期、加载器、场景切换，以及 Phaser 3 到 4 的迁移。适用于代码导入 phaser，或出现黑屏、create 中资产为 undefined、HUD 场景被游戏画面遮挡。不适用于碰撞器（`phaser-arcade-physics`）、HUD 布局（`game-ui-ux`）或 PixiJS（`pixijs-rendering`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

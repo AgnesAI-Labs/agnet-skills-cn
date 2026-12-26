@@ -1,8 +1,8 @@
 ---
 name: "gemini-api-agent-platform"
-name_zh: "Gemini API 智能体平台"
+name_zh: "《Gemini API》智能体平台"
 description: "Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK for enterprise AI applications. Covers SDK usage (Python, JS/TS, Go, Java, C#), capabilities like Live API, tools, multimedia generation, caching, and batch prediction."
-description_zh: "指导在 Agent Platform 上使用 Gemini API 与 Google Gen AI SDK 来实现企业 AI 应用程序。涵盖 SDK 使用（Python、JS/TS、Go、Java、C#）、Live API、工具、多媒体生成、缓存和批量预测等功能。"
+description_zh: "指导如何在 Agent Platform 上使用 Gemini API 与 Google Gen AI SDK 构建企业级 AI 应用。涵盖 SDK 用法（Python、JS/TS、Go、Java、C#），以及 Live API、工具、多媒体生成、缓存和批量预测等能力。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

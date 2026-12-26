@@ -1,8 +1,8 @@
 ---
 name: "job-description-analyzer"
-name_zh: "工作描述分析器"
+name_zh: "职位描述分析"
 description: "Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user shares a job description or asks to evaluate fit, match score, or gaps against a posting."
-description_zh: "分析职位发布、计算匹配分数、找出差距并制定申请策略。当用户分享职位描述或要求评估职位的契合度、匹配分数或差距时使用。"
+description_zh: "分析招聘岗位、计算匹配得分、找出差距并制定申请策略。适用于用户分享职位描述，或要求对照岗位评估契合度、匹配分数或差距时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

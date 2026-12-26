@@ -1,8 +1,8 @@
 ---
 name: "skill-development"
-name_zh: "技能开发"
+name_zh: "《Claude Code》技能开发"
 description: "This skill should be used when the user wants to \"create a skill\", \"add a skill to plugin\", \"write a new skill\", \"improve skill description\", \"organize skill content\", or needs guidance on skill structure, progressive disclosure, or skill development best practices for Claude Code plugins."
-description_zh: "当用户想要“创建技能”、“向插件添加技能”、“编写新技能”、“改进技能描述”、“组织技能内容”，或者需要有关技能结构、渐进式披露或 Claude Code 插件技能开发最佳实践的指导时，应使用此技能。"
+description_zh: "当用户想要「create a skill」「add a skill to plugin」「write a new skill」「improve skill description」「organize skill content」，或需要关于 Claude Code 插件的技能结构、渐进式披露或技能开发最佳实践的指导时使用。"
 author: "scenario-labs"
 version: "0.1.0"
 license: MIT

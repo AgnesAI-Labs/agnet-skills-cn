@@ -1,8 +1,8 @@
 ---
 name: "scan-code"
-name_zh: "扫描代码"
+name_zh: "《Power Pages》源码安全扫描"
 description: "Scans a Power Pages site project for security issues in source code and dependencies. Runs static analysis and dependency scanning, then surfaces findings by category (code patterns, vulnerable packages, secrets, license issues). Use when the user wants to review code for security problems, check for vulnerable packages, find hard-coded secrets, run a code scan, or asks \"is my code safe?\", \"check my dependencies\", \"find security issues in my source\" — even if they say \"audit my code\" without mentioning specific tools."
-description_zh: "扫描 Power Pages 站点项目以查找源代码和依赖项中的安全问题。运行静态分析和依赖关系扫描，然后按类别（代码模式、易受攻击的包、秘密、许可证问题）显示结果。当用户想要检查代码是否存在安全问题、检查易受攻击的包、查找硬编码的机密、运行代码扫描或询问“我的代码安全吗？”、“检查我的依赖项”、“在我的源代码中查找安全问题”时使用 - 即使他们说“审核我的代码”而没有提及特定工具。"
+description_zh: "扫描 Power Pages 站点项目的源码和依赖中的安全问题。运行静态分析和依赖扫描，并按类别呈现发现（代码模式、含漏洞的包、密钥、许可证问题）。适用于用户想审查代码安全问题、检查含漏洞的包、查找硬编码密钥、运行代码扫描，或询问 \"is my code safe?\"、\"check my dependencies\"、\"find security issues in my source\"——即使只说 \"audit my code\" 而未提及具体工具。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

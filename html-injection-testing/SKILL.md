@@ -2,7 +2,7 @@
 name: "html-injection-testing"
 name_zh: "HTML 注入测试"
 description: "This skill should be used when the user asks to \"test for HTML injection\", \"inject HTML into web pages\", \"perform HTML injection attacks\", \"deface web applications\", or \"test content injection vulnerabilities\". It provides comprehensive HTML injection attack techniques and testing methodologies."
-description_zh: "当用户要求“测试 HTML 注入”、“将 HTML 注入网页”、“执行 HTML 注入攻击”、“破坏 Web 应用程序”或“测试内容注入漏洞”时，应使用此技能。它提供了全面的HTML注入攻击技术和测试方法。"
+description_zh: "当用户提出 “test for HTML injection”、“inject HTML into web pages”、“perform HTML injection attacks”、“deface web applications” 或 “test content injection vulnerabilities” 时使用。本技能提供全面的 HTML 注入攻击技术与测试方法。"
 author: "zebbern"
 version: "1.1"
 license: MIT

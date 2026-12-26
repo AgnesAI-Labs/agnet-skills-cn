@@ -1,8 +1,8 @@
 ---
 name: "pead-screener"
-name_zh: "Pead 筛选器"
+name_zh: "PEAD 财报后漂移筛选"
 description: "Screen post-earnings gap-up stocks for PEAD (Post-Earnings Announcement Drift) patterns. Analyzes weekly candle formation to detect red candle pullbacks and breakout signals. Supports two input modes - FMP earnings calendar (Mode A) or earnings-trade-analyzer JSON output (Mode B). Use when user asks about PEAD screening, post-earnings drift, earnings gap follow-through, red candle breakout patterns, or weekly earnings momentum setups."
-description_zh: "筛选盈利后缺口股票的 PEAD（盈利公告后漂移）模式。分析每周蜡烛的形成，以检测红蜡烛回调和突破信号。支持两种输入模式 - FMP 收益日历（模式 A）或收益交易分析器 JSON 输出（模式 B）。当用户询问 PEAD 筛选、盈利后漂移、盈利差距跟踪、红烛突破模式或每周盈利动量设置时使用。"
+description_zh: "筛选财报后跳空高开的美股，寻找 PEAD（Post-Earnings Announcement Drift，财报后漂移）形态。分析周线 K 线组合，检测阴线回调与突破信号。支持两种输入模式：FMP 财报日历（模式 A）或 earnings-trade-analyzer 的 JSON 输出（模式 B）。适用于用户询问 PEAD 筛选、财报后漂移、财报跳空后的延续、阴线突破形态或周线财报动量形态时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

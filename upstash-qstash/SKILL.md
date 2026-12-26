@@ -1,8 +1,8 @@
 ---
 name: "upstash-qstash"
-name_zh: "Upstash Qstash"
+name_zh: "《Upstash》QStash 无服务器队列"
 description: "Upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task delivery without managing infrastructure. Use when: qstash, upstash queue, serverless cron, scheduled http, message queue serverless."
-description_zh: "Upstash QStash 专家，可提供无服务器消息队列、计划作业和可靠的基于 HTTP 的任务交付，无需管理基础设施。使用场合：qstash、upstash 队列、无服务器 cron、调度 http、无服务器消息队列。"
+description_zh: "Upstash QStash 专家，用于无服务器消息队列、定时任务和可靠的基于 HTTP 的任务投递，无需管理基础设施。适用于：qstash、upstash queue、serverless cron、scheduled http、message queue serverless。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

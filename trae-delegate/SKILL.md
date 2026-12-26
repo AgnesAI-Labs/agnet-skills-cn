@@ -1,8 +1,8 @@
 ---
 name: "trae-delegate"
-name_zh: "Trae 代表"
+name_zh: "《TRAE CLI》代码委派"
 description: "Delegate a coding task to TRAE CLI 2.0 (`traecli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to TRAE — phrasings like \"have Trae do X\", \"delegate this to Trae\", \"run it through TRAE CLI\", or \"use traecli to implement/fix/refactor\" — or to run a queue of coding tasks through TRAE CLI while staying the reviewer. DO NOT USE for tasks small enough to do inline, or when the user wants the code written directly without delegating."
-description_zh: "将编码任务委托给 TRAE CLI 2.0 (`traecli`) 作为后台实现者，然后检查其差异并自行着陆。每当用户想要将实现工作交给 TRAE 时，请使用此选项 - 诸如“让 Trae do X”、“将其委托给 Trae”、“通过 TRAE CLI 运行它”或“使用 traecli 来实现/修复/重构”之类的措辞 - 或者通过 TRAE CLI 运行编码任务队列，同时保持审阅者身份。不要用于小到足以内联执行的任务，或者当用户希望直接编写代码而不委托时。"
+description_zh: "把编码任务委派给 TRAE CLI 2.0（`traecli`）作为后台实现者，然后自己审查其 diff 并落地。适用于用户想把实现工作交给 TRAE 时——例如「have Trae do X」「delegate this to Trae」「run it through TRAE CLI」「use traecli to implement/fix/refactor」——或想通过 TRAE CLI 跑一批编码任务、自己保持审查者角色时。不适用于小到可以直接内联完成的任务，或用户要求直接写代码而不委派的场景。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

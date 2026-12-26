@@ -1,8 +1,8 @@
 ---
 name: "unreal-behavior-trees"
-name_zh: "Unreal 行为 Trees"
+name_zh: "《Unreal》行为树、EQS 与 StateTree"
 description: "Unreal Engine 5 NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController. Use for UE enemy AI, BT_, BB_ or EQS_ assets, \"my AI just stands there\" or \"MoveTo fails\". Not for engine-neutral BT or utility code (`ai-behavior-trees-utility-ai`) or choosing FSM vs BT (`game-ai`)."
-description_zh: "具有行为树、黑板、EQS 和 StateTree 的虚幻引擎 5 NPC AI：具有观察者中止、C++ BTTask 节点和来自 AIController 的运行树的装饰器。用于UE敌方AI、BT_、BB_或EQS_资产，“我的AI只是站在那里”或“MoveTo失败”。不适用于引擎中立的 BT 或实用程序代码（“ai-behavior-trees-utility-ai”）或选择 FSM 与 BT（“game-ai”）。"
+description_zh: "用 Behavior Tree、Blackboard、EQS 与 StateTree 实现 Unreal Engine 5 的 NPC AI：带 Observer Abort 的 decorator、C++ BTTask 节点，以及在 AIController 中运行行为树。适用于 UE 敌人 AI、BT_、BB_ 或 EQS_ 资产、「my AI just stands there」或「MoveTo fails」。不适用于与引擎无关的行为树或 utility 代码（`ai-behavior-trees-utility-ai`）或 FSM 与 BT 的选型（`game-ai`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

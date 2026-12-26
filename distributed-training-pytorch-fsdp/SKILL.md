@@ -1,8 +1,8 @@
 ---
 name: "distributed-training-pytorch-fsdp"
-name_zh: "分布式训练 Pytorch FSDP"
+name_zh: "《PyTorch》FSDP 分布式训练"
 description: "Expert guidance for Fully Sharded Data Parallel training with PyTorch FSDP - parameter sharding, mixed precision, CPU offloading, FSDP2"
-description_zh: "使用 PyTorch FSDP 进行完全分片数据并行训练的专家指南 - 参数分片、混合精度、CPU 卸载、FSDP2"
+description_zh: "使用 PyTorch FSDP 进行全分片数据并行（Fully Sharded Data Parallel）训练的专家指南：参数分片、混合精度、CPU 卸载、FSDP2。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

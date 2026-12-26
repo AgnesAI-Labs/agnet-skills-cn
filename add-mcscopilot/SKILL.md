@@ -1,8 +1,8 @@
 ---
 name: "add-mcscopilot"
-name_zh: "添加 Mcscopilot"
+name_zh: "添加 Microsoft Copilot Studio"
 description: "Adds Microsoft Copilot Studio connector to a Power Apps code app. Use when invoking Copilot Studio agents, sending prompts to agents, or integrating agent responses."
-description_zh: "将 Microsoft Copilot Studio 连接器添加到 Power Apps 代码应用。在调用 Copilot Studio 代理、向代理发送提示或集成代理响应时使用。"
+description_zh: "向 Power Apps code app 添加 Microsoft Copilot Studio 连接器。用于调用 Copilot Studio 智能体、向智能体发送提示词或集成智能体响应。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

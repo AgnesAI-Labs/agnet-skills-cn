@@ -1,8 +1,8 @@
 ---
 name: "blender-hair-grooming"
-name_zh: "Blender 头发 Grooming"
+name_zh: "《Blender》毛发梳理"
 description: "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas."
-description_zh: "在搅拌机表面修饰头发、毛皮或胡须。用于头皮面罩、引导曲线、插值儿童、卷曲、丛集、线材料或游戏发卡及其纹理图集。"
+description_zh: "在 Blender 表面梳理头发、毛发或胡须。适用于头皮遮罩、引导曲线、插值子发、卷曲、打结、发丝材质，以及游戏用毛发卡片与其纹理图集。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

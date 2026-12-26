@@ -1,8 +1,8 @@
 ---
 name: "add-server-logic"
-name_zh: "添加服务器逻辑"
+name_zh: "《Power Pages》服务器逻辑"
 description: "Creates, edits, and manages Power Pages Server Logic files — server-side JavaScript that runs securely on the Power Pages runtime. Orchestrates the full lifecycle: gathering requirements, fetching documentation, implementing code, configuring site settings, and deploying. Use when the user wants to add server-side code, create API endpoints, or move logic from the browser to the server in their Power Pages site."
-description_zh: "创建、编辑和管理 Power Pages 服务器逻辑文件 — 在 Power Pages 运行时上安全运行的服务器端 JavaScript。协调整个生命周期：收集需求、获取文档、实施代码、配置站点设置和部署。当用户想要添加服务器端代码、创建 API 端点或将逻辑从浏览器移动到 Power Pages 站点中的服务器时使用。"
+description_zh: "创建、编辑和管理 Power Pages Server Logic 文件——在 Power Pages 运行时中安全运行的服务端 JavaScript。编排完整生命周期：收集需求、获取文档、实现代码、配置站点设置和部署。适用于用户想在 Power Pages 站点中添加服务端代码、创建 API 端点，或把逻辑从浏览器移到服务器端时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

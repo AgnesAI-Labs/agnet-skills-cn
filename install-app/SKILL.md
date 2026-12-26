@@ -1,8 +1,8 @@
 ---
 name: "install-app"
-name_zh: "安装应用"
+name_zh: "应用本地安装"
 description: "Set up a customizable source checkout and launcher. Use when someone asks for their own version of an app, such as a custom Excalidraw, or wants to open an installed app."
-description_zh: "设置可定制的源签出和启动器。当有人请求自己的应用程序版本（例如自定义 Excalidraw）或想要打开已安装的应用程序时使用。"
+description_zh: "配置一套可定制的源码检出与启动器。适用于有人想要自己版本的应用（例如定制化的 Excalidraw），或想打开已安装的应用时。"
 author: "BuilderIO"
 version: "1.0.0"
 license: MIT

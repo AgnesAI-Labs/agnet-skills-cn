@@ -1,8 +1,8 @@
 ---
 name: "bright-data-best-practices"
-name_zh: "明亮数据最佳 Practices"
+name_zh: "《Bright Data》API 最佳实践"
 description: "Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implement web scraping, search, browser automation, and structured data extraction. Covers Web Unlocker API, SERP API, Web Scraper API, and Browser API (Scraping Browser)."
-description_zh: "利用内置的最佳实践构建可投入生产的 Bright Data 集成。为使用编码助手（Claude Code、Cursor 等）实现 Web 抓取、搜索、浏览器自动化和结构化数据提取的开发人员提供的参考文档。涵盖Web Unlocker API、SERP API、Web Scraper API 和浏览器API（抓取浏览器）。"
+description_zh: "以最佳实践构建可用于生产的 Bright Data 集成。为使用编码助手（Claude Code、Cursor 等）实现网页抓取、搜索、浏览器自动化和结构化数据提取的开发者提供的参考文档，涵盖 Web Unlocker API、SERP API、Web Scraper API 和 Browser API（Scraping Browser）。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

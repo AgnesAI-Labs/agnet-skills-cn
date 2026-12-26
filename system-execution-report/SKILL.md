@@ -1,8 +1,8 @@
 ---
 name: "system-execution-report"
-name_zh: "系统执行报告"
+name_zh: "实施执行报告"
 description: "Generates a structured implementation report reflecting on a just-completed feature — what was done, divergences, challenges. Use right after finishing an implementation, as the input to a system review."
-description_zh: "生成一份结构化的实施报告，反映刚刚完成的功能——做了什么、分歧、挑战。完成实施后立即使用，作为系统审查的输入。"
+description_zh: "针对刚刚完成的功能生成结构化的实施报告，回顾做了什么、有哪些偏差与挑战。适用于刚完成实施后，作为系统审查的输入。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

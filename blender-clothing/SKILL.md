@@ -1,8 +1,8 @@
 ---
 name: "blender-clothing"
-name_zh: "Blender 服装"
+name_zh: "《Blender》服装变形检查"
 description: "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through."
-description_zh: "让 Blender 服装通过姿势和身体变形来跟随角色。用于衬衫、裤子或分层服装，转移皮肤重量，隐藏遮盖的脸部并检查身体剪裁或穿透。"
+description_zh: "让 Blender 服装在姿势变化和身体形变中跟随角色。适用于衬衫、裤子或分层服装、转移蒙皮权重、隐藏被遮住的面，以及检查身体穿模或透出。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

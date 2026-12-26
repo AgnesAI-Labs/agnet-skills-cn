@@ -1,8 +1,8 @@
 ---
 name: "funky-purple-container-tech"
-name_zh: "时髦的紫色容器科技"
+name_zh: "趣味紫色容器科技"
 description: "Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lines, and playful futuristic focal objects."
-description_zh: "创建一个以暗色容器为主导的技术设计系统，其中包含紫红色和紫色的点缀、分层的圆形外壳、清晰的框架线条和俏皮的未来主义焦点对象。"
+description_zh: "创建以深色容器为主的技术设计系统，带紫红色点缀、层叠圆角外壳、利落的框线和有趣味的未来感焦点物件。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

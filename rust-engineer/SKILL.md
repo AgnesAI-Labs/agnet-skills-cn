@@ -1,8 +1,8 @@
 ---
 name: "rust-engineer"
-name_zh: "Rust 工程师"
+name_zh: "《Rust》系统编程"
 description: "Writes, reviews, and debugs idiomatic Rust code with memory safety and zero-cost abstractions. Implements ownership patterns, manages lifetimes, designs trait hierarchies, builds async applications with tokio, and structures error handling with Result/Option. Use when building Rust applications, solving ownership or borrowing issues, designing trait-based APIs, implementing async/await concurrency, creating FFI bindings, or optimizing for performance and memory safety. Invoke for Rust, Cargo, ownership, borrowing, lifetimes, async Rust, tokio, zero-cost abstractions, memory safety, systems programming."
-description_zh: "使用内存安全和零成本抽象编写、审查和调试惯用的 Rust 代码。实现所有权模式、管理生命周期、设计特征层次结构、使用 tokio 构建异步应用程序，并使用结果/选项构建错误处理。在构建 Rust 应用程序、解决所有权或借用问题、设计基于特征的 API、实现异步/等待并发、创建 FFI 绑定或优化性能和内存安全时使用。调用 Rust、Cargo、所有权、借用、生命周期、异步 Rust、tokio、零成本抽象、内存安全、系统编程。"
+description_zh: "编写、审查并调试符合 Rust 惯用法、兼顾内存安全与零成本抽象的 Rust 代码。可应用所有权模式、管理生命周期、设计 trait 层级、用 tokio 构建异步应用、用 Result/Option 组织错误处理。适用于构建 Rust 应用、解决所有权或借用问题、设计基于 trait 的 API、实现 async/await 并发、编写 FFI 绑定，或针对性能与内存安全做优化。调用场景：Rust、Cargo、所有权、借用、生命周期、async Rust、tokio、零成本抽象、内存安全、系统编程。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "spring-boot-engineer"
-name_zh: "春天启动工程师"
+name_zh: "《Spring Boot》应用开发"
 description: "Generates Spring Boot 3.x configurations, creates REST controllers, implements Spring Security 6 authentication flows, sets up Spring Data JPA repositories, and configures reactive WebFlux endpoints. Use when building Spring Boot 3.x applications, microservices, or reactive Java applications; invoke for Spring Data JPA, Spring Security 6, WebFlux, Spring Cloud integration, Java REST API design, or Microservices Java architecture."
-description_zh: "生成 Spring Boot 3.x 配置、创建 REST 控制器、实现 Spring Security 6 身份验证流程、设置 Spring Data JPA 存储库并配置反应式 WebFlux 端点。在构建 Spring Boot 3.x 应用程序、微服务或反应式 Java 应用程序时使用；调用 Spring Data JPA、Spring Security 6、WebFlux、Spring Cloud 集成、Java REST API 设计或微服务 Java 架构。"
+description_zh: "生成 Spring Boot 3.x 配置、创建 REST 控制器、实现 Spring Security 6 认证流程、搭建 Spring Data JPA 仓储，并配置响应式 WebFlux 端点。适用于构建 Spring Boot 3.x 应用、微服务或响应式 Java 应用；调用场景：Spring Data JPA、Spring Security 6、WebFlux、Spring Cloud 集成、Java REST API 设计，或 Java 微服务架构。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

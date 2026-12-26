@@ -1,8 +1,8 @@
 ---
 name: "debug-flow"
-name_zh: "调试流量"
+name_zh: "《Power Automate》失败运行调试"
 description: "Debug a failed Power Automate flow run. Use when a flow failed, has errors, or the user wants to troubleshoot a run. If the flow has no runs, says so plainly instead of guessing a cause."
-description_zh: "调试失败的 Power Automate 流运行。当流程失败、出现错误或用户想要对运行进行故障排除时使用。如果流程没有运行，请直接说明而不是猜测原因。"
+description_zh: "调试失败的 Power Automate 流程运行。适用于流程失败、报错或用户想排查某次运行时。如果流程没有任何运行记录，会直接说明，而不是猜测原因。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "weekly-ops-report"
-name_zh: "每周 Ops 报告"
+name_zh: "每周运营报告"
 description: "Turn raw operational data into a weekly management report that answers exactly three questions - what changed, where is it concentrated, what needs a decision. Use when the user mentions weekly report, haftalık rapor, yönetim raporu, ops review, KPI summary, or asks to summarize operational data for managers. Differentiator - contract-first reporting with plain-language findings and driver decomposition, never a chart dump."
-description_zh: "将原始运营数据转化为每周管理报告，准确回答三个问题：发生了什么变化、集中在哪里、需要做出什么决策。当用户提及每周报告、haftalık rapor、yönetim raporu、运营审查、KPI 摘要或要求为经理汇总运营数据时使用。差异化 - 合同优先的报告，具有简单的语言调查结果和驱动程序分解，而不是图表转储。"
+description_zh: "把原始运营数据转化为每周管理报告，恰好回答三个问题——发生了什么变化、集中在何处、需要什么决策。当用户提到周报、管理报告、运营复盘、KPI 汇总，或要求为管理者总结运营数据时使用。差异点——契约先行的报告方式，用平实语言给出发现并做驱动因素拆解，绝不只丢一堆图表。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

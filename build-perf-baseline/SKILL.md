@@ -1,8 +1,8 @@
 ---
 name: "build-perf-baseline"
-name_zh: "构建 Perf Baseline"
+name_zh: "《MSBuild》构建性能基线"
 description: "Establish MSBuild/.NET baselines before optimizing. USE FOR: unranked slow builds; cold/warm/incremental/no-op measurements; before/after comparisons; CI caching; static graph, artifacts output, dependency graph trimming. DO NOT USE FOR: measured bottlenecks (build-perf-diagnostics), known repeated restores (eliminate-redundant-restores), within-build duplicate calls (find-repeated-work-within-one-build), non-MSBuild builds."
-description_zh: "在优化之前建立 MSBuild/.NET 基线。用于：未排名的缓慢构建；冷/热/增量/无操作测量；前后比较； CI 缓存；静态图、工件输出、依赖图修剪。请勿用于：测量的瓶颈（构建性能诊断）、已知的重复恢复（消除冗余恢复）、构建内重复调用（在一个构建中查找重复工作）、非 MSBuild 构建。"
+description_zh: "在优化前建立 MSBuild/.NET 基线。适用：未排序的慢构建、冷/热/增量/无变更（no-op）测量、前后对比、CI 缓存、static graph、artifacts 输出、依赖图裁剪。不适用于：已有实测瓶颈（build-perf-diagnostics）、已知的重复 restore（eliminate-redundant-restores）、单次构建内的重复调用（find-repeated-work-within-one-build）、非 MSBuild 构建。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

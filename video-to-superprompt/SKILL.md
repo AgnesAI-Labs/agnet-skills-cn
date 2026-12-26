@@ -1,8 +1,8 @@
 ---
 name: "video-to-superprompt"
-name_zh: "视频 Superprompt"
+name_zh: "视频转超详细提示词"
 description: "Turn a reference video into a super detailed recreation or inspiration prompt. Use when the user provides, mentions, uploads, links, or points to a video and asks to analyze the design, UI, animations, transitions, scroll interactions, typography, colors, assets, WebGL/Three.js, storytelling, section-by-section behavior, or to create a prompt/article that recreates the page, app, interaction, or motion system."
-description_zh: "将参考视频变成超详细的娱乐或灵感提示。当用户提供、提及、上传、链接或指向视频并要求分析设计、UI、动画、过渡、滚动交互、排版、颜色、资产、WebGL/Three.js、讲故事、逐节行为，或创建重新创建页面、应用程序、交互或运动系统的提示/文章时使用。"
+description_zh: "把参考视频转换成超详细的复刻或灵感提示词。适用于用户提供、提及、上传、链接或指向某段视频，并要求分析其设计、UI、动画、过渡、滚屏交互、字体、配色、素材、WebGL/Three.js、叙事与逐屏行为，或产出复刻该页面、应用、交互或动效系统的提示词/文章。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

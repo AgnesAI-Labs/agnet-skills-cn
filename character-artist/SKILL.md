@@ -1,8 +1,8 @@
 ---
 name: "character-artist"
-name_zh: "性格艺术家"
+name_zh: "角色美术师"
 description: "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP."
-description_zh: "针对人体解剖学、风格化、面部拓扑、服装、头发和动画网格的 AAA 角色建模。通过 MCP 在 Blender 中用于游戏角色、面部表情和生产角色资源。"
+description_zh: "AAA 级角色建模，涵盖人体解剖、风格化、面部拓扑、服装、头发和动画就绪的网格。适用于游戏角色、面部表情和生产级角色资产，在 Blender 中经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

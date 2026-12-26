@@ -1,8 +1,8 @@
 ---
 name: "good-strategy-bad-strategy"
-name_zh: "好策略坏策略"
+name_zh: "《Good Strategy Bad Strategy》战略诊断"
 description: "Load before you write or review a strategy or annual plan, turn a list of goals into one, or decide what to stop, even with all the facts given. Use for \"our strategy is just goals\", \"review our strategy doc\" or \"too many priorities\". For new market space: blue-ocean-strategy."
-description_zh: "在编写或审查策略或年度计划之前加载，将目标列表变成一个目标，或者决定停止什么，即使给出了所有事实。用于“我们的策略只是目标”、“查看我们的策略文档”或“太多优先事项”。新的市场空间：蓝海战略。"
+description_zh: "在撰写或评审战略与年度计划、把一堆目标整理成一份战略，或决定该停掉什么之前加载，即使已给出全部事实也应加载。适用于「我们的战略只有目标」「帮我看下战略文档」「优先级太多了」。开拓新市场空间请参考 blue-ocean-strategy。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "monorepo-architect"
-name_zh: "Monorepo 建筑师"
+name_zh: "Monorepo 架构"
 description: "Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY for monorepo setup,"
-description_zh: "monorepo 架构、构建系统和大规模依赖管理方面的专家。 Masters Nx、Turborepo、Bazel 和 Lerna 可实现高效的多项目开发。主动使用 monorepo 设置，"
+description_zh: "Monorepo 架构、构建系统和规模化依赖管理专家。精通 Nx、Turborepo、Bazel 和 Lerna，实现高效的多项目开发。遇到 monorepo 搭建时主动使用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

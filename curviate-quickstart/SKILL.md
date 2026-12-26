@@ -1,8 +1,8 @@
 ---
 name: "curviate-quickstart"
-name_zh: "Curviate Quickstart"
+name_zh: "《Curviate》快速上手"
 description: "The first run: install the Curviate CLI, authenticate this machine with `curviate setup`, confirm with `curviate doctor`, connect a LinkedIn account, and prove the whole path works by reading the same profile live and then from the store. Use when Curviate is being set up for the first time, when `curviate` is not installed or not authenticated, when a command fails with a credential or account error, or when someone asks how to get started. Reads only: it issues no write of any kind."
-description_zh: "第一次运行：安装 Curviate CLI，使用“curviate setup”验证该计算机，使用“curviate doctor”确认，连接 LinkedIn 帐户，并通过实时读取相同的配置文件，然后从商店读取相同的配置文件来证明整个路径有效。当首次设置 Curviate 时、未安装“curviate”或未通过身份验证时、命令因凭据或帐户错误而失败时或者有人询问如何开始时使用。只读：它不发出任何类型的写入。"
+description_zh: "首次运行：安装 Curviate CLI、用 `curviate setup` 为本机认证、用 `curviate doctor` 确认、连接 LinkedIn 账号，并通过对同一份档案先实时读取再从存储读取来验证整条链路可用。适用于首次配置 Curviate、`curviate` 未安装或未认证、命令因凭证或账号错误而失败，或有人询问如何开始使用时。只读：不会发起任何写入。"
 author: "Curviate"
 version: "0.1.0"
 license: MIT

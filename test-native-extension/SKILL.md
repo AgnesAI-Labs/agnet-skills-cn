@@ -1,8 +1,8 @@
 ---
 name: "test-native-extension"
-name_zh: "测试本地人扩展"
+name_zh: "原生扩展结构预检"
 description: "Validate a third-party control repo across four automated layers plus one printed manual recipe. Layer 1 asserts native-source structure (Android getName() and iOS +moduleName to manifest nativeModule; @ReactMethod / RCT_EXPORT_METHOD to methods; no @ReactModule) plus load/init readiness (ReactPackage public no-arg constructor, iOS [cls new] no-arg init, requiresMainQueueSetup NO, non-throwing eager construction), so launch-time crashes surface before any build. Layer 2 validates the committed `./manifest.json` against the ppmplugin-format rules. Layer 3 asserts request/response/error-code agreement across native and PCF. Layer 4 compiles the PCF (auto-skipped if absent). Layer 5 prints a device end-to-end recipe. Native compile belongs to /build-android-binary and /build-ios-binary — this is the cheap structural pre-flight before those slow builds. Reports pass/fail per layer with a fix hint and updates .extension-state.md."
-description_zh: "跨四个自动化层和一个打印的手动配方验证第三方控制存储库。第 1 层断言本机源结构（Android getName() 和 iOS +moduleName 来清单 nativeModule；@ReactMethod / RCT_EXPORT_METHOD 到方法；没有 @ReactModule）加上加载/初始化准备（ReactPackage 公共无参数构造函数，iOS [cls new] 无参数初始化，requireMainQueueSetup NO，非抛出急切构造），因此启动时会在任何构建之前崩溃。第 2 层根据 ppmplugin 格式规则验证提交的“./manifest.json”。第 3 层断言本机和 PCF 之间的请求/响应/错误代码一致。第 4 层编译 PCF（如果不存在则自动跳过）。第 5 层打印设备端到端配方。…"
+description_zh: "通过四个自动化层级加一份打印版手工步骤，校验第三方控件仓库。第 1 层检查原生源码结构（Android 的 getName() 与 iOS 的 +moduleName 对应 manifest nativeModule；@ReactMethod / RCT_EXPORT_METHOD 对应 methods；不得使用 @ReactModule），并检查加载/初始化就绪性（ReactPackage 公开无参构造函数、iOS 的 [cls new] 无参初始化、requiresMainQueueSetup 为 NO、急加载构造不抛异常），从而在构建前暴露启动期崩溃。第 2 层按 ppmplugin-format 规则校验已提交的 `./manifest.json`。第 3 层检查 native 与 PCF 之间请求/响应/错误码的一致性。第 4 层编译 PCF（缺失时自动跳过）。第 5 层打印设备端到端操作步骤。原生编译属于 /build-android-binary 和 /build-ios-binary——本技能是这些耗时构建之前的轻量结构预检。按层汇报通过/失败并附修复提示，同时更新 .extension-state.md。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

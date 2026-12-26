@@ -1,8 +1,8 @@
 ---
 name: "metabolomics-workbench-database"
-name_zh: "Metabolomics 工作台数据库"
+name_zh: "Metabolomics Workbench 数据库"
 description: "Access NIH Metabolomics Workbench via REST API (4,200+ studies). Query metabolites, RefMet nomenclature, MS/NMR data, m/z searches, study metadata, for metabolomics and biomarker discovery."
-description_zh: "通过 REST API 访问 NIH 代谢组学工作台（4,200 多项研究）。查询代谢物、RefMet 命名法、MS/NMR 数据、m/z 搜索、研究元数据，以进行代谢组学和生物标志物发现。"
+description_zh: "通过 REST API 访问 NIH Metabolomics Workbench（4,200+ 项研究）。查询代谢物、RefMet 命名、MS/NMR 数据、m/z 搜索和研究元数据，用于代谢组学和生物标志物发现。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

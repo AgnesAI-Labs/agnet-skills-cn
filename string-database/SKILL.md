@@ -1,8 +1,8 @@
 ---
 name: "string-database"
-name_zh: "字符串数据库"
+name_zh: "《STRING》蛋白质互作数据库"
 description: "Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichment, interaction discovery, 5000+ species, for systems biology."
-description_zh: "查询 STRING API 以了解蛋白质-蛋白质相互作用（59M 蛋白质，20B 相互作用）。网络分析、GO/KEGG 富集、相互作用发现、5000 多个物种，适用于系统生物学。"
+description_zh: "查询 STRING API 获取蛋白质-蛋白质相互作用（5900 万蛋白质、200 亿相互作用）。支持网络分析、GO/KEGG 富集、相互作用发现，覆盖 5000+ 物种，用于系统生物学。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

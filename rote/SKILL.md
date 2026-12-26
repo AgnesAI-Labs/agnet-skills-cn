@@ -1,8 +1,8 @@
 ---
 name: "rote"
-name_zh: "死记硬背"
+name_zh: "rote 技能编译流水线"
 description: "Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in the loop, then serve it back to Claude as an MCP tool. Use when: rote, compile this skill, turn this skill into a workflow, make this skill deterministic, make this skill cheaper or faster, harden this skill for production, run this skill as a background job."
-description_zh: "将经过验证的代理技能（SKILL.md 加参考）编译成确定性管道，该管道在循环中无需 LLM 即可运行，然后将其作为 MCP 工具返回给 Claude。使用时机：死记硬背、编译该技能、将该技能转变为工作流程、使该技能具有确定性、使该技能更便宜或更快、强化该技能以用于生产、将该技能作为后台作业运行。"
+description_zh: "把经过验证的智能体技能（一个 SKILL.md 及其参考文档）编译为无需 LLM 参与的确定性流水线，再作为 MCP 工具提供给 Claude。适用于：rote、compile this skill、turn this skill into a workflow、make this skill deterministic、make this skill cheaper or faster、harden this skill for production、run this skill as a background job。"
 author: "trevhud"
 version: "0.12.1"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "legacy-modernizer"
-name_zh: "遗产现代化者"
+name_zh: "遗留系统现代化"
 description: "Designs incremental migration strategies, identifies service boundaries, produces dependency maps and migration roadmaps, and generates API facade designs for aging codebases. Use when modernizing legacy systems, implementing strangler fig pattern or branch by abstraction, decomposing monoliths, upgrading frameworks or languages, or reducing technical debt without disrupting business operations."
-description_zh: "设计增量迁移策略，识别服务边界，生成依赖关系图和迁移路线图，并为老化的代码库生成 API 外观设计。在对遗留系统进行现代化改造、通过抽象实现扼杀图模式或分支、分解单体、升级框架或语言或在不中断业务运营的情况下减少技术债务时使用。"
+description_zh: "为老化代码库设计渐进式迁移策略、识别服务边界、产出依赖图和迁移路线图，并生成 API facade 设计。适用于现代化遗留系统、实施绞杀者模式（strangler fig）或抽象分支（branch by abstraction）、拆分单体、升级框架或语言，以及在不影响业务运营的前提下减少技术债时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

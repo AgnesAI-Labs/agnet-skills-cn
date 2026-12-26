@@ -1,8 +1,8 @@
 ---
 name: "premium-web-design"
-name_zh: "溢价网页设计"
+name_zh: "高端网页设计"
 description: "Create premium, Awwwards-quality website designs as React (.jsx) components that look like they were built by a top-tier agency charging $50k+ per project. Use this skill whenever the user asks for a website, landing page, portfolio, or web component that should look expensive, premium, luxury, editorial, high-end, or agency-quality. Also trigger when the user mentions Awwwards, FWA, award-winning design, or references brands like Apple, Aesop, Bottega Veneta, Stripe, or any luxury/fashion/design-forward brand. Trigger when the user says things like \"make it look professional\", \"make it look expensive\", \"I want it to look really good\", \"high quality design\", \"not generic\", or expresses dissatisfaction with typical AI-generated website aesthetics. Do NOT trigger for dashboards, admin panels, internal tools, or functional UI where aesthetics are secondary to utility — the standard frontend-design skill handles those."
-description_zh: "创建优质、Awwwards 质量的网站设计作为 React (.jsx) 组件，看起来像是由顶级机构构建的，每个项目收费超过 5 万美元。每当用户请求看起来昂贵、优质、奢华、社论、高端或代理质量的网站、登陆页面、产品组合或 Web 组件时，请使用此技能。当用户提到 Awwwards、FWA、获奖设计或引用 Apple、Aesop、Bottega Veneta、Stripe 或任何奢侈品/时尚/设计前沿品牌等品牌时也会触发。当用户说出“让它看起来专业”、“让它看起来昂贵”、“我希望它看起来非常好”、“高质量设计”、“不通用”或对典型的人工智能生成的网站美学表示不满时触发。不要触发仪表板、管理面板、内部工具或功能性 UI，其中美观性次于实用性 — 标准前端设计技能可以处理这些问题。"
+description_zh: "创建达到 Awwwards 水准的高端网站设计，以 React（.jsx）组件形式交付，效果如同顶级代理商每个项目收费 5 万美元以上的作品。只要用户需要看起来昂贵、高级、奢华、杂志风、高端或具代理商水准的网站、落地页、作品集或 Web 组件，就使用本技能。用户提到 Awwwards、FWA、获奖设计，或引用 Apple、Aesop、Bottega Veneta、Stripe 等品牌，或任何奢华/时尚/设计导向品牌时也应触发。当用户说“make it look professional”“make it look expensive”“I want it to look really good”“high quality design”“not generic”，或对典型的 AI 生成网站审美表达不满时触发。不要用于仪表盘、管理后台、内部工具或美观让位于功能的功能性 UI——这类需求由标准 frontend-design 技能处理。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

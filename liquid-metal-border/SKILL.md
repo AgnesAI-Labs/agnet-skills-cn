@@ -1,8 +1,8 @@
 ---
 name: "liquid-metal-border"
-name_zh: "液体金属边界"
+name_zh: "液态金属边框"
 description: "Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active, selected, hover, focus, or premium border; when implementing the MetalFx component from metal.jakubantalik.com; or when troubleshooting its presets, themes, strength, glow, reflections, sizing, radius, animation, accessibility, SSR, or performance."
-description_zh: "使用 React `metal-fx` 包添加和调整动画液态金属 WebGL 边框。当按钮、图标控件、芯片、选项卡、卡片或选定表面需要金属活动、选定、悬停、焦点或高级边框时使用；当实现来自 metal.jakubantalik.com 的 MetalFx 组件时；或者在对其预设、主题、强度、发光、反射、大小、半径、动画、可访问性、SSR 或性能进行故障排除时。"
+description_zh: "用 React 的 metal-fx 包添加并调节动画液态金属 WebGL 边框。适用于按钮、图标控件、标签、标签页、卡片或选中表面需要金属质感的活动、选中、悬停、聚焦或高端边框时；实现来自 metal.jakubantalik.com 的 MetalFx 组件时；或排查其预设、主题、强度、辉光、反射、尺寸、圆角、动画、无障碍、SSR 或性能问题时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

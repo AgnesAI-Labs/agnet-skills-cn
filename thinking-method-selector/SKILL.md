@@ -1,8 +1,8 @@
 ---
 name: "thinking-method-selector"
-name_zh: "思考方法选择器"
+name_zh: "思维方法选择"
 description: "Use when the user describes a problem, decision or stuck situation but names no method: \"how should I approach this?\", \"help me think this through\", \"we can't decide\", \"where do I start?\". Picks the best-fit thinking method and runs it. Skip for plain execution tasks or when a method is named."
-description_zh: "当用户描述问题、决定或陷入困境但没有指定方法时使用：“我应该如何处理这个问题？”，“帮助我思考这个问题”，“我们无法决定”，“我从哪里开始？”。选择最适合的思维方法并运行它。跳过普通执行任务或命名方法时。"
+description_zh: "当用户描述了问题、决策或卡住的处境但没有指定方法时使用：\"how should I approach this?\"、\"help me think this through\"、\"we can't decide\"、\"where do I start?\"。挑选最契合的思维方法并加以执行。对单纯的执行任务，或用户已指定方法的情况跳过。"
 author: "ysskrishna"
 version: "2026.10.5"
 license: MIT

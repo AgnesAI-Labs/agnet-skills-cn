@@ -1,8 +1,8 @@
 ---
 name: "zinc-database"
-name_zh: "锌数据库"
+name_zh: "《ZINC》化合物数据库"
 description: "Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for docking, analog discovery, for virtual screening and drug discovery."
-description_zh: "访问 ZINC（超过 2.3 亿可购买化合物）。通过 ZINC ID/SMILES 搜索、相似性搜索、用于对接的 3D 就绪结构、模拟发现、虚拟筛选和药物发现。"
+description_zh: "访问 ZINC（2.3 亿+ 可购买化合物）。按 ZINC ID 或 SMILES 搜索，进行相似性搜索，获取可直接用于对接的 3D 结构、类似物发现，用于虚拟筛选和药物研发。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

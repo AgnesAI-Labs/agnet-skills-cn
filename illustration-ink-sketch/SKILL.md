@@ -1,8 +1,8 @@
 ---
 name: "illustration-ink-sketch"
-name_zh: "插画墨水素描"
+name_zh: "墨水速写插画"
 description: "Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. Identified by thick black brush-pen outlines that swell and taper and break into separate strokes, loose marker-and-watercolour fills that slip past the line, diagonal hatching instead of solid shadow, huge googly eyes with two specular dots, and stray ink hairs and flecks, in tomato red, leaf green, sunflower yellow, sky blue and teal on white. Covers palette, brush numbers, mascot construction (eyes, blush, mouths, 3-finger hands), props, ground patches and a tested, seeded brush kit. Use when asked for ink sketch, hand-drawn, brush pen, sketchy, doodle, marker or watercolour-cartoon illustrations, googly-eyed mascots or critters, playful empty states, onboarding, 404 or error pages, loading states, blog headers, feature spots or marketing cards."
-description_zh: "将手绘卡通动物和生物绘制为 SVG 卡 (480x360)，每张卡都表现出一种编码或设计理念。其特点是粗大的黑色毛笔轮廓，膨胀、逐渐变细，并分成单独的笔画，松散的记号笔和水彩填充，滑过线条，对角线阴影而不是实心阴影，带有两个镜面圆点的巨大的眼睛，以及杂散的墨毛和斑点，颜色为白色上的番茄红、叶绿、向日葵黄、天蓝色和青色。涵盖调色板、画笔编号、吉祥物结构（眼睛、腮红、嘴巴、三指手）、道具、地面补丁和经过测试的种子画笔套件。当需要墨水素描、手绘、毛笔、粗略、涂鸦、标记或水彩卡通插图、瞪大眼睛的吉祥物或小动物、俏皮的空状态、入门、404 或错误页面、加载状态、博客标题、特色点或营销卡时使用。"
+description_zh: "以手绘墨水速写风格把卡通小生物和拟人化物体绘制为 SVG 卡片（480x360），每一个都在演绎一个编程或设计点子。特征：粗细变化并会断成独立笔触的黑色毛笔描边，随意且溢出线外的马克笔与水彩填色，用斜向排线代替实心阴影，带两个高光点的巨大圆瞪眼，以及零散的墨丝和墨点，配色为番茄红、叶绿、向日葵黄、天蓝和青色，置于白底之上。涵盖配色、笔刷数值、吉祥物构造（眼睛、腮红、嘴、三指手）、道具、地面色块，以及一个经过测试的带种子笔刷工具包。适用于用户需要墨水速写、手绘、毛笔、草图感、涂鸦、马克笔或水彩卡通插画、圆瞪眼吉祥物或小生物、俏皮的空状态、引导、404 或错误页、加载状态、博客头图、功能点睛图或营销卡片。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

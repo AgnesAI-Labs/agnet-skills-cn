@@ -1,8 +1,8 @@
 ---
 name: "blender-modeler"
-name_zh: "Blender 模型师"
+name_zh: "《Blender》建模师"
 description: "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP."
-description_zh: "核心 Blender 建模专家，用于编辑模式、修改器、集合、精确建模和场景组织。通过 MCP 在 Blender 中用于一般 3D 建模、遮盖、清理、非破坏性工作流程和场景结构。"
+description_zh: "Blender 核心建模专家，负责 Edit Mode、修改器、集合、精细建模和场景组织。适用于通用 3D 建模、体块搭建、清理、非破坏性工作流和 Blender 中的场景结构，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "genre-strategy-sim"
-name_zh: "流派策略模拟"
+name_zh: "策略模拟品类"
 description: "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender."
-description_zh: "Blender 中的策略、RTS、回合制策略、塔防、MOBA、城市建设、殖民地模拟和模拟游戏的艺术指导。"
+description_zh: "为策略、RTS、回合制策略、塔防、MOBA、城市建造、殖民地模拟与模拟类游戏提供 Blender 美术指导。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "test-master"
-name_zh: "测试大师"
+name_zh: "测试工程与策略"
 description: "Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test plans and defect reports across functional, performance, and security testing disciplines. Use when writing unit tests, integration tests, or E2E tests; creating test strategies or automation frameworks; analyzing coverage gaps; performance testing with k6 or Artillery; security testing with OWASP methods; debugging flaky tests; or working on QA, regression, test automation, quality gates, shift-left testing, or test maintenance."
-description_zh: "生成测试文件，创建模拟策略，分析代码覆盖率，设计测试架构，并生成跨功能、性能和安全测试学科的测试计划和缺陷报告。在编写单元测试、集成测试或 E2E 测试时使用；创建测试策略或自动化框架；分析覆盖范围差距；使用 k6 或 Artillery 进行性能测试；使用 OWASP 方法进行安全测试；调试不稳定的测试；或者从事 QA、回归、测试自动化、质量门、左移测试或测试维护工作。"
+description_zh: "生成测试文件、制定 mock 策略、分析代码覆盖率、设计测试架构，并产出覆盖功能、性能与安全测试领域的测试计划和缺陷报告。适用于编写单元测试、集成测试或 E2E 测试；创建测试策略或自动化框架；分析覆盖率缺口；用 k6 或 Artillery 做性能测试；用 OWASP 方法做安全测试；排查不稳定测试；或处理 QA、回归测试、测试自动化、质量门禁、测试左移和测试维护。"
 author: "https://github.com/Jeffallan"
 version: "1.1.1"
 license: MIT

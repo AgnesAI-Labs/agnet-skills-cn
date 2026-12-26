@@ -1,8 +1,8 @@
 ---
 name: "build-mac-app-with-threejs"
-name_zh: "构建麦克应用 Three.js"
+name_zh: "《Three.js》Mac 应用构建"
 description: "Build a native SwiftUI Mac app that hosts a three.js scene in a WKWebView, the way Andon (a Mac smart-home app that shows the whole home as a live 3D model) was built with Claude Code. Covers the Swift package layout (core library, app target, probe tool, tests), bundling the web engine and serving it through a custom URL scheme, a JSON bridge in both directions with a written contract, a demo dataset so the engine runs with no app and no devices, state that flows one way, rendering nothing when idle, building the .app with a script, swift test plus a headless browser check, and reusing the same engine on a website. Use when someone wants a Mac app with a 3D view, three.js or WebGL inside SwiftUI, a WKWebView bridge, \"turn my web 3D scene into a Mac app\", or a native shell around a web engine."
-description_zh: "构建一个本机 SwiftUI Mac 应用程序，在 WKWebView 中托管 Three.js 场景，就像使用 Claude Code 构建 Andon（一款将整个房屋显示为实时 3D 模型的 Mac 智能家居应用程序）一样。涵盖 Swift 包布局（核心库、应用程序目标、探测工具、测试）、捆绑 Web 引擎并通过自定义 URL 方案提供服务、带有书面合同的双向 JSON 桥、演示数据集，以便引擎在没有应用程序和设备的情况下运行、单向流动的状态、空闲时不渲染任何内容、使用脚本构建 .app、快速测试加上无头浏览器检查，以及在网站上重用相同的引擎。当有人想要一个带有 3D 视图、SwiftUI 内的 Three.js 或 WebGL、WKWebView 桥、“将我的 Web 3D 场景变成 Mac 应用程序”或围绕 Web 引擎的本机 shell 的 Mac 应用程序时使用。"
+description_zh: "构建一个原生 SwiftUI Mac 应用，在 WKWebView 中托管 three.js 场景，就像 Andon（一款把整个家显示为实时 3D 模型的 Mac 智能家居应用）借助 Claude Code 构建那样。涵盖 Swift 包结构（核心库、应用目标、探测工具、测试）、打包 Web 引擎并通过自定义 URL scheme 提供服务、两个方向且带书面契约的 JSON 桥接、让引擎在没有应用和设备时也能运行的演示数据集、单向流动的状态、空闲时不渲染、用脚本构建 .app、swift test 加无头浏览器检查，以及在网站上复用同一引擎。适用于用户想要带 3D 视图的 Mac 应用、在 SwiftUI 中嵌入 three.js 或 WebGL、WKWebView 桥接，或说“turn my web 3D scene into a Mac app”、想为 Web 引擎套原生外壳时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

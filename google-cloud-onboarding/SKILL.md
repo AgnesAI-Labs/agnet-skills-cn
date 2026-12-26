@@ -1,8 +1,8 @@
 ---
 name: "google-cloud-onboarding"
-name_zh: "Google 云入职"
+name_zh: "《Google Cloud》入门"
 description: "Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project management, CLI installation, and deploying a first resource."
-description_zh: "指导开发人员完成 Google Cloud 上的第一步，包括帐户创建、结算设置、项目管理、CLI 安装和部署第一个资源。"
+description_zh: "引导开发者完成 Google Cloud 的初始步骤，涵盖账号创建、结算设置、项目管理、CLI 安装，以及部署第一个资源。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

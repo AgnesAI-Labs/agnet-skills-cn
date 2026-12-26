@@ -1,8 +1,8 @@
 ---
 name: "generate-ppmplugin-manifest"
-name_zh: "生成 Ppmplugin 明显的"
+name_zh: "生成 .ppmplugin 清单"
 description: "Validate, reconcile to the chosen target(s), and stage the `manifest.json` for a `.ppmplugin` bundle. In the normal flow the committed `./manifest.json` already exists (authored by /generate-native-extension), so this stage reads it, runs the plugin's upload-compatibility checks locally as a pre-flight gate (name regex, canonical prefix, known incompatible names, method and identifier shapes), reconciles `entrypoints` down to the platform(s) you ship, and writes the gitignored staged copy `ppmplugin/staging/manifest.json` that /assemble-ppmplugin zips. If no committed manifest exists (a hand-authored module) it falls back to deriving every field from the class name and Android module source, writing both the committed file and the staged copy. No toolchain — pure read, validate, write. Target-aware. Run after the native module exists, before the build skills."
-description_zh: "验证、协调所选目标，并为“.ppmplugin”包暂存“manifest.json”。 In the normal flow the committed `./manifest.json` already exists (authored by /generate-native-extension), so this stage reads it, runs the plugin's upload-compatibility checks locally as a pre-flight gate (name regex, canonical prefix, known incompatible names, method and identifier shapes), reconciles `entrypoints` down to the platform(s) you ship, an…"
+description_zh: "为 `.ppmplugin` 包校验 `manifest.json`、对齐所选目标平台并暂存。正常流程中已提交的 `./manifest.json` 已存在（由 /generate-native-extension 生成），因此本阶段会读取它，在本地运行插件的上传兼容性检查作为预检关卡（名称正则、规范前缀、已知不兼容名称、方法和标识符形态），把 `entrypoints` 对齐到实际发布的平台，并写出被 gitignore 忽略的暂存副本 `ppmplugin/staging/manifest.json` 供 /assemble-ppmplugin 打包。若不存在已提交的清单（手工编写的模块），则回退为从类名和 Android 模块源码推导所有字段，同时写出已提交文件和暂存副本。无需工具链——纯读取、校验、写入。能感知目标平台。在原生模块存在之后、构建技能之前运行。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

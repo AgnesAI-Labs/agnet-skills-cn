@@ -1,8 +1,8 @@
 ---
 name: "build-awwwards-quality-sites"
-name_zh: "构建 Awwwards 质量 Sites"
+name_zh: "《Awwwards》级网站构建"
 description: "Art-direct and implement distinctive, motion-rich marketing, editorial, portfolio, and landing websites with original reference-inspired imagery, standout heroes, GSAP choreography, one smooth-scroll engine, optional Three.js shaders, honest icon and logo sourcing, photo avatars, accessibility, and performance safeguards. Use when a user asks for an Awwwards-quality, premium, cinematic, interactive, high-concept, or motion-led website, or explicitly requests this visual and motion system."
-description_zh: "艺术指导并实施独特、动感十足的营销、社论、作品集和登陆网站，其中包括原始参考灵感图像、杰出英雄、GSAP 编排、一个平滑滚动引擎、可选的 Three.js 着色器、诚实的图标和徽标来源、照片头像、可访问性和性能保障。当用户请求获得 Awwwards 品质、优质、电影、交互式、高概念或运动主导的网站，或明确请求此视觉和运动系统时使用。"
+description_zh: "艺术指导并实现独特、富动效的营销、编辑、作品集和落地网站，包含受参考启发的原创图像、出众的主视觉、GSAP 编排、单一平滑滚动引擎、可选 Three.js 着色器、诚实的图标与标志来源、真实照片头像、无障碍和性能保障。适用于用户要求 Awwwards 水准、高端、电影感、可交互、高概念或以动效为主导的网站，或明确要求这套视觉与动效系统时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

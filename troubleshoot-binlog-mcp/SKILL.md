@@ -1,8 +1,8 @@
 ---
 name: "troubleshoot-binlog-mcp"
-name_zh: "排错 Binlog MCP"
+name_zh: "Binlog MCP 启动排查"
 description: "Diagnose dotnet-msbuild binlog MCP startup failures. USE FOR: CONNECTION_CLOSED, binlog server won't connect, missing binlog tools, Microsoft.AITools.BinlogMcp not found, dnx launch errors. Checks workspace SDK, feeds, and source mapping without bypassing policy. DO NOT USE FOR: errors inside a binlog (use binlog-failure-analysis), capturing binlogs (use binlog-generation), unrelated MCP servers."
-description_zh: "诊断 dotnet-msbuild binlog MCP 启动失败。用于：CONNECTION_CLOSED、binlog 服务器无法连接、缺少 binlog 工具、未找到 Microsoft.AITools.BinlogMcp、dnx 启动错误。在不绕过策略的情况下检查工作区 SDK、源和源映射。请勿用于：binlog 内的错误（使用 binlog-failure-analysis）、捕获 binlog（使用 binlog- Generation）、不相关的 MCP 服务器。"
+description_zh: "诊断 dotnet-msbuild binlog MCP 的启动失败。适用：CONNECTION_CLOSED、binlog server 无法连接、缺少 binlog 工具、找不到 Microsoft.AITools.BinlogMcp、dnx 启动错误。在不绕过策略的前提下检查工作区 SDK、feed 与源映射。不适用于：binlog 内部的错误（改用 binlog-failure-analysis）、捕获 binlog（改用 binlog-generation）、无关的 MCP 服务器。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

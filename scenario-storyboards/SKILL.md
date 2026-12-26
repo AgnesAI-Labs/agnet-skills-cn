@@ -1,8 +1,8 @@
 ---
 name: "scenario-storyboards"
-name_zh: "Scenario 分镜"
+name_zh: "《Scenario》分镜与漫画"
 description: "Use when a story must unfold across a sequence of Scenario images: a comic page or strip, manga or webtoon panels, a children's storybook, a film, game, or ad storyboard, animatic pre-viz frames, or any shot list where the same characters and world must persist from panel to panel and dialogue must stay legible. Keywords: storyboard, comic, panel, sequential art, storybook, shot list, pre-viz, animatic, scene to scene, character consistency."
-description_zh: "当故事必须在一系列场景图像中展开时使用：漫画页或连环画、漫画或网络漫画面板、儿童故事书、电影、游戏或广告故事板、动画预览帧或任何镜头列表，其中相同的角色和世界必须在各个面板中持续存在，并且对话必须保持清晰。关键词：故事板、漫画、面板、连续艺术、故事书、镜头列表、预览版、动画、场景到场景、角色一致性。"
+description_zh: "当一个故事需要在多张 Scenario 图片中展开时使用：漫画页或条漫、日漫或韩漫分格、儿童故事书、电影/游戏/广告分镜、动态分镜预演帧，或任何要求在分格之间保持相同角色和世界观、且对白清晰可读的镜头脚本。关键词：分镜、漫画、分格、叙事漫画、故事书、镜头清单、预演、动态分镜、场景衔接、角色一致性。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

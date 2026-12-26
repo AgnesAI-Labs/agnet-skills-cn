@@ -1,8 +1,8 @@
 ---
 name: "strategy-red-team"
-name_zh: "策略红色团队"
+name_zh: "战略红队审查"
 description: "Red-team a PRD, roadmap, or strategy by attacking its load-bearing assumptions before reality does. Steelmans then attacks each claim, ranks failure modes by impact × likelihood × cheapness-to-test, and returns the cheapest test and kill criteria for each. Use when stress-testing a plan, pressure-testing a strategy, challenging assumptions, or preparing a doc for executive review."
-description_zh: "通过在现实发生之前攻击其承载假设来对 PRD、路线图或策略进行红队化。然后，Steelmans 对每项主张进行攻击，根据影响 × 可能性 × 测试成本对故障模式进行排名，并返回每项最便宜的测试和终止标准。在对计划进行压力测试、对策略进行压力测试、质疑假设或准备文档以供执行审查时使用。"
+description_zh: "对 PRD、路线图或战略做红队审查：抢在现实之前攻击它的承重假设。先为每条论断建立最强论证（steelman），再逐条攻击，按影响 × 概率 × 验证成本给失效模式排序，并给出每项最省钱的验证方式和止损标准（kill criteria）。适用于压力测试一个计划、检验战略、挑战假设，或准备提交高管评审的文档。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

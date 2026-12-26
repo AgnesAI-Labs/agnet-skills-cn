@@ -1,8 +1,8 @@
 ---
 name: "ablation-planner"
-name_zh: "消融规划器"
+name_zh: "消融实验规划"
 description: "Use when main results pass result-to-claim (claim_supported=yes or partial) and ablation studies are needed for paper submission."
-description_zh: "当主要结果通过结果到声明（claim_supported=yes 或部分）并且需要消融研究来提交论文时使用。"
+description_zh: "当主要结果通过 result-to-claim（claim_supported=yes 或 partial）且论文投稿需要补做消融实验时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

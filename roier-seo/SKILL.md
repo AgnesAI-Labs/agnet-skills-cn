@@ -1,8 +1,8 @@
 ---
 name: "roier-seo"
-name_zh: "Roier SEO"
+name_zh: "《Roier》SEO 技术 SEO 审计"
 description: "Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/performance/accessibility scores, and automatically implements fixes for meta tags, structured data, Core Web Vitals, and accessibility issues."
-description_zh: "技术 SEO 审核员和修复者。在网站或本地开发服务器上运行 Lighthouse/PageSpeed 审核，分析 SEO/性能/可访问性分数，并自动修复元标记、结构化数据、核心网络生命和可访问性问题。"
+description_zh: "技术 SEO 审计与修复工具。对网站或本地开发服务器运行 Lighthouse/PageSpeed 审计，分析 SEO/性能/无障碍评分，并自动修复 meta 标签、结构化数据、Core Web Vitals 和无障碍问题。"
 author: "Kemeny Studio"
 version: "1.0.0"
 license: MIT

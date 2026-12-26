@@ -1,8 +1,8 @@
 ---
 name: "obviously-awesome"
-name_zh: "显然太棒了"
+name_zh: "《Obviously Awesome》产品定位"
 description: "Load before you decide what a product is, who it is for or what to compare it with, pick its market category, or review its positioning, even with all the facts given. Use for \"people don't understand what we do\", \"how are we different\". Writing website copy: storybrand-messaging."
-description_zh: "在您决定产品是什么、它的用途或与什么进行比较、选择其市场类别或审查其定位之前加载，即使已给出所有事实。用于“人们不明白我们做什么”、“我们有何不同”。编写网站文案：storybrand-messaging。"
+description_zh: "在确定一个产品是什么、面向谁、和什么作比较，选择它的市场品类，或评审其定位之前加载，即使已给出全部事实也应加载。适用于「人们看不懂我们是做什么的」「我们有什么不同」。撰写网站文案请参考 storybrand-messaging。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

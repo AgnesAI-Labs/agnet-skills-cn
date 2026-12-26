@@ -1,8 +1,8 @@
 ---
 name: "genre-survival"
-name_zh: "流派生存"
+name_zh: "生存品类"
 description: "Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes."
-description_zh: "Blender 中生存和生存恐怖游戏空间的艺术指导，强调资源道具、制作可读性和紧张路线。"
+description_zh: "为生存与生存恐怖类游戏场景提供 Blender 美术指导，强调资源道具、合成材料辨识度与营造紧张感的路线。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

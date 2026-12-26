@@ -1,8 +1,8 @@
 ---
 name: "the-fool"
-name_zh: "傻瓜"
+name_zh: "批判性质疑"
 description: "Use when challenging ideas, plans, decisions, or proposals using structured critical reasoning. Invoke to play devil's advocate, run a pre-mortem, red team, or audit evidence and assumptions."
-description_zh: "当使用结构化批判性推理质疑想法、计划、决策或建议时使用。呼吁扮演唱反调的角色、进行事前分析、红队或审计证据和假设。"
+description_zh: "用结构化的批判性推理来挑战想法、计划、决策或提案时使用。调用场景：扮演魔鬼代言人（devil's advocate）、做事前验尸（pre-mortem）、开展红队推演，或审查证据与假设。"
 author: "https://github.com/Jeffallan"
 version: "1.0.0"
 license: MIT

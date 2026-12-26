@@ -1,8 +1,8 @@
 ---
 name: "tradeoff-analysis"
-name_zh: "Tradeoff 分析"
+name_zh: "权衡分析"
 description: "Use for tradeoff analysis, or when the user must pick between concrete options: \"A or B?\", \"which library should we use?\", \"build vs buy\", \"compare these approaches\". Scores options on weighted criteria, tests sensitivity and reversibility. Skip for open ideation or single-option reviews."
-description_zh: "用于权衡分析，或者当用户必须在具体选项之间进行选择时：“A 还是 B？”、“我们应该使用哪个库？”、“构建与购买”、“比较这些方法”。根据加权标准对选项进行评分，测试敏感性和可逆性。跳过开放式构思或单选项评论。"
+description_zh: "用于权衡分析，或当用户必须从具体选项中做选择时：\"A or B?\"、\"which library should we use?\"、\"build vs buy\"、\"compare these approaches\"。按加权标准给选项打分，并测试敏感性与可逆性。开放式头脑风暴或单方案评审时跳过。"
 author: "ysskrishna"
 version: "2026.10.5"
 license: MIT

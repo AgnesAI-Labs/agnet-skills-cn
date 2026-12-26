@@ -1,8 +1,8 @@
 ---
 name: "scenario-blender-uv-baking"
-name_zh: "Scenario Blender Uv 烘焙"
+name_zh: "《Scenario》Blender UV 展开与烘焙"
 description: "Use when UV unwrapping, placing seams, straightening or packing UVs, setting texel density, laying out UDIMs or mirrored UVs, or baking normal, AO, curvature, ID or displacement maps from a sculpt or high poly onto a low poly or retopo in Blender, including Multires bakes. Also when a bake has black or inverted patches, flat areas, cracks, seams, wavy lines or AO ghosts, bpy.ops.object.bake returns CANCELED, or uv.unwrap silently fails."
-description_zh: "在 UV 展开、放置接缝、拉直或打包 UV、设置纹素密度、布置 UDIM 或镜像 UV，或在 Blender 中将法线、AO、曲率、ID 或置换贴图从雕刻或高多边形烘焙到低多边形或重拓扑（包括 Multires 烘焙）时使用。此外，当烘焙有黑色或倒置斑块、平坦区域、裂缝、接缝、波浪线或 AO 重影时，bpy.ops.object.bake 返回 CANCELED，或者 uv.unwrap 默默失败。"
+description_zh: "当要在 Blender 中展开 UV、布置接缝、拉直或打包 UV、设定纹素密度、排布 UDIM 或镜像 UV，或从雕刻/高模向低模或重拓扑烘焙 normal、AO、curvature、ID 或置换贴图（包括 Multires 烘焙）时使用。也适用于烘焙出现黑块或反相块、平坦色块、裂缝、接缝、波浪线或 AO 残影，bpy.ops.object.bake 返回 CANCELED，或 uv.unwrap 静默失败的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

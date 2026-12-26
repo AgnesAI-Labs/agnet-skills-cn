@@ -1,8 +1,8 @@
 ---
 name: "rag-milvus"
-name_zh: "RAG 米尔武斯"
+name_zh: "《Milvus》检索"
 description: "Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. Use when implementing semantic search, metadata-filtered RAG, repeatable ingestion, or moving a local retrieval experiment to a server."
-description_zh: "使用 Milvus 和 Milvus Lite 构建和评估持久文档检索。在实现语义搜索、元数据过滤 RAG、可重复摄取或将本地检索实验移动到服务器时使用。"
+description_zh: "使用 Milvus 和 Milvus Lite 构建并评估持久的文档检索。适用于实现语义搜索、带元数据过滤的 RAG、可重复的摄入流程，或把本地检索实验迁移到服务器时。"
 author: "Cheney Zhang"
 version: "1.0.0"
 license: MIT

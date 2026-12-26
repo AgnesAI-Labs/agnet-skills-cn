@@ -1,8 +1,8 @@
 ---
 name: "aws-penetration-testing"
-name_zh: "AWS 渗透测试"
+name_zh: "《AWS》渗透测试"
 description: "This skill should be used when the user asks to \"pentest AWS\", \"test AWS security\", \"enumerate IAM\", \"exploit cloud infrastructure\", \"AWS privilege escalation\", \"S3 bucket testing\", \"metadata SSRF\", \"Lambda exploitation\", or needs guidance on Amazon Web Services security assessment."
-description_zh: "当用户要求“渗透测试 AWS”、“测试 AWS 安全性”、“枚举 IAM”、“利用云基础设施”、“AWS 权限升级”、“S3 存储桶测试”、“元数据 SSRF”、“Lambda 利用”或需要有关 Amazon Web Services 安全评估的指导时，应使用此技能。"
+description_zh: "当用户提出 “pentest AWS”、“test AWS security”、“enumerate IAM”、“exploit cloud infrastructure”、“AWS privilege escalation”、“S3 bucket testing”、“metadata SSRF”、“Lambda exploitation”，或需要 Amazon Web Services 安全评估指导时使用。"
 author: "zebbern"
 version: "1.1"
 license: MIT

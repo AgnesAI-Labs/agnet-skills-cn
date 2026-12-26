@@ -1,8 +1,8 @@
 ---
 name: "idea-creator"
-name_zh: "想法创建器"
+name_zh: "研究创意生成"
 description: "Generate and rank research ideas given a broad direction. Use when user says \"找idea\", \"brainstorm ideas\", \"generate research ideas\", \"what can we work on\", or wants to explore a research area for publishable directions."
-description_zh: "在给定大方向的情况下产生并排序研究想法。当用户说“寻找想法”、“集思广益”、“产生研究想法”、“我们可以做什么”或想要探索一个研究领域以获取可发表的方向时使用。"
+description_zh: "给定宽泛方向，生成并排序研究 idea。当用户说 \"找idea\"、\"brainstorm ideas\"、\"generate research ideas\"、\"what can we work on\"，或想探索某个研究领域以找出可发表的方向时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

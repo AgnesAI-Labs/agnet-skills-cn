@@ -1,8 +1,8 @@
 ---
 name: "deepxiv"
-name_zh: "Deepxiv"
+name_zh: "《DeepXiv》论文检索阅读"
 description: "Search and progressively read open-access academic papers through DeepXiv. Use when the user wants layered paper access, section-level reading, trending papers, or DeepXiv-backed literature retrieval."
-description_zh: "通过 DeepXiv 搜索并逐步阅读开放获取的学术论文。当用户想要分层论文访问、章节级阅读、趋势论文或 DeepXiv 支持的文献检索时使用。"
+description_zh: "通过 DeepXiv 搜索并渐进阅读开放获取学术论文。当用户想要分层论文获取、按章节阅读、热门论文，或基于 DeepXiv 的文献检索时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

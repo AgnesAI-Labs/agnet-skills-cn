@@ -1,8 +1,8 @@
 ---
 name: "emerging-techniques-long-context"
-name_zh: "Emerging Techniques 长上下文"
+name_zh: "长上下文扩展"
 description: "Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ tokens), extending pre-trained models beyond original context limits, or implementing efficient positional encodings. Covers rotary embeddings, attention biases, interpolation methods, and extrapolation strategies for LLMs."
-description_zh: "使用 RoPE、YaRN、ALiBi 和位置插值技术扩展变压器模型的上下文窗口。在处理长文档（32k-128k+ 标记）、将预训练模型扩展到原始上下文限制之外或实现高效的位置编码时使用。涵盖法学硕士的旋转嵌入、注意力偏差、插值方法和外推策略。"
+description_zh: "使用 RoPE、YaRN、ALiBi 和位置插值等技术扩展 transformer 模型的上下文窗口。适用于处理长文档（32k-128k+ token）、将预训练模型扩展到原有上下文长度之外，或实现高效的位置编码。涵盖旋转嵌入、注意力偏置、插值方法以及 LLM 的外推策略。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

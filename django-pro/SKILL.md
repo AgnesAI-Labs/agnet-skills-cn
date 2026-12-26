@@ -1,8 +1,8 @@
 ---
 name: "django-pro"
-name_zh: "Django 亲"
+name_zh: "《Django》开发专家"
 description: "Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment."
-description_zh: "掌握 Django 5.x 的异步视图、DRF、Celery 和 Django Channels。通过适当的架构、测试和部署构建可扩展的 Web 应用程序。"
+description_zh: "掌握 Django 5.x，包括异步视图、DRF、Celery 和 Django Channels。构建架构合理、经过测试且可部署的可扩展 Web 应用。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

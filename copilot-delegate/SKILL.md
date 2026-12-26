@@ -1,8 +1,8 @@
 ---
 name: "copilot-delegate"
-name_zh: "副驾驶代表"
+name_zh: "《GitHub Copilot》代码委派"
 description: "Delegate a coding task to the GitHub Copilot CLI (`copilot`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Copilot - phrasings like \"have Copilot implement X\", \"delegate this to copilot\", \"run it through Copilot CLI\", or \"use copilot to implement/fix/refactor\" - or wants to run a queue of coding tasks through Copilot while staying the reviewer. DO NOT USE for tasks small enough to do inline, or when the user wants the code written directly without delegating."
-description_zh: "将编码任务委托给 GitHub Copilot CLI (`copilot`) 作为后台实现者，然后检查其差异并自行着陆。每当用户想要将实现工作委托给 Copilot 时（例如“让 Copilot 实现 X”、“将其委托给 copilot”、“通过 Copilot CLI 运行它”或“使用 copilot 来实现/修复/重构”）或想要通过 Copilot 运行编码任务队列并同时保持审阅者身份，请使用此选项。不要用于小到足以内联执行的任务，或者当用户希望直接编写代码而不委托时。"
+description_zh: "把编码任务委派给 GitHub Copilot CLI（`copilot`）作为后台实现者，然后自己审查其 diff 并落地。适用于用户想把实现工作交给 Copilot 时——例如「have Copilot implement X」「delegate this to copilot」「run it through Copilot CLI」「use copilot to implement/fix/refactor」——或想通过 Copilot 跑一批编码任务、自己保持审查者角色时。不适用于小到可以直接内联完成的任务，或用户要求直接写代码而不委派的场景。"
 author: "amElnagdy"
 version: "0.5.0"
 license: MIT

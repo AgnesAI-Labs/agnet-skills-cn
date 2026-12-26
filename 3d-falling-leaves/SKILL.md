@@ -1,8 +1,8 @@
 ---
 name: "3d-falling-leaves"
-name_zh: "3D 坠落叶子"
+name_zh: "3D 落叶动画"
 description: "Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for 3D autumn leaves or drifting foliage in Three.js and similar scenes; use falling-leaves for a 2D canvas overlay."
-description_zh: "使用实例化几何体、独立翻滚、耦合侧向漂移、共享风、场景遮挡和相机感知回收，在世界空间中构建可识别的落叶。用于 Three.js 中的 3D 秋叶或飘移树叶及类似场景；使用落叶进行 2D 画布覆盖。"
+description_zh: "使用实例化几何体在世界空间中构建可辨识的落叶，包含各自独立的翻滚、耦合的横向漂移、共享风力、场景遮挡和感知相机的回收机制。适用于 Three.js 中的 3D 秋叶或飘落枝叶；2D canvas 叠加层请使用 falling-leaves。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

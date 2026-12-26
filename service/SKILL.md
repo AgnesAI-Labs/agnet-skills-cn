@@ -1,8 +1,8 @@
 ---
 name: "service"
-name_zh: "服务"
+name_zh: "《Railway》服务管理"
 description: "Check service status, rename services, change service icons, link services, or create services with Docker images. For creating services with local code, prefer railway-new skill. For GitHub repo sources, use railway-new skill to create empty service then railway-environment skill to configure source."
-description_zh: "检查服务状态、重命名服务、更改服务图标、链接服务或使用 Docker 映像创建服务。要使用本地代码创建服务，首选铁路新技能。对于 GitHub 存储库源，使用铁路新技能创建空服务，然后使用铁路环境技能配置源。"
+description_zh: "查看服务状态、重命名服务、更改服务图标、关联服务，或用 Docker 镜像创建服务。用本地代码创建服务请优先使用 railway-new 技能；从 GitHub 仓库创建时，先用 railway-new 技能建一个空服务，再用 railway-environment 技能配置来源。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

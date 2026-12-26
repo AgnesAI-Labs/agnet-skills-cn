@@ -1,8 +1,8 @@
 ---
 name: "workflow-progress-screenshots"
-name_zh: "工作流进展截图"
+name_zh: "进度截图工作流"
 description: "Show the user real screenshots of the work as it progresses, without being asked. Capture the start, the key moment and the result of every visual change, send them as files with captions as soon as each is ready, and look at every image before sending it. Use on any task with a visible result (UI, pages, games, 3D, charts, motion), when the user says \"show me\", \"screenshots\", \"keep giving me screenshots\" or \"where are the screenshots?\", and before any report that claims a visual change works."
-description_zh: "向用户展示工作进展的真实屏幕截图，而无需询问。捕捉每一个视觉变化的开始、关键时刻和结果，一旦准备好就将它们作为带有标题的文件发送，并在发送之前查看每张图像。用于任何具有可见结果的任务（UI、页面、游戏、3D、图表、动作），当用户说“给我看”、“屏幕截图”、“继续给我屏幕截图”或“屏幕截图在哪里？”时，以及在任何声称视觉变化有效的报告之前。"
+description_zh: "无需用户要求，就持续展示工作过程的真实截图。对每次视觉改动，采集开始、关键时刻和结果，一就绪就以带说明文字的文件发送，并在发送前查看每张图片。适用于任何有可见结果的任务（UI、页面、游戏、3D、图表、动效）、用户说“show me”、“screenshots”、“keep giving me screenshots”或“where are the screenshots?”时，以及在任何声称视觉改动生效的报告之前。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

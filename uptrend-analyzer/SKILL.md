@@ -2,7 +2,7 @@
 name: "uptrend-analyzer"
 name_zh: "上升趋势分析器"
 description: "Analyzes market breadth using Monty's Uptrend Ratio Dashboard data to diagnose the current market environment. Generates a 0-100 composite score from 5 components (breadth, sector participation, rotation, momentum, historical context). Use when asking about market breadth, uptrend ratios, or whether the market environment supports equity exposure. No API key required."
-description_zh: "使用 Monty 的上升趋势比率仪表板数据分析市场广度，以诊断当前的市场环境。从 5 个组成部分（广度、行业参与度、轮动、势头、历史背景）生成 0-100 分的综合得分。在询问市场广度、上升趋势比率或市场环境是否支持股票敞口时使用。无需 API 密钥。"
+description_zh: "使用 Monty 的 Uptrend Ratio Dashboard 数据分析市场宽度，诊断当前市场环境。由 5 个分项（宽度、板块参与、轮动、动量、历史背景）生成 0–100 综合评分。适用于询问市场宽度、上升趋势比率，或市场环境是否支持股票敞口时。无需 API 密钥。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

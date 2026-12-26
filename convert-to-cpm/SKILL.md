@@ -1,8 +1,8 @@
 ---
 name: "convert-to-cpm"
-name_zh: "转换 CPM"
+name_zh: "转换为 NuGet 集中包管理"
 description: "Convert .NET projects and solutions (.sln, .slnx) to NuGet Central Package Management (CPM) using Directory.Packages.props. USE FOR: converting to CPM, centralizing or aligning NuGet package versions across multiple projects, inlining MSBuild version properties from Directory.Build.props into Directory.Packages.props, resolving version conflicts or mismatches across a solution or repository, updating or bumping or syncing package versions across projects. Also activate when packages are out of sync, drifting, or inconsistent -- even without the user mentioning CPM. Provides baseline build capture, version conflict resolution, build validation with binlog comparison, and a structured post-conversion report. DO NOT USE FOR: packages.config projects (must migrate to PackageReference first) or repositories that already have CPM fully enabled."
-description_zh: "使用 Directory.Packages.props 将 .NET 项目和解决方案（.sln、.slnx）转换为 NuGet Central Package Management (CPM)。用于：转换为 CPM、跨多个项目集中或对齐 NuGet 包版本、将 MSBuild 版本属性从 Directory.Build.props 内联到 Directory.Packages.props、解决解决方案或存储库中的版本冲突或不匹配、跨项目更新、碰撞或同步包版本。当软件包不同步、漂移或不一致时，即使用户没有提及 CPM，也可以激活。提供基线构建捕获、版本冲突解决、通过二进制日志比较进行构建验证以及结构化的转换后报告。请勿用于：packages.config 项目（必须首先迁移到 PackageReference）或已完全启用 CPM 的存储库。"
+description_zh: "使用 Directory.Packages.props 将 .NET 项目与解决方案（.sln、.slnx）转换为 NuGet Central Package Management（CPM）。适用：转换到 CPM、跨多个项目集中或对齐 NuGet 包版本、把 Directory.Build.props 中的 MSBuild 版本属性内联到 Directory.Packages.props、解决解决方案或仓库范围内的版本冲突或不一致、跨项目更新/升级/同步包版本。当包版本不同步、漂移或不一致时也激活——即使用户没有提到 CPM。提供基线构建捕获、版本冲突解决、带 binlog 对比的构建校验，以及结构化的转换后报告。不适用于：packages.config 项目（必须先迁移到 PackageReference），或已完全启用 CPM 的仓库。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

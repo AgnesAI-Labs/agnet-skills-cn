@@ -1,8 +1,8 @@
 ---
 name: "grant-proposal"
-name_zh: "授予提案"
+name_zh: "基金申请书撰写"
 description: "Draft a structured grant proposal from research ideas and literature. Supports KAKENHI (Japan), NSF (US), NSFC (China, including 面上/青年/优青/杰青/海外优青/重点), ERC (EU), DFG (Germany), SNSF (Switzerland), ARC (Australia), NWO (Netherlands), and generic formats. Use when user says \"write grant\", \"grant proposal\", \"申請書\", \"write KAKENHI\", \"科研費\", \"基金申请\", \"写基金\", \"NSF proposal\", or wants to turn research ideas into a funding application."
-description_zh: "根据研究想法和文献起草结构化资助提案。支持KAKENHI（日本）、NSF（美国）、NSFC（中国，包括剖面/青年/优青/杰青/海外优青/重点）、ERC（欧盟）、DFG（德国）、SNSF（瑞士）、ARC（澳大利亚）、NWO（荷兰）和通用格式。当用户说“write grant”、“grant提案”、“申请书”、“write KAKENHI”、“科研费”、“基金申请”、“写基金”、“NSF提案”或想要将研究想法转化为资助申请时使用。"
+description_zh: "根据研究想法与文献起草结构化的基金申请书。支持 KAKENHI（日本）、NSF（美国）、NSFC（中国，含面上/青年/优青/杰青/海外优青/重点）、ERC（欧盟）、DFG（德国）、SNSF（瑞士）、ARC（澳大利亚）、NWO（荷兰）以及通用格式。当用户说 \"write grant\"、\"grant proposal\"、\"申請書\"、\"write KAKENHI\"、\"科研費\"、\"基金申请\"、\"写基金\"、\"NSF proposal\"，或想把研究想法变成资助申请时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

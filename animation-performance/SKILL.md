@@ -1,8 +1,8 @@
 ---
 name: "animation-performance"
-name_zh: "动画性能"
+name_zh: "网页动画性能"
 description: "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations."
-description_zh: "将网页动画保持在帧预算之内 - 为仅合成的属性设置动画，在页面繁忙时保持运动脱离主线程，并在动画丢帧时查找原因。当动画卡顿、断断续续、卡顿或掉帧时使用；选择要设置动画效果的属性时；当基于性能考虑选择 CSS 和 JS 动画时；或者当达到“will-change”或 GPU 层时。要选择缓动、持续时间或是否设置动画，请使用 animate；要审查整个运动，请使用审查动画。"
+description_zh: "让网页动画留在帧预算内——只动画合成层属性、页面繁忙时让动效离开主线程，并找出动画掉帧的原因。适用于动画卡顿、不平滑、抖动或掉帧时；选择该动画哪个属性时；基于性能考量在 CSS 与 JS 动画之间取舍时；或打算使用 `will-change` 或 GPU 图层时。若要选择缓动、时长或判断是否该做动画，请用 animate；要从整体审查动效，请用 review-animations。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

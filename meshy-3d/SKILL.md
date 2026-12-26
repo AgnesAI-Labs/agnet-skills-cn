@@ -1,8 +1,8 @@
 ---
 name: "meshy-3d"
-name_zh: "网状的 3D"
+name_zh: "《Meshy》3D 生成"
 description: "Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture."
-description_zh: "在根据提示或使用 Meshy 的图像生成 Blender 资源或重新纹理现有模型时使用。调用 Meshy、文本转 3D、图像转 3D、多图像转 3D 和网格重新纹理。"
+description_zh: "当需要使用 Meshy 通过提示词或图片生成 Blender 资产，或对现有模型重新贴图时使用。适用于 Meshy、text-to-3D、image-to-3D、multi-image-to-3D 与 Meshy 重贴图等场景。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

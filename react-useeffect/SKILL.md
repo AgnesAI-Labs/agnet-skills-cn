@@ -1,8 +1,8 @@
 ---
 name: "react-useeffect"
-name_zh: "React Useeffect"
+name_zh: "《React》useEffect 最佳实践"
 description: "React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization. Teaches when NOT to use Effect and better alternatives."
-description_zh: "来自官方文档的 React useEffect 最佳实践。在编写/查看 useEffect、useState 以获得派生值、数据获取或状态同步时使用。教导何时不使用 Effect 和更好的替代方案。"
+description_zh: "来自官方文档的 React useEffect 最佳实践。在编写或审查 useEffect、用 useState 派生值、数据获取或状态同步时使用。教授何时不该使用 Effect 以及更好的替代方案。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

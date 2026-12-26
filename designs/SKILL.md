@@ -1,8 +1,8 @@
 ---
 name: "designs"
-name_zh: "设计"
+name_zh: "设计选项生成"
 description: "Show 4 better, new design options as separate real image renders of the actual app UI. Use for \"designs\" or when the user asks for new design ideas."
-description_zh: "显示 4 个更好的新设计选项作为实际应用程序 UI 的单独真实图像渲染。用于“设计”或当用户询问新的设计想法时。"
+description_zh: "用彼此独立的真实图片渲染，展示 4 个更好的全新设计方案（对应真实应用 UI）。适用于 “designs” 或用户索要新的设计创意时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

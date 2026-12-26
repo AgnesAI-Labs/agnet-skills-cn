@@ -1,8 +1,8 @@
 ---
 name: "create-datadriven-aspnetcore"
-name_zh: "创建 Datadriven Aspnetcore"
+name_zh: "《ASP.NET Core》数据驱动代码生成"
 description: "Generate or scaffold ASP.NET Core code — Razor Pages, Blazor components, MVC controllers, views, and Minimal API endpoints — without using ASP.NET Core CLI scaffolding/code-generation tools. Use when (1) adding CRUD pages, views, or API endpoints backed by Entity Framework (EF Core) and a database, (2) generating code to create, read, update, and delete data using a DbContext, (3) scaffolding UI components that match the project's existing CSS framework and coding patterns, or (4) creating data-driven forms, tables, and navigation for a model class. Do not use for non-ASP.NET projects or when CLI-based scaffolding is preferred."
-description_zh: "生成或搭建 ASP.NET Core 代码 - Razor 页面、Blazor 组件、MVC 控制器、视图和最小 API 端点 - 无需使用 ASP.NET Core CLI 搭建/代码生成工具。在以下情况下使用：(1) 添加由实体框架 (EF Core) 和数据库支持的 CRUD 页面、视图或 API 端点，(2) 生成代码以使用 DbContext 创建、读取、更新和删除数据，(3) 构建与项目现有 CSS 框架和编码模式匹配的 UI 组件，或 (4) 为模型类创建数据驱动的表单、表和导航。不要用于非 ASP.NET 项目或首选基于 CLI 的脚手架时。"
+description_zh: "生成或搭建 ASP.NET Core 代码——Razor Pages、Blazor 组件、MVC controller、view 与 Minimal API 端点——而不使用 ASP.NET Core CLI 的脚手架/代码生成工具。适用场景：(1) 添加由 Entity Framework（EF Core）和数据库支撑的 CRUD 页面、视图或 API 端点；(2) 生成使用 DbContext 完成数据增删改查的代码；(3) 搭建与项目现有 CSS 框架和编码模式一致的 UI 组件；(4) 为某个 model 类创建数据驱动的表单、表格与导航。不适用于非 ASP.NET 项目，或更倾向使用 CLI 脚手架的情况。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

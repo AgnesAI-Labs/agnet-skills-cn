@@ -1,8 +1,8 @@
 ---
 name: "3d-metal-material"
-name_zh: "3D 金属材料"
+name_zh: "3D 金属材质"
 description: "Build hyperrealistic PBR metal in Three.js: steel, brass, gold, copper and iron as true conductors (metalness 1, measured F0 tint, no albedo) with roughness-varied finishes (polished, brushed anisotropic, aged with patina and worn edges) lit by a dark HDR studio of real bright window cards prefiltered with PMREM. Use when metal looks like grey plastic, a dull blur, or a black hole; when blades, tools, rings, ingots, hardware or product metal need reflections with edges and structure; or when a finish needs scratches, streaks, fingerprints and bevels that catch light."
-description_zh: "在 Three.js 中构建超写实的 PBR 金属：钢、黄铜、金、铜和铁作为真正的导体（金属度 1，测量的 F0 色调，无反照率），具有粗糙度变化的饰面（抛光、拉丝各向异性、老化的铜绿和磨损边缘），由经过 PMREM 预过滤的真实明亮窗卡的黑暗 HDR 工作室照亮。当金属看起来像灰色塑料、暗淡模糊或黑洞时使用；当刀片、工具、环、锭、硬件或产品金属需要边缘和结构的反射时；或者当饰面需要有划痕、条纹、指纹和反光的斜面时。"
+description_zh: "在 Three.js 中构建超写实的 PBR 金属：钢、黄铜、金、铜和铁作为真正的导体（metalness 1、实测 F0 色调、无 albedo），配以粗糙度各异的表面处理（抛光、拉丝各向异性、带铜绿和磨损边缘的做旧），由预过滤 PMREM 的深色 HDR 摄影棚光照亮，棚内是真实明亮的窗形灯卡。适用于金属看起来像灰色塑料、暗淡的糊块或黑洞时；适用于刀剑、工具、戒指、金属锭、五金件或产品金属需要带边缘和结构的反射时；也适用于表面处理需要能捕捉光线的划痕、拉丝、指纹和倒角时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

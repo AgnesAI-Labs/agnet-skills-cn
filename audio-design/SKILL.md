@@ -2,7 +2,7 @@
 name: "audio-design"
 name_zh: "音频设计"
 description: "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`)."
-description_zh: "与引擎无关的游戏音频技术：总线布局、分贝音量滑块、响度、对话下的回避音乐、自适应音乐和 SFX 变化，以及 Godot、Unity 和 FMOD/Wwise 映射。在混合游戏、使音乐对战斗做出反应、修复重复的脚步声或节拍同步、或者剪辑或泵浦的混合时使用。不适用于 Godot 音频 API (`godot-audio`)。"
+description_zh: "与引擎无关的游戏音频技术：总线布局、以分贝计的音量滑块、响度、对白时压低音乐、自适应音乐与音效变体，并给出 Godot、Unity 与 FMOD/Wwise 的对应做法。适用于为游戏做混音、让音乐随战斗变化、修复重复脚步声或节拍同步，或混音削波、抽吸的问题。不适用于 Godot 音频 API（`godot-audio`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

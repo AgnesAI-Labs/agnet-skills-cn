@@ -1,8 +1,8 @@
 ---
 name: "producthunt-launches"
-name_zh: "Producthunt Launches"
+name_zh: "《Product Hunt》发布数据采集"
 description: "Scrape Product Hunt daily/weekly/monthly/yearly leaderboard launches with full product details, maker profiles, and website contact info. Use when user mentions Product Hunt, producthunt, PH scraper, product hunt launches, product hunt leaderboard, scrape product hunt, product hunt data, PH daily launches, product hunt upvotes, product hunt maker info, extract product hunt, product hunt today, top products product hunt, product hunt archive, PH products, product hunt email extraction, product hunt contact info, producthunt.com scraping, get product hunt launches, product hunt API alternative. Also applies to: startup launch monitoring, new product discovery, maker/founder contact enrichment, product hunt lead generation, daily product hunt digest, competitive product tracking."
-description_zh: "抓取每日/每周/每月/每年排行榜发布的产品搜索，其中包含完整的产品详细信息、制造商简介和网站联系信息。当用户提及产品搜寻、产品搜寻、PH 抓取工具、产品搜寻启动、产品搜寻排行榜、抓取产品搜寻、产品搜寻数据、PH 每日启动、产品搜寻投票、产品搜寻制造商信息、提取产品搜寻、今天产品搜寻、热门产品产品搜寻、产品搜寻存档、PH 产品、产品搜寻电子邮件提取、产品搜寻联系信息、producthunt.com 抓取、获取产品搜寻启动、产品搜寻 API 替代方案时使用。还适用于：初创公司发布监控、新产品发现、制造商/创始人联系丰富、产品搜寻潜在客户生成、每日产品搜寻摘要、竞争产品跟踪。"
+description_zh: "抓取 Product Hunt 的日榜/周榜/月榜/年榜发布数据，包含完整产品详情、maker 资料和网站联系信息。适用于用户提到 Product Hunt、producthunt、PH scraper、product hunt launches、product hunt leaderboard、scrape product hunt、product hunt data、PH daily launches、product hunt upvotes、product hunt maker info、extract product hunt、product hunt today、top products product hunt、product hunt archive、PH products、product hunt email extraction、product hunt contact info、producthunt.com scraping、get product hunt launches、product hunt API alternative 等场景。也适用于创业公司发布监控、新产品发现、maker/创始人联系方式补全、Product Hunt 线索开发、每日 Product Hunt 摘要和竞品追踪。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "design-mirror"
-name_zh: "设计镜子"
+name_zh: "设计风格复刻"
 description: "Replicate the visual style of any website and apply it to your existing codebase. Use this skill whenever the user wants to match a site's design, mirror a UI aesthetic, make their app look like another site, or replicate a specific visual style from a URL. Trigger on phrases like 'make it look like', 'match the design of', 'copy the style from', 'I want my app to look like X', 'mirror this design', 'inspired by [url]', or any time the user points at a website and says they want their frontend to match it."
-description_zh: "复制任何网站的视觉风格并将其应用到您现有的代码库。每当用户想要匹配网站的设计、反映 UI 美学、使他们的应用程序看起来像另一个网站或从 URL 复制特定的视觉样式时，请使用此技能。触发诸如“使其看起来像”、“匹配设计”、“复制样式”、“我希望我的应用程序看起来像 X”、“镜像此设计”、“受 [url] 启发”等短语，或者用户指向网站并表示他们希望其前端与其匹配的任何时候。"
+description_zh: "复刻任意网站的视觉风格并应用到现有代码库。当用户想匹配某个站点的设计、照搬 UI 审美、让自家应用看起来像另一个网站，或按 URL 复现某种视觉风格时随时使用。触发短语如 'make it look like'、'match the design of'、'copy the style from'、'I want my app to look like X'、'mirror this design'、'inspired by [url]'，或用户指向某个网站并说希望前端与之一致时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

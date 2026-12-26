@@ -1,8 +1,8 @@
 ---
 name: "market-breadth-analyzer"
-name_zh: "市场广度分析器"
+name_zh: "市场宽度分析器"
 description: "Quantifies market breadth health using TraderMonty's public CSV data. Generates a 0-100 composite score across 6 components (100 = healthy). No API key required. Use when user asks about market breadth, participation rate, advance-decline health, whether the rally is broad-based, or general market health assessment."
-description_zh: "使用 TraderMonty 的公共 CSV 数据量化市场广度健康状况。生成 6 个组件的 0-100 综合分数（100 = 健康）。无需 API 密钥。当用户询问市场广度、参与率、上涨-下跌健康状况、反弹是否广泛或一般市场健康评估时使用。"
+description_zh: "使用 TraderMonty 的公开 CSV 数据量化市场宽度健康度。按 6 个分项生成 0–100 的综合评分（100 = 健康）。无需 API 密钥。适用于用户询问市场宽度、参与率、涨跌家数健康度、本轮上涨是否普涨，或整体市场健康评估时。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

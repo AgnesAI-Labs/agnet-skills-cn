@@ -1,8 +1,8 @@
 ---
 name: "prompt-caching"
-name_zh: "提示词 Caching"
+name_zh: "提示词缓存"
 description: "Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Cache Augmented Generation) Use when: prompt caching, cache prompt, response cache, cag, cache augmented."
-description_zh: "LLM 提示的缓存策略包括人为提示缓存、响应缓存和 CAG（缓存增强生成） 使用时机：提示缓存、缓存提示、响应缓存、cag、缓存增强。"
+description_zh: "LLM 提示的缓存策略，包括 Anthropic prompt caching、响应缓存和 CAG（Cache Augmented Generation）。适用于：prompt caching、cache prompt、response cache、cag、cache augmented。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "brightdata-local-search"
-name_zh: "Brightdata 本地搜索"
+name_zh: "《Bright Data》本地搜索"
 description: "Set up and run local web searches using Bright Data SERP API with the unfancy-search pipeline (query expansion, SERP retrieval, RRF reranking)."
-description_zh: "使用 Bright Data SERP API 和普通搜索管道（查询扩展、SERP 检索、RRF 重新排名）设置和运行本地 Web 搜索。"
+description_zh: "使用 Bright Data SERP API 配合 unfancy-search 流水线（查询扩展、SERP 检索、RRF 重排序）搭建并运行本地网络搜索。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

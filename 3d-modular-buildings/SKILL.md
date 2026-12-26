@@ -1,8 +1,8 @@
 ---
 name: "3d-modular-buildings"
-name_zh: "3D 模块化 Buildings"
+name_zh: "3D 模块化建筑"
 description: "Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular facades, entrances and rooftops that need to work from a distant approach and a walk-up camera."
-description_zh: "为实时 3D 环境建立人体规模的建筑模型。用于需要从远处和步行摄像机进行工作的可信街道、海滨区、模块化立面、入口和屋顶。"
+description_zh: "为实时 3D 环境建模人体尺度的建筑。适用于可信的街道、滨水街区、模块化立面、入口和屋顶，要能在远景接近和走近镜头下都成立。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "autonomous-agents"
-name_zh: "自治的智能体"
+name_zh: "自主智能体"
 description: "Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making them capable - it's making them reliable. Every extra decision multiplies failure probability. This skill covers agent loops (ReAct, Plan-Execute), goal decomposition, reflection patterns, and production reliability. Key insight: compounding error rates kill autonomous agents. A 95% success rate per step drops to 60% b"
-description_zh: "自主代理是人工智能系统，可以在没有持续人类指导的情况下独立分解目标、计划行动、执行工具和自我纠正。挑战不是让他们有能力，而是让他们变得可靠。每一个额外的决定都会增加失败的概率。该技能涵盖代理循环（反应、计划-执行）、目标分解、反射模式和生产可靠性。关键见解：复合错误率会杀死自主代理。 A 每一步 95% 的成功率下降到 60% b"
+description_zh: "自主智能体是能够独立分解目标、规划动作、执行工具并自我纠正的 AI 系统，无需持续的人工指导。难点不在于让它们有能力，而在于让它们可靠——每多一个决策都会放大失败概率。本技能涵盖智能体循环（ReAct、Plan-Execute）、目标分解、反思模式和生产可靠性。核心观点：累积的错误率会拖垮自主智能体，单步 95% 的成功率会迅速跌到 60%。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

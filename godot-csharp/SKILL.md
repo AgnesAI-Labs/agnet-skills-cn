@@ -1,8 +1,8 @@
 ---
 name: "godot-csharp"
-name_zh: "Godot C#"
+name_zh: "《Godot》C# 与 .NET 开发"
 description: "C# and .NET in Godot 4: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript. Use for .cs scripts in Godot, porting GDScript to C#, a failed build, or a failed web or Android export. Not for GDScript (`godot-gdscript`), Unity C# (`unity-csharp-scripting`) or export presets (`godot-export`)."
-description_zh: "Godot 4 中的 C# 和 .NET：部分节点类、PascalCase 生命周期、[Export] 和 [Signal]、信号作为 C# 事件、.csproj 和调用 GDScript。用于 Godot 中的 .cs 脚本、将 GDScript 移植到 C#、构建失败或 Web 或 Android 导出失败。不适用于 GDScript (`godot-gdscript`)、Unity C# (`unity-csharp-scripting`) 或导出预设 (`godot-export`)。"
+description_zh: "Godot 4 中的 C# 与 .NET：partial 节点类、PascalCase 生命周期方法、[Export] 与 [Signal]、信号作为 C# 事件、.csproj 以及调用 GDScript。适用于 Godot 中的 .cs 脚本、把 GDScript 移植为 C#、构建失败，或 Web、Android 导出失败。不适用于 GDScript（`godot-gdscript`）、Unity C#（`unity-csharp-scripting`）或导出预设（`godot-export`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

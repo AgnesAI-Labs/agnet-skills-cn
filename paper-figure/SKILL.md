@@ -1,8 +1,8 @@
 ---
 name: "paper-figure"
-name_zh: "论文图"
+name_zh: "论文图表生成"
 description: "Generate publication-quality figures and tables from experiment results. Use when user says \"画图\", \"作图\", \"generate figures\", \"paper figures\", or needs plots for a paper."
-description_zh: "根据实验结果生成出版质量的图表。当用户说“画图”、“作图”、“生成图形”、“纸图”或需要论文绘图时使用。"
+description_zh: "从实验结果生成出版级质量的图表与表格。当用户说 \"画图\"、\"作图\"、\"generate figures\"、\"paper figures\"，或需要论文配图时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

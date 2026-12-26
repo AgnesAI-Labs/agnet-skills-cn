@@ -1,8 +1,8 @@
 ---
 name: "piv-commit"
-name_zh: "Piv 提交"
+name_zh: "创建 Git 提交"
 description: "Creates a new git commit for all uncommitted changes with an atomic, conventionally-tagged message. Use when work is complete and ready to be committed."
-description_zh: "使用原子的、传统标记的消息为所有未提交的更改创建新的 git 提交。当工作完成并准备好提交时使用。"
+description_zh: "为所有未提交的改动创建一条新的 git 提交，提交信息原子化并带约定式类型标签。适用于工作已完成、可以提交时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "add-ai-webapi"
-name_zh: "添加 AI Web API"
+name_zh: "《Power Pages》AI Web API 集成"
 description: "Integrates Power Pages generative-AI summarization APIs (PREVIEW) into a Single Page Application (SPA) site — the Search Summary API and the Data Summarization API — on any record-detail or list page. Generates per-target service code (CSRF-handled) and AI site settings; delegates Web API settings, table permissions, and web roles to `/integrate-webapi` and `/create-webroles`. Use whenever a user wants AI/Copilot output that condenses Dataverse content on a Power Pages site — an AI summary, AI-generated overview or \"key insights\" across a record or list, a search-results summary, a case/incident summary, or recommendation-chip refinement — even when phrased as \"AI-generated paragraph\", \"insights\", or \"overview\". Do NOT use for: generative pages in model-driven apps (use the model-apps `genpage` skill), Copilot Studio agents/chatbots, summarizing documents or PDFs, Power BI dashboards, plain keyword search with no AI summary, or plain Dataverse CRUD (use `/integrate-webapi`)."
-description_zh: "将 Power Pages 生成式 AI 摘要 API (PREVIEW) 集成到任何记录详细信息或列表页面上的单页面应用程序 (SPA) 站点（搜索摘要 API 和数据摘要 API）。生成每个目标的服务代码（CSRF 处理）和 AI 站点设置；将 Web API 设置、表权限和 Web 角色委托给“/integrate-webapi”和“/create-webroles”。每当用户需要 AI/Copilot 输出来压缩 Power Pages 站点上的 Dataverse 内容时使用 - AI 摘要、AI 生成的概述或跨记录或列表的“关键见解”、搜索结果摘要、案例/事件摘要或推荐芯片细化 - 即使措辞为“AI 生成的段落”、“见解”或“概述”。…"
+description_zh: "将 Power Pages 生成式 AI 摘要 API（PREVIEW）——Search Summary API 和 Data Summarization API——集成到单页应用（SPA）站点的任意记录详情页或列表页。为每个目标生成带 CSRF 处理的业务代码和 AI 站点设置；Web API 设置、表权限和 Web 角色交由 `/integrate-webapi` 和 `/create-webroles` 处理。适用于用户需要可提炼 Dataverse 内容的 AI/Copilot 输出时——例如 AI 摘要、覆盖单条记录或列表的 AI 生成概览或「关键洞察」、搜索结果摘要、案例/事件摘要，或推荐选项微调——即使表述为「AI 生成的段落」「insights」或「overview」。不适用于：模型驱动应用中的生成式页面（请用 model-apps 的 `genpage` 技能）、Copilot Studio 智能体/聊天机器人、对文档或 PDF 做摘要、Power BI 仪表板、不含 AI 摘要的纯关键词搜索，或普通的 Dataverse CRUD（请用 `/integrate-webapi`）。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

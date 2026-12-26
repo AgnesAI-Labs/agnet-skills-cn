@@ -1,8 +1,8 @@
 ---
 name: "swift-concurrency"
-name_zh: "Swift 并发性"
+name_zh: "《Swift》并发编程"
 description: "Guide for building, auditing, and refactoring Swift code using modern concurrency patterns (Swift 6+). This skill should be used when working with async/await, Tasks, actors, MainActor, Sendable types, isolation domains, or when migrating legacy callback/Combine code to structured concurrency. Covers Approachable Concurrency settings, isolated parameters, and common pitfalls."
-description_zh: "使用现代并发模式 (Swift 6+) 构建、审核和重构 Swift 代码的指南。当使用 async/await、Tasks、Actor、MainActor、Sendable 类型、隔离域时，或者将遗留回调/组合代码迁移到结构化并发时，应该使用此技能。涵盖易于理解的并发设置、隔离参数和常见陷阱。"
+description_zh: "构建、审查和重构采用现代并发模式（Swift 6+）的 Swift 代码的指南。适用于处理 async/await、Task、actor、MainActor、Sendable 类型、隔离域，或把遗留回调/Combine 代码迁移到结构化并发时。涵盖 Approachable Concurrency 设置、isolated 参数及常见陷阱。"
 author: "jamesrochabrun"
 version: "1.0.0"
 license: MIT

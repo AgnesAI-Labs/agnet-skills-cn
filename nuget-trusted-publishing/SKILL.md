@@ -1,8 +1,8 @@
 ---
 name: "nuget-trusted-publishing"
-name_zh: "NuGet Trusted 发布"
+name_zh: "《NuGet》受信发布配置"
 description: "Set up NuGet trusted publishing (OIDC) on a GitHub Actions repo — replaces long-lived API keys with short-lived tokens. USE FOR: trusted publishing, NuGet OIDC, keyless NuGet publish, migrate from NuGet API key, NuGet/login, secure NuGet publishing. DO NOT USE FOR: publishing to private feeds or Azure Artifacts (OIDC is nuget.org only). INVOKES: shell (powershell or bash), edit, create, ask_user for guided repo setup."
-description_zh: "在 GitHub Actions 存储库上设置 NuGet 可信发布 (OIDC) — 用短期令牌替换长期 API 密钥。用于：可信发布、NuGet OIDC、无密钥 NuGet 发布、从 NuGet API 密钥迁移、NuGet/登录、安全 NuGet 发布。请勿用于：发布到私人源或 Azure Artifacts（OIDC 仅适用于 nuget.org）。调用：shell（powershell 或 bash）、编辑、创建、ask_user 进行指导性存储库设置。"
+description_zh: "在 GitHub Actions 仓库上配置 NuGet 受信发布（OIDC）——用短期令牌替代长期 API 密钥。适用：trusted publishing、NuGet OIDC、无密钥 NuGet 发布、从 NuGet API key 迁移、NuGet/login、安全的 NuGet 发布。不适用于：发布到私有源或 Azure Artifacts（OIDC 仅支持 nuget.org）。调用：shell（powershell 或 bash）、edit、create、ask_user 进行引导式仓库配置。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

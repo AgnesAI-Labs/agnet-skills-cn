@@ -1,8 +1,8 @@
 ---
 name: "system-evolution-review"
-name_zh: "系统进化论审查"
+name_zh: "系统级复盘审查"
 description: "Performs a meta-level review of how well an implementation followed its plan, classifying divergences and recommending AI-Layer improvements. Use after an execution report exists to find bugs in the process, not the code."
-description_zh: "对实施遵循其计划的情况进行元级别审查，对差异进行分类并建议 AI 层改进。在存在执行报告后使用可查找流程中的错误，而不是代码中的错误。"
+description_zh: "对一次实现遵循计划的程度做元层面审查，对偏差进行分类，并给出 AI 层的改进建议。适用于在执行报告已存在之后，找出流程而非代码中的问题。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

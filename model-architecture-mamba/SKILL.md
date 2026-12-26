@@ -1,8 +1,8 @@
 ---
 name: "model-architecture-mamba"
-name_zh: "模型建筑学曼巴"
+name_zh: "《Mamba》状态空间模型"
 description: "State-space model with O(n) complexity vs Transformers' O(n²). 5× faster inference, million-token sequences, no KV cache. Selective SSM with hardware-aware design. Mamba-1 (d_state=16) and Mamba-2 (d_state=128, multi-head). Models 130M-2.8B on HuggingFace."
-description_zh: "状态空间模型的复杂度为 O(n)，而 Transformer 的复杂度为 O(n²)。推理速度提高 5 倍，百万个令牌序列，无 KV 缓存。具有硬件感知设计的选择性 SSM。 Mamba-1 (d_state=16) 和 Mamba-2 (d_state=128，多头)。 HuggingFace 上的型号 130M-2.8B。"
+description_zh: "复杂度为 O(n) 的状态空间模型（Transformer 为 O(n²)）。推理快 5×，支持百万级 token 序列，无需 KV 缓存。采用硬件感知设计的选择性 SSM。包含 Mamba-1（d_state=16）与 Mamba-2（d_state=128，多头）。HuggingFace 上有 130M-2.8B 的模型。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

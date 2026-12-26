@@ -1,8 +1,8 @@
 ---
 name: "macrotrends"
-name_zh: "Macrotrends"
+name_zh: "《Macrotrends》财务数据抓取"
 description: "Scraper de Macrotrends: financial statements, ratios, employee count con 15+ años de data histórica. Sin API key."
-description_zh: "Scraper de Macrotrends：财务报表、比率、员工人数以及超过 15 个历史数据。 Sin API 密钥。"
+description_zh: "抓取 Macrotrends：财务报表、比率、员工数，含 15 年以上历史数据。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

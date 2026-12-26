@@ -1,8 +1,8 @@
 ---
 name: "content-research-writer"
-name_zh: "内容研究写作"
+name_zh: "内容调研写作"
 description: "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
-description_zh: "通过进行研究、添加引文、改进挂钩、迭代大纲以及提供每个部分的实时反馈，协助编写高质量的内容。将您的写作过程从单独努力转变为合作伙伴关系。"
+description_zh: "通过开展调研、补充引用、优化开头钩子、迭代大纲，并对每一节给出实时反馈，协助撰写高质量内容。把写作过程从单打独斗变成协作。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

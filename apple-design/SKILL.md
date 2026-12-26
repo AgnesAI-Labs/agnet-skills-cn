@@ -1,8 +1,8 @@
 ---
 name: "apple-design"
-name_zh: "Apple 设计"
+name_zh: "《Apple》设计语言"
 description: "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
-description_zh: "Apple 的界面设计和流畅的物理运动方法已转化为网络。在构建或审查手势驱动的 UI、弹簧动画、拖动/滑动/纸张交互、动量和可中断过渡、半透明材质和深度、排版（光学尺寸、跟踪、引导）、简化运动或 Apple 风格界面背后的设计基础（反馈、空间一致性、约束）时使用。"
+description_zh: "把 Apple 的界面设计方法与流畅、富有物理感的动效引入 Web。适用于构建或审查手势驱动的 UI、弹簧动画、拖拽/滑动/抽屉交互、惯性与可中断转场、半透明材质与层次、排版（optical sizing、tracking、leading）、reduced-motion，或 Apple 风格界面背后的设计基础（反馈、空间一致性、克制）。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

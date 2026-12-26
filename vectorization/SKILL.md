@@ -1,8 +1,8 @@
 ---
 name: "vectorization"
-name_zh: "Vectorization"
+name_zh: ".NET SIMD 向量化"
 description: "Design, implement, optimize, and review SIMD code in .NET. USE FOR: vectorizing scalar loops with TensorPrimitives, Vector64/128/256/512, or platform hardware intrinsics; reviewing existing SIMD code, including the generic Vector type, for contract equivalence, tail handling, memory safety, portability, fallbacks, and measured performance. DO NOT USE FOR: performance work unrelated to SIMD or vectorization."
-description_zh: "在 .NET 中设计、实现、优化和审查 SIMD 代码。用途：使用 TensorPrimitives、Vector64/128/256/512 或平台硬件内在函数对标量循环进行矢量化；检查现有的 SIMD 代码（包括通用 Vector 类型）的合约等效性、尾部处理、内存安全性、可移植性、回退和测量性能。请勿用于：与 SIMD 或矢量化无关的性能工作。"
+description_zh: "在 .NET 中设计、实现、优化与评审 SIMD 代码。适用：用 TensorPrimitives、Vector64/128/256/512 或平台硬件 intrinsics 向量化标量循环；评审现有 SIMD 代码（含泛型 Vector 类型），检查契约等价性、尾部处理、内存安全、可移植性、回退路径与实测性能。不适用于与 SIMD 或向量化无关的性能工作。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

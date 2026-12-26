@@ -1,8 +1,8 @@
 ---
 name: "texture-workflow"
-name_zh: "纹理工作流"
+name_zh: "贴图工作流"
 description: "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP."
-description_zh: "用于图册、烘焙 AO/曲率/法线/粗糙度贴图、贴花和纹理内存优化的生产纹理工作流程。通过 MCP 在 Blender 中用于游戏就绪的纹理管道。"
+description_zh: "生产级贴图工作流，涵盖图集（atlas）、烘焙 AO/曲率/法线/粗糙度贴图、贴花（decal）与贴图内存优化。适用于通过 MCP 在 Blender 中搭建可直接用于游戏的贴图管线。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

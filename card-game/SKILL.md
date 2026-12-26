@@ -1,8 +1,8 @@
 ---
 name: "card-game"
-name_zh: "卡游戏"
+name_zh: "卡牌游戏设计"
 description: "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. Use for a Slay the Spire- or Balatro-like or a TCG, or cards that duplicate or streaky shuffles. Pair with the engine skill for card data and hand UI (`godot-resources`, `godot-ui-control`, `unity-scriptableobjects`). Not for grid crawlers (`roguelike`)."
-description_zh: "在任何引擎中设计纸牌游戏和牌组构建器：卡牌作为数据，具有一个效果解释器、牌组区域、触发堆栈和种子洗牌。用于杀戮尖塔或巴拉特罗式或 TCG，或重复或条纹洗牌的卡牌。与卡片数据和手部 UI 的引擎技能配对（“godot-resources”、“godot-ui-control”、“unity-scriptableobjects”）。不适用于网格爬虫（“roguelike”）。"
+description_zh: "在任意引擎中设计卡牌游戏与构筑类卡牌游戏：将卡牌做成数据并由统一的特效解释器执行、牌堆分区、触发栈与带种子的洗牌。适用于类《Slay the Spire》或类《Balatro》的游戏、TCG，或卡牌重复、洗牌非随机的情况。卡牌数据与手牌 UI 请配合对应引擎技能（`godot-resources`、`godot-ui-control`、`unity-scriptableobjects`）。不适用于网格探索类游戏（`roguelike`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

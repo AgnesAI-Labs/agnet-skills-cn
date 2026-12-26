@@ -1,8 +1,8 @@
 ---
 name: "pollen-pointer-trail"
-name_zh: "花粉指针踪迹"
+name_zh: "花粉指针拖尾"
 description: "Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and bounded particles."
-description_zh: "从林地场景上的指针发出稀疏的、间隔一定距离的空气花粉轨迹，具有深度漂移、寿命短和有界颗粒。"
+description_zh: "在林间场景上方，从指针发射稀疏、按距离间隔的飘浮花粉，带纵深漂移、短暂寿命和有界粒子数量。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

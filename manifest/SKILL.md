@@ -1,8 +1,8 @@
 ---
 name: "manifest"
-name_zh: "明显的"
+name_zh: "Manifest 可观测性插件"
 description: "Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys or endpoints, troubleshooting plugin connection issues, or verifying the observability pipeline is running."
-description_zh: "为您的代理安装并配置 Manifest 可观察性插件。在设置遥测、配置 API 密钥或端点、解决插件连接问题或验证可观察性管道是否正在运行时使用。"
+description_zh: "为你的智能体安装并配置 Manifest 可观测性插件。用于设置遥测、配置 API 密钥或端点、排查插件连接问题，或验证可观测性流水线是否在运行。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

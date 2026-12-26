@@ -1,8 +1,8 @@
 ---
 name: "illustration-teal-spot"
-name_zh: "插画青色现货"
+name_zh: "青色色块插画"
 description: "Draws original spot illustrations of one hero object as SVG cards (480x360) in a teal-on-white style. Identifying traits are a single object in a fixed oblique 3/4 view showing top, front and right faces; white main faces with teal only on side faces and accents; thin dark-teal outlines on every edge; a hard, unblurred deep-teal drop shadow pushed down-right; and two to four small floating extras (coins, tilted UI cards, badges) with their own hard shadows, plus 4-point sparkles. No people. Covers design and coding concepts as objects: keyboards, databases, git graphs, inboxes, devices. Use when someone asks for a teal spot, teal icon illustration, isometric spot object, 3D line spot, empty-state art, onboarding step art, a 404 or error spot, a feature spot, a blog header object, a marketing card or a product icon scene in teal, mint or green-teal."
-description_zh: "以白底青色风格将一个英雄对象的原始点插图绘制为 SVG 卡 (480x360)。识别特征是固定倾斜 3/4 视图中的单个物体，显示顶面、正面和右面；白色主面，仅侧面和强调色为青色；每个边缘都有细长的深青色轮廓；硬朗、不模糊的深青色阴影向右下方推；以及两到四个带有自己的硬阴影的小型浮动附加物（硬币、倾斜的 UI 卡、徽章）以及 4 点闪光。没有人。涵盖作为对象的设计和编码概念：键盘、数据库、git 图表、收件箱、设备。当有人请求青色点、青色图标插图、等距点对象、3D 线点、空状态艺术、入门步骤艺术、404 或错误点、功能点、博客标题对象、营销卡或青色、薄荷色或绿青色的产品图标场景时使用。"
+description_zh: "以青白配色风格，把单个主体对象绘制成原创点插画 SVG 卡片（480x360）。识别特征：固定斜向 3/4 视角（可见顶面、正面和右侧面）的单个物体；主面为白色，青色只用于侧面和点缀；每条边缘都有细的深青色描边；向右下方偏移的硬边、无模糊深青色投影；以及 2～4 个带各自硬阴影的小型悬浮元素（硬币、倾斜的 UI 卡片、徽章）和四角星芒。不画人物。涵盖设计与编程概念对象：键盘、数据库、git 图、收件箱、设备。适用于用户要求青色点插画、青色图标插画、等距点插画对象、3D 线稿点插画、空状态插画、引导步骤插画、404 或错误插画、功能插画、博客头图对象、营销卡片，或青色、薄荷色、青绿色系产品图标场景时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

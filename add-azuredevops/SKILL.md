@@ -1,8 +1,8 @@
 ---
 name: "add-azuredevops"
-name_zh: "添加 Azuredevops"
+name_zh: "添加 Azure DevOps 连接器"
 description: "Adds Azure DevOps connector to a Power Apps code app. Use when querying work items, creating bugs, managing pipelines, or making ADO API calls."
-description_zh: "将 Azure DevOps 连接器添加到 Power Apps 代码应用。在查询工作项、创建错误、管理管道或进行 ADO API 调用时使用。"
+description_zh: "向 Power Apps code app 添加 Azure DevOps 连接器。用于查询工作项、创建 Bug、管理管道或调用 ADO API。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

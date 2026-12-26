@@ -1,8 +1,8 @@
 ---
 name: "roblox-physics"
-name_zh: "Roblox 物理"
+name_zh: "《Roblox》物理"
 description: "Handles Roblox physics, assemblies, constraints, collision groups, raycasts, shapecasts and network ownership. Use for jitter, tunnelling, unreliable Touched events, migrating BodyMovers or slowdowns with many moving parts. Not for hit legitimacy (`roblox-networking`), Humanoid movement (`roblox-characters`) or engine-neutral tuning (`physics-tuning`)."
-description_zh: "处理 Roblox 物理、装配体、约束、碰撞组、光线投射、形状投射和网络所有权。用于抖动、隧道效应、不可靠的 Touched 事件、迁移 BodyMovers 或许多移动部件的减速。不适用于命中合法性（“roblox-networking”）、人形移动（“roblox-characters”）或引擎中立调整（“physical-tuning”）。"
+description_zh: "处理 Roblox 物理、assemblies、约束、碰撞组、raycast、shapecast 与网络所有权。适用于抖动、穿透、Touched 事件不可靠、迁移 BodyMover，或大量运动部件导致卡顿的情况。不适用于命中合法性（`roblox-networking`）、Humanoid 移动（`roblox-characters`）或与引擎无关的调校（`physics-tuning`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

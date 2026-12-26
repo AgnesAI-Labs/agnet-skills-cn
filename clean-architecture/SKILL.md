@@ -1,8 +1,8 @@
 ---
 name: "clean-architecture"
-name_zh: "干净建筑学"
+name_zh: "《Clean Architecture》架构设计"
 description: "Load before you move business rules out of a view, framework or database, share one rule between several entry points, or review a rewrite that does. Use for \"where should this logic go\", fat controllers or switching databases. Modeling the business itself: domain-driven-design."
-description_zh: "在将业务规则移出视图、框架或数据库、在多个入口点之间共享一条规则或查看重写之前进行加载。用于“这个逻辑应该去哪里”、胖控制器或切换数据库。业务本身建模：领域驱动设计。"
+description_zh: "在把业务规则从视图、框架或数据库中移出，让多个入口共用同一条规则，或评审这类重写之前加载。适用于「这段逻辑该放在哪里」、控制器臃肿或切换数据库的场景。为业务本身建模请参考 domain-driven-design。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

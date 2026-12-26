@@ -1,8 +1,8 @@
 ---
 name: "software-design-philosophy"
-name_zh: "软件设计哲学"
+name_zh: "《A Philosophy of Software Design》模块设计"
 description: "Load before you design or review a module, class or API, split or merge classes, or judge if an abstraction or layer is worth it, even when given all the facts. Use for \"this API is too complex\", \"over-engineered\" or \"too many small classes\". Line-level readability: clean-code."
-description_zh: "在设计或审查模块、类或 API、拆分或合并类，或者判断抽象或层是否值得之前加载，即使给出了所有事实。用于“这个 API 太复杂”、“过度设计”或“太多小类”。行级可读性：干净的代码。"
+description_zh: "在设计或评审模块、类或 API，拆分或合并类，或判断某个抽象或分层是否值得之前加载，即使已给出全部事实也应加载。适用于「这个 API 太复杂」「过度设计」「小类太多了」。逐行的可读性请参考 clean-code。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

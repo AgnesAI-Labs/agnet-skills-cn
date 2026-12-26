@@ -1,8 +1,8 @@
 ---
 name: "pb-hooks"
-name_zh: "PB 钩子"
+name_zh: "《PocketBase》服务端 JS 钩子"
 description: "Server-side JavaScript hooks for PocketBase (pb_hooks). Use when writing custom routes, event hooks, cron jobs, sending emails, making HTTP requests, querying the database, or extending PocketBase with server-side logic. Covers the goja ES5 runtime, routing, middleware, all event hooks, DB queries, record operations, and global APIs."
-description_zh: "PocketBase 的服务器端 JavaScript 挂钩 (pb_hooks)。在编写自定义路由、事件挂钩、cron 作业、发送电子邮件、发出 HTTP 请求、查询数据库或使用服务器端逻辑扩展 PocketBase 时使用。涵盖 goja ES5 运行时、路由、中间件、所有事件挂钩、数据库查询、记录操作和全局 API。"
+description_zh: "PocketBase 的服务端 JavaScript hook（pb_hooks）。适用于编写自定义路由、事件 hook、cron 任务、发送邮件、发起 HTTP 请求、查询数据库，或用服务端逻辑扩展 PocketBase 时。涵盖 goja ES5 运行时、路由、中间件、全部事件 hook、DB 查询、记录操作与全局 API。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

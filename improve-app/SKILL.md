@@ -1,8 +1,8 @@
 ---
 name: "improve-app"
-name_zh: "改善应用"
+name_zh: "应用体验改进"
 description: "Load before you fix a screen, button, message or flow in a live app, or decide what to cut from it, even for a single complaint. Use for \"the app is clunky\", confusing screens or text, or slow interactions. Users like it but do not come back: grow-app."
-description_zh: "在修复实时应用程序中的屏幕、按钮、消息或流程之前加载，或者决定从中删除哪些内容，即使是针对单个投诉。用于“应用程序笨重”、屏幕或文本混乱或交互缓慢。用户喜欢它但不会回来：grow-app。"
+description_zh: "在修复已上线应用的某个界面、按钮、文案或流程，或决定要砍掉什么之前加载，哪怕只是一条反馈也适用。适用于「这个应用很笨重」、界面或文案令人困惑、交互缓慢等场景。用户喜欢但不再回来请参考 grow-app。"
 author: "wondelai"
 version: "2.2.0"
 license: MIT

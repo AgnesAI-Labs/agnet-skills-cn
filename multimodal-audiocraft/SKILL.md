@@ -1,8 +1,8 @@
 ---
 name: "multimodal-audiocraft"
-name_zh: "多式联运 Audiocraft"
+name_zh: "《AudioCraft》音频生成"
 description: "PyTorch library for audio generation including text-to-music (MusicGen) and text-to-sound (AudioGen). Use when you need to generate music from text descriptions, create sound effects, or perform melody-conditioned music generation."
-description_zh: "用于音频生成的 PyTorch 库，包括文本到音乐 (MusicGen) 和文本到声音 (AudioGen)。当您需要从文本描述生成音乐、创建声音效果或执行旋律条件音乐生成时使用。"
+description_zh: "用于音频生成的 PyTorch 库，包含文本生成音乐（MusicGen）和文本生成音效（AudioGen）。适用于需要根据文本描述生成音乐、创建音效，或进行以旋律为条件的音乐生成时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

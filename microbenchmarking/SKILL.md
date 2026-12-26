@@ -1,8 +1,8 @@
 ---
 name: "microbenchmarking"
-name_zh: "Microbenchmarking"
+name_zh: "微基准测试编写指南"
 description: "Activate this skill when BenchmarkDotNet (BDN) is involved in the task — creating, running, configuring, or reviewing BDN benchmarks. Also activate when microbenchmarking .NET code would be useful and BenchmarkDotNet is the likely tool. Consider activating when answering a .NET performance question requires measurement and BenchmarkDotNet may be needed. Covers microbenchmark design, BDN configuration and project setup, how to run BDN microbenchmarks efficiently and effectively, and using BDN for side-by-side performance comparisons. Do NOT use for profiling/tracing .NET code (dotnet-trace, PerfView), production telemetry, or load/stress testing (Crank, k6)."
-description_zh: "当 BenchmarkDotNet (BDN) 参与创建、运行、配置或审查 BDN 基准测试的任务时，激活此技能。当微基准测试 .NET 代码有用并且 BenchmarkDotNet 是可能的工具时，也可以激活。当回答 .NET 性能问题需要测量并且可能需要 BenchmarkDotNet 时，请考虑激活。涵盖微基准测试设计、BDN 配置和项目设置、如何高效且有效地运行 BDN 微基准测试，以及使用 BDN 进行并行性能比较。请勿用于分析/跟踪 .NET 代码（dotnet-trace、PerfView）、生产遥测或负载/压力测试（Crank、k6）。"
+description_zh: "当任务涉及 BenchmarkDotNet（BDN）——创建、运行、配置或评审 BDN 基准测试时激活本技能。当对 .NET 代码做微基准测试会有帮助且 BenchmarkDotNet 是可能选用的工具时也激活。当回答某个 .NET 性能问题需要实测而可能需要 BenchmarkDotNet 时考虑激活。涵盖微基准测试设计、BDN 配置与项目搭建、如何高效有效地运行 BDN 微基准测试，以及用 BDN 做并排性能对比。不适用于对 .NET 代码做性能分析/跟踪（dotnet-trace、PerfView）、生产遥测，或负载/压力测试（Crank、k6）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

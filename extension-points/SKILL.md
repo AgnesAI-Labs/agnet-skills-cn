@@ -1,8 +1,8 @@
 ---
 name: "extension-points"
-name_zh: "扩展 Points"
+name_zh: "《MSBuild》扩展点"
 description: "Own MSBuild import and hook discovery. USE FOR: CustomBefore/CustomAfter hooks, ordered wildcard and NuGet auto-imports, control properties, build/buildTransitive packed layout, package ID and file-name matching, per-TFM forwarders, and tracing why assets or hooks are missing, broken, or replaced. An import guard remains in scope when it is one defect in a broader hook/import flow. DO NOT USE for a focused safety verdict on whether one specific Import needs Exists or is an intentionally unguarded package contract; use msbuild-antipatterns. NEVER INVOKE when imports and hook placement already work and the request is only target Inputs/Outputs, incremental skipping, or FileWrites clean tracking; use incremental-build or target-authoring. Exclude props-versus-targets placement and non-MSBuild systems."
-description_zh: "拥有 MSBuild 导入和挂钩发现。用于：CustomBefore/CustomAfter 挂钩、有序通配符和 NuGet 自动导入、控制属性、build/buildTransitive 打包布局、包 ID 和文件名匹配、每个 TFM 转发器以及跟踪资产或挂钩丢失、损坏或替换的原因。当导入防护是更广泛的钩子/导入流程中的一个缺陷时，它仍然在范围内。请勿用于针对某一特定进口需求是否存在或是否是故意不加保护的打包合同进行集中安全判断；使用 msbuild-antipatterns。当导入和挂钩放置已经工作并且请求只是目标输入/输出、增量跳过或 FileWrites 干净跟踪时，切勿调用；使用增量构建或目标创作。排除 props-versus-targets 放置和非 MSBuild 系统。"
+description_zh: "负责 MSBuild 导入与钩子发现。适用：CustomBefore/CustomAfter 钩子、有序通配符与 NuGet 自动导入、控制属性、build/buildTransitive 打包布局、包 ID 与文件名匹配、按 TFM 的转发器，以及追踪 assets 或钩子为何缺失、损坏或被替换。当 import guard 只是更广泛的钩子/导入流程中的一个缺陷时，仍在范围内。不适用于：对某个具体 Import 是否需要 Exists、或是否为有意不加防护的包契约做聚焦的安全判定——此类请用 msbuild-antipatterns。当导入与钩子放置已经正常、请求只涉及 target 的 Inputs/Outputs、增量跳过或 FileWrites 清理跟踪时，绝不调用本技能，请改用 incremental-build 或 target-authoring。不包括 props 与 targets 的放置问题以及非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

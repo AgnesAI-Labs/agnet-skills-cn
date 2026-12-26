@@ -1,8 +1,8 @@
 ---
 name: "setup-help"
-name_zh: "配置帮助"
+name_zh: "分步配置引导"
 description: "Guide setup one step at a time and show what remains. Use only when the user explicitly asks for it by name."
-description_zh: "一次一步地指导设置并显示剩下的内容。仅当用户明确要求提供名称时才使用。"
+description_zh: "一次只引导一个配置步骤，并显示还剩哪些步骤。仅在用户按名称明确要求时使用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

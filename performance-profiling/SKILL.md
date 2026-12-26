@@ -1,8 +1,8 @@
 ---
 name: "performance-profiling"
-name_zh: "性能性能分析"
+name_zh: "性能剖析"
 description: "Performance profiling principles. Measurement, analysis, and optimization techniques."
-description_zh: "性能分析原则。测量、分析和优化技术。"
+description_zh: "性能剖析原则。测量、分析和优化技巧。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

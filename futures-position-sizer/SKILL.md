@@ -1,8 +1,8 @@
 ---
 name: "futures-position-sizer"
-name_zh: "Futures 位置尺寸测定器"
+name_zh: "期货仓位计算器"
 description: "Calculate contract-based futures position sizes from a direction, entry, and stop-loss, using verified per-symbol contract specs (multiplier, tick size, tick value). Use when the user asks how many futures contracts to trade, wants to size a futures position (ES, NQ, ZB, GC, CL, 6E/E6, VX, BT, ...), or is handing off a contrarian-setup-gate READY_FOR_PLAN direction/invalidation_level for sizing. Pure, offline calculation -- no API keys, no network."
-description_zh: "使用经过验证的每个交易品种合约规格（乘数、价格变动大小、价格变动值），根据方向、进场和止损计算基于合约的期货头寸规模。当用户询问要交易多少份期货合约、想要确定期货头寸规模（ES、NQ、ZB、GC、CL、6E/E6、VX、BT...）或正在传递反向设置门 READY_FOR_PLAN 方向/失效级别进行规模调整时使用。纯粹的离线计算——没有API密钥，没有网络。"
+description_zh: "根据方向、入场价和止损价，使用经过核实的各品种合约规格（乘数、最小变动价位、每跳价值）计算按合约计价的期货仓位。适用于用户询问该交易多少手期货合约、想为某个期货品种定仓位（ES、NQ、ZB、GC、CL、6E/E6、VX、BT 等），或接收 contrarian-setup-gate 给出的 READY_FOR_PLAN 方向 / invalidation_level 进行仓位计算。纯离线计算：不需要 API 密钥，不联网。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

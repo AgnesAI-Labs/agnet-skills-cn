@@ -1,8 +1,8 @@
 ---
 name: "voxel-style"
-name_zh: "Voxel 风格"
+name_zh: "体素风格"
 description: "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets."
-description_zh: "Blender 的体素和 Minecraft 相关艺术指导，具有块网格建模、有限的调色板和块友好的资源。"
+description_zh: "为 Blender 提供体素与接近《Minecraft》的美术指导，包含方块网格建模、受限配色与便于分块（chunk）的资产。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

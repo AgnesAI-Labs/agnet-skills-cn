@@ -1,8 +1,8 @@
 ---
 name: "tech-green-dark-mode-modern"
-name_zh: "科技绿色黑暗模式现代"
+name_zh: "科技绿深色现代设计"
 description: "Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeling, framed dashboard cards, and restrained glow."
-description_zh: "创建一个现代的暗模式技术设计系统，具有哑光黑色表面、祖母绿信号口音、单色系统标签、带框仪表板卡和克制的发光。"
+description_zh: "创建现代深色技术设计系统，带哑光黑表面、翡翠绿信号点缀、等宽系统标签、带边框的仪表盘卡片和克制的辉光。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

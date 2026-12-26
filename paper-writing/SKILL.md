@@ -1,8 +1,8 @@
 ---
 name: "paper-writing"
-name_zh: "论文写作"
+name_zh: "论文写作全流程"
 description: "Workflow 3: Full paper writing pipeline that goes from a narrative report to a polished, submission-ready PDF. Use when user says \"写论文全流程\", \"write paper pipeline\", \"从报告到PDF\", \"paper writing\", or wants the complete paper generation workflow."
-description_zh: "工作流程 3：完整的论文写作流程，从叙述性报告到精美的、可提交的 PDF。当用户说“写论文完整流程”、“写论文流程”、“从报告到 PDF”、“论文写作”或想要完整的论文生成工作流程时使用。"
+description_zh: "Workflow 3：完整的论文写作流水线，从叙述性报告一路做到打磨完成、可直接投稿的 PDF。当用户说 \"写论文全流程\"、\"write paper pipeline\"、\"从报告到PDF\"、\"paper writing\"，或想要完整的论文生成工作流时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

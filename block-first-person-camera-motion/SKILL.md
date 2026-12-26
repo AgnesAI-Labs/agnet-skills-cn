@@ -1,8 +1,8 @@
 ---
 name: "block-first-person-camera-motion"
-name_zh: "块第一人相机动效"
+name_zh: "第一人称镜头运动编排"
 description: "Animate a first-person Three.js camera for motivated head turns, tabletop push-ins and precise landings. Use when the virtual camera drifts, floats or loses the action."
-description_zh: "为第一人称 Three.js 摄像机制作动画，以实现积极的头部转动、桌面推入和精确着陆。当虚拟相机漂移、漂浮或失去动作时使用。"
+description_zh: "为 Three.js 第一人称镜头制作有动机的转头、桌面推近和精准落位动画。适用于虚拟镜头漂移、漂浮或丢失主体动作时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

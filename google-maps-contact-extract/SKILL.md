@@ -1,8 +1,8 @@
 ---
 name: "google-maps-contact-extract"
-name_zh: "Google Maps 联系方式提取"
+name_zh: "《Google Maps》联系方式提取"
 description: "Extracts business contact details from Google Maps search results and place detail pages, then visits each business website to collect emails, phone numbers, and social media profiles (Facebook, Instagram, Twitter/X, LinkedIn, YouTube, TikTok, Pinterest, Discord). Use when user mentions Google Maps contact extraction, maps email scraper, business lead generation from Google Maps, find emails from maps, scrape Google Maps businesses, maps business contacts, get phone from Google Maps, social media from maps listing, competitor research from maps, local business contact list, maps data export, google maps scraper, extract contacts from google maps, find business email google, gmaps leads, maps email finder, or wants to replicate Google Maps business data extraction."
-description_zh: "从 Google 地图搜索结果和地点详细信息页面中提取企业联系方式详细信息，然后访问每个企业网站以收集电子邮件、电话号码和社交媒体资料（Facebook、Instagram、Twitter/X、LinkedIn、YouTube、TikTok、Pinterest、Discord）。当用户提到 Google 地图联系人提取、地图电子邮件抓取工具、从 Google 地图生成业务线索、从地图查找电子邮件、抓取 Google 地图业务、地图业务联系人、从 Google 地图获取电话、从地图列表获取社交媒体、从地图进行竞争对手研究、本地业务联系人列表、地图数据导出、谷歌地图抓取工具、从 google 地图提取联系人、查找 google 业务电子邮件、gmaps 潜在客户、地图电子邮件查找器或想要复制 Google 地图业务数据提取时使用。"
+description_zh: "从 Google Maps 搜索结果和地点详情页提取商家联系方式，并逐一访问商家网站收集邮箱、电话号码和社交媒体主页（Facebook、Instagram、Twitter/X、LinkedIn、YouTube、TikTok、Pinterest、Discord）。适用于用户提到 Google Maps contact extraction、maps email scraper、business lead generation from Google Maps、find emails from maps、scrape Google Maps businesses、maps business contacts、get phone from Google Maps、social media from maps listing、competitor research from maps、local business contact list、maps data export、google maps scraper、extract contacts from google maps、find business email google、gmaps leads、maps email finder 等场景，或用户想要复现 Google Maps 商家数据提取流程时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

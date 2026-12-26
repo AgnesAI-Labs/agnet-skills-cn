@@ -1,8 +1,8 @@
 ---
 name: "kotlin-specialist"
-name_zh: "Kotlin 专家"
+name_zh: "《Kotlin》开发专家"
 description: "Provides idiomatic Kotlin implementation patterns including coroutine concurrency, Flow stream handling, multiplatform architecture, Compose UI construction, Ktor server setup, and type-safe DSL design. Use when building Kotlin applications requiring coroutines, multiplatform development, or Android with Compose. Invoke for Flow API, KMP projects, Ktor servers, DSL design, sealed classes, suspend function, Android Kotlin, Kotlin Multiplatform."
-description_zh: "提供惯用的 Kotlin 实现模式，包括协程并发、Flow 流处理、多平台架构、Compose UI 构建、Ktor 服务器设置和类型安全 DSL 设计。在构建需要协程、多平台开发或使用 Compose 的 Android 的 Kotlin 应用程序时使用。调用 Flow API、KMP 项目、Ktor 服务器、DSL 设计、密封类、挂起函数、Android Kotlin、Kotlin 多平台。"
+description_zh: "提供地道的 Kotlin 实现模式，包括协程并发、Flow 流处理、多平台架构、Compose UI 构建、Ktor 服务端搭建以及类型安全 DSL 设计。适用于构建需要协程、多平台开发或使用 Compose 的 Android Kotlin 应用时。可用于 Flow API、KMP 项目、Ktor 服务端、DSL 设计、sealed class、suspend 函数、Android Kotlin、Kotlin Multiplatform。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

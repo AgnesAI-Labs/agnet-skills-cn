@@ -1,8 +1,8 @@
 ---
 name: "amazon-product-api-skill"
-name_zh: "Amazon 产品 API 技能"
+name_zh: "《Amazon》商品搜索"
 description: "This skill helps users extract structured product listings from Amazon, including titles, ASINs, prices, ratings, and specifications. Use this skill when users want to search for products on Amazon, find the best selling brand products, track price changes for items, get a list of categories with high ratings, compare different brand products on Amazon, extract Amazon product data for market research, look for products in a specific language or marketplace, analyze competitor pricing for keywords, find featured products for search terms, get technical specifications like material or color for product lists."
-description_zh: "此技能可帮助用户从亚马逊提取结构化产品列表，包括标题、ASIN、价格、评级和规格。当用户想要在亚马逊上搜索产品、查找最畅销的品牌产品、跟踪商品的价格变化、获取高评级类别列表、比较亚马逊上的不同品牌产品、提取亚马逊产品数据进行市场研究、查找特定语言或市场的产品、分析关键字的竞争对手定价、查找搜索词的特色产品、获取产品列表的材料或颜色等技术规格时，请使用此技能。"
+description_zh: "本技能帮助用户从 Amazon 提取结构化商品列表，包括标题、ASIN、价格、评分与规格。当用户想搜索 Amazon 商品、查找品牌畅销商品、跟踪商品价格变化、获取高评分品类列表、对比 Amazon 上不同品牌的商品、提取 Amazon 商品数据用于市场调研、按指定语言或站点寻找商品、分析关键词的竞品定价、查找搜索词下的推荐商品、获取商品列表的技术规格（如材质或颜色）时使用。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

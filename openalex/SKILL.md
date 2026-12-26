@@ -1,8 +1,8 @@
 ---
 name: "openalex"
-name_zh: "Openalex"
+name_zh: "《OpenAlex》学术搜索"
 description: "Search academic papers via OpenAlex API for open citation data, institutional affiliations, and funding information. Use when user says \"openalex search\", \"search openalex\", \"open citation graph\", or wants comprehensive academic metadata beyond arXiv/Semantic Scholar."
-description_zh: "通过 OpenAlex API 搜索学术论文以获取开放引文数据、机构关系和资助信息。当用户说“openalex 搜索”、“搜索 openalex”、“打开引用图”或想要 arXiv/Semantic Sc​​holar 之外的全面学术元数据时使用。"
+description_zh: "通过 OpenAlex API 搜索学术论文，获取开放引用数据、机构隶属关系和资助信息。当用户说 \"openalex search\"、\"search openalex\"、\"open citation graph\"，或想要超出 arXiv/Semantic Scholar 的全面学术元数据时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

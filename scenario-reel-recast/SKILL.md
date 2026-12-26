@@ -1,8 +1,8 @@
 ---
 name: "scenario-reel-recast"
-name_zh: "Scenario 卷轴重铸"
+name_zh: "《Scenario》短视频换角"
 description: "Use when recreating a trending reel, TikTok or Short with a different performer: the same dance, moves, timing and camera, performed by the user's own character from a reference sheet, optionally in another outfit or a redecorated room, keeping the original song in sync. Keywords: reel recast, trend remake, TikTok dance, replace the dancer, character swap, choreography transfer, video to video, keep the music, Seedance edit mode."
-description_zh: "当与不同的表演者重新创建热门视频、TikTok 或短片时使用：相同的舞蹈、动作、时间和镜头，由用户自己的角色从参考表中表演，可以选择穿着另一套服装或重新装修的房间，保持原始歌曲同步。关键词：卷轴重铸、趋势重制、TikTok 舞蹈、更换舞者、角色交换、编舞转移、视频到视频、保留音乐、Seedance 编辑模式。"
+description_zh: "当要用另一位表演者重现热门 reel、TikTok 或 Shorts 时使用：同样的舞蹈、动作、节奏和机位，由用户自己的角色（依据参考设定图）来演绎，可换成其他服装或重新布置房间，同时保持原曲同步。关键词：reel 换角重演、热门翻拍、TikTok 舞蹈、替换舞者、角色替换、编舞迁移、视频转视频、保留音乐、Seedance 编辑模式。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

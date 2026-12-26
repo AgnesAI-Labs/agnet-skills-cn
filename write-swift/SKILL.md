@@ -1,8 +1,8 @@
 ---
 name: "write-swift"
-name_zh: "写作 Swift"
+name_zh: "现代 Swift 编写"
 description: "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing."
-description_zh: "如何写好现代 Swift — 使用值类型进行建模、Swift 6 数据竞争安全性和平易近人的并发性（@concurrent、默认主要参与者、参与者、任务组）、协议和泛型（某些与任意）、API 设计、性能和 ARC、Swift 测试、宏以及代理尚不了解的现代语言功能。在编写、审查或迁移 Swift 时，或者在需要修复并发错误、挂起、数据争用、保留周期或性能问题时使用。"
+description_zh: "如何写出优秀的现代 Swift——用值类型建模、Swift 6 数据竞争安全与易用的并发（@concurrent、默认 main actor、actor、任务组）、协议与泛型（some 与 any）、API 设计、性能与 ARC、Swift Testing、宏，以及智能体还不熟悉的现代语言特性。适用于编写、审查或迁移 Swift 时，或需要修复并发错误、卡死、数据竞争、循环引用或性能问题时。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

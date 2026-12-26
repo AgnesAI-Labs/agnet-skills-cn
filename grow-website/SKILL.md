@@ -1,8 +1,8 @@
 ---
 name: "grow-website"
-name_zh: "成长网站"
+name_zh: "网站增长"
 description: "Load before you collect more leads, fix a weak offer, persuade buyers or add referrals on a site that has visitors, even with all the facts given. Use for \"my site gets traffic but nobody buys\" or \"they say it's too expensive\". Page unclear, slow or hard to read: improve-website."
-description_zh: "在收集更多潜在客户、修复弱势报价、说服买家或在有访问者的网站上添加推荐之前加载，即使提供了所有事实。用于“我的网站获得流量，但没有人购买”或“他们说太贵了”。页面不清晰、缓慢或难以阅读：改进网站。"
+description_zh: "在已有访客的网站上收集更多线索、修补薄弱的产品/服务方案、说服买家或增加转介绍之前加载，即使已给出全部事实也应加载。适用于「我的网站有流量但没人买」「他们嫌太贵」。页面不清晰、太慢或难读请参考 improve-website。"
 author: "wondelai"
 version: "1.2.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "occams-razor"
-name_zh: "Occams 剃须刀"
+name_zh: "奥卡姆剃刀"
 description: "Stop overthinking and answer with what we actually know for sure, how you know, and a confidence %. Use for \"occams-razor\", or when the user asks what we actually know, whether something is really true, or tells you to stop overthinking."
-description_zh: "停止过度思考，用我们确实知道的内容、您如何知道的以及置信度来回答。用于“occams-razor”，或者当用户询问我们实际知道什么、某件事是否属实或告诉您停止过度思考时。"
+description_zh: "停止过度思考，只回答我们确实确定知道什么、依据是什么，以及一个置信度百分比。适用于 “occams-razor”，或用户问我们究竟知道什么、某件事是否真的成立，或让你不要过度思考时。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

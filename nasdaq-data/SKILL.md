@@ -1,8 +1,8 @@
 ---
 name: "nasdaq-data"
-name_zh: "Nasdaq 数据"
+name_zh: "《Nasdaq》市场数据"
 description: "Scraper de datos de Nasdaq.com via API REST interna: cotizaciones, short interest, financials, institutional holdings, opciones, noticias. Sin API key."
-description_zh: "通过 API REST 内部抓取 Nasdaq.com 数据：股票、空头利息、金融、机构持股、期权、公告。 Sin API 密钥。"
+description_zh: "通过 Nasdaq.com 的内部 REST API 抓取数据：报价、做空数据、财务数据、机构持仓、期权、新闻。无需 API key。"
 author: "gauss314"
 version: "1.0.0"
 license: MIT

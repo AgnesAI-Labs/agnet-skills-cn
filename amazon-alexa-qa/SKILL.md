@@ -1,8 +1,8 @@
 ---
 name: "amazon-alexa-qa"
-name_zh: "Amazon Alexa QA"
+name_zh: "《Amazon》Alexa 购物问答"
 description: "Amazon Alexa for Shopping Q&A automation: submits questions to Amazon's Alexa/Rufus AI shopping assistant and collects response text; supports optional keyword search context (navigate to search results page before asking for category-specific answers). Use when user mentions Amazon Alexa, Rufus, Amazon shopping assistant, Amazon AI chat, ask Amazon, Amazon Q&A, automate Alexa questions, Rufus chatbot, Amazon assistant automation, collect Alexa responses, bulk question submission to Amazon, keyword search context, category research. Also applies to extracting Amazon product recommendations from conversational AI, automating repeated queries to Amazon's AI shopping feature, collecting Alexa shopping responses at scale, or market research within a specific product category."
-description_zh: "Amazon Alexa for Shopping Q&A 自动化：向亚马逊 Alexa/Rufus AI 购物助手提交问题并收集回复文本；支持可选的关键字搜索上下文（在询问特定类别的答案之前导航到搜索结果页面）。当用户提及 Amazon Alexa、Rufus、亚马逊购物助手、亚马逊 AI 聊天、询问亚马逊、亚马逊问答、自动化 Alexa 问题、Rufus 聊天机器人、亚马逊助理自动化、收集 Alexa 响应、批量向亚马逊提交问题、关键字搜索上下文、类别研究时使用。还适用于从对话式人工智能中提取亚马逊产品推荐、自动重复查询亚马逊的人工智能购物功能、大规模收集 Alexa 购物响应或特定产品类别内的市场研究。"
+description_zh: "Amazon Alexa for Shopping 问答自动化：向 Amazon 的 Alexa/Rufus AI 购物助手提交问题并收集回复文本；支持可选的关键词搜索上下文（先跳转到搜索结果页，再提出针对品类的回答）。当用户提到 Amazon Alexa、Rufus、Amazon shopping assistant、Amazon AI chat、ask Amazon、Amazon Q&A、automate Alexa questions、Rufus chatbot、Amazon assistant automation、collect Alexa responses、bulk question submission to Amazon、keyword search context、category research 时使用。也适用于从对话式 AI 中提取 Amazon 商品推荐、对 Amazon 的 AI 购物功能自动执行重复提问、规模化收集 Alexa 购物回答，或在特定商品品类内做市场调研。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

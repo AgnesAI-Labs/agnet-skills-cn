@@ -1,8 +1,8 @@
 ---
 name: "use-js-interop"
-name_zh: "使用 JS 互操作"
+name_zh: "《Blazor》JS 互操作"
 description: "Add, review, or fix JavaScript interop in Blazor components. USE FOR: calling JavaScript from Blazor, calling .NET from JavaScript, collocated .razor.js modules, IJSRuntime, IJSObjectReference lifecycle, DotNetObjectReference, ElementReference, timing rules for when JS is available, IAsyncDisposable disposal of JS references, server-side JS interop safety. DO NOT USE FOR: general Blazor component authoring without JS interop needs (use author-component), forms (use collect-user-input)."
-description_zh: "添加、检查或修复 Blazor 组件中的 JavaScript 互操作。用途：从 Blazor 调用 JavaScript、从 JavaScript 调用 .NET、并置 .razor.js 模块、IJSRuntime、IJSObjectReference 生命周期、DotNetObjectReference、ElementReference、JS 可用的计时规则、JS 引用的 IAsyncDisposable 处理、服务器端 JS 互操作安全。请勿用于：没有 JS 互操作需求的一般 Blazor 组件创作（使用作者组件）、表单（使用收集用户输入）。"
+description_zh: "在 Blazor 组件中添加、评审或修复 JavaScript 互操作。适用：从 Blazor 调用 JavaScript、从 JavaScript 调用 .NET、同目录的 .razor.js 模块、IJSRuntime、IJSObjectReference 生命周期、DotNetObjectReference、ElementReference、JS 何时可用的时机规则、用 IAsyncDisposable 释放 JS 引用、服务端 JS 互操作的安全性。不适用于：不需要 JS 互操作的通用 Blazor 组件编写（改用 author-component）、表单（改用 collect-user-input）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

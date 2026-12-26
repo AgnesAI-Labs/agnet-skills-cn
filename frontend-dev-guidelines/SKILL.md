@@ -1,8 +1,8 @@
 ---
 name: "frontend-dev-guidelines"
-name_zh: "前端开发 Guidelines"
+name_zh: "前端开发规范"
 description: "Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MUI v7 styling, TanStack Router, performance optimization, and TypeScript best practices. Use when creating components, pages, features, fetching data, styling, routing, or working with frontend code."
-description_zh: "React/TypeScript 应用程序的前端开发指南。现代模式包括 Suspense、延迟加载、useSuspenseQuery、具有功能目录的文件组织、MUI v7 样式、TanStack Router、性能优化和 TypeScript 最佳实践。在创建组件、页面、功能、获取数据、样式、路由或使用前端代码时使用。"
+description_zh: "面向 React/TypeScript 应用的前端开发规范。涵盖现代模式，包括 Suspense、懒加载、useSuspenseQuery、按 features 目录组织文件、MUI v7 样式、TanStack Router、性能优化和 TypeScript 最佳实践。适用于创建组件、页面、功能，获取数据、样式、路由或处理前端代码时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

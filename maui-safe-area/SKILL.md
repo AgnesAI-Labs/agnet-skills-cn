@@ -1,8 +1,8 @@
 ---
 name: "maui-safe-area"
-name_zh: "MAUI 安全区域"
+name_zh: "《.NET MAUI》安全区域适配"
 description: ".NET MAUI safe area and edge-to-edge layout guidance for .NET 10+. Covers the new SafeAreaEdges property, SafeAreaRegions enum, per-edge control, keyboard avoidance, Blazor Hybrid CSS safe areas, migration from legacy iOS-only APIs, and platform-specific behavior for Android, iOS, and Mac Catalyst. USE FOR: \"safe area\", \"edge-to-edge\", \"SafeAreaEdges\", \"SafeAreaRegions\", \"keyboard avoidance\", \"notch insets\", \"status bar overlap\", \"iOS safe area\", \"Android edge-to-edge\", \"content behind status bar\", \"UseSafeArea migration\", \"soft input keyboard\", \"IgnoreSafeArea replacement\". DO NOT USE FOR: general layout or grid design (use Grid and StackLayout), app lifecycle handling (use maui-app-lifecycle), theming or styling (use maui-theming), or Shell navigation structure."
-description_zh: "适用于 .NET 10+ 的 .NET MAUI 安全区域和边缘到边缘布局指南。涵盖新的 SafeAreaEdges 属性、SafeAreaRegions 枚举、每边缘控制、键盘避免、Blazor 混合 CSS 安全区域、从旧版仅 iOS API 的迁移以及 Android、iOS 和 Mac Catalyst 的平台特定行为。用于：“安全区域”、“边缘到边缘”、“SafeAreaEdges”、“SafeAreaRegions”、“键盘回避”、“凹口插入”、“状态栏重叠”、“iOS 安全区域”、“Android 边缘到边缘”、“状态栏后面的内容”、“UseSafeArea 迁移”、“软输入键盘”、“IgnoreSafeArea 替换”。…"
+description_zh: ".NET 10+ 的 .NET MAUI 安全区域与 edge-to-edge 布局指导。涵盖新的 SafeAreaEdges 属性、SafeAreaRegions 枚举、按边控制、键盘避让、Blazor Hybrid CSS 安全区域、从旧版仅 iOS 的 API 迁移，以及 Android、iOS 与 Mac Catalyst 的平台特定行为。适用：“safe area”、“edge-to-edge”、“SafeAreaEdges”、“SafeAreaRegions”、“keyboard avoidance”、“notch insets”、“status bar overlap”、“iOS safe area”、“Android edge-to-edge”、“content behind status bar”、“UseSafeArea migration”、“soft input keyboard”、“IgnoreSafeArea replacement”。不适用于：通用布局或 Grid 设计（改用 Grid 与 StackLayout）、应用生命周期处理（改用 maui-app-lifecycle）、主题或样式（改用 maui-theming），或 Shell 导航结构。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

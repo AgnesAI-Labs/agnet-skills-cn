@@ -1,8 +1,8 @@
 ---
 name: "scenario-happywan-films"
-name_zh: "Scenario Happywan Films"
+name_zh: "《Scenario》HappyWan 长视频"
 description: "Use when making a long single-pass video, short film, animation, or music video with Alibaba's HappyWan or HappyWan Prime on Scenario via MCP: 15 to 45 second multi-shot clips with native sound and dialogue, many reference images, a blockout or playblast as video reference, a song as audio reference, a person or vehicle swap by video edit, or reviewing a result for its known limits. Keywords: HappyWan, Happy Wan, long-form, R2V, V2V, timed shot script."
-description_zh: "通过 MCP 使用阿里巴巴的 HappyWan 或 HappyWan Prime 制作长单通道视频、短片、动画或音乐视频时使用：15 至 45 秒的多镜头剪辑，具有原生声音和对话、许多参考图像、作为视频参考的遮盖或播放预览、作为音频参考的歌曲、通过视频编辑交换人或车辆，或检查结果的已知限制。关键词：HappyWan、HappyWan、长篇、R2V、V2V、定时拍摄脚本。"
+description_zh: "适用于通过 MCP 在 Scenario 上用 Alibaba 的 HappyWan 或 HappyWan Prime 制作长单次生成视频、短片、动画或音乐视频：带原生声音与对白的 15 至 45 秒多镜头片段、大量参考图像、以 blockout 或 playblast 作为视频参考、以歌曲作为音频参考、通过视频编辑替换人物或车辆，或按已知限制审查结果。关键词：HappyWan、Happy Wan、long-form、R2V、V2V、timed shot script。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

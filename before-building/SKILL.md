@@ -1,8 +1,8 @@
 ---
 name: "before-building"
-name_zh: "之前建筑物"
+name_zh: "构建前把关"
 description: "Fire the moment the user proposes a build. Instantly surface the 1-3 consequential choices hidden in their idea. Can also be invoked with /before-building."
-description_zh: "在用户提出构建建议时触发。立即浮现出隐藏在他们的想法中的 1-3 个相应的选择。也可以通过 /before-building 调用。"
+description_zh: "在用户提出构建想法的瞬间触发，立刻揭示其想法中隐藏的 1-3 个关键取舍。也可通过 /before-building 调用。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

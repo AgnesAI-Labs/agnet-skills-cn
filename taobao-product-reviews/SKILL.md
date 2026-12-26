@@ -1,8 +1,8 @@
 ---
 name: "taobao-product-reviews"
-name_zh: "Taobao 产品审查"
+name_zh: "淘宝商品评价"
 description: "Fetch customer reviews for a Taobao or Tmall product by itemId, returning reviewer name, date, purchased variant, review text, and photo URLs. Use when user asks to get product reviews from Taobao, scrape Taobao customer feedback, extract buyer reviews by item ID, collect Tmall ratings and comments, 采集淘宝商品评价, 抓取淘宝买家评论, 获取淘宝商品评论, 天猫商品评价抓取, 按商品ID获取评价. Also applies to sentiment analysis of product reviews, building review datasets, and monitoring product rating changes."
-description_zh: "通过 itemId 获取淘宝或天猫产品的客户评论，返回评论者姓名、日期、购买的款式、评论文本和照片 URL。当用户要求获取淘宝商品评价、抓取淘宝客户反馈、按商品ID提取买家评价、收集天猫评分和评论、采集淘宝商品评价、提取淘宝买家评论、获取淘宝商品评论、天猫商品评价提取、按商品ID获取评价时使用。也适用于产品评论的情感分析、构建评论数据集以及监控产品评级变化。"
+description_zh: "按 itemId 获取淘宝或天猫商品的客户评价，返回评价者名称、日期、购买规格、评价正文与图片 URL。当用户要求获取淘宝商品评价、抓取淘宝客户反馈、按商品 ID 提取买家评价、采集天猫评分与评论时使用，例如：采集淘宝商品评价、抓取淘宝买家评论、获取淘宝商品评论、天猫商品评价抓取、按商品ID获取评价。也适用于商品评价的情感分析、构建评价数据集，以及监控商品评分变化。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

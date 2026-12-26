@@ -2,7 +2,7 @@
 name: "monitoring-expert"
 name_zh: "监控专家"
 description: "Configures monitoring systems, implements structured logging pipelines, creates Prometheus/Grafana dashboards, defines alerting rules, and instruments distributed tracing. Implements Prometheus/Grafana stacks, conducts load testing, performs application profiling, and plans infrastructure capacity. Use when setting up application monitoring, adding observability to services, debugging production issues with logs/metrics/traces, running load tests with k6 or Artillery, profiling CPU/memory bottlenecks, or forecasting capacity needs."
-description_zh: "配置监控系统、实施结构化日志记录管道、创建 Prometheus/Grafana 仪表板、定义警报规则以及检测分布式跟踪。实施 Prometheus/Grafana 堆栈、进行负载测试、执行应用程序分析并规划基础设施容量。在设置应用程序监控、向服务添加可观察性、使用日志/指标/跟踪调试生产问题、使用 k6 或 Artillery 运行负载测试、分析 CPU/内存瓶颈或预测容量需求时使用。"
+description_zh: "配置监控系统、实现结构化日志流水线、创建 Prometheus/Grafana 仪表盘、定义告警规则，并接入分布式追踪。实现 Prometheus/Grafana 技术栈、开展负载测试、执行应用性能剖析并规划基础设施容量。适用于搭建应用监控、为服务增加可观测性、通过日志/指标/追踪排查生产问题、使用 k6 或 Artillery 运行负载测试、分析 CPU/内存瓶颈，或预测容量需求时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

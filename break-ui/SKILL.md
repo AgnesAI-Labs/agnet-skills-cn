@@ -1,8 +1,8 @@
 ---
 name: "break-ui"
-name_zh: "打破 UI"
+name_zh: "界面极限测试"
 description: "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations."
-description_zh: "尝试通过提供最坏情况的数据（长名称、牢不可破的电子邮件、单字母名称、缺失字段、大量计数、零项、长标签、非拉丁文本、表情符号、极端数字）来破坏 UI，然后将其呈现在“演示数据/最坏情况”切换后面，并报告所有损坏的内容，并针对每个问题进行修复。当用户要求对组件或屏幕进行压力测试、破坏或查找边缘情况，或“尝试最坏的情况”时使用。对于视觉设计评论，请使用 emil-design-eng；对于运动，请使用回顾动画。"
+description_zh: "用最坏情况的数据尝试弄坏一块 UI——长名称、无法断行的邮箱、单字母姓名、缺失字段、极大计数、零条目、长标签、非拉丁文本、emoji、极端数字——然后在「Demo data / Worst case」切换开关后渲染，报告所有出问题的地方，并给出各自的修复方案。适用于用户要求对组件或屏幕做压力测试、找边缘情况，或「try the worst case」时。视觉设计批评请用 emil-design-eng；动效请用 review-animations。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

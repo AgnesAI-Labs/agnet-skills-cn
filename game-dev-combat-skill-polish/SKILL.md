@@ -1,8 +1,8 @@
 ---
 name: "game-dev-combat-skill-polish"
-name_zh: "游戏开发战斗技能波兰语"
+name_zh: "游戏战斗技能打磨"
 description: "Score a game's combat skills and spells out of 10 with blind judges, then raise the weakest to a bar, for timing and readability (does a skill read as itself, does the blow land when it lands) and for art (detail, light, trails, impact, art direction, judged against a reference such as Diablo IV). Covers filming casts on a stopped, stepped clock, contact strips and close-ups, anonymised two-judge rounds, the levers that moved scores (hero props made from a painted concept with image-to-3D, own schedules and keyed moves, painted additive textures, camera-facing ribbons, light outside the body), the traps that cost points, asset and load budgets, and shipping each skill as its own version. Use when the user asks to score, review, improve, polish or rebuild combat skills, spells or attacks; says a skill \"doesn't make sense\", \"looks bad\" or should look like another game; names a target score; or starts a \"next skill\" thread. Project specifics (review hooks, harness settings, where each skill's code lives, scores so far) go in an optional local references/<project>.md next to this skill."
-description_zh: "用盲人评判者对游戏的战斗技能和法术进行评分（满分 10 分），然后将最弱的打到一个标准，以考虑时机和可读性（技能本身是否解读，打击落地时是否落地）和艺术（细节、光线、轨迹、影响、艺术指导，根据《暗黑破坏神 IV》等参考进行判断）。涵盖了在停止的步进时钟上拍摄演员、接触带和特写镜头、匿名的两位裁判回合、移动分数的杠杆（由图像转 3D 的绘制概念制成的英雄道具、自己的时间表和键控动作、绘制的附加纹理、面向相机的丝带、身体外部的光线）、消耗分数、资源和负载预算的陷阱，以及将每个技能作为自己的版本发布。当用户要求评分、复习、改进、完善或重建战斗技能、咒语或攻击时使用；说某项技能“没有意义”、“看起来很糟糕”或者应该看起来像另一个游戏；指定目标分数；或启动“下一个技能”线程。项目细节（查看挂钩、利用设置、每个技能的代码所在的位置、到目前为止的分数）位于该技能旁边的可选本地引用/<project>.…"
+description_zh: "用盲测评审给游戏战斗技能和法术按 10 分制打分，再把最弱的技能提升到合格线，评估维度包括时机与可读性（技能是否一眼可辨认、打击是否在命中时到位）和美术（细节、光照、拖尾、打击感、美术方向，对照《Diablo IV》等参考）。涵盖在暂停的步进时钟上拍摄施放过程、接触帧序列与特写、匿名双评审轮次、能提分的杠杆（用绘制概念图经图生 3D 制作主视觉道具、自有时间表与关键帧动作、加色绘制贴图、朝向相机的飘带、离开身体的光效）、扣分的陷阱、资产与加载预算，以及把每个技能作为独立版本发布。适用于用户要求给战斗技能、法术或攻击打分、审查、改进、打磨或重做；说某技能「不合逻辑」「看起来很差」或应该像另一款游戏；指定目标分数；或开启「下一个技能」系列话题。项目具体信息（审查钩子、测试框架设置、各技能代码位置、当前分数）放在本技能旁可选的本地 references/<project>.md 中。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

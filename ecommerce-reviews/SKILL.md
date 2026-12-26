@@ -1,8 +1,8 @@
 ---
 name: "ecommerce-reviews"
-name_zh: "电商审查"
+name_zh: "电商商品评价提取"
 description: "Extract customer reviews from any e-commerce product page or reviews page. Returns reviewer name, star rating, date, review title, review body, verified purchase status, and helpful votes per review. Works on Amazon, WooCommerce, Shopify, and any site with standard review markup. Supports pagination for multi-page review sections. Use when: product reviews, customer feedback, review scraping, get reviews, sentiment analysis data, review extraction, customer ratings, extract customer opinions, product feedback, user reviews, review mining, bulk review collection, review analysis, scrape ratings and comments, ecommerce review data."
-description_zh: "从任何电子商务产品页面或评论页面提取客户评论。返回评论者姓名、星级、日期、评论标题、评论正文、经过验证的购买状态以及每个评论的有用投票。适用于 Amazon、WooCommerce、Shopify 以及任何具有标准评论标记的网站。支持多页审阅部分的分页。使用场合：产品评论、客户反馈、评论抓取、获取评论、情感分析数据、评论提取、客户评级、提取客户意见、产品反馈、用户评论、评论挖掘、批量评论收集、评论分析、抓取评级和评论、电子商务评论数据。"
+description_zh: "从任意电商商品页或评价页提取客户评价。每条返回评价者姓名、星级、日期、评价标题、评价正文、是否已验证购买与有用票数。适用于 Amazon、WooCommerce、Shopify 以及任何使用标准评价标记的站点。支持多页评价的分页抓取。适用场景：商品评价、客户反馈、评价抓取、获取评价、情感分析数据、评价提取、客户评分、提取客户观点、商品反馈、用户评价、评价挖掘、批量评价收集、评价分析、抓取评分与评论、电商评价数据。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-paint-render"
-name_zh: "Scenario Zbrush 油漆渲染"
+name_zh: "《Scenario》ZBrush 上色与渲染"
 description: "Use when polypainting in ZBrush (skin color zones, fills, cavity or AO passes, Spotlight), baking polypaint to a texture or vertex color, rendering a ZBrush model with BPR or Redshift, making render passes, a turntable or portfolio shots, or when paint looks like uniform beige or clown makeup, is blurry, is hidden under a texture or in Redshift, or a render is noisy, clipped, orthographic or bruised."
-description_zh: "当在 ZBrush 中进行多重绘制（肤色区域、填充、空腔或 AO 通道、聚光灯）、将多重绘制烘焙为纹理或顶点颜色、使用 BPR 或 Redshift 渲染 ZBrush 模型、制作渲染通道、转盘或组合镜头时，或者当绘画看起来像均匀的米色或小丑妆、模糊、隐藏在纹理下或 Redshift 中时，或者渲染有噪点、剪裁、正交或擦伤时，请使用此功能。"
+description_zh: "在 ZBrush 中进行 polypaint 上色时使用（肤色分区、填充、cavity 或 AO 通道、Spotlight），也用于把 polypaint 烘焙成贴图或顶点色、用 BPR 或 Redshift 渲染 ZBrush 模型、制作渲染通道、转盘图或作品集截图；或上色呈均匀米色或小丑妆、画面模糊、被贴图或 Redshift 遮住，以及渲染噪点多、过曝、呈正交感或发暗的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

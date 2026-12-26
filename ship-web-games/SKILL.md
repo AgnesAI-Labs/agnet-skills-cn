@@ -1,8 +1,8 @@
 ---
 name: "ship-web-games"
-name_zh: "船网页游戏"
+name_zh: "Web 游戏发布"
 description: "Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes, rollback readiness, and cleanup of temporary QA resources."
-description_zh: "打包、部署和验证可玩的 Three.js 或网页游戏。用于发布版本、资产交付、私有/公共部署、生产冒烟测试、浏览器验证、发行说明、回滚准备以及临时 QA 资源的清理。"
+description_zh: "打包、部署并验证可玩的 Three.js 或 Web 游戏。适用于发布构建、资产交付、私有/公开部署、生产环境冒烟测试、浏览器实测证据、发布说明、回滚准备，以及临时 QA 资源的清理。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

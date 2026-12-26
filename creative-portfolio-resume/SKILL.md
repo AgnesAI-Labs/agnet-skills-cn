@@ -1,8 +1,8 @@
 ---
 name: "creative-portfolio-resume"
-name_zh: "创意投资组合简历"
+name_zh: "创意作品集简历"
 description: "Balance visual design with ATS compatibility for creative roles. Use when the user is in design, art, writing, marketing creative, or any visual/creative field and needs a resume that looks distinctive but still parses."
-description_zh: "平衡视觉设计与创意角色的 ATS 兼容性。当用户从事设计、艺术、写作、营销创意或任何视觉/创意领域并且需要一份看起来独特但仍能解析的简历时使用。"
+description_zh: "为创意岗位在视觉设计与 ATS 兼容之间取得平衡。适用于用户从事设计、艺术、写作、创意营销或任何视觉/创意领域，需要一份既有个性又能被解析的简历时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

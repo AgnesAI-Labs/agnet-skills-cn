@@ -1,8 +1,8 @@
 ---
 name: "doordash-order-ledger"
-name_zh: "Doordash 订单分类帐"
+name_zh: "《DoorDash》订单台账"
 description: "Accountability layer for agent-driven DoorDash ordering. Works with the doordash-audit-log hook (which appends every dd-cli invocation to an append-only audit log) and the /doordash-report command to answer \"what has my AI been ordering and what did it cost\" from data instead of memory. Use when the user asks about their DoorDash spending, ordering patterns, what the agent did in past sessions, or wants jq recipes for querying the audit log. Covers log schema, query patterns, rotation, and privacy guidance."
-description_zh: "用于代理驱动的 DoorDash 订购的责任层。与doordash-audit-log挂钩（它将每个dd-cli调用附加到仅附加审核日志）和/doordash-report命令一起使用，从数据而不是内存中回答“我的AI订购了什么以及它花费了多少”。当用户询问他们的 DoorDash 支出、订购模式、代理在过去的会话中做了什么，或者想要使用 jq 配方来查询审核日志时使用。涵盖日志架构、查询模式、轮换和隐私指导。"
+description_zh: "面向智能体驱动的 DoorDash 点餐的问责层。配合 doordash-audit-log hook（把每次 dd-cli 调用追加到只增审计日志）和 /doordash-report 命令，用数据而非记忆来回答 \"what has my AI been ordering and what did it cost\"。当用户询问 DoorDash 消费、点餐模式、智能体在过往会话中的操作，或想要查询审计日志的 jq 配方时使用。涵盖日志 schema、查询模式、轮转与隐私指引。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

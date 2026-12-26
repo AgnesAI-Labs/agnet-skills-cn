@@ -1,8 +1,8 @@
 ---
 name: "working-with-legacy-code"
-name_zh: "工作遗产代码"
+name_zh: "《Working Effectively with Legacy Code》遗留代码改造"
 description: "Load before you change or fix code that has no tests, add tests to a tangled class, or review such a change, even when the user supplies all the facts. Use for \"legacy code\", \"afraid to touch this\" or \"how do I test this class\". Restructuring tested code: refactoring-patterns."
-description_zh: "在更改或修复没有测试的代码、将测试添加到混乱的类或检查此类更改之前加载，即使用户提供了所有事实。用于“遗留代码”、“不敢碰这个”或“我如何测试这个类”。重构测试代码：重构模式。"
+description_zh: "在修改或修复没有测试的代码、给纠缠不清的类补测试，或评审此类改动之前加载，即使用户已给出全部事实也应加载。适用于「遗留代码」「不敢碰这里」「这个类该怎么测」。重构已有测试的代码请参考 refactoring-patterns。"
 author: "wondelai"
 version: "1.4.0"
 license: MIT

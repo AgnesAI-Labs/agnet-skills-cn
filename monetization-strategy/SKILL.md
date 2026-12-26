@@ -1,8 +1,8 @@
 ---
 name: "monetization-strategy"
-name_zh: "货币化策略"
+name_zh: "变现策略构思"
 description: "Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments. Use when exploring revenue models, evaluating pricing strategies, or deciding how to monetize a product."
-description_zh: "通过受众适合度、风险和验证实验集思广益，制定 3-5 个盈利策略。在探索收入模式、评估定价策略或决定如何通过产品获利时使用。"
+description_zh: "构思 3-5 种变现策略，并说明受众契合度、风险和验证实验。适用于探索收入模式、评估定价策略，或决定产品如何变现。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

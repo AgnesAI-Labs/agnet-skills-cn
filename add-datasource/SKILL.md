@@ -1,8 +1,8 @@
 ---
 name: "add-datasource"
-name_zh: "添加 Datasource"
+name_zh: "为 Power Apps 代码应用添加数据源"
 description: "Adds a data source or connector to a Power Apps code app. Asks what the user wants to accomplish and routes to the appropriate specialized skill."
-description_zh: "将数据源或连接器添加到 Power Apps 代码应用。询问用户想要完成什么并引导至适当的专业技能。"
+description_zh: "向 Power Apps code app 添加数据源或连接器。先询问用户想达成什么目标，再路由到对应的专属技能。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

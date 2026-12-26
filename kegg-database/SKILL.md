@@ -1,8 +1,8 @@
 ---
 name: "kegg-database"
-name_zh: "Kegg 数据库"
+name_zh: "《KEGG》通路数据库"
 description: "Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug interactions, ID conversion. For Python workflows with multiple databases, prefer bioservices. Use this for direct HTTP/REST work or KEGG-specific control."
-description_zh: "直接 REST API 访问 KEGG（仅限学术用途）。通路分析、基因通路图谱、代谢通路、药物相互作用、ID 转换。对于具有多个数据库的 Python 工作流程，首选生物服务。将其用于直接 HTTP/REST 工作或 KEGG 特定控制。"
+description_zh: "直接通过 REST API 访问 KEGG（仅限学术用途）。支持通路分析、基因-通路映射、代谢通路、药物相互作用、ID 转换。用 Python 处理多数据库工作流时优先使用 bioservices；本技能用于直接 HTTP/REST 调用或 KEGG 专属控制。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

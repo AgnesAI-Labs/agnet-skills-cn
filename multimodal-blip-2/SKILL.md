@@ -1,8 +1,8 @@
 ---
 name: "multimodal-blip-2"
-name_zh: "多式联运 BLIP 2"
+name_zh: "《BLIP-2》视觉语言预训练"
 description: "Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, visual question answering, image-text retrieval, or multimodal chat with state-of-the-art zero-shot performance."
-description_zh: "连接冻结图像编码器和法学硕士的视觉语言预训练框架。当您需要图像字幕、视觉问答、图像文本检索或多模式聊天以及最先进的零样本性能时使用。"
+description_zh: "连接冻结图像编码器与 LLM 的视觉语言预训练框架。适用于需要图像描述、视觉问答、图文检索，或具备最先进零样本性能的多模态对话时。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

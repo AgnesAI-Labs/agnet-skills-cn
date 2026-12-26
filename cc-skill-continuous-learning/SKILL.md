@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-continuous-learning"
-name_zh: "CC 技能连续的学习"
+name_zh: "持续学习"
 description: "Development skill from everything-claude-code"
-description_zh: "来自 everything-claude-code 的开发技巧"
+description_zh: "来自 everything-claude-code 的开发技能"
 author: "affaan-m"
 version: "1.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "metrics"
-name_zh: "指标"
+name_zh: "《Railway》服务指标"
 description: "Query resource usage metrics for Railway services. Use when user asks about resource usage, CPU, memory, network, disk, or service performance like \"how much memory is my service using\" or \"is my service slow\"."
-description_zh: "查询铁路服务的资源使用指标。当用户询问资源使用情况、CPU、内存、网络、磁盘或服务性能（例如“我的服务使用了多少内存”或“我的服务速度慢吗”）时使用。"
+description_zh: "查询 Railway 服务的资源使用指标。当用户询问资源占用、CPU、内存、网络、磁盘或服务性能时使用，例如 “how much memory is my service using”（我的服务占用了多少内存）或 “is my service slow”（服务是不是变慢了）。"
 author: "Railway"
 version: "1.0.0"
 license: MIT

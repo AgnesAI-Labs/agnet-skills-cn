@@ -1,8 +1,8 @@
 ---
 name: "unity-animation"
-name_zh: "Unity 动画"
+name_zh: "《Unity》角色动画"
 description: "Unity 6.7 and 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer overriding the legs. Not for AI state machines (`game-ai`), juice (`game-feel`) or Godot (`godot-animation`)."
-description_zh: "使用 Animator (Mecanim) 制作 Unity 6.7 和 6.3 LTS 角色动画：状态和过渡、混合树、Avatar Mask 层、根部运动和人形 IK。用于 SetTrigger 连接、滞后或从不触发的过渡、滑动根运动或覆盖腿部的上半身层。不适用于 AI 状态机 (`game-ai`)、juice (`game-feel`) 或 Godot (`godot-animation`)。"
+description_zh: "用 Animator（Mecanim）处理 Unity 6.7 与 6.3 LTS 的角色动画：状态与过渡、混合树、Avatar Mask 层、root motion 与 humanoid IK。适用于 SetTrigger 连接、过渡延迟或不触发、root motion 滑步，或上半身层覆盖腿部的情况。不适用于 AI 状态机（`game-ai`）、「juice」手感强化（`game-feel`）或 Godot（`godot-animation`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

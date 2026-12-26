@@ -1,8 +1,8 @@
 ---
 name: "pdf-processing-pro"
-name_zh: "PDF Processing 亲"
+name_zh: "PDF 处理进阶"
 description: "Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. Use when working with complex PDF workflows in production environments, processing large volumes of PDFs, or requiring robust error handling and validation."
-description_zh: "生产就绪的 PDF 处理，包括表单、表格、OCR、验证和批处理操作。在生产环境中处理复杂的 PDF 工作流程、处理大量 PDF 或需要强大的错误处理和验证时使用。"
+description_zh: "生产级 PDF 处理，支持表单、表格、OCR、校验与批量操作。适用于生产环境中的复杂 PDF 工作流、大批量处理 PDF，或需要健壮的错误处理与校验时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

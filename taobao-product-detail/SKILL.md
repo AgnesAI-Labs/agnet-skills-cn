@@ -1,8 +1,8 @@
 ---
 name: "taobao-product-detail"
-name_zh: "Taobao 产品细节"
+name_zh: "淘宝商品详情"
 description: "Fetch full product detail from a Taobao or Tmall product page by itemId, returning title, price, shop info, images, SKU variants, and product attributes. Use when user asks to get product details from Taobao, scrape a Taobao item page, extract product info by item ID, fetch Tmall product data, 抓取淘宝商品详情, 获取淘宝商品信息, 淘宝商品页面采集, 天猫商品详情, 按商品ID获取信息. Also applies to building product databases, price tracking by itemId, and product comparison research."
-description_zh: "通过 itemId 从淘宝或天猫产品页面获取完整的产品详细信息，返回标题、价格、商店信息、图片、SKU 变体和产品属性。当用户请求从淘宝获取商品详细信息时使用，抓取淘宝商品页面，通过商品ID提取商品信息，获取天猫商品数据，提取淘宝商品详情，获取淘宝商品信息，淘宝商品页面采集，天猫商品详情，点击商品ID获取信息。也适用于构建产品数据库、通过 itemId 进行价格跟踪以及产品比较研究。"
+description_zh: "按 itemId 从淘宝或天猫商品页获取完整商品详情，返回标题、价格、店铺信息、图片、SKU 变体与商品属性。当用户要求获取淘宝商品详情、抓取淘宝商品页、按商品 ID 提取商品信息、获取天猫商品数据时使用，例如：抓取淘宝商品详情、获取淘宝商品信息、淘宝商品页面采集、天猫商品详情、按商品ID获取信息。也适用于构建商品数据库、按 itemId 跟踪价格，以及商品对比调研。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

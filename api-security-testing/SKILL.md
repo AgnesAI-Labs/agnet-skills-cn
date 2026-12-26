@@ -1,8 +1,8 @@
 ---
 name: "api-security-testing"
-name_zh: "API 安全测试"
+name_zh: "API 安全测试流程"
 description: "API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices."
-description_zh: "REST 和 GraphQL API 的 API 安全测试工作流程，涵盖身份验证、授权、速率限制、输入验证和安全最佳实践。"
+description_zh: "面向 REST 和 GraphQL API 的安全测试流程，覆盖身份认证、授权、限流、输入校验，以及安全最佳实践。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

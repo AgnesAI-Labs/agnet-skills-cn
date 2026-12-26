@@ -2,7 +2,7 @@
 name: "prompt-engineer"
 name_zh: "提示词工程师"
 description: "Expert in designing effective prompts for LLM-powered applications. Masters prompt structure, context management, output formatting, and prompt evaluation. Use when: prompt engineering, system prompt, few-shot, chain of thought, prompt design."
-description_zh: "擅长为 LLM 支持的应用程序设计有效的提示。掌握提示结构、上下文管理、输出格式和提示评估。使用场合：即时工程、系统即时、小镜头、思维链、即时设计。"
+description_zh: "为 LLM 应用设计有效提示的专家。精通提示结构、上下文管理、输出格式化和提示评估。适用于：prompt engineering、system prompt、few-shot、chain of thought、prompt design。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

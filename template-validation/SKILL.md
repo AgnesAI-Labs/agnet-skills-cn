@@ -2,7 +2,7 @@
 name: "template-validation"
 name_zh: "模板校验"
 description: "Validates custom dotnet new templates for correctness before publishing. Catches missing fields, parameter bugs, shortName conflicts, constraint issues, and common authoring mistakes that cause templates to fail silently. USE FOR: checking template.json files for errors before publishing or testing, diagnosing why a template doesn't appear after installation, reviewing template parameter definitions for type mismatches and missing defaults, finding shortName conflicts with dotnet CLI commands, validating post-action and constraint configuration. DO NOT USE FOR: finding or using existing templates (use template-discovery), creating projects from templates (use template-instantiation), creating templates from existing projects (use template-authoring)."
-description_zh: "在发布之前验证自定义 dotnet 新模板的正确性。捕获丢失的字段、参数错误、短名称冲突、约束问题以及导致模板静默失败的常见创作错误。用途：在发布或测试之前检查 template.json 文件是否有错误、诊断模板安装后未出现的原因、检查模板参数定义是否存在类型不匹配和缺少默认值、查找与 dotnet CLI 命令的短名称冲突、验证操作后和约束配置。请勿用于：查找或使用现有模板（使用模板发现）、从模板创建项目（使用模板实例化）、从现有项目创建模板（使用模板创作）。"
+description_zh: "在发布前校验自定义 dotnet new 模板的正确性，可发现缺失字段、参数 Bug、shortName 冲突、约束问题以及其他会导致模板静默失败的常见编写错误。适用场景：发布或测试前检查 template.json 文件的错误、诊断模板安装后不出现的原因、检查模板参数定义的类型不匹配与缺失默认值、查找 shortName 与 dotnet CLI 命令的冲突、校验 post-action 和约束配置。不适用：查找或使用现有模板（用 template-discovery）、从模板创建项目（用 template-instantiation）、从现有项目创建模板（用 template-authoring）。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

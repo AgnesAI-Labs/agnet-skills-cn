@@ -1,8 +1,8 @@
 ---
 name: "project-surface-dot-grids"
-name_zh: "项目表面点 Grids"
+name_zh: "表面点阵投影"
 description: "Create perspective-correct dotted scans on windows, walls and floors in Three.js or tracked footage. Use for an AR reveal that stays attached to the environment during camera motion."
-description_zh: "在 Three.js 或跟踪的素材中对窗户、墙壁和地板创建透视正确的点扫描。用于 AR 展示，在相机运动期间保持与环境的连接。"
+description_zh: "在 Three.js 或带跟踪的素材中，为窗户、墙面和地面创建透视正确的点阵扫描。适用于希望 AR 揭示效果在镜头运动时仍贴合环境时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

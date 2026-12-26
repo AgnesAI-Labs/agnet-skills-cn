@@ -1,8 +1,8 @@
 ---
 name: "laravel-specialist"
-name_zh: "Laravel 专家"
+name_zh: "《Laravel》开发专家"
 description: "Build and configure Laravel 12+ applications, including creating Eloquent models and relationships, implementing Sanctum authentication, configuring Horizon queues, designing RESTful APIs with API resources, and building reactive interfaces with Livewire. Use when creating Laravel models, setting up queue workers, implementing Sanctum auth flows, building Livewire components, optimising Eloquent queries, or writing Pest/PHPUnit tests for Laravel features."
-description_zh: "构建和配置 Laravel 12+ 应用程序，包括创建 Eloquent 模型和关系、实现 Sanctum 身份验证、配置 Horizo​​n 队列、使用 API 资源设计 RESTful API，以及使用 Livewire 构建反应式接口。在创建 Laravel 模型、设置队列工作人员、实现 Sanctum 身份验证流程、构建 Livewire 组件、优化 Eloquent 查询或为 Laravel 功能编写 Pest/PHPUnit 测试时使用。"
+description_zh: "构建并配置 Laravel 12+ 应用，包括创建 Eloquent 模型和关联、实现 Sanctum 认证、配置 Horizon 队列、用 API resource 设计 RESTful API，以及用 Livewire 构建响应式界面。适用于创建 Laravel 模型、搭建队列 worker、实现 Sanctum 认证流程、构建 Livewire 组件、优化 Eloquent 查询，或为 Laravel 功能编写 Pest/PHPUnit 测试时。"
 author: "https://github.com/Jeffallan"
 version: "1.1.0"
 license: MIT

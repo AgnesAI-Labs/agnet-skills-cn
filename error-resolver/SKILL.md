@@ -1,8 +1,8 @@
 ---
 name: "error-resolver"
-name_zh: "错误解析器"
+name_zh: "错误诊断与解决"
 description: "Systematic error diagnosis and resolution using first-principle analysis. Use when encountering any error message, stack trace, or unexpected behavior. Supports replay functionality to record and reuse solutions."
-description_zh: "使用第一原理分析进行系统错误诊断和解决。当遇到任何错误消息、堆栈跟踪或意外行为时使用。支持重播功能以记录和重复使用解决方案。"
+description_zh: "运用第一性原理分析进行系统化的错误诊断与解决。遇到任何错误信息、堆栈跟踪或意外行为时使用。支持回放功能，可记录并复用解决方案。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

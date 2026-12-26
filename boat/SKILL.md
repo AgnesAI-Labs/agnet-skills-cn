@@ -1,8 +1,8 @@
 ---
 name: "boat"
-name_zh: "船"
+name_zh: "《Boat》云沙箱"
 description: "Manage Boat (boat.dev, formerly Box by Ascii) cloud sandboxes via API, CLI, and SSH. Use for provisioning, environments, secrets, templates, snapshots, stop/resume/fork, or running BB and coding agents on Boat."
-description_zh: "通过 API、CLI 和 SSH 管理 Boat（boat.dev，以前称为 Box by Ascii）云沙箱。用于配置、环境、机密、模板、快照、停止/恢复/分叉，或在船上运行 BB 和编码代理。"
+description_zh: "通过 API、CLI 和 SSH 管理 Boat（boat.dev，前身为 Box by Ascii）云沙箱。适用于配置环境、机密管理、模板、快照、停止/恢复/分叉，或在 Boat 上运行 BB 与编码智能体。"
 author: "davidondrej"
 version: "1.0.0"
 license: MIT

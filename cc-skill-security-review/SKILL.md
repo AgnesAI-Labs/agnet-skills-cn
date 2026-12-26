@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-security-review"
-name_zh: "CC 技能安全审查"
+name_zh: "安全审查"
 description: "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns."
-description_zh: "在添加身份验证、处理用户输入、使用机密、创建 API 端点或实现支付/敏感功能时使用此技能。提供全面的安全检查表和模式。"
+description_zh: "在添加认证、处理用户输入、处理密钥、创建 API 端点或实现支付/敏感功能时使用本技能。提供全面的安全检查清单和模式。"
 author: "affaan-m"
 version: "1.0"
 license: MIT

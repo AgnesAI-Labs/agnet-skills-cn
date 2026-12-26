@@ -1,8 +1,8 @@
 ---
 name: "prime-codebase"
-name_zh: "素数 Codebase"
+name_zh: "代码库上下文预热"
 description: "Primes the agent with deep codebase understanding by analyzing structure, documentation, and key files. Use when starting work on a codebase, at the beginning of a session, or when you need a fast orientation before planning or implementing. Optionally pulls external task context from Jira issues and Confluence pages first."
-description_zh: "通过分析结构、文档和关键文件，让代理深入了解代码库。在开始代码库工作、会话开始时，或者在规划或实施之前需要快速了解时使用。 （可选）首先从 Jira 问题和 Confluence 页面中提取外部任务上下文。"
+description_zh: "通过分析结构、文档和关键文件，让智能体深入理解代码库。适用于开始处理某个代码库时、会话初期，或在规划或实施前需要快速熟悉环境时。可选择先拉取 Jira issue 与 Confluence 页面中的外部任务上下文。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

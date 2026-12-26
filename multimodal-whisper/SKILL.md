@@ -1,8 +1,8 @@
 ---
 name: "multimodal-whisper"
-name_zh: "多式联运耳语"
+name_zh: "《Whisper》语音识别"
 description: "OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identification. Six model sizes from tiny (39M params) to large (1550M params). Use for speech-to-text, podcast transcription, or multilingual audio processing. Best for robust, multilingual ASR."
-description_zh: "OpenAI 的通用语音识别模型。支持99种语言、转录、翻译成英文、语言识别。六种模型大小，从小（39M 参数）到大（1550M 参数）。用于语音转文本、播客转录或多语言音频处理。最适合强大的多语言 ASR。"
+description_zh: "OpenAI 的通用语音识别模型。支持 99 种语言，可做转录、翻译成英文和语种识别。模型规模有六档，从 tiny（39M 参数）到 large（1550M 参数）。适用于语音转文字、播客转录或多语言音频处理，最适合鲁棒的多语言 ASR。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

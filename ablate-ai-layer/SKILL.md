@@ -1,8 +1,8 @@
 ---
 name: "ablate-ai-layer"
-name_zh: "消融 AI 层"
+name_zh: "AI 指令层消融评估"
 description: "Measure whether a repository's AI instructions still earn their place, by running the same real task many times with the layer intact and with it stripped, then grading every rule against what actually changed. Runs both arms itself in throwaway git worktrees and never touches the working tree. Agent-agnostic across CLAUDE.md, AGENTS.md, .claude/, .agents/, .cursor/rules, .clinerules, .windsurfrules and copilot-instructions. Use when the user wants to prune, audit, clean up, shrink or \"delete\" their CLAUDE.md, AGENTS.md, cursor rules, agent instructions or AI layer; when they ask whether their rules are still needed, whether their context is bloated, or what to cut; or when they mention ablating, ablation, or testing their agent without its instructions."
-description_zh: "衡量存储库的人工智能指令是否仍然占据一席之地，方法是在层完好无损和剥离的情况下多次运行相同的实际任务，然后根据实际更改的内容对每个规则进行评分。在一次性 git 工作树中运行双臂本身，并且从不接触工作树。 CLAUDE.md、AGENTS.md、.claude/、.agents/、.cursor/rules、.clinerules、.windsurfrules 和副驾驶指令与代理无关。当用户想要修剪、审核、清理、收缩或“删除”其 CLAUDE.md、AGENTS.md、游标规则、代理指令或 AI 层时使用；当他们询问是否仍然需要他们的规则，他们的上下文是否臃肿，或者要删除什么时；或者当他们在没有说明的情况下提及消融、消融或测试其药剂时。"
+description_zh: "通过多次运行同一个真实任务（一次保留 AI 指令层并一次将其剥离），衡量仓库中的 AI 指令是否仍然名副其实，再逐条规则对照实际发生的变化打分。它会在一次性的 Git worktree 中自行运行两组实验，绝不触碰工作区。对 CLAUDE.md、AGENTS.md、.claude/、.agents/、.cursor/rules、.clinerules、.windsurfrules 与 copilot-instructions 均适用（与具体智能体无关）。适用于用户想精简、审计、清理、收缩或“删除”自己的 CLAUDE.md、AGENTS.md、cursor 规则、智能体指令或 AI 层；询问这些规则是否仍然必要、上下文是否臃肿、该砍掉什么；或提到消融、ablation，或在不带指令的情况下测试智能体时。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

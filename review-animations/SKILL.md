@@ -1,8 +1,8 @@
 ---
 name: "review-animations"
-name_zh: "审查 Animations"
+name_zh: "动画质量评审"
 description: "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
-description_zh: "根据源自 Emil Kowalski 的设计工程理念的高工艺标准审查动画和运动代码。默认为标记；获得批准。"
+description_zh: "依据 Emil Kowalski 设计工程哲学提炼出的高工艺标准，审查动画与动效代码。默认以指出问题为准，只有达标才通过。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

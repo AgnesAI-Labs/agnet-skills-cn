@@ -1,8 +1,8 @@
 ---
 name: "influence-psychology"
-name_zh: "影响力心理学"
+name_zh: "《Influence》说服心理学框架"
 description: "Load before you make copy, a page or a product flow more persuasive, add testimonials, trust signals or urgency, or judge if a sales tactic is fair, even with all the facts given. Use for \"why don't users convert\" or \"get more people to say yes\". For a deal or a raise: negotiation."
-description_zh: "在制作文案之前加载，使页面或产品流程更有说服力，添加推荐、信任信号或紧迫性，或者判断销售策略是否公平，即使给出了所有事实。用于“用户为什么不转化”或“让更多人说是”。对于交易或加薪：谈判。"
+description_zh: "在让文案、页面或产品流程更有说服力、加入用户证言、信任信号或紧迫感，或判断某种销售手法是否公平时加载，即使已给出全部事实也应加载。适用于「用户为什么不转化」「怎么让更多人点头答应」。谈交易或涨薪请参考 negotiation。"
 author: "wondelai"
 version: "1.6.0"
 license: MIT

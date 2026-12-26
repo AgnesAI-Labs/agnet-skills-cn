@@ -1,8 +1,8 @@
 ---
 name: "multimodal-segment-anything"
-name_zh: "多式联运段任何东西"
+name_zh: "SAM 图像分割"
 description: "Foundation model for image segmentation with zero-shot transfer. Use when you need to segment any object in images using points, boxes, or masks as prompts, or automatically generate all object masks in an image."
-description_zh: "零样本传输图像分割的基础模型。当您需要使用点、框或蒙版作为提示来分割图像中的任何对象时使用，或者自动生成图像中的所有对象蒙版。"
+description_zh: "具备零样本迁移能力的图像分割基础模型。适用于以点、框或掩码为提示分割图像中的任意对象，或自动生成图像中所有对象的掩码。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "amazon-reviews-api-skill"
-name_zh: "Amazon 审查 API 技能"
+name_zh: "《Amazon》评价提取"
 description: "This skill helps users automatically extract Amazon product reviews via the Amazon Reviews API. Agent should proactively apply this skill when users express needs like getting reviews for Amazon product with ASIN B07TS6R1SF, analyzing customer feedback for a specific Amazon item, getting ratings and comments for a competitive product, tracking sentiment of recent Amazon reviews, extracting verified purchase reviews for quality assessment, summarizing user experiences from Amazon product pages, monitoring product performance through customer reviews, collecting reviewer profiles and links for market research, gathering review titles and descriptions for content analysis, scraping Amazon reviews without requiring a login."
-description_zh: "该技能可帮助用户通过亚马逊评论 API 自动提取亚马逊产品评论。当用户表达以下需求时，代理应主动应用此技能，例如通过 ASIN B07TS6R1SF 获取亚马逊产品的评论、分析特定亚马逊商品的客户反馈、获取竞争产品的评级和评论、跟踪最近亚马逊评论的情绪、提取经过验证的购买评论以进行质量评估、从亚马逊产品页面总结用户体验、通过客户评论监控产品性能、收集评论者资料和链接以进行市场研究、收集评论标题和描述以进行内容分析、无需登录即可抓取亚马逊评论。"
+description_zh: "本技能帮助用户通过 Amazon Reviews API 自动提取 Amazon 商品评价。当用户表达以下需求时，智能体应主动应用本技能：获取指定 ASIN（如 B07TS6R1SF）商品的评价、分析特定 Amazon 商品的客户反馈、获取竞品的评分与评论、跟踪近期 Amazon 评价的情感倾向、提取已验证购买（verified purchase）评价以做质量评估、总结 Amazon 商品页中的用户体验、通过客户评价监控商品表现、收集评价者资料与链接用于市场调研、采集评价标题与正文用于内容分析、在无需登录的情况下抓取 Amazon 评价。"
 author: "browser-act"
 version: "1.0.0"
 license: MIT

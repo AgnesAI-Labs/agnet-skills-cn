@@ -1,8 +1,8 @@
 ---
 name: "pixel-art"
-name_zh: "像素艺术"
+name_zh: "像素画 SVG 生成"
 description: "Generate pixel art SVG illustrations for READMEs, docs, or slides. Use when user says \"画像素图\", \"pixel art\", \"make an SVG illustration\", \"README hero image\", or wants a cute visual."
-description_zh: "为自述文件、文档或幻灯片生成像素艺术 SVG 插图。当用户说“画像素图”、“像素艺术”、“制作 SVG 插图”、“README 英雄图像”或想要可爱的视觉效果时使用。"
+description_zh: "为 README、文档或幻灯片生成像素画 SVG 插图。当用户说 \"画像素图\"、\"pixel art\"、\"make an SVG illustration\"、\"README hero image\"，或想要可爱风格的可视化时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

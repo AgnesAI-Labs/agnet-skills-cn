@@ -1,8 +1,8 @@
 ---
 name: "observability-engineer"
-name_zh: "可观测性工程师"
+name_zh: "可观测性工程"
 description: "Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response workflows."
-description_zh: "构建生产就绪的监控、日志记录和跟踪系统。实施全面的可观察性策略、SLI/SLO 管理和事件响应工作流程。"
+description_zh: "构建可用于生产的监控、日志和链路追踪系统。实现全面的可观测性策略、SLI/SLO 管理和事件响应工作流。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

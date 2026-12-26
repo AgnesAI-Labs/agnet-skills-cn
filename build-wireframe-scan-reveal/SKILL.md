@@ -1,8 +1,8 @@
 ---
 name: "build-wireframe-scan-reveal"
-name_zh: "构建线框图扫描揭示"
+name_zh: "线框扫描揭示"
 description: "Reveal Three.js geometry with an expanding world-space scan whose wire cage leads the solid surface, then burns away. Use for wireframe scanning, radial mesh reveals, survey pulses, holographic assembly, topology intros, and 3D model entrances where a plain opacity wipe does not explain the form."
-description_zh: "通过扩展的世界空间扫描揭示 Three.js 几何结构，其金属丝笼引导固体表面，然后烧掉。用于线框扫描、径向网格显示、测量脉冲、全息装配、拓扑介绍和 3D 模型入口，其中普通不透明擦除无法解释形状。"
+description_zh: "用不断扩张的世界空间扫描揭示 Three.js 几何体：线框骨架领先于实体表面，随后烧蚀消失。适用于线框扫描、径向网格揭示、探测脉冲、全息组装、拓扑开场，以及普通透明度擦除无法说明形体结构的 3D 模型入场。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

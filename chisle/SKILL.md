@@ -1,8 +1,8 @@
 ---
 name: "chisle"
-name_zh: "Chisle"
+name_zh: "《Chisle》极简开发模式"
 description: "Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first code. Use when user says \"chisle mode\", \"activate chisle\", \"chislify\", \"be efficient\", \"be minimal\", \"no fluff\", \"yagni\", or invokes /chisle. Deactivate: \"stop chisle\" / \"normal mode\"."
-description_zh: "最高效率开发模式：简洁的零散文 + YAGNI/阶梯优先代码。当用户说“chisle 模式”、“激活 chisle”、“chislify”、“高效”、“最小化”、“无绒毛”、“yagni”或调用 /chisle 时使用。停用：“停止凿子”/“正常模式”。"
+description_zh: "极致效率的开发模式：极度简洁、毫无废话的文字 + YAGNI/阶梯优先的代码。当用户说 \"chisle mode\"、\"activate chisle\"、\"chislify\"、\"be efficient\"、\"be minimal\"、\"no fluff\"、\"yagni\"，或调用 /chisle 时启用。停用方式：\"stop chisle\" / \"normal mode\"。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

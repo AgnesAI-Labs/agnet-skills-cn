@@ -1,8 +1,8 @@
 ---
 name: "migrate-mstest-v1v2-to-v3"
-name_zh: "迁移 Mstest V1V2 V3"
+name_zh: "《MSTest》v1/v2 升级到 v3"
 description: "Use this skill before answering or editing whenever an MSTest v1/v2 project is being upgraded or repaired for v3. Triggers include QualityTools assembly references; MSTest.TestFramework/TestAdapter 1.x-2.x; \"upgrade to MSTest v3\"; comparing v1 and v2 migration paths; choosing MSTest or MSTest.Sdk; CS0411/CS1503 after a v3 package bump; DataRow type mismatch, MSTEST0014, or \"Test data doesn't match method parameters\"; .testsettings/LegacySettings to .runsettings; timeout changes; and net5.0 or other dropped v3 TFMs. Still use it when packages say 3.x but migration source errors or legacy settings remain. Preserve VSTest/MTP. Do not use for a clean v3 project, v3-to-v4, framework conversion, or runner-only migration."
-description_zh: "每当将 MSTest v1/v2 项目升级或修复为 v3 时，请在回答或编辑之前使用此技能。触发器包括 QualityTools 装配参考； MSTest.TestFramework/TestAdapter 1.x-2.x； “升级到 MSTest v3”；比较 v1 和 v2 迁移路径；选择 MSTest 或 MSTest.Sdk； v3 封装凸块后的 CS0411/CS1503； DataRow 类型不匹配、MSTEST0014 或“测试数据与方法参数不匹配”； .testsettings/LegacySettings 到 .runsettings；超时更改；和 net5.0 或其他已删除的 v3 TFM。当软件包显示为 3.x 但迁移源错误或旧设置仍然存在时，仍然使用它。保留 VSTest/MTP。请勿用于干净的 v3 项目、v3 到 v4、框架转换或仅运行程序迁移。"
+description_zh: "只要 MSTest v1/v2 项目正在升级或修复到 v3，在回答或修改代码前先使用本技能。触发场景包括：QualityTools 程序集引用；MSTest.TestFramework/TestAdapter 1.x-2.x；\"upgrade to MSTest v3\"；对比 v1 与 v2 的迁移路径；选择 MSTest 还是 MSTest.Sdk；升级 v3 包后出现 CS0411/CS1503；DataRow 类型不匹配、MSTEST0014 或 \"Test data doesn't match method parameters\"；从 .testsettings/LegacySettings 迁到 .runsettings；超时行为变化；net5.0 等 v3 已移除的 TFM。即使包已是 3.x，只要迁移源码报错或仍残留旧设置，也继续使用本技能。保留 VSTest/MTP。不适用于全新的 v3 项目、v3 升 v4、框架切换或仅迁移运行器。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

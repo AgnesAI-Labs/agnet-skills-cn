@@ -1,8 +1,8 @@
 ---
 name: "audit-reference-originality"
-name_zh: "审计参考原创性"
+name_zh: "参考原创性审查"
 description: "Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers, images, assets, videos, layouts, motion, or code; raise evidence-backed red flags; distinguish common visual grammar from distinctive copying; and propose concrete fixes without making unsupported legal claims."
-description_zh: "根据网站或数字体验提供的来源参考来审核其原创性和抄袭风险。当 Codex 必须将当前或历史站点输出与参考页面、捕获包、屏幕截图、副本、品牌、数字、图像、资产、视频、布局、动作或代码进行比较时使用；提出有证据支持的危险信号；区分常见的视觉语法和独特的复制；并提出具体的解决方案，而不提出不受支持的法律主张。"
+description_zh: "对照提供的源参考，审查网站或数字体验的原创性与抄袭风险。适用于 Codex 需要把当前或历史版本的站点产出与参考页面、采集包、截图、文案、品牌、数字、图片、素材、视频、布局、动效或代码逐一比对；提出有证据支撑的红旗警告；区分通用视觉语法与具有辨识度的复制；并在不做无依据法律断言的条件下提出具体修复建议。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

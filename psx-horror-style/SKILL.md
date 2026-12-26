@@ -2,7 +2,7 @@
 name: "psx-horror-style"
 name_zh: "PSX 恐怖风格"
 description: "PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets."
-description_zh: "PS1/PSX 时代的恐怖艺术指导结合了低多边形仿射纹理、有限的颜色深度、雾和 Blender 资产的心理恐怖舞台。"
+description_zh: "面向 Blender 资产的 PS1/PSX 时代恐怖美术指导，结合低多边形仿射贴图、有限色深、雾气与心理恐怖场景调度。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

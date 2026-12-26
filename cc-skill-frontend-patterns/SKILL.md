@@ -1,8 +1,8 @@
 ---
 name: "cc-skill-frontend-patterns"
-name_zh: "CC 技能前端 Patterns"
+name_zh: "前端开发模式"
 description: "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices."
-description_zh: "React、Next.js、状态管理、性能优化和 UI 最佳实践的前端开发模式。"
+description_zh: "面向 React 和 Next.js 的前端开发模式、状态管理、性能优化和 UI 最佳实践。"
 author: "affaan-m"
 version: "1.0"
 license: MIT

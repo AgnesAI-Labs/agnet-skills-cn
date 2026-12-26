@@ -1,8 +1,8 @@
 ---
 name: "check-bin-obj-clash"
-name_zh: "检查垃圾箱 Obj 冲突"
+name_zh: "《MSBuild》输出路径冲突检测"
 description: "Find OutputPath/IntermediateOutputPath collisions between distinct projects or required property/TFM variants. USE FOR: missing/overwritten bin/obj or project.assets.json, parallel 'Cannot create a file when that file already exists' or 'file is being used by another process', shared paths, missing AppendTargetFrameworkToOutputPath, PublishReadyToRun, SetTargetFramework on single-target references. DO NOT USE FOR: duplicates or invariant-generation races (find-repeated-work-within-one-build), OS locking, single-instance builds, non-MSBuild systems."
-description_zh: "查找不同项目或所需属性/TFM 变体之间的 OutputPath/IntermediateOutputPath 冲突。用于：丢失/覆盖 bin/obj 或 project.assets.json、并行“当文件已存在时无法创建文件”或“文件正被另一个进程使用”、共享路径、单目标引用上缺少 AppendTargetFrameworkToOutputPath、PublishReadyToRun、SetTargetFramework。请勿用于：重复或不变生成竞赛（在一个构建中查找重复工作）、操作系统锁定、单实例构建、非 MSBuild 系统。"
+description_zh: "找出不同项目或不同必需属性/TFM 变体之间 OutputPath/IntermediateOutputPath 的冲突。适用：bin/obj 或 project.assets.json 丢失/被覆盖、并行构建时出现 “Cannot create a file when that file already exists” 或 “file is being used by another process”、共享路径、缺失 AppendTargetFrameworkToOutputPath、PublishReadyToRun、单目标引用上的 SetTargetFramework。不适用于：重复或不变量生成竞态（find-repeated-work-within-one-build）、操作系统文件锁、单实例构建、非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

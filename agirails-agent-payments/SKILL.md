@@ -1,8 +1,8 @@
 ---
 name: "agirails-agent-payments"
-name_zh: "Agirails 智能体 Payments"
+name_zh: "《AGIRAILS》智能体支付"
 description: "AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboarding: asks your preferences, generates customized agent code, and verifies setup. Covers provider/requester patterns, adapter routing, 8-state machine, pricing, disputes, and identity."
-description_zh: "AI代理支付基础设施——ACTP托管、x402即时支付、Base L2上的USDC结算。交互式入职：询问您的偏好、生成定制代理代码并验证设置。涵盖提供者/请求者模式、适配器路由、8 状态机、定价、争议和身份。"
+description_zh: "AI 智能体支付基础设施——ACTP 托管、x402 即时支付、Base L2 上的 USDC 结算。交互式上手：询问你的偏好、生成定制的智能体代码并验证配置。涵盖 provider/requester 模式、适配器路由、8 状态机、定价、争议处理和身份。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

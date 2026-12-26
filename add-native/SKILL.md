@@ -1,8 +1,8 @@
 ---
 name: "add-native"
-name_zh: "添加本地人"
+name_zh: "添加原生能力"
 description: "Public entry point for native device capabilities and native controls — camera, image picker, barcode/QR scanner, document picker, file picker, secure storage, file system, sharing, haptic feedback, PDF generation/viewing, pen/signature capture, background GPS/geolocation tracking, push notifications, scheduled notifications (due dates, appointments, daily or weekly times), or supported local file workflows — in a Power Apps mobile app. Also owns routing to internal camera/PDF/pen/geolocation/notification implementation helpers and the guidance boundary between native wrappers and Dataverse File/Image host controls."
-description_zh: "本机设备功能和本机控件的公共入口点 - Power Apps 移动应用中的相机、图像选择器、条形码/QR 扫描仪、文档选择器、文件选择器、安全存储、文件系统、共享、触觉反馈、PDF 生成/查看、笔/签名捕获、背景 GPS/地理位置跟踪、推送通知、计划通知（截止日期、约会、每日或每周时间）或支持的本地文件工作流程。还拥有到内部相机/PDF/笔/地理位置/通知实现帮助程序的路由以及本机包装器和 Dataverse 文件/图像主机控件之间的指导边界。"
+description_zh: "Power Apps 移动应用中原生设备能力与原生控件的公共入口——包括相机、图片选择器、条码/二维码扫描、文档选择器、文件选择器、安全存储、文件系统、分享、触觉反馈、PDF 生成/查看、手写/签名采集、后台 GPS/地理位置跟踪、推送通知、定时通知（到期日、预约、每日或每周时间）以及受支持的本地文件工作流。同时负责路由到内部的相机/PDF/手写/定位/通知实现辅助模块，并界定原生封装与 Dataverse File/Image 宿主控件之间的指导边界。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

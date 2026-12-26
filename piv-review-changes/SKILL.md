@@ -1,8 +1,8 @@
 ---
 name: "piv-review-changes"
-name_zh: "Piv 审查变更"
+name_zh: "变更代码审查"
 description: "Performs a technical code review of recently changed files for bugs, security issues, and standards compliance, then writes a report. Use before committing, as a pre-commit quality gate."
-description_zh: "对最近更改的文件进行技术代码审查，以查找错误、安全问题和标准合规性，然后编写报告。在提交之前使用，作为预提交质量门。"
+description_zh: "对最近变更的文件进行技术性代码审查，检查 bug、安全问题和规范符合性，然后写一份报告。适用于提交之前，作为 pre-commit 质量关卡。"
 author: "coleam00"
 version: "1.0.0"
 license: MIT

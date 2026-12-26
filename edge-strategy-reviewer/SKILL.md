@@ -1,8 +1,8 @@
 ---
 name: "edge-strategy-reviewer"
-name_zh: "边缘策略审查"
+name_zh: "交易优势策略评审器"
 description: "Critically review strategy drafts from edge-strategy-designer for edge plausibility, overfitting risk, sample size adequacy, and execution realism. Use when strategy_drafts/*.yaml exists and needs quality gate before pipeline export. Outputs PASS/REVISE/REJECT verdicts with confidence scores."
-description_zh: "严格审查边缘策略设计者的策略草案，以确保边缘合理性、过度拟合风险、样本量充足性和执行现实性。当strategy_drafts/*.yaml存在并且在管道导出之前需要质量控制时使用。输出通过/修改/拒绝判决以及置信度分数。"
+description_zh: "批判性评审 edge-strategy-designer 产出的策略草案，考察交易优势是否可信、过拟合风险、样本量是否充足以及执行是否现实。当存在 strategy_drafts/*.yaml 且需要在进入流水线导出前做质量把关时使用。输出 PASS/REVISE/REJECT 结论及置信度评分。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

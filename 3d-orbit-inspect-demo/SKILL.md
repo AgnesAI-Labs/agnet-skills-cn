@@ -1,8 +1,8 @@
 ---
 name: "3d-orbit-inspect-demo"
-name_zh: "3D 轨道检查演示"
+name_zh: "3D 悬停环绕与细看"
 description: "Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; click lifts the piece off its bench into the hand, where you drag to turn it, coast, dolly with wheel or pinch, and put it back with Esc, click-away or a Close button. Use for product, object, joinery and portfolio pieces in Three.js where a hover orbit and click-to-full-view must not fight each other; use webgl-3d-object for a floating hero mesh with no inspect mode, and 3d-virtual-tour for a camera path through a place."
-description_zh: "使 3D 对象在悬停时倾斜并在单击时打开完整的检查视图。悬停是一种阻尼的、有界的相机倾斜；单击将部件从工作台上提起到手中，您可以拖动以转动它，滑行，用滚轮或捏住移动，然后使用 Esc、单击离开或关闭按钮将其放回原处。用于 Three.js 中的产品、对象、细木工和组合件，其中悬停轨道和单击全视图不得相互冲突；使用 webgl-3d-object 作为没有检查模式的浮动英雄网格，使用 3d-virtual-tour 作为穿过某个地方的相机路径。"
+description_zh: "让 3D 物件在悬停时轻微倾斜，点击后打开完整的细看视图。悬停是带阻尼、有边界的相机倾斜；点击则把物件从台面抬到手中，可拖动旋转、惯性滑行、用滚轮或捏合推拉，并通过 Esc、点击空白处或 Close 按钮放回。适用于 Three.js 中产品展示、物件、木作家具和作品集，要求悬停环绕与点击全屏查看互不冲突的场景；不需要细看模式的悬浮主角网格请用 webgl-3d-object，沿路径穿行某个场所的相机动画请用 3d-virtual-tour。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

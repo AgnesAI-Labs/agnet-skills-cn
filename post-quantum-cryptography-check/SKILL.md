@@ -1,8 +1,8 @@
 ---
 name: "post-quantum-cryptography-check"
-name_zh: "帖子量子密码学检查"
+name_zh: "后量子密码就绪检查"
 description: "Read-only check of whether a project's public site, API or MCP endpoint is ready for post-quantum cryptography and protected in transit, with a level from 0 to 4 and what to do next. Tests the hybrid post-quantum key exchange X25519MLKEM768 directly, plus the certificate, TLS versions, HTTPS redirect, HSTS and security headers, DNSSEC, CAA and email spoofing, and Cloudflare zone settings and TLS traffic when a read-only token is set. Use when the user asks \"am I post-quantum ready\", \"is my site quantum safe\", \"check my TLS\", \"can I require TLS 1.3\", \"is my site protected\", or reacts to news about quantum computing breaking encryption. Changes nothing."
-description_zh: "只读检查项目的公共站点、API 或 MCP 端点是否已准备好进行后量子加密并在传输过程中受到保护，级别从 0 到 4 以及下一步要做什么。直接测试混合后量子密钥交换 X25519MLKEM768，以及证书、TLS 版本、HTTPS 重定向、HSTS 和安全标头、DNSSEC、CAA 和电子邮件欺骗，以及设置只读令牌时的 Cloudflare 区域设置和 TLS 流量。当用户询问“我准备好后量子了吗”、“我的网站量子安全吗”、“检查我的 TLS”、“我是否需要 TLS 1.3”、“我的网站是否受到保护”或对有关量子计算破坏加密的新闻做出反应时使用。没有改变任何东西。"
+description_zh: "以只读方式检查项目的公开站点、API 或 MCP 端点是否已为后量子密码做好准备并在传输中得到保护，给出 0 到 4 的等级与后续建议。直接测试混合后量子密钥交换 X25519MLKEM768，同时检查证书、TLS 版本、HTTPS 跳转、HSTS 和安全响应头、DNSSEC、CAA 与邮件伪造防护；配置了只读 token 时还会检查 Cloudflare 区域设置和 TLS 流量。当用户询问 “am I post-quantum ready”、“is my site quantum safe”、“check my TLS”、“can I require TLS 1.3”、“is my site protected”，或对量子计算破解加密的新闻作出反应时使用。不修改任何东西。"
 author: "davila7"
 version: "1.0"
 license: MIT

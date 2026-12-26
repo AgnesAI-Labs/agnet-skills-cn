@@ -1,8 +1,8 @@
 ---
 name: "blender-asset-qa"
-name_zh: "Blender 资产 QA"
+name_zh: "《Blender》资产检查"
 description: "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery."
-description_zh: "检查 Blender 网格是否存在深度冲突、浮动部件、翻转法线、孔洞、UV 缺陷、蒙皮权重和缺失纹理。用于在交付前检查几何形状或进行多角度目视检查。"
+description_zh: "检查 Blender 网格中的 z-fighting、悬空部件、法线翻转、破洞、UV 缺陷、蒙皮权重和丢失贴图。适用于交付前评审几何体，或生成多角度的视觉检查。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

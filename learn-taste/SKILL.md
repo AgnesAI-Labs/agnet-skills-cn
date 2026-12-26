@@ -1,8 +1,8 @@
 ---
 name: "learn-taste"
-name_zh: "学习味道"
+name_zh: "品味规则沉淀"
 description: "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
-description_zh: "将会话的设计更正转化为规则，并在 DESIGN.md 中说明其原因、项目技能或 lint 检查。"
+description_zh: "把一次会话中的设计纠正转化为带原因说明的规则，写入 DESIGN.md、项目技能或 lint 检查。"
 author: "emilkowalski"
 version: "1.0.0"
 license: MIT

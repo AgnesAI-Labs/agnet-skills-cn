@@ -1,8 +1,8 @@
 ---
 name: "trade-performance-coach"
-name_zh: "交易性能教练"
+name_zh: "交易表现教练"
 description: "Review closed trades, partial exits, and monthly trade aggregates for process adherence, risk discipline, execution quality, and evidence-based trading behavior patterns. Use after trader-memory-core and signal-postmortem have produced records, or when the user asks for a post-trade coach, risk-manager style review, rule-adherence review, next-session operating rules, or psychology-aware trading behavior feedback. This skill does not provide buy/sell advice, therapy, or broker execution."
-description_zh: "审查已关闭交易、部分退出和每月交易总量，以了解流程遵守情况、风险纪律、执行质量和基于证据的交易行为模式。在交易者记忆核心和信号事后分析产生记录后使用，或者当用户要求交易后指导、风险经理风格审查、规则遵守情况审查、下一个会话操作规则或心理感知交易行为反馈时使用。该技能不提供买卖建议、治疗或经纪人执行。"
+description_zh: "复查已平仓交易、部分离场和月度交易汇总，评估流程遵守、风险纪律、执行质量以及基于证据的交易行为模式。适用于 trader-memory-core 和 signal-postmortem 已产出记录之后，或用户需要交易后教练、风控经理风格复盘、规则遵守情况复查、下一交易时段操作规则，或兼顾心理因素的行为反馈时。本技能不提供买卖建议、心理治疗或券商下单。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

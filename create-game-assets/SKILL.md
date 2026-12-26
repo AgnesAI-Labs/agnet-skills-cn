@@ -1,8 +1,8 @@
 ---
 name: "create-game-assets"
-name_zh: "创建游戏资产"
+name_zh: "游戏美术资源创建"
 description: "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking Steam AI disclosure. Not for engine import (`godot-tilemap`, `godot-animation`, `unity-tilemap-2d`), UI layout (`game-ui-ux`) or sound (`audio-design`)."
-description_zh: "规划、生成或来源并验证一致的游戏艺术：风格指南、精灵、像素艺术、图块集、图标和纹理，以及 QA 和许可记录。在制作或 AI 生成游戏艺术、修复虚假透明度或检查 Steam AI 披露时使用。不适用于引擎导入（`godot-tilemap`、`godot-animation`、`unity-tilemap-2d`）、UI 布局（`game-ui-ux`）或声音（`audio-design`）。"
+description_zh: "规划、生成或获取并校验风格一致的游戏美术：风格指南、精灵图、像素画、tileset、图标与贴图，附带质量检查与授权记录。适用于制作或 AI 生成游戏美术、修复假透明，或核查 Steam 的 AI 披露要求。不适用于引擎导入（`godot-tilemap`、`godot-animation`、`unity-tilemap-2d`）、UI 布局（`game-ui-ux`）或音效（`audio-design`）。"
 author: "gamedev-skills"
 version: "1.0.0"
 license: Apache-2.0

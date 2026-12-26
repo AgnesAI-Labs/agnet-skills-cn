@@ -1,8 +1,8 @@
 ---
 name: "n8n-node-configuration"
-name_zh: "N8N Node 配置"
+name_zh: "《n8n》节点配置"
 description: "Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node_essentials and get_node_info, or learning common configuration patterns by node type."
-description_zh: "操作感知节点配置指导。在配置节点、了解属性依赖性、确定所需字段、在 get_node_essentials 和 get_node_info 之间进行选择或按节点类型学习常见配置模式时使用。"
+description_zh: "按操作类型感知的节点配置指导。适用于配置节点、理解属性依赖、确定必填字段、在 get_node_essentials 与 get_node_info 之间做选择，或学习按节点类型划分的常见配置模式。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

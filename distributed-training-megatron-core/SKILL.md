@@ -1,8 +1,8 @@
 ---
 name: "distributed-training-megatron-core"
-name_zh: "分布式训练 Megatron 核心"
+name_zh: "《Megatron-Core》大规模训练"
 description: "Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training models >1B parameters, need maximum GPU efficiency (47% MFU on H100), or require tensor/pipeline/sequence/context/expert parallelism. Production-ready framework used for Nemotron, LLaMA, DeepSeek."
-description_zh: "使用 NVIDIA Megatron-Core 和高级并行策略训练大型语言模型（2B-462B 参数）。当训练模型 >1B 参数、需要最大 GPU 效率（H100 上为 47% MFU）或需要张量/管道/序列/上下文/专家并行时使用。用于 Nemotron、LLaMA、DeepSeek 的生产就绪框架。"
+description_zh: "使用 NVIDIA Megatron-Core 和先进并行策略训练大语言模型（2B-462B 参数）。适用于训练超过 1B 参数的模型、追求极致 GPU 效率（H100 上 47% MFU），或需要张量/流水线/序列/上下文/专家并行时。该生产级框架已用于 Nemotron、LLaMA、DeepSeek。"
 author: "Orchestra Research"
 version: "1.0.0"
 license: MIT

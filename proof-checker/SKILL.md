@@ -1,8 +1,8 @@
 ---
 name: "proof-checker"
-name_zh: "证明检查器"
+name_zh: "数学证明检查"
 description: "Rigorous mathematical proof verification and fixing workflow. Reads a LaTeX proof, identifies gaps via cross-model review (external reviewer backend, ultra reasoning), fixes each gap with full derivations, re-reviews, and generates an audit report. Use when user says \"检查证明\", \"verify proof\", \"proof check\", \"审证明\", \"check this proof\", or wants rigorous mathematical verification of a theory paper."
-description_zh: "严格的数学证明验证和修复工作流程。读取 LaTeX 校样，通过跨模型审核（外部审核后端、超推理）识别差距，通过完整推导、重新审核修复每个差距，并生成审核报告。当用户说“检查证明”、“验证证明”、“证明检查”、“审证明”、“检查此证明”或想要对理论论文进行严格的数学验证时使用。"
+description_zh: "严格的数学证明验证与修复工作流。读取 LaTeX 证明，通过跨模型评审（外部评审后端、ultra 推理）找出论证缺口，为每个缺口补全完整推导，重新评审，并生成审计报告。当用户说 \"检查证明\"、\"verify proof\"、\"proof check\"、\"审证明\"、\"check this proof\"，或需要对理论论文做严格数学验证时使用。"
 author: "wanshuiyin"
 version: "1.0.0"
 license: MIT

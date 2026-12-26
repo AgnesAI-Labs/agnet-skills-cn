@@ -1,8 +1,8 @@
 ---
 name: "cover-letter-generator"
-name_zh: "封面信生成器"
+name_zh: "求职信生成"
 description: "Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover letter, application letter, or motivation letter for a specific role."
-description_zh: "根据简历和职位描述创建个性化、引人注目的求职信。当用户要求提供特定职位的求职信、求职信或动机信时使用。"
+description_zh: "根据简历和职位描述生成个性、有说服力的求职信。适用于用户为某个具体职位索要求职信、申请信或自荐信时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

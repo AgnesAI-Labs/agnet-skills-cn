@@ -1,8 +1,8 @@
 ---
 name: "msbuild-antipatterns"
-name_zh: "MSBuild 反模式"
+name_zh: "《MSBuild》反模式目录"
 description: "DO NOT INVOKE when the primary request explicitly asks to convert, migrate, modernize, or rewrite a legacy/old-style project to SDK style; use msbuild-modernization. Migration prompts often mention ToolsVersion, explicit Compile/Reference entries, packages.config, or Microsoft.CSharp.targets, but merely reviewing or auditing a file that contains those patterns remains in scope here. USE FOR broad review, audit, lint, or maintainability/correctness checks of project/build files, including custom targets; prioritized cross-cutting findings; discrete anti-patterns; F# ordering/FS0039; cross-platform paths; and focused Import safety verdicts. Review/audit is analysis-only unless fixes are requested. For concrete property/item defects use property-patterns/item-management; use target-authoring for implementation and extension-points for NuGet auto-import/layout discovery. Exclude non-MSBuild systems."
-description_zh: "当主要请求明确要求将遗留/旧式项目转换、迁移、现代化或重写为 SDK 样式时，请勿调用；使用 msbuild-现代化。迁移提示通常会提到 ToolsVersion、显式编译/引用条目、packages.config 或 Microsoft.CSharp.targets，但仅检查或审核包含这些模式的文件仍然在此处的范围内。用于项目/构建文件（包括自定义目标）的广泛审查、审计、lint 或可维护性/正确性检查；优先考虑的跨领域调查结果；离散的反模式； F# 订购/FS0039；跨平台路径；并重点进行进口安全判定。除非要求修复，否则审查/审计仅用于分析。对于具体的属性/项目缺陷，使用属性模式/项目管理；使用目标创作来实现 NuGet 自动导入/布局发现的扩展点。排除非 MSBuild 系统。"
+description_zh: "当主要请求明确要求把旧式/传统项目转换、迁移、现代化或重写为 SDK 风格时，不要调用本技能，请改用 msbuild-modernization。迁移类提示词常提到 ToolsVersion、显式 Compile/Reference 条目、packages.config 或 Microsoft.CSharp.targets，但仅仅评审或审计包含这些模式的文件仍在本技能范围内。适用：对项目/构建文件（含自定义 target）做宽泛评审、审计、lint 或可维护性/正确性检查；按优先级整理跨领域发现；具体反模式；F# 顺序/FS0039；跨平台路径；以及聚焦的 Import 安全性判定。除非要求修复，评审/审计仅做分析。具体属性/项缺陷请用 property-patterns/item-management；实现请用 target-authoring，NuGet 自动导入/布局发现请用 extension-points。不包括非 MSBuild 系统。"
 author: "dotnet"
 version: "1.0.0"
 license: MIT

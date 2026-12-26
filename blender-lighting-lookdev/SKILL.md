@@ -1,8 +1,8 @@
 ---
 name: "blender-lighting-lookdev"
-name_zh: "Blender 照明 Lookdev"
+name_zh: "《Blender》灯光与外观开发"
 description: "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
-description_zh: "设置 Blender 工作室灯光、HDRI 环境、三点装置、产品背景和循环转盘。用于在受控光线下判断材料或呈现成品资产。"
+description_zh: "在 Blender 中搭建影棚灯光、HDRI 环境、三点布光、产品背景和循环转台。适用于在可控光线下评估材质，或展示成品资产。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

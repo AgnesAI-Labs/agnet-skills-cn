@@ -1,8 +1,8 @@
 ---
 name: "scenario-zbrush-retopology-export"
-name_zh: "Scenario Zbrush Retopology 出口"
+name_zh: "《Scenario》ZBrush 拓扑与导出"
 description: "Use when a ZBrush sculpt, scan or AI-generated mesh must become production topology and files (ZRemesher and guides, the 2026 Retopo brush, reprojecting detail with Project All, rebuilding subdivision levels, UV Master or native unwrap, normal and displacement maps with Multi Map Exporter, GoZ, OBJ or FBX export, scale and axes, Decimation Master, \"clean up an AI mesh in ZBrush\"), or when detail is lost after ZRemesher, a map is upside down or an export arrives at the wrong size."
-description_zh: "当 ZBrush 雕刻、扫描或 AI 生成的网格必须成为生产拓扑和文件时使用（ZRemesher 和指南、2026 Retopo 笔刷、使用 Project All 重新投影细节、重建细分级别、UV Master 或本机展开、使用多贴图导出器的法线和置换贴图、GoZ、OBJ 或 FBX 导出、比例和轴、Decimation Master、“在 ZBrush 中清理 AI 网格”），或者在ZRemesher，地图颠倒或导出的尺寸错误。"
+description_zh: "当 ZBrush 雕刻、扫描或 AI 生成网格需要变成生产级拓扑与文件时使用（ZRemesher 与引导线、2026 版 Retopo 笔刷、用 Project All 重投影细节、重建细分级别、UV Master 或原生展开、用 Multi Map Exporter 输出法线与置换贴图、GoZ、OBJ 或 FBX 导出、缩放与坐标轴、Decimation Master、「clean up an AI mesh in ZBrush」）；也适用于 ZRemesher 后丢失细节、贴图上下颠倒或导出尺寸不对的情况。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

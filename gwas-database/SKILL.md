@@ -1,8 +1,8 @@
 ---
 name: "gwas-database"
-name_zh: "Gwas 数据库"
+name_zh: "GWAS Catalog 数据库"
 description: "Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-values and summary statistics, for genetic epidemiology and polygenic risk scores."
-description_zh: "查询 NHGRI-EBI GWAS 目录以获取 SNP 性状关联。通过 rs ID、疾病/性状、基因搜索变体，检索 p 值和汇总统计数据，以了解遗传流行病学和多基因风险评分。"
+description_zh: "查询 NHGRI-EBI GWAS Catalog 的 SNP-性状关联。按 rs ID、疾病/性状、基因搜索变异，获取 p 值和汇总统计数据，用于遗传流行病学和多基因风险评分。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

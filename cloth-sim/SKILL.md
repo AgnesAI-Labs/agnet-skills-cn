@@ -1,8 +1,8 @@
 ---
 name: "cloth-sim"
-name_zh: "布模拟"
+name_zh: "布料模拟"
 description: "Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP."
-description_zh: "通过 MCP 在 Blender 中进行服装打样、布料模拟、引脚组以及烘焙形状键或角色和道具缓存。"
+description_zh: "在 Blender 中为角色和道具进行服装体块搭建、布料模拟、固定组，并烘焙为形态键或缓存，经由 MCP 操作。"
 author: "https://github.com/arjun988"
 version: "1.0.0"
 license: MIT

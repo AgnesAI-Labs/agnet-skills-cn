@@ -1,8 +1,8 @@
 ---
 name: "react-ui-patterns"
-name_zh: "React UI Patterns"
+name_zh: "《React》UI 模式"
 description: "Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states."
-description_zh: "用于加载状态、错误处理和数据获取的现代 React UI 模式。在构建 UI 组件、处理异步数据或管理 UI 状态时使用。"
+description_zh: "现代 React UI 模式，涵盖加载状态、错误处理与数据获取。适用于构建 UI 组件、处理异步数据或管理 UI 状态。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

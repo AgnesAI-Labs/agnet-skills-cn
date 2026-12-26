@@ -1,8 +1,8 @@
 ---
 name: "ai-product"
-name_zh: "AI 产品"
+name_zh: "AI 产品开发"
 description: "Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in production. This skill covers LLM integration patterns, RAG architecture, prompt engineering that scales, AI UX that users trust, and cost optimization that doesn't bankrupt you. Use when: keywords, file_patterns, code_patterns."
-description_zh: "每个产品都将由人工智能驱动。问题是你是否会正确构建它，或者发布一个在生产中崩溃的演示。该技能涵盖 LLM 集成模式、RAG 架构、可扩展的即时工程、用户信任的 AI UX 以及不会让您破产的成本优化。使用时机：关键字、file_patterns、code_patterns。"
+description_zh: "每个产品都会由 AI 驱动，关键在于你是把它做对，还是交付一个在生产环境就散架的 demo。本技能涵盖 LLM 集成模式、RAG 架构、可扩展的提示工程、能让用户信任的 AI UX，以及不致破产的成本优化。适用于：keywords、file_patterns、code_patterns。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

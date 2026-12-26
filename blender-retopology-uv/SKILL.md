@@ -1,8 +1,8 @@
 ---
 name: "blender-retopology-uv"
-name_zh: "Blender Retopology Uv"
+name_zh: "《Blender》重拓扑与 UV"
 description: "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction."
-description_zh: "重新拓扑 Blender 雕刻或扫描、展开 UV、打包岛、以 px/m 为单位设置纹素密度或准备光照贴图。选择手动边缘流、Quadriflow、Decimate 或平面缩减。"
+description_zh: "对 Blender 雕刻或扫描模型做重拓扑、展开 UV、打包 UV 岛、按 px/m 设置纹素密度，或准备光照贴图。可选择手动布线、Quadriflow、Decimate 或平面简化。"
 author: "blender-agent-skills"
 version: "2.1.2"
 license: MIT

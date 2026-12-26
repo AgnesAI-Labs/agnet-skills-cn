@@ -1,8 +1,8 @@
 ---
 name: "test-site"
-name_zh: "测试站点"
+name_zh: "《Power Pages》站点测试"
 description: "Tests a deployed, activated Power Pages site at runtime using browser-based navigation, page crawling, and API request verification via Playwright. Use when the user wants to test, verify, or smoke-test their deployed site."
-description_zh: "使用基于浏览器的导航、页面爬行和通过 Playwright 进行的 API 请求验证，在运行时测试已部署、激活的 Power Pages 站点。当用户想要测试、验证或冒烟测试其部署的站点时使用。"
+description_zh: "通过 Playwright 使用基于浏览器的导航、页面抓取和 API 请求验证，在运行时测试已部署并已激活的 Power Pages 站点。适用于用户想测试、验证或冒烟测试其已部署站点时。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

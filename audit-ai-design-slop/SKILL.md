@@ -1,8 +1,8 @@
 ---
 name: "audit-ai-design-slop"
-name_zh: "审计 AI 设计斜坡"
+name_zh: "AI 设计俗套审查"
 description: "Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and established UI defects. Use when the user wants evidence-backed design feedback, an anti-slop review, or a removal-first cleanup plan without a speculative redesign."
-description_zh: "审核网站、应用程序、屏幕截图、模型和设计代码，找出有害的 AI 设计陈词滥调、通用生成的默认值和已确定的 UI 缺陷。当用户需要有证据支持的设计反馈、防倾斜审查或先移除清理计划而不进行推测性重新设计时使用。"
+description_zh: "审查网站、应用、截图、模型稿和设计代码中的有害 AI 设计套路、平庸的生成默认样式和公认的 UI 缺陷。适用于用户想要有证据支撑的设计反馈、反套路审查，或无需推测性重设计的优先移除清理方案时。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

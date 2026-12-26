@@ -1,8 +1,8 @@
 ---
 name: "author-game-levels"
-name_zh: "作者游戏 Levels"
+name_zh: "游戏关卡编写"
 description: "Author or revise readable, flat-world Three.js game levels. Use for movement and camera routes, collision and navigation, encounter zones, landmarks, objectives, pickups, motivated lighting, visibility, deterministic level data, or desktop and mobile playthrough verification."
-description_zh: "创作或修改可读的、平坦世界的 Three.js 游戏关卡。用于运动和摄像机路线、碰撞和导航、遭遇区域、地标、目标、拾取物、激励照明、可见性、确定性关卡数据或桌面和移动游戏验证。"
+description_zh: "编写或修订清晰易读的平面世界 Three.js 游戏关卡。适用于移动路线与相机路线、碰撞与导航、遭遇区域、地标、目标、拾取物、有动机的光照、可见性、确定性的关卡数据，或桌面与移动端的试玩验证。"
 author: "MengTo"
 version: "1.0.0"
 license: MIT

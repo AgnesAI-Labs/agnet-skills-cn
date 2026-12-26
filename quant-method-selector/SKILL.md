@@ -2,7 +2,7 @@
 name: "quant-method-selector"
 name_zh: "量化方法选择器"
 description: "Choose and combine statistical analysis, feature diagnostics, machine learning, and validation methods for trading edge discovery and backtest research. Use for which statistical test or ML method to use, whether ML is warranted, feature selection or importance, choosing a stock-ranking model or IC test, designing event studies, choosing methods for regime-filter research, judging whether a backtest improvement is statistically credible, or エッジ発掘・特徴量分析・統計と機械学習の使い分け. Not for running a backtest review (backtest-expert), screening stocks, or detecting the current regime. Deliver a question-driven method recommendation and an executable experiment specification, including simpler alternatives, dependence-aware validation, costs, and rejection criteria. Do not claim an untested method is optimal."
-description_zh: "选择并结合统计分析、特征诊断、机器学习和验证方法来进行交易优势发现和回测研究。使用哪种统计测试或 ML 方法，ML 是否有保证、特征选择或重要性、选择股票排名模型或 IC 测试、设计事件研究、选择制度过滤研究方法、判断回测改进在统计上是否可信，或者エッジ発掘・特徴量分析・统计と机械学习の使い分け。不适用于进行回测审查（回测专家）、筛选股票或检测当前状况。提供问题驱动的方法推荐和可执行的实验规范，包括更简单的替代方案、依赖性感知验证、成本和拒绝标准。不要声称未经测试的方法是最佳的。"
+description_zh: "为交易优势发现和回测研究选择并组合统计分析、特征诊断、机器学习和验证方法。适用场景包括：该用哪种统计检验或机器学习方法、是否值得使用机器学习、特征选择或重要性、如何选择股票排序模型或 IC 检验、事件研究设计、状态过滤研究的方法选择、判断回测改进是否在统计上可信，以及 エッジ発掘・特徴量分析・統計と機械学習の使い分け。不用于执行回测评审（backtest-expert）、筛选股票或检测当前市场状态。交付由问题驱动的方法建议和可执行的实验规格，包含更简单的替代方案、考虑数据依赖的验证、成本以及拒绝标准。不要声称未经测试的方法是最优的。"
 author: "tradermonty"
 version: "1.0.0"
 license: MIT

@@ -1,8 +1,8 @@
 ---
 name: "task-execution-engine"
-name_zh: "任务执行发动机"
+name_zh: "功能流水线"
 description: "Execute implementation tasks from design documents using markdown checkboxes. Use when (1) implementing features from feature-design-assistant output, (2) resuming interrupted work, (3) batch executing tasks. Triggers on 'start implementation', 'run tasks', 'resume'."
-description_zh: "使用 Markdown 复选框从设计文档执行实施任务。在以下情况下使用：(1) 从功能设计辅助输出实现功能，(2) 恢复中断的工作，(3) 批量执行任务。在“开始实施”、“运行任务”、“恢复”时触发。"
+description_zh: "使用 markdown 复选框执行设计文档中的实现任务。适用于：(1) 按 feature-design-assistant 的输出实现功能；(2) 恢复被中断的工作；(3) 批量执行任务。触发词：'start implementation'、'run tasks'、'resume'。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

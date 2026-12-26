@@ -1,8 +1,8 @@
 ---
 name: "zapier-workflows"
-name_zh: "Zapier 工作流"
+name_zh: "《Zapier》工作流"
 description: "Manage and trigger pre-built Zapier workflows and MCP tool orchestration. Use when user mentions workflows, Zaps, automations, daily digest, research, search, lead tracking, expenses, or asks to \"run\" any process. Also handles Perplexity-based research and Google Sheets data tracking."
-description_zh: "管理和触发预构建的 Zapier 工作流程和 MCP 工具编排。当用户提到工作流程、Zap、自动化、每日摘要、研究、搜索、潜在客户跟踪、费用或要求“运行”任何流程时使用。还处理基于 Perplexity 的研究和 Google Sheets 数据跟踪。"
+description_zh: "管理和触发预制的 Zapier 工作流及 MCP 工具编排。当用户提到 workflows、Zaps、automations、daily digest、research、search、lead tracking、expenses，或要求 \"run\" 任何流程时使用。也负责基于 Perplexity 的研究和 Google Sheets 数据追踪。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

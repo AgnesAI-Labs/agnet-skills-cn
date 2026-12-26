@@ -1,8 +1,8 @@
 ---
 name: "csharp-pro"
-name_zh: "C# 亲"
+name_zh: "《C#》现代开发"
 description: "Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patterns, and ensures comprehensive testing."
-description_zh: "编写具有记录、模式匹配和异步/等待等高级功能的现代 C# 代码。优化 .NET 应用程序、实施企业模式并确保全面测试。"
+description_zh: "编写使用 records、模式匹配和 async/await 等高级特性的现代 C# 代码。优化 .NET 应用，实现企业级模式，并确保全面的测试。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

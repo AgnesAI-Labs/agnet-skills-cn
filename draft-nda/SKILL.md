@@ -1,8 +1,8 @@
 ---
 name: "draft-nda"
-name_zh: "草案 Nda"
+name_zh: "NDA 保密协议起草"
 description: "Draft a detailed Non-Disclosure Agreement between two parties covering information types, jurisdiction, and clauses needing legal review. Use when creating confidentiality agreements or preparing an NDA for a partnership."
-description_zh: "在双方之间起草一份详细的保密协议，涵盖信息类型、管辖权和需要法律审查的条款。在为合作伙伴创建保密协议或准备保密协议时使用。"
+description_zh: "起草双方之间的详细保密协议（NDA），涵盖信息类型、管辖权，以及需要法务审核的条款。适用于创建保密协议，或为合作关系准备 NDA。"
 author: "phuryn"
 version: "1.0.0"
 license: MIT

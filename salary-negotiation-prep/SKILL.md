@@ -1,8 +1,8 @@
 ---
 name: "salary-negotiation-prep"
-name_zh: "工资谈判准备"
+name_zh: "薪资谈判准备"
 description: "Research market rates, build negotiation strategy, and create counter-offer scripts. Use when the user mentions salary negotiation, counter offer, compensation discussion, or pay raise conversation."
-description_zh: "研究市场价格、制定谈判策略并创建还价脚本。当用户提及薪资谈判、还价、薪酬讨论或加薪对话时使用。"
+description_zh: "调研市场薪资水平、制定谈判策略并拟定还价话术。适用于用户提到薪资谈判、还价、薪酬讨论或涨薪沟通时。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

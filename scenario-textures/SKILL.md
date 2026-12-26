@@ -1,8 +1,8 @@
 ---
 name: "scenario-textures"
-name_zh: "Scenario Textures"
+name_zh: "《Scenario》纹理与材质"
 description: "Use when a task involves game textures or materials through the Scenario MCP: seamless or tileable textures, themed texture packs (brick, wood, stone, floors, hand-painted), PBR materials (albedo, metallic, roughness, normal) on 3D assets, retexturing a mesh, material iteration from reference images, texture upscaling that must preserve tiling, or sizing textures for game engines. Keywords: seamless texture, tileable, PBR, material, retexture, texture upscale, surface."
-description_zh: "当任务涉及通过场景 MCP 的游戏纹理或材质时使用：无缝或可平铺纹理、主题纹理包（砖、木材、石头、地板、手绘）、3D 资源上的 PBR 材质（反照率、金属、粗糙度、法线）、重新纹理网格、参考图像的材质迭代、必须保留平铺的纹理升级或调整游戏引擎的纹理大小。关键词：无缝纹理、可平铺、PBR、材质、重新纹理、高档纹理、表面。"
+description_zh: "当任务涉及通过 Scenario MCP 处理游戏纹理或材质时使用：无缝或可平铺纹理、主题纹理包（砖墙、木材、石材、地板、手绘）、3D 资产的 PBR 材质（albedo、metallic、roughness、normal）、给网格重新贴图、基于参考图迭代材质、必须保持平铺的纹理放大，或按游戏引擎要求调整纹理尺寸。关键词：无缝纹理、可平铺、PBR、材质、重新贴图、纹理放大、表面。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT

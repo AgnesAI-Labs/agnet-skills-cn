@@ -1,8 +1,8 @@
 ---
 name: "cocoindex"
-name_zh: "Cocoindex"
+name_zh: "《CocoIndex》数据管道"
 description: "Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via CLI or API. Covers building ETL workflows for AI data processing, including embedding documents into vector databases, building knowledge graphs, creating search indexes, or processing data streams with incremental updates."
-description_zh: "用于使用 CocoIndex 库进行开发的综合工具包。当用户需要创建数据转换管道（流）、编写自定义函数或通过 CLI 或 API 操作流时使用。涵盖构建用于 AI 数据处理的 ETL 工作流程，包括将文档嵌入矢量数据库、构建知识图、创建搜索索引或通过增量更新处理数据流。"
+description_zh: "使用 CocoIndex 库进行开发的综合工具包。适用于用户需要创建数据转换管道（flow）、编写自定义函数，或通过 CLI 或 API 操作 flow 时。涵盖面向 AI 数据处理的 ETL 工作流构建，包括把文档嵌入向量数据库、构建知识图谱、创建搜索索引，或进行带增量更新的数据流处理。"
 author: "davila7"
 version: "1.0.0"
 license: MIT

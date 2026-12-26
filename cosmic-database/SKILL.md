@@ -1,8 +1,8 @@
 ---
 name: "cosmic-database"
-name_zh: "宇宙的数据库"
+name_zh: "《COSMIC》癌症突变数据库"
 description: "Access COSMIC cancer mutation database. Query somatic mutations, Cancer Gene Census, mutational signatures, gene fusions, for cancer research and precision oncology. Requires authentication."
-description_zh: "访问 COSMIC 癌症突变数据库。查询体细胞突变、癌症基因普查、突变特征、基因融合，用于癌症研究和精准肿瘤学。需要身份验证。"
+description_zh: "访问 COSMIC 癌症突变数据库。查询体细胞突变、Cancer Gene Census、突变特征、基因融合，用于癌症研究和精准肿瘤学。需要身份认证。"
 author: "davila7"
 version: "1.0.0"
 license: MIT
