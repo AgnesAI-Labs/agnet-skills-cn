@@ -1,0 +1,5 @@
+interface:
+  display_name: "Influence And Negotiation"
+  short_description: "Use when the user invokes /influence-and-negotiation to prepare for, respond in, or debrief an agreement-seeking interaction."
+policy:
+  allow_implicit_invocation: false

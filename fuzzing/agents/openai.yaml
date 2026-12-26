@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fuzzing"
+  short_description: "Use when planning an end-to-end fuzzing program, running or triaging libFuzzer or AFL++ campaigns, generating coverage dictionaries, or bypassing checksums and validation gates blocking fuzzing coverage."
+policy:
+  allow_implicit_invocation: true

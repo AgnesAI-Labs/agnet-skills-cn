@@ -1,0 +1,5 @@
+interface:
+  display_name: "Gui Testing"
+  short_description: "Use when testing a native desktop application window through AT-SPI2, AXUIElement or Windows UI Automation with real keyboard or pointer input and persisted-state checks."
+policy:
+  allow_implicit_invocation: true

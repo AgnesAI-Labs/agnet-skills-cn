@@ -1,0 +1,5 @@
+interface:
+  display_name: "Constraint Driven"
+  short_description: "Use when no quality bar is written down, when setting up constraints, or when implementing under non-negotiable budgets, limits, or API rules."
+policy:
+  allow_implicit_invocation: true

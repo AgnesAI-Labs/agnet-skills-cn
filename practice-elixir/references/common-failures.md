@@ -1,0 +1,35 @@
+# Elixir common failures
+
+Grounded on 2026-12-12.
+
+Frequent Elixir `1.20`, Mix, Ecto, and OTP `29` compile and runtime failures with causes, fixes, and confirmation steps.
+
+## Failure triage table
+
+| Symptom | Cause | Fix | How to confirm |
+| --- | --- | --- | --- |
+| Compiler type warning under `mix compile --warnings-as-errors` on `%User{user \| name: ...}` or after a `for` comprehension | Elixir `1.20` gradual type checker requires static proof of the struct type before `%User{... \| ...}`, and assumes `for` comprehensions execute at least once <https://hexdocs.pm/elixir/1.20.5/gradual-set-theoretic-types.html> | Match `%User{} = user` before updating, or guard `if list != [] do` around `for` when types diverge on empty lists | Run `mix compile --warnings-as-errors` |
+| `** (CompileError) ... cannot invoke remote function ... inside a guard` | Called an ordinary function or used `&&`/`||`/`!` in a `when` guard <https://hexdocs.pm/elixir/1.20.5/patterns-and-guards.html> | Restrict guards to allowed `Kernel` / `Bitwise` BIFs, `and`/`or`/`not`, or `defguard` macros built from them; move other checks into the function body | Run `mix compile --warnings-as-errors` |
+| `** (KeyError) key :foo not found in: %{"foo" => ...}` | Used atom-key access (`map.foo`) on a string-keyed map decoded by `JSON.decode/1` or incoming Phoenix params <https://hexdocs.pm/elixir/1.20.5/code-anti-patterns.html> | Match string keys (`%{"foo" => val}`) or cast through an Ecto changeset / explicit string-to-atom clause | Run `mix test path/to/file_test.exs:LINE` |
+| `** (ArgumentError) ... * 1st argument: not an already existing atom` | `String.to_existing_atom/1` received a string whose atom was not compiled into a loaded module (defining atoms only in a module attribute does not retain them at runtime) <https://hexdocs.pm/elixir/1.20.5/code-anti-patterns.html> | Reference all valid atoms inside a compiled function in the module (not only in a module attribute) so the BEAM interns them on load | Run `mix test path/to/file_test.exs:LINE` |
+| `warning: Application.fetch_env!/2 is discouraged in the module body` or release boot mismatch error | Read app env at compile time via `fetch_env!/2`, or runtime config changed a value read by `Application.compile_env/3` (`:validate_compile_env` fails boot) <https://hexdocs.pm/elixir/1.20.5/Application.html> <https://hexdocs.pm/mix/1.20.5/Mix.Tasks.Release.html> | Read runtime config inside functions; keep `compile_env/3` only for values that never change between build and runtime | Run `mix compile --warnings-as-errors` and start the release |
+| `** (exit) exited in: GenServer.call(..., 5000)` with reason `:timeout` | Server did not reply within the `5000` ms default timeout due to overload, slow blocking callback, or circular `call/3` <https://hexdocs.pm/elixir/1.20.5/GenServer.html> | Inspect the target with `:sys.get_status(pid)` and `:sys.trace(pid, true)` to locate the blocked callback or cycle | Re-run the call or failing test after fixing the blocker |
+| `** (exit) exited in: GenServer.call(...)` with `:noproc` | Target process was not started, exited past supervisor `:max_restarts` (default `3` in `5` seconds), or was not registered under that atom/`:via` name <https://hexdocs.pm/elixir/1.20.5/Supervisor.html> | Verify the child is listed in the supervisor tree (`Supervisor.which_children/1`), started before its callers, and uses the expected `:name` | Run `mix test` or check `GenServer.whereis(name)` in `iex -S mix` |
+| `** (DBConnection.OwnershipError) cannot find ownership process for #PID<...>` or `owner #PID<...> exited` | A spawned process queried Ecto without SQL Sandbox allowance, or kept querying after the test process exited <https://hexdocs.pm/ecto_sql/Ecto.Adapters.SQL.Sandbox.html> | Grant access via `Ecto.Adapters.SQL.Sandbox.allow(Repo, self(), pid)` (or `$callers` via `Task.Supervisor`), or use `{:shared, self()}` with `async: false`, and ensure background workers stop before the test exits | Run `mix test path_test.exs --repeat-until-failure 20` |
+| `** (DBConnection.ConnectionError) owner #PID<...> timed out because it owned the connection for longer than 120000ms` | A slow test or interactive debug session exceeded `DBConnection.Ownership`'s `120_000` ms default `:ownership_timeout` <https://hexdocs.pm/ecto_sql/Ecto.Adapters.SQL.Sandbox.html> | Raise `:ownership_timeout` in `config/test.exs` or pass `ownership_timeout:` to `Sandbox.checkout/2` for that test | Re-run the affected test |
+| `** (CompileError) ... unknown key :x for struct Mod` | Typo in a struct literal or pattern (`%Mod{x: ...}`) <https://hexdocs.pm/elixir/1.20.5/patterns-and-guards.html> | Align field names with `defstruct` in `Mod` | Run `mix compile --warnings-as-errors` |
+| `** (Protocol.UndefinedError) protocol Enumerable/String.Chars not implemented` | Passed a non-implementing struct or term to `Enum`, `for`, or `"#{val}"` interpolation <https://hexdocs.pm/elixir/1.20.5/gradual-set-theoretic-types.html> | Convert explicitly (use `inspect/1` for logs/debug strings) or implement the protocol | Run `mix compile --warnings-as-errors` and `mix test` |
+| Duplicate child `:id` error or `:eaddrinuse` during application boot | Two children under one `Supervisor` share the same default `:id` (module name), or another process already holds the TCP port <https://hexdocs.pm/elixir/1.20.5/Supervisor.html> | Override `:id` via `Supervisor.child_spec({Mod, arg}, id: :unique_id)` or configure a free port in `config/runtime.exs` | Run `mix run --no-halt` or `mix test` |
+| Stale `_build` beam errors or Dialyzer PLT crashes after upgrading Elixir or Erlang/OTP | Compiled `.beam` files or cached PLTs in `_build/` target an older OTP or Elixir ABI <https://hexdocs.pm/dialyxir/readme.html> | Run `mix clean --deps` (or rebuild `_build/`) and refresh the PLT with `mix dialyzer --plt` | Run `mix compile --warnings-as-errors` and `mix dialyzer` |
+
+## Sources
+
+- <https://hexdocs.pm/elixir/1.20.5/gradual-set-theoretic-types.html> (struct update static proof, `for`-comprehension type assumptions)
+- <https://hexdocs.pm/elixir/1.20.5/patterns-and-guards.html> (guard BIF restrictions, struct `unknown key` `CompileError`)
+- <https://hexdocs.pm/elixir/1.20.5/code-anti-patterns.html> (`KeyError` on map access, `String.to_existing_atom/1` module-attribute pitfall)
+- <https://hexdocs.pm/elixir/1.20.5/Application.html> (`Application.fetch_env!/2` module-body warning and `compile_env/3`)
+- <https://hexdocs.pm/mix/1.20.5/Mix.Tasks.Release.html> (`:validate_compile_env` boot check)
+- <https://hexdocs.pm/elixir/1.20.5/GenServer.html> (`call/3` `5000` ms default timeout, `:sys.get_status/1`, `:sys.trace/3`)
+- <https://hexdocs.pm/elixir/1.20.5/Supervisor.html> (`:max_restarts` `3` / `:max_seconds` `5`, duplicate child `:id`, `Supervisor.child_spec/2`)
+- <https://hexdocs.pm/ecto_sql/Ecto.Adapters.SQL.Sandbox.html> (`DBConnection.OwnershipError`, `owner exited`, `120000ms` `:ownership_timeout`, `allow/3`, `{:shared, self()}`)
+- <https://hexdocs.pm/dialyxir/readme.html> (`mix dialyzer` PLT management)

@@ -1,0 +1,69 @@
+---
+name: "database-design"
+name_zh: "数据库设计"
+description: "Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases."
+description_zh: "数据库设计原则与决策。模式设计、索引策略、ORM 选型和无服务器数据库。"
+author: "davila7"
+version: "1.0.0"
+license: MIT
+category: data
+category_name: "Data Analysis"
+category_name_zh: "数据分析"
+tags:
+  - "database"
+  - "design"
+  - "data"
+examples:
+  - "Use database design for this task"
+  - "Help me apply database design to my current project"
+examples_zh:
+  - "使用数据库设计处理此任务"
+  - "帮助我将数据库设计应用到当前项目中"
+---
+
+# Database Design
+
+> **Learn to THINK, not copy SQL patterns.**
+
+## 🎯 Selective Reading Rule
+
+**Read ONLY files relevant to the request!** Check the content map, find what you need.
+
+| File | Description | When to Read |
+|------|-------------|--------------|
+| `database-selection.md` | PostgreSQL vs Neon vs Turso vs SQLite | Choosing database |
+| `orm-selection.md` | Drizzle vs Prisma vs Kysely | Choosing ORM |
+| `schema-design.md` | Normalization, PKs, relationships | Designing schema |
+| `indexing.md` | Index types, composite indexes | Performance tuning |
+| `optimization.md` | N+1, EXPLAIN ANALYZE | Query optimization |
+| `migrations.md` | Safe migrations, serverless DBs | Schema changes |
+
+---
+
+## ⚠️ Core Principle
+
+- ASK user for database preferences when unclear
+- Choose database/ORM based on CONTEXT
+- Don't default to PostgreSQL for everything
+
+---
+
+## Decision Checklist
+
+Before designing schema:
+
+- [ ] Asked user about database preference?
+- [ ] Chosen database for THIS context?
+- [ ] Considered deployment environment?
+- [ ] Planned index strategy?
+- [ ] Defined relationship types?
+
+---
+
+## Anti-Patterns
+
+❌ Default to PostgreSQL for simple apps (SQLite may suffice)
+❌ Skip indexing
+❌ Use SELECT * in production
+❌ Store JSON when structured data is better
+❌ Ignore N+1 queries

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Axum"
+  short_description: "Use when writing, reviewing, or refactoring Axum services in Rust: routing, extractors, state, error responses, middleware, and serving."
+policy:
+  allow_implicit_invocation: true

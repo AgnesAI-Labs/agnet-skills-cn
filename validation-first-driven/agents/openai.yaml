@@ -1,0 +1,5 @@
+interface:
+  display_name: "Validation First Driven"
+  short_description: "Use when protocols, workflows, concurrency, or lifecycle state need states, transitions, and temporal properties, modeled as small machines inside a complexity and compute budget."
+policy:
+  allow_implicit_invocation: true

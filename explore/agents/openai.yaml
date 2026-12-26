@@ -1,0 +1,5 @@
+interface:
+  display_name: "Explore"
+  short_description: "Use when asked to explore the codebase to map structure, symbols, and dependencies."
+policy:
+  allow_implicit_invocation: true

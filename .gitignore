@@ -15,6 +15,8 @@ logs/
 # will have compiled files and executables
 debug/
 target/
+!debug/
+!debug/**
 .goose/
 .gooseignore
 
@@ -64,6 +66,10 @@ debug_*.txt
 benchmark-*
 !benchmark-and-mms-planner/
 !benchmark-and-mms-planner/**
+!benchmark-checklist/
+!benchmark-checklist/**
+!benchmark-due-diligence/
+!benchmark-due-diligence/**
 benchconf.json
 scripts/fake.sh
 do_not_version/

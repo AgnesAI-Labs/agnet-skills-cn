@@ -1,0 +1,5 @@
+interface:
+  display_name: "TUI Testing"
+  short_description: "Use when testing a terminal UI over a PTY with pinned TERM, color, locale and size, parsed screen cells, raw ANSI negotiation bytes, application-state checks and process cleanup."
+policy:
+  allow_implicit_invocation: true

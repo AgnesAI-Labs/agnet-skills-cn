@@ -1,0 +1,5 @@
+interface:
+  display_name: "Size The Run"
+  short_description: "Use when a run could be over- or under-powered, before dispatching a subagent, or the user asks how hard to think about a task."
+policy:
+  allow_implicit_invocation: true

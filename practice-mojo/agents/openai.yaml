@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Mojo"
+  short_description: "Use when writing, reviewing, or refactoring Mojo code, including GPU kernels, standard library calls, and Python interop, against the Mojo 1.3 toolchain."
+policy:
+  allow_implicit_invocation: true

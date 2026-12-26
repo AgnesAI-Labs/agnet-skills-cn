@@ -1,0 +1,5 @@
+interface:
+  display_name: "Marketing Decision Map"
+  short_description: "Use when a marketing initiative is too broad for a brief and needs its decisions charted before action."
+policy:
+  allow_implicit_invocation: true

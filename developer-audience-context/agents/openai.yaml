@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Audience Context"
+  short_description: "Use when grounding developer marketing in a confirmed audience profile of persona, pains, alternatives, and trust signals."
+policy:
+  allow_implicit_invocation: true

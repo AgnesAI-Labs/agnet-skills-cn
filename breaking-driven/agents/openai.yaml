@@ -1,0 +1,5 @@
+interface:
+  display_name: "Breaking Driven"
+  short_description: "Use when bloated code needs clean re-derivation, or the user says \"this module is bloated\" or \"break it and rebuild\"."
+policy:
+  allow_implicit_invocation: true

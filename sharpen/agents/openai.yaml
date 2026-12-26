@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sharpen"
+  short_description: "Use when a task or prompt needs to become deeper rather than bigger by adding domain-expert practices, rawer primary sources, concrete methods, and independent verification before rewriting the prompt."
+policy:
+  allow_implicit_invocation: true

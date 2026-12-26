@@ -1,0 +1,5 @@
+interface:
+  display_name: "Offer Page Brief"
+  short_description: "Use when designing an evidence-led offer, alternative, or comparison page brief from confirmed facts before writing final copy."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Catchup"
+  short_description: "Use when the human returns after a gap, cannot follow the project, asks what happened, wants to recover prior session work and current status before resuming, or wants a visual HTML recap page."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shell Gate Authoring"
+  short_description: "Use when writing or checking shell and just recipes for builds, tests, lint, formatting, config, generated files, corpus rejects, shards, background jobs and gate ledgers."
+policy:
+  allow_implicit_invocation: true

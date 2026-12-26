@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reframe"
+  short_description: "Use when a user wants the established expert terms for what they are building, analogies from neighboring fields that solved the same shape of problem, and their description rewritten with verified citations."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Generalize"
+  short_description: "Use when asked to derive the general rule a request carries as examples instead of a stated rule, then bound it."
+policy:
+  allow_implicit_invocation: true

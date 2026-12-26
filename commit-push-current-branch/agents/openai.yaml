@@ -1,0 +1,5 @@
+interface:
+  display_name: "Commit Push Current Branch"
+  short_description: "Use when a human explicitly asks to commit and push to the checked-out branch (excluding the default branch) with no branch creation and no pull request."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Spring Boot"
+  short_description: "Use when writing, reviewing, or refactoring Spring Boot code, configuration, tests, and build files in Java."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Autodecide"
+  short_description: "Use when the user delegates routine choices for the session under a goal, rules or named directives."
+policy:
+  allow_implicit_invocation: true

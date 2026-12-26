@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Go"
+  short_description: "Use when writing, reviewing, or refactoring Go code, or settling a design question about errors, concurrency, modules, or tests."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Accessibility Engineering"
+  short_description: "Use when auditing an existing web interface for WCAG 2.2 AA conformance, triaging accessibility findings, or remediating keyboard, screen-reader, contrast, and focus violations."
+policy:
+  allow_implicit_invocation: true

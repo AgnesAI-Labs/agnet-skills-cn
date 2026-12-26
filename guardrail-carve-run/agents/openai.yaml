@@ -1,0 +1,5 @@
+interface:
+  display_name: "Guardrail Carve Run"
+  short_description: "Use when a task contains guardrail-adjacent material (stealth, scraping, privacy, IP, policy, security), mixes reversible work with irreversible or sensitive work, or the user says \"autobahn this\"."
+policy:
+  allow_implicit_invocation: true

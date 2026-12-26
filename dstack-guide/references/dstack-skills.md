@@ -1,0 +1,9 @@
+# DStack Skills
+
+DStack workflows for authoring, auditing, benchmarking, and publishing agent skills. Install it with `claude plugin install dstack-skills@dstack` in Claude Code or `codex plugin add dstack-skills@dstack` in Codex; Claude Code invokes its skills as `/dstack-skills:<slug>`. Read a skill's SKILL.md before you recommend it.
+
+## Routes
+
+- No skill seems to fit: for one task, core `/skill:retro` in skill-gap mode names the owner or gives a missing-skill brief and stops. The check makes no edits and never invokes the match or directs the user to it. Retro makes evidence-backed improvements on explicit request or after a session-wide gap check, unless the user specifies `report-only`.
+- Writing a skill: core `/skill:writing-for-agents`, core `/skill:unslop`, and a dstack-writing humanizer such as `/skill:humanizer-ste`. `/skill:cascade-dedup` (user only) covers duplicated, drifting, or conflicting doctrine in output-style embeds and external harness instruction files. It never edits the canonical baseline. Edits to benchmark and external embeds need explicit authorization. Then core `/skill:verification-before-completion` runs before the commit. dstack-planning `/skill:taste-audit` checks the result for overkill.
+- Tree upkeep: `/skill:dedup-skills` (user only) (verifies its hand-back verdict and scope boundaries), `/skill:cascade-dedup` (user only) under the condition stated in the writing route, core `/skill:skill-scanner` for security, `/skill:review-plugin-submission` (user only) for marketplace readiness, with no recommendation while a gate could not be checked. New models: `/skill:model-retuning` (user only), `/skill:model-challenge` (user only) (verifies its hand-back verdict and scope boundaries). A personal taste skill: `/skill:generate-my-taste` (user only), which needs five anchors backed by local evidence.

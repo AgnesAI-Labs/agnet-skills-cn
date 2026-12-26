@@ -1,0 +1,5 @@
+interface:
+  display_name: "No Excuses"
+  short_description: "Use when a material claim rests on missing proof, an untested assumption, or unresolved counterevidence that investigation can still settle."
+policy:
+  allow_implicit_invocation: true

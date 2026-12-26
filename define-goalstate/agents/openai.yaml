@@ -1,0 +1,5 @@
+interface:
+  display_name: "Define Goalstate"
+  short_description: "Use when the user wants the finished-system contract for a piece of work: behavior, protocols, allowed, forbidden, and impossible states with a state-space proof."
+policy:
+  allow_implicit_invocation: true

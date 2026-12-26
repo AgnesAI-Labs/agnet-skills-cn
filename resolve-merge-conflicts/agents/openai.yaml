@@ -1,0 +1,5 @@
+interface:
+  display_name: "Resolve Merge Conflicts"
+  short_description: "Use when a merge, rebase, cherry-pick, or stash pop stops on conflicts, or when open PR/MR merge conflicts need parallel discovery and repair in a repository or explicit scope."
+policy:
+  allow_implicit_invocation: true

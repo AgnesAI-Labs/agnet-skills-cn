@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sanitizers"
+  short_description: "Use when building, running, or interpreting ASan, UBSan, TSan, MSan, LSan, HWASan, or Miri for native or Rust code, including memory-corruption debugging, unsafe-code validation, and sanitizer CI wiring."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "piece_id": "fair",
+  "revision": 1,
+  "draft_version": "exercise-1",
+  "title": "Six booklets on one table",
+  "basis": "Invented outline and practice notes for a library fair. The choices below are provisional.",
+  "sources": {
+    "notes": {
+      "title": "Practice notebook",
+      "locator": "Fictional entries A to E in the fair exercise. Each entry is summarized in its passage.",
+      "access": "The writer watches from the aisle during trials C and D. Jo’s view remains unknown."
+    },
+    "program": {
+      "title": "Fair program",
+      "locator": "Invented listing of the scheduled opening at 10 a.m."
+    }
+  },
+  "reporting": {
+    "q01": {
+      "source": "notes C",
+      "kind": "observation",
+      "note": "From the aisle the writer sees the strip covering three titles.",
+      "question": "What could Jo see when the stand went up?",
+      "state": "open",
+      "next": "Ask where Jo stood and what was visible from there."
+    },
+    "q02": {
+      "source": "notes D",
+      "kind": "observation",
+      "note": "The clock reads 9:59 a.m.",
+      "question": "How close was that to the scheduled opening?",
+      "state": "answered",
+      "finding": "The clock shows one minute before the advertised start. The actual opening time remains unknown.",
+      "evidence": ["notes D clock", "program opening time"]
+    }
+  },
+  "story": {
+    "theme": {
+      "statement": "Design shapes access.",
+      "basis": "All six booklets fit but only three titles show in notes B. Turning the stand makes all six visible in notes D.",
+      "limit": "Entry E gives no reason for the visitor’s choice.",
+      "form": "Try a short narrative following Jo’s successive layouts.",
+      "point_ids": ["p02", "p04", "p06", "p07"]
+    },
+    "question": "Can Jo display all six titles before opening?",
+    "protagonist": "jo",
+    "desire": "Let visitors see every title at once.",
+    "conflict": "Only four fit side by side. In two rows the front booklets hide the titles behind them.",
+    "resolution": "Jo turns the stand so the strip faces the wall. Every title is visible.",
+    "consequences": "The first visitor picks a booklet from the back row.",
+    "reader_impact": "Notice a small design decision."
+  },
+  "defaults": {
+    "person": "Third person",
+    "viewpoint": "Jo",
+    "distance": "Close to the table",
+    "voice": "Observant and informal"
+  },
+  "characters": {
+    "jo": {
+      "name": "Jo",
+      "role": "Exhibitor",
+      "source": "notes A",
+      "baseline": "Jo keeps adjusting this display in notes B through D. Other occasions are unknown."
+    },
+    "lee": {
+      "name": "Lee",
+      "role": "Librarian",
+      "source": "notes C"
+    }
+  },
+  "structure": {
+    "scope": {
+      "scale": "short",
+      "target_words": 750,
+      "focus": "Can Jo make all six titles visible by the advertised start?",
+      "basis": "A short fair report can show the last choice in full. It gives up a longer view of Jo’s habits.",
+      "choices": {
+        "b01": {"treatment": "summary", "words": 55, "reason": "Four across establishes the limit."},
+        "b02": {"treatment": "summary", "words": 65, "reason": "Keep the difference between fitting and seeing."},
+        "b03": {"treatment": "summary", "words": 110, "reason": "Credit Lee and keep the view from the aisle.", "question_ids": ["q01"]},
+        "b04": {"treatment": "scene", "words": 480, "reason": "Show the clock, the turn and what changes from the aisle.", "question_ids": ["q02"]},
+        "b05": {"treatment": "summary", "words": 40, "reason": "Show the choice without guessing a motive."}
+      }
+    },
+    "phases": ["exposition", "rising_action", "crisis", "resolution", "falling_action"],
+    "points": [
+      {
+        "id": "p01",
+        "phase": "exposition",
+        "label": "Space runs out",
+        "before": "Jo brings six booklets.",
+        "after": "Four fill the width of the table.",
+        "source": "notes A"
+      },
+      {
+        "id": "p02",
+        "phase": "rising_action",
+        "label": "Two rows",
+        "before": "Every booklet needs a place.",
+        "after": "All six fit but the front row hides three titles.",
+        "source": "notes B"
+      },
+      {
+        "id": "p03",
+        "phase": "rising_action",
+        "label": "A spare stand",
+        "before": "Jo has only a flat surface.",
+        "after": "Lee brings a folding stand.",
+        "source": "notes C"
+      },
+      {
+        "id": "p04",
+        "phase": "rising_action",
+        "label": "A first trial",
+        "before": "The back row is higher.",
+        "after": "A strip of paper still covers the titles from the aisle.",
+        "source": "notes C",
+        "question_ids": ["q01"]
+      },
+      {
+        "id": "p05",
+        "phase": "crisis",
+        "label": "A last choice",
+        "before": "Jo can put three booklets away.",
+        "after": "A minute before the scheduled start Jo tries turning the stand around.",
+        "source": "notes D",
+        "question_ids": ["q02"]
+      },
+      {
+        "id": "p06",
+        "phase": "resolution",
+        "label": "Six titles visible",
+        "before": "The strip faces the aisle.",
+        "after": "The strip faces the wall. All six titles are visible.",
+        "source": "notes D"
+      },
+      {
+        "id": "p07",
+        "phase": "falling_action",
+        "label": "The first visitor",
+        "before": "The doors open.",
+        "after": "A visitor picks a booklet from the back row.",
+        "source": "notes E"
+      }
+    ],
+    "climax_point": "p06",
+    "scenes": {
+      "s01": "A short table",
+      "s02": "A folding stand",
+      "s03": "The last minute"
+    },
+    "telling": [
+      {
+        "id": "b01",
+        "source": "notes A",
+        "form": "scene",
+        "point_ids": ["p01"],
+        "job": "Show Jo filling the width with four booklets.",
+        "scene_id": "s01"
+      },
+      {
+        "id": "b02",
+        "source": "notes B",
+        "form": "summary",
+        "point_ids": ["p02"],
+        "job": "Show how fitting all six leaves three titles hidden."
+      },
+      {
+        "id": "b03",
+        "source": "notes C",
+        "form": "scene",
+        "point_ids": ["p03", "p04"],
+        "job": "Test whether Lee’s stand makes the back row readable. Keep the paper strip in view.",
+        "scene_id": "s02",
+        "exit": "The titles remain hidden.",
+        "withhold": "Which way to place the stand."
+      },
+      {
+        "id": "b04",
+        "source": "notes D",
+        "form": "scene",
+        "point_ids": ["p05", "p06"],
+        "job": "Jo turns the stand and reveals all six titles.",
+        "time_cue": "9:59 on the clock, a minute before the advertised opening.",
+        "question_ids": ["q02"],
+        "scene_id": "s03"
+      },
+      {
+        "id": "b05",
+        "source": "notes E",
+        "form": "summary",
+        "point_ids": ["p07"],
+        "job": "A visitor selects a booklet from the rear."
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "subject": "scope",
+      "state": "open",
+      "basis": "The writer is considering a 750-word assignment. The three-scene outline remains intact."
+    },
+    {
+      "subject": "theme",
+      "state": "open",
+      "basis": "An interpretation of the layout trials. The writer has yet to choose it."
+    },
+    {
+      "subject": "structure",
+      "state": "open",
+      "basis": "The writer might instead follow the first visitor."
+    }
+  ],
+  "checks": [
+    {
+      "subject": "scope",
+      "state": "needs_evidence",
+      "basis": "Notes C and D establish the aisle view and the turn. The program supplies the scheduled time.",
+      "finding": "One scene can show the change. Check the available observations before committing to 480 words or claiming what Jo saw.",
+      "question_ids": ["q01", "q02"]
+    },
+    {
+      "subject": "viewpoint",
+      "scope": "s02",
+      "state": "needs_evidence",
+      "basis": "notes C supports only the view from the aisle.",
+      "question_ids": ["q01"]
+    },
+    {
+      "subject": "pacing",
+      "scope": "b04",
+      "state": "checked",
+      "basis": "notes D and the program",
+      "finding": "The time cue describes the advertised start.",
+      "question_ids": ["q02"]
+    },
+    {
+      "subject": "scene",
+      "scope": "s02",
+      "state": "checked",
+      "basis": "notes C",
+      "finding": "A paper strip marks the remaining obstacle."
+    },
+    {
+      "subject": "final",
+      "state": "outside_scope",
+      "basis": "Outline exercise only."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Python"
+  short_description: "Use when writing, reviewing, or refactoring Python code."
+policy:
+  allow_implicit_invocation: true

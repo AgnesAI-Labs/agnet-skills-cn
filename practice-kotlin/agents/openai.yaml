@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Kotlin"
+  short_description: "Use when writing, reviewing, or refactoring Kotlin code."
+policy:
+  allow_implicit_invocation: true

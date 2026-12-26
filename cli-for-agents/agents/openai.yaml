@@ -1,0 +1,5 @@
+interface:
+  display_name: "CLI For Agents"
+  short_description: "Use when designing, building, or reviewing a command-line interface so coding agents and scripts can run it headlessly, covering flags, help output, stdin, errors, idempotency, dry-run, and structured output."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,15 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "<BASE_URL>",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "step-3.7-flash",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "step-3.7-flash",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "step-3.7-flash",
+    "ANTHROPIC_MODEL": "step-3.7-flash",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "262144",
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "262144",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "step-3.7-flash",
+    "DISABLE_GROWTHBOOK": "1",
+    "DISABLE_TELEMETRY": "1",
+    "ENABLE_TOOL_SEARCH": "false"
+  }
+}

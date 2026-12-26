@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unblock"
+  short_description: "Use when a task, run, build, gate, or blocked backlog item is stalled on an obstacle, claimed blocker, dependency, or missing prerequisite and must be diagnosed and cleared to a real next action."
+policy:
+  allow_implicit_invocation: true
