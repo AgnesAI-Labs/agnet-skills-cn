@@ -1,0 +1,5 @@
+interface:
+  display_name: "Show Me Your Work"
+  short_description: "Use when the user invokes it to append a structured decision record to an append-only TSV log, ending with an Attention section for reviewers."
+policy:
+  allow_implicit_invocation: false

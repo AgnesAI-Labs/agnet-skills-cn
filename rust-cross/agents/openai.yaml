@@ -1,0 +1,5 @@
+interface:
+  display_name: "Rust Cross"
+  short_description: "Use when building Rust binaries for a different target architecture or OS, using cross or cargo-zigbuild, configuring .cargo/config.toml, or targeting embedded bare-metal."
+policy:
+  allow_implicit_invocation: true

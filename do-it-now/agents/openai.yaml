@@ -1,0 +1,5 @@
+interface:
+  display_name: "Do It Now"
+  short_description: "Use when the user asks to finish the whole task now, clear active todos, or unblock undone implementation without deferred phases or follow-up remainders, or says do it now, do all, don't ask, do not stop, run until done, or be autonomous."
+policy:
+  allow_implicit_invocation: true

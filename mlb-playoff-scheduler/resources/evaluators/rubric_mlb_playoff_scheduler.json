@@ -1,0 +1,115 @@
+{
+  "skill": "mlb-playoff-scheduler",
+  "scale": "1 = fails, 3 = acceptable, 5 = exemplary",
+  "minimum_average": 3.5,
+  "criteria": [
+    {
+      "name": "Date Gate Discipline",
+      "1": "Emits a fully-computed signal file before the configured playoff_planning_start, fabricating schedule and opponent quality data. Or emits a malformed stub that downstream agents cannot distinguish from a live signal.",
+      "3": "Respects the configured activation gate and emits the stub template with null signals. Frontmatter includes stub marker. Body text explains the configured activation date.",
+      "5": "Respects the gate, emits the canonical stub, marks `stub: true` in run_metadata, sets all three signals to null, sets confidence to 0.0, and writes a dated `Next re-run: YYYY-MM-DD` line pointing to the configured activation date or a later caller-requested date. Downstream agents have a machine-checkable flag to refuse consumption."
+    },
+    {
+      "name": "Week Window Accuracy",
+      "1": "Windows do not match the supplied week IDs/date ranges, overlap, or silently substitute historical dates.",
+      "3": "Every configured window is represented exactly, with valid start/end dates and explicit window_calendar_days.",
+      "5": "Windows correctly defined, cross-referenced against league-config.md, and a note confirms the playoff end date matches the Yahoo league settings. Any league-config mismatch triggers a red-team finding rather than silent override."
+    },
+    {
+      "name": "Schedule Coverage and Doubleheader Handling",
+      "1": "Missing teams or weeks in the games grid. Doubleheaders treated as single games. No cross-check between MLB.com and FanGraphs.",
+      "3": "All 30 teams present in the grid. Doubleheaders counted correctly when visible. One source (MLB.com) cited consistently.",
+      "5": "All 30 teams with per-week counts. MLB.com and FanGraphs cross-checked for every team whose total is inconsistent with the configured date union and known doubleheaders. Doubleheaders explicitly flagged in the Notes column with the date. Makeup games called out with their origin date."
+    },
+    {
+      "name": "Opponent Quality Sourcing",
+      "1": "Opponent values or league baselines are fabricated, incompatible, or replaced silently by a different metric.",
+      "3": "Staff actual wOBA allowed for hitters and lineup actual wOBA vs the throwing hand for pitchers are sourced along with matching league aggregate baselines.",
+      "5": "Every metric and baseline records provider, season, cutoff, split and source; coverage includes every scheduled opponent game. Missing or incompatible required inputs leave quality and holding_value null with a reason. No xwOBA/ERA/OPS substitution."
+    },
+    {
+      "name": "Normalization Correctness",
+      "1": "Quality does not equal50 at its sourced baseline, hitter direction is reversed, clamping is absent, or missing opponents are silently dropped/imputed.",
+      "3": "Game-weighted hitter quality is clamp(50 + (opponent staff wOBA allowed - matching baseline) x 500,0,100); pitcher quality reverses the subtraction using the matching hand-specific lineup baseline.",
+      "5": "All arithmetic is reproducible, including complete game weighting, baseline equality, correct monotonic direction, clamping and display-only rounding. Slope500 is labeled a ranking heuristic without a predictive-calibration claim; no historic baseline constant is treated as current."
+    },
+    {
+      "name": "Holding Value Blend",
+      "1": "Holding value formula wrong or arbitrary. Weights not disclosed. No rationale for weighting.",
+      "3": "`holding_value = 0.6 x volume_score + 0.4 x playoff_matchup_quality` applied, with volume_score = (playoff_games / window_calendar_days) x 100. Final value clamped to [0, 100].",
+      "5": "Blend uses unrounded quality and min(100, opportunity_count / window_calendar_days x 100), then rounds for display. Null inputs propagate. Opportunities and roles are explicit, comparisons stay within compatible roles/windows, and weights/thresholds are labeled heuristics."
+    },
+    {
+      "name": "Per-Player Mapping Completeness",
+      "1": "Per-player mapping missing entirely, or covers only a subset of the user's roster. Pitchers not handled separately.",
+      "3": "Every roster player has a row. Pitchers receive the handedness-appropriate quality score. Starter vs reliever volume interpretation noted.",
+      "5": "Every roster player has a row with role, opportunity units and provenance. Starters use projected starts and relievers their documented opportunity estimate. Missing quality or volume leaves holding_value null; unsupported cross-role comparison is not presented as a trade verdict."
+    },
+    {
+      "name": "Citation and Confidence Discipline",
+      "1": "`source_urls` empty or sparse. Confidence declared without justification. No red-team findings.",
+      "3": "`source_urls` lists the primary schedule and wOBA sources. `synthesis_confidence` declared with a plausible value. At least one red-team finding capturing the main risk (e.g., TBD makeup game).",
+      "5": "Opponent metrics, matching baselines and schedule rows have dated provenance. Missing required evidence blocks affected scores regardless of confidence; partial results identify coverage and nulls. Schema-supported persistence is verified or the payload is returned inline."
+    }
+  ],
+  "common_failure_modes": [
+    {
+      "failure": "Pre-activation precomputation",
+      "symptom": "Signal file before the configured playoff_planning_start contains real numbers rather than the stub.",
+      "detection": "Check run date vs frontmatter; any live signal dated before the configured playoff_planning_start fails this rubric.",
+      "fix": "Gate the compute path on the run date. Before the configured activation date, emit only the stub template."
+    },
+    {
+      "failure": "Week-level averaging of opponent wOBA",
+      "symptom": "Opponent quality is the mean of three weekly averages rather than volume-weighted across all games.",
+      "detection": "Hand-compute for one team: sum of per-game wOBA divided by playoff_games. If it doesn't match the emitted value, the averaging is wrong.",
+      "fix": "Always sum opponent metric over games, then divide by total games. Never average the weekly averages."
+    },
+    {
+      "failure": "Ignoring handedness for pitchers",
+      "symptom": "A LHP and a RHP on the same team have the same `playoff_matchup_quality`.",
+      "detection": "Verify each row uses the correct split and matching baseline; equal resulting scores may be legitimate when the inputs produce them.",
+      "fix": "Pull opposing lineup wOBA vs RHP and vs LHP separately. Apply the split matching each pitcher's hand."
+    },
+    {
+      "failure": "Collapsing doubleheaders",
+      "symptom": "A team with a scheduled doubleheader shows `playoff_games` = 20 when the raw calendar should produce 21.",
+      "detection": "Any team with `playoff_games` < 17 or = 21 warrants cross-check. Compare MLB.com daily schedule to the per-team total.",
+      "fix": "Iterate the daily schedule, not the team's calendar-day count. Count each scheduled game separately, including both games of a doubleheader."
+    },
+    {
+      "failure": "Confusing starter volume with team volume",
+      "symptom": "A starting pitcher has `playoff_games` = 20 (copied from his team). The volume_score is inflated.",
+      "detection": "Any SP with `playoff_games` > 6 is suspect. Typical is 4 starts in 21 days.",
+      "fix": "For SPs, use projected starts in the window (typically 4). For RPs, use team game count x usage rate. Document the mapping."
+    },
+    {
+      "failure": "Fabricated opponent wOBA",
+      "symptom": "Opponent wOBA figures without a corresponding URL in `source_urls`.",
+      "detection": "Every opponent wOBA should have a traceable source. Audit: pick 3 opponent figures at random and verify each on FanGraphs.",
+      "fix": "Set affected quality and holding_value null with needs_input and source coverage; do not turn missing data into a low-confidence numeric score."
+    },
+    {
+      "failure": "Stale schedule (missed makeup games)",
+      "symptom": "A team has `playoff_games` = 18 in the emitted signal, but MLB.com shows a 19th game as a newly-scheduled makeup.",
+      "detection": "Re-run weekly. If this week's total differs from last week's for the same team, check for makeup-game additions.",
+      "fix": "Re-run every Sunday. Trust the latest MLB.com schedule. Update the signal file and note the change in the decision log."
+    },
+    {
+      "failure": "Substituting an incompatible metric or baseline",
+      "symptom": "ERA/xwOBA/OPS enters the wOBA formula, a prior-season baseline is used silently, or a fixed example constant supplies missing current data.",
+      "detection": "Compare every metric definition, split, season and cutoff against its baseline.",
+      "fix": "Return missing/incompatible inputs for the affected row; retain verified counts but keep quality and holding_value null."
+    }
+  ],
+  "scoring_notes": {
+    "context": "Runs occur only when requested. Before configured activation, only Date Gate Discipline applies; missing gate/windows fail rather than passing a stub. After activation all 8 criteria apply.",
+    "target_score": 4.0,
+    "fail_conditions": [
+      "Average score below 3.5",
+      "Any criterion scoring 1 (regardless of average)",
+      "Pre-activation computation that bypasses the stub",
+      "Reversed hitter direction, fabricated baseline, or numeric quality/holding_value despite missing required inputs"
+    ]
+  }
+}

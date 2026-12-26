@@ -1,0 +1,5 @@
+interface:
+  display_name: "Post Merge Cleanup"
+  short_description: "Use when a landed merge, release, or completed change leaves loose ends to clean up."
+policy:
+  allow_implicit_invocation: false

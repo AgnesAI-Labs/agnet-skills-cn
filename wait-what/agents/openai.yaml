@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wait What"
+  short_description: "Use when the user says \"wait, what\", \"the explanation is unclear\", \"say that again\", rejects an explanation or framing, or asks to restate the last response in plain language."
+policy:
+  allow_implicit_invocation: true

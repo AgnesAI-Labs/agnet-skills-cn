@@ -1,0 +1,5 @@
+interface:
+  display_name: "Simplify"
+  short_description: "Use when the user asks to autodecomplexify or simplify a change-set, diff, branch, module, file set, or dependency slice without losing required behavior, or to refactor through a behavior-preserving restructure that pins the contract and migrates callers, removing dead code, unused settings, and redundant wrappers or routing structural cuts to the owning level."
+policy:
+  allow_implicit_invocation: true

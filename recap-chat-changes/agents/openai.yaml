@@ -1,0 +1,5 @@
+interface:
+  display_name: "Recap Chat Changes"
+  short_description: "Use when the user asks what changed since their last message and needs plain words plus action items they can decide from the reply alone."
+policy:
+  allow_implicit_invocation: true

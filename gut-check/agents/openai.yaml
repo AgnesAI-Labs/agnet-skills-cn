@@ -1,0 +1,5 @@
+interface:
+  display_name: "Gut Check"
+  short_description: "Use when a user asks for a gut-check on a decision or action, or asks whether enough is known to proceed."
+policy:
+  allow_implicit_invocation: true

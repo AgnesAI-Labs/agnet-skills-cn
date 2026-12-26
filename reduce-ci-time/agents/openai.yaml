@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reduce CI Time"
+  short_description: "Use when CI wall time, queue wait, or build minutes are too high and the pipeline needs measured tuning or a contract-first rebuild, or when auditing workflow capacity, duplication, runner compatibility, and required-check safety (mode: audit-only)."
+policy:
+  allow_implicit_invocation: true

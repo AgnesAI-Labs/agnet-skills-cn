@@ -1,0 +1,5 @@
+interface:
+  display_name: "From First Principles"
+  short_description: "Use when a user wants to rebuild a design, organization, or API from primitives, integrate a new requirement by redesigning an existing design from scratch, or prune a design or codebase until only primitives remain as a first-principles map."
+policy:
+  allow_implicit_invocation: true

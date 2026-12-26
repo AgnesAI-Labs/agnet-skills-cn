@@ -1,0 +1,5 @@
+interface:
+  display_name: "Smart Contract Secure Workflow"
+  short_description: "Use when smart-contract source needs a combined property, test, manual-review, fuzzing, and deployment-readiness pass before check-in or deployment."
+policy:
+  allow_implicit_invocation: true

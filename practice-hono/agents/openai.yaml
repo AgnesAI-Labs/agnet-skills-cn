@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Hono"
+  short_description: "Use when writing, reviewing, or refactoring Hono web applications, routes, middleware, validation, streaming, RPC clients, or tests."
+policy:
+  allow_implicit_invocation: true

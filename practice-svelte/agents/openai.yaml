@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Svelte"
+  short_description: "Use when writing, reviewing, or refactoring Svelte 5 or SvelteKit 3 code, including runes, load functions, form actions, adapters, and Vite config."
+policy:
+  allow_implicit_invocation: true

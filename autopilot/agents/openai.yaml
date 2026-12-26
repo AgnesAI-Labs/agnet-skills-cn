@@ -1,0 +1,5 @@
+interface:
+  display_name: "Autopilot"
+  short_description: "Use when a request asks for a new or changed outcome at a bounded target, full delivery of a fix, execution of an approved plan, implementation work that needs autoplan planning first, ordered contract layers with mode:stack, or an immediate approval reply to one execution preview."
+policy:
+  allow_implicit_invocation: true

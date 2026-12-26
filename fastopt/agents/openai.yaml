@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fastopt"
+  short_description: "Use when a suspected hot path or named code region should get cheaper now, without a benchmark campaign."
+policy:
+  allow_implicit_invocation: true

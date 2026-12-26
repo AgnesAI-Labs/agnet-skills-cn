@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reorder"
+  short_description: "Use when asked to reorder a drifted listing under one stated principle, moving items only and rewording nothing."
+policy:
+  allow_implicit_invocation: true

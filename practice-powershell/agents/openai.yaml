@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Powershell"
+  short_description: "Use when writing, reviewing, or refactoring PowerShell scripts, modules, module manifests, or Pester tests for PowerShell 7 or Windows PowerShell 5.1."
+policy:
+  allow_implicit_invocation: true

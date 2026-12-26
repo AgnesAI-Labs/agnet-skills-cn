@@ -1,0 +1,5 @@
+interface:
+  display_name: "E2E"
+  short_description: "Use when user journeys must be proven end to end through the real running system, by authoring, running, or repairing e2e tests or by verifying a finished feature through its real entry point."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plans"
+  short_description: "Use when multi-step work needs a structured implementation plan, new or revised, that preserves outcomes and constraints."
+policy:
+  allow_implicit_invocation: true

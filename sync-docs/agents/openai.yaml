@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sync Docs"
+  short_description: "Use when a behavioral diff may have left docs or CHANGELOG stale."
+policy:
+  allow_implicit_invocation: true

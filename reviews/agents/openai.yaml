@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reviews"
+  short_description: "Use when asked to review a named diff, pull request, one named member of a GitHub stack, merge request, code changes, snippet, or branch for bugs, regressions, tests, standards, or a deep multi-pass audit (standard or depth mode)."
+policy:
+  allow_implicit_invocation: true

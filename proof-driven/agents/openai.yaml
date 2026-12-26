@@ -1,0 +1,5 @@
+interface:
+  display_name: "Proof Driven"
+  short_description: "Use when property-based testing, theorem proving in Lean or another prover, or formal proof tactics require zero unproven properties, built as modules that check inside a complexity and compute budget."
+policy:
+  allow_implicit_invocation: true

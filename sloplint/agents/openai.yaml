@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sloplint"
+  short_description: "Use when running sloplint, interpreting its findings or exit status, configuring an explicitly requested scan, or fixing reported code-quality defects in any language it supports."
+policy:
+  allow_implicit_invocation: true

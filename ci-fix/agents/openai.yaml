@@ -1,0 +1,5 @@
+interface:
+  display_name: "CI Fix"
+  short_description: "Use when \"CI is red\", \"fix the checks\", or \"make CI green\" on a PR, branch, or default branch (Main CI), one check needs classifying, or a bounded sweep runs."
+policy:
+  allow_implicit_invocation: true

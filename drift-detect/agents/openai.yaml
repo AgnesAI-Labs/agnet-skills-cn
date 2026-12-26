@@ -1,0 +1,5 @@
+interface:
+  display_name: "Drift Detect"
+  short_description: "Use when roadmap, plans, or docs may have drifted from code, or when restarting a stalled project."
+policy:
+  allow_implicit_invocation: true

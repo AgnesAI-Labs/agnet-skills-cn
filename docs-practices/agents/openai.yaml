@@ -1,0 +1,5 @@
+interface:
+  display_name: "Docs Practices"
+  short_description: "Use when deciding whether a durable document, ADR, plan, or spec is needed, checking its invariant quality, scope, and naming, extracting lasting contracts or ADRs from work, or checking active contracts and ADRs bidirectionally against code."
+policy:
+  allow_implicit_invocation: true

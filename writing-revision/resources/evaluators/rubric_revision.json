@@ -1,0 +1,68 @@
+{
+  "name": "Writing Revision Rubric",
+  "description": "Evaluation criteria for three-pass revision quality",
+  "criteria": [
+    {
+      "name": "Clutter Reduction (Pass 1)",
+      "description": "Whether the review removes needless wording while preserving qualifications, attribution and expressive details",
+      "weight": 1.0,
+      "scores": {
+        "1": "Clutter went unchecked or cuts changed the meaning",
+        "2": "Most avoidable repetition remains or useful imagery was removed to hit a target",
+        "3": "Some redundancies addressed but several avoidable distractions remain",
+        "4": "Most redundancies addressed, with voice and qualifications intact",
+        "5": "All relevant passages examined, with the word count change reported and specific reasons for cuts or for keeping the text intact"
+      }
+    },
+    {
+      "name": "Cognitive Load Reduction (Pass 2)",
+      "description": "Effectiveness of fixing garden-paths, buried topics, and ensuring first-reading comprehension",
+      "weight": 1.2,
+      "scores": {
+        "1": "No cognitive load improvements; sentences still require re-reading",
+        "2": "Minimal improvements; most garden-paths and buried topics remain",
+        "3": "Some improvements; obvious issues fixed but subtle problems remain",
+        "4": "Most sentences are clear on first reading, with a few remaining ambiguities",
+        "5": "Every sentence is clear on first reading. Give full credit when topics and pronouns were already clear."
+      }
+    },
+    {
+      "name": "Rhythm and Flow (Pass 3)",
+      "description": "How well pacing, emphasis and recurring details serve the writer’s purpose",
+      "weight": 1.0,
+      "scores": {
+        "1": "Rhythm went unchecked or the edit invented details for effect",
+        "2": "Mechanical changes to sentence length obscure emphasis or voice",
+        "3": "Pacing considered but some distracting repetition or misplaced emphasis remains",
+        "4": "Pacing and emphasis generally support the intended reading, with deliberate repetition preserved",
+        "5": "Specific evidence explains how the rhythm and endings serve the passage, including any reason for keeping a steady rhythm"
+      }
+    },
+    {
+      "name": "Analysis Thoroughness",
+      "description": "Whether each pass included complete analysis before improvement",
+      "weight": 0.8,
+      "scores": {
+        "1": "No analysis performed; edits made without systematic review",
+        "2": "Only part of the agreed text examined",
+        "3": "Most of the agreed text examined with some gaps",
+        "4": "Entire requested draft or excerpt examined with specific findings",
+        "5": "Each pass covers the agreed text and records findings in the requested medium, distinguishing actual checks from unavailable ones"
+      }
+    },
+    {
+      "name": "Meaning Preservation",
+      "description": "Whether the author's intended meaning and voice were preserved through revision",
+      "weight": 1.0,
+      "scores": {
+        "1": "Meaning significantly altered; author's intent lost",
+        "2": "Some meaning changes; key points distorted by aggressive editing",
+        "3": "Meaning mostly preserved; minor unintended shifts",
+        "4": "Meaning well preserved; author's voice and intent clear throughout",
+        "5": "Meaning perfectly preserved; all improvements enhance without altering intent or voice"
+      }
+    }
+  ],
+  "threshold": 3.5,
+  "passing_note": "Average score must be >= 3.5 for revision to be considered complete. Scores below 3 in 'Cognitive Load Reduction' or 'Meaning Preservation' require re-revision."
+}

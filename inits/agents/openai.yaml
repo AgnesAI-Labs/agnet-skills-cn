@@ -1,0 +1,5 @@
+interface:
+  display_name: "Inits"
+  short_description: "Use when onboarding to a repository, capturing costly conventions, constraints, or rationale, or improving AGENTS.md."
+policy:
+  allow_implicit_invocation: true

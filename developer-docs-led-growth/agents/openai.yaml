@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Docs Led Growth"
+  short_description: "Use when auditing docs or planning quickstart and API-reference improvements that drive acquisition and activation."
+policy:
+  allow_implicit_invocation: true

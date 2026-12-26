@@ -1,0 +1,5 @@
+interface:
+  display_name: "Organize Directories"
+  short_description: "Use when a directory layout needs deciding, when a directory tree needs rebuilding because it is hard to read or its files are hard to find or have no obvious home, or when files must move without breaking imports, build files, or doc links."
+policy:
+  allow_implicit_invocation: true

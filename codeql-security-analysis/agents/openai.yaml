@@ -1,0 +1,5 @@
+interface:
+  display_name: "Codeql Security Analysis"
+  short_description: "Use when building or reusing a CodeQL database, running CodeQL security analysis, or modeling project-specific sources and sinks."
+policy:
+  allow_implicit_invocation: true

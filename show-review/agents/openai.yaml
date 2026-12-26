@@ -1,0 +1,5 @@
+interface:
+  display_name: "Show Review"
+  short_description: "Use when the user wants a per-finding visual walk through a diff, PR, MR, or one layer of an explicit GitHub stack (stacked PRs / PR Stack)."
+policy:
+  allow_implicit_invocation: true

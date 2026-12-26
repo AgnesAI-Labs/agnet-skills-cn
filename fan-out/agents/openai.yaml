@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fan Out"
+  short_description: "Use when work splits into independent sub-tasks or cross-domain research, decomposes across phased waves (audits, migrations, research sweeps, or scale one context cannot hold), needs coupling-based orchestration across subagents or role panels, or the user says orchestrate, orchestrate more, orchestrate max, fan out, workflowz, more workflowz, or workflow DAG."
+policy:
+  allow_implicit_invocation: true

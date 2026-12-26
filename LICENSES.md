@@ -5843,3 +5843,1199 @@ License: MIT. Upstream revision: `5156f818420dc9098ac1071e26d34bb7294efe12`.
 | sec-data | MIT | 5156f818420dc9098ac1071e26d34bb7294efe12 |
 | tradingview | MIT | 5156f818420dc9098ac1071e26d34bb7294efe12 |
 | yahoo-finance | MIT | 5156f818420dc9098ac1071e26d34bb7294efe12 |
+
+## Batch 4 imports (2026-12-26)
+
+### humanlayer/skills
+
+License: MIT. Upstream revision: `4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| build-iterated-agentic-loop | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| design-control-loop | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| improve-claude-md | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| narrow-react-prop-types | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| rpi | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| show-me | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+| visual-pr | MIT | 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329 |
+
+### obsidianmd/obsidian-skills
+
+License: MIT. Upstream revision: `43d0e1faa2c671b07264cfd5e2406d6f5745eba5`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| defuddle | MIT | 43d0e1faa2c671b07264cfd5e2406d6f5745eba5 |
+| knap | MIT | 43d0e1faa2c671b07264cfd5e2406d6f5745eba5 |
+| obsidian-cli | MIT | 43d0e1faa2c671b07264cfd5e2406d6f5745eba5 |
+| obsidian-headless | MIT | 43d0e1faa2c671b07264cfd5e2406d6f5745eba5 |
+
+### antfu/skills
+
+License: MIT. Upstream revision: `33347c73b1227a4e15ee653fc4d617ac2e820b86`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| antfu | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-create-pr | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-dispatcher | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-issue-triage | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-query | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-repo-security | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-review | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-simplify | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| antfu-upgrade-deps | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| pnpm | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+| unocss | MIT | 33347c73b1227a4e15ee653fc4d617ac2e820b86 |
+
+### jakubkrehel/skills
+
+License: MIT. Upstream revision: `2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| afk | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-accessibility | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-colors | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-interface | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-layout | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-motion | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-typography | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-ui | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| better-writing | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| break | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| build-design | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| explain-interface | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| interface-review | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| state-machine | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| upskill | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| variant | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+| viewport-audit | MIT | 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a |
+
+### ibelick/skills
+
+License: MIT. Upstream revision: `301548b627b2415413756e85203f1cd1d47b77b4`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| baseline-ui | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| component-canvas | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| create-canvas | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| create-design-md | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| device-frames | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| extract-taste | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| filming-software | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| find-references | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| fixing-accessibility | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| fixing-metadata | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| fixing-motion-performance | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| improve-ui | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| photographing-software | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| refine-taste | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| session-reels | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+| ui-skills-root | MIT | 301548b627b2415413756e85203f1cd1d47b77b4 |
+
+### ljagiello/ctf-skills
+
+License: MIT. Upstream revision: `4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| ctf-ai-ml | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-crypto | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-forensics | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-malware | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-misc | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-osint | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-pwn | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-similar-search | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-web | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| ctf-writeup | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+| solve-challenge | MIT | 4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab |
+
+### elevenlabs/skills
+
+License: MIT. Upstream revision: `0b96c4747da23706eb3dcd1a305f3424417d3c10`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| migration | MIT | 0b96c4747da23706eb3dcd1a305f3424417d3c10 |
+| realtime | MIT | 0b96c4747da23706eb3dcd1a305f3424417d3c10 |
+| speech-engine | MIT | 0b96c4747da23706eb3dcd1a305f3424417d3c10 |
+| update-skills-from-changelog | MIT | 0b96c4747da23706eb3dcd1a305f3424417d3c10 |
+
+### JimLiu/baoyu-skills
+
+License: MIT. Upstream revision: `bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| baoyu-comic | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-compress-image | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-danger-gemini-web | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-danger-x-to-markdown | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-electron-extract | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-image-gen | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-podcast-summary | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-post-to-wechat | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-post-to-weibo | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| baoyu-post-to-x | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+| release-skills | MIT | bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c |
+
+### higgsfield-ai/skills
+
+License: MIT. Upstream revision: `27000402070db19d958789d05b3b52b6f4718d7c`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| higgsfield-faceless-video | MIT | 27000402070db19d958789d05b3b52b6f4718d7c |
+| higgsfield-video-explainer | MIT | 27000402070db19d958789d05b3b52b6f4718d7c |
+
+### vuejs-ai/skills
+
+License: MIT. Upstream revision: `198f0cd8f7f9c0a3d9b566ccc16de6677519ee78`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| create-adaptable-composable | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-debug-guides | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-jsx-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-options-api-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-pinia-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-router-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+| vue-testing-best-practices | MIT | 198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 |
+
+### jsmastery-pro/skills
+
+License: MIT. Upstream revision: `43b69e44c9ca905fe3a3418ccdf4102255e20d40`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| architect | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| audit | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| check | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| debug | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| develop | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| document | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| scope | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+| sync | MIT | 43b69e44c9ca905fe3a3418ccdf4102255e20d40 |
+
+### ConardLi/garden-skills
+
+License: MIT. Upstream revision: `bd5d426380cf7cded41104f271a819be55c6068b`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| gpt-image-2 | MIT | bd5d426380cf7cded41104f271a819be55c6068b |
+| kb-retriever | MIT | bd5d426380cf7cded41104f271a819be55c6068b |
+| web-design-engineer | MIT | bd5d426380cf7cded41104f271a819be55c6068b |
+| web-video-presentation | MIT | bd5d426380cf7cded41104f271a819be55c6068b |
+
+### zLanqing/codex-claude-academic-skills
+
+License: MIT. Upstream revision: `7ed6377f0efb6a38951b48ef03b19d996e454b1f`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| research-writing-skill | MIT | 7ed6377f0efb6a38951b48ef03b19d996e454b1f |
+
+### juliobsz/skills
+
+License: MIT. Upstream revision: `f8ffba28b94a5ca20c5c75821af1c5fce5557a27`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| awwwards | MIT | f8ffba28b94a5ca20c5c75821af1c5fce5557a27 |
+| jury | MIT | f8ffba28b94a5ca20c5c75821af1c5fce5557a27 |
+
+### Dimillian/Skills
+
+License: MIT. Upstream revision: `05ba982bfeb0d77d3c97d4542b0ee15034d05f84`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| review-and-simplify-changes | MIT | 05ba982bfeb0d77d3c97d4542b0ee15034d05f84 |
+
+### gosuda/The-Dalcom-Skills
+
+License: Apache-2.0. Upstream revision: `509de9b705269c3f5664ae912ff573daf6dcfabd`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| abi-and-calling-conventions | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| accessibility-engineering | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| append-run-log | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| architecture-simplification | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| articulate | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| askme | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| assembly-arm | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| assembly-x86 | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| atomic-issues-and-prs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| audit-project | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| autodecide | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| automaintain | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| autopilot | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| autoplan | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| autowatch | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| bakeoff | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| benchmark-checklist | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| blockchain-vulnerability-scanner | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| brainstorm | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| breaking-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| browser-testing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| buzzword-hijack | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| c-hardening-baseline | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| c-security-review | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| capstone | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cargo-workflows | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cascade-dedup | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| catchup | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ci-cd | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ci-fix | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| clarify | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cli-for-agents | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| code-generation-and-backends | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| codebase-design | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| codeql-security-analysis | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| commit-push-current-branch | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| commit-push-pr | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| competitive-intelligence | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| compile-3d-workflow | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| compiler-frontend | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| complexity-grill | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| compound | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| concurrency-debugging | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| constraint-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| content-evidence-brief | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| contract-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cpu-kernel-authoring | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cross-critique | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| cybernetic-loop | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| decision-rationale-gaps | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| dedup-skills | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| define-goalstate | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| deps-upgrade | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| design-gate-brainstorming | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-advocacy | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-audience-context | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-champion-programs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-community | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-community-posting | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-content | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-discovery-surfaces | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-docs-led-growth | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-lifecycle-messaging | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-listening | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-pricing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-publishing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-release-communication | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-search | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-social-drafts | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-utility-growth | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| developer-video | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| diagnose-loop-health | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| diamond-task | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| dimensional-analysis | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| do-it-now | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| docs-practices | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| docs-update | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| docs-writing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| doubt-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| drift-detect | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| dstack-guide | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| dynamic-linking | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| e2e | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| elf-inspection | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| enforce-workflow-constraints | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| environment-contract-audit | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| exhaustive-coverage | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| explain-concept | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| explainer-artifact | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| explore | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| fan-out | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| fastopt | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| feedback-sweep | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| figure-it-out | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| final-grain | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| first-load-byte-reduction | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| fixed-view-visual-benchmark | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| frame-product-idea | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| freeform-graph-design | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| from-first-principles | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| from-perspective | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| fromzero | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| frontend-fidelity-rebuild | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| frontend-ui-engineering | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| function-audit-context-analyzer | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| fuzzing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| gdb | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| generalize | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| generate-my-taste | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| git-branchless | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| git-cleanup | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| github-solution-research | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| goal-prompt-drafting | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| good-readme | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| graph-backbone | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ground-latest | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| guardrail-carve-run | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| gui-testing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| guillotine | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| gut-check | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| heaptrack | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| how | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| humanizer-plain | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| humanizer-ste | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ideate-multiple-agents | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| implement-spec | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| influence-and-negotiation | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| inits | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| interrogate | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| kernel-internals | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| let-fate-decide | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| make | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| map-corpus | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| marketing-behavior-audit | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| marketing-decision-map | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| memories | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| memory-model | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| mermaid-to-proverif | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| minimalism-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| minimap | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| model-challenge | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| model-retuning | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| modernize | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| mutual-sync | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| necessary-work | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| no-comments | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| no-excuses | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| no-hide | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| nodejs-internals-diagnosis | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| nodejs-service-foundations | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| observability | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| offensive-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| offer-page-brief | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| open-source-adoption | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| optimize | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| optimize-extremely | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| organize-directories | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| parallel-reviews | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| partition-scopes-to-subagents | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| perspective-complete-review | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| plans | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| plans-complete | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| plans-review | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| plans-thorough | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| possible-worlds | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| post-merge-cleanup | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| pr-impact-quiz | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-axum | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-bash | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-c | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-cpp | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-csharp | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-dart | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-django | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-elixir | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-express | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-fastapi | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-gleam | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-go | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-haskell | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-hono | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-java | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-kotlin | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-lean | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-logos | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-lua | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-mojo | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-nestjs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-nextjs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-nim | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-ocaml | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-odin | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-php | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-powershell | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-python | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-react | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-ruby | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-rust | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-scala | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-spring-boot | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-sql | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-svelte | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-swift | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-tauri | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-typescript | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-vue | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| practice-zig | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| prism | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| project-findings-onto-graph | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| proof | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| proof-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| propose-issue | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| punishing-practices | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| purge-slop-docs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| recap-chat-changes | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reduce-ci-time | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reduce-compile-time | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reduce-testing-time | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| refactor-break-compat | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reframe | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| release-and-deploy | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reorder | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| resolve | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| resolve-merge-conflicts | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| resolve-pr-comments | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reverse-engineering | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| review-fix-loop | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| review-plugin-submission | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| reviews | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rewrite-clean-v0 | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rhythmic-taste | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| riffrec-feedback-analysis | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| run-smoke-tests | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| runtime-forensics | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-async-internals | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-cross | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-debugging | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-ffi | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-security | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rust-unsafe | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| rustc-basics | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| sanitizers | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| schedule-dependency-waves | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| scheduler | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| security-finding-verification | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| setup-repo | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| sharpen | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| shell-gate-authoring | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| show-me-your-work | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| show-review | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| simplify | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| size-the-run | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| slicing-code-context | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| sloplint | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| smart-contract-guidelines-advisor | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| smart-contract-secure-workflow | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| social-sentiment | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| source-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| spec-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| state-machine-workflow | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| strict-validation-setup | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| supply-chain-risk-auditor | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| sync-docs | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| taste-audit | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tasty-abstraction | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| teach | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| terraform-style-check | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tests-advanced | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tests-adversarial | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tests-practices | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tests-purge-unneeded | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| thumbnail-accuracy-scorecard | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| to-greenfield | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| todos-update | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| token-integration-analyzer | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| trace-forensics | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| triage | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| triage-security-finding | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| tui-testing | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| type-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ui-animation | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| ui-design | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| unblock | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| unslop | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| validation-first-driven | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| vector-forge | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| viral-opportunity-scout | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| visual-diff-review | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| wait-what | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| watch-and-repair-pr | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| watch-for | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| watch-for-structured | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| wayfinder | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| wizard | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| work-records-summary | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| worktree | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| writing-for-agents | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| yara-rule-authoring | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| zeroize-audit | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+| zig-cross | Apache-2.0 | 509de9b705269c3f5664ae912ff573daf6dcfabd |
+
+### nexscope-ai/eCommerce-Skills
+
+License: MIT. Upstream revision: `55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| affiliate-marketing-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| amazon-review-checker | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| api-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-protection-amazon | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-protection-ebay | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-protection-shopify | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-protection-tiktok | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| brand-protection-walmart | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| competitive-pricing-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| competitor-price-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| conversion-rate-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| cross-border-ecommerce | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| customer-feedback-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| domain-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| dropshipping-product-research | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| dynamic-pricing-ecommerce | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-advertising | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-product-research | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-review-checker | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-seller-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-seller-tools | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ebay-seo | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-ab-testing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-branding | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-business-plan | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-checkout-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-competitor-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-content-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-customer-retention | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-email-marketing-builder | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-feed-management | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-growth-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-keyword-research | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-landing-page | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-marketing-strategy-builder | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-personalization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-ppc-strategy-planner | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-returns-management | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-shipping-rates | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-social-media-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-subscription-model | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| ecommerce-video-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-advertising | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-competitor-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-custom-orders | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-digital-products | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-keyword-research | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-listing-photography | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-multi-shop | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-offsite-ads | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-pricing-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-print-on-demand | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-product-description | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-review-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-seasonal-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-seller-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-seo | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-seo-tags | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-shipping-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-shop-analytics | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-shop-branding | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-shop-setup | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-social-media-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| etsy-star-seller | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| file-integrity-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| google-shopping-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| influencer-outreach | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| inventory-tracking-software | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| localization-testing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| market-gap-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| minimum-advertised-price | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| multichannel-ecommerce | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| omnichannel-ecommerce | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| online-reputation-management | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| price-optimization-tool | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-description-generator | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-differentiation-amazon | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-differentiation-ebay | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-differentiation-shopify | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-differentiation-tiktok | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-launch-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-page-seo | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-review-analysis | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| product-title-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| profit-margin-calculator-amazon | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| profit-margin-calculator-shopify | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| profit-margin-calculator-tiktok | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| profit-margin-calculator-walmart | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| public-status-page | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| restock-alert | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| review-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| sales-tracking-tool | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| share-of-shelf | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-ab-testing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-analytics-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-app-recommendations | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-blog-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-cart-abandonment | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-checkout-customization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-conversion-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-dropshipping | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-email-flows | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-facebook-instagram-shop | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-google-channel | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-international | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-inventory-management | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-landing-page-builder | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-loyalty-program | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-migration | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-page-speed | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-product-photography-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-seo | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-speed-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-store-setup | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-subscription-setup | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-tax-compliance | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-theme-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-upsell-cross-sell | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shopify-wholesale-channel | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| shoppable-video | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| social-media-monitor | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| supply-chain-optimization-amazon | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| supply-chain-optimization-shopify | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| supply-chain-optimization-tiktok | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| supply-chain-optimization-walmart | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| synthetic-monitoring | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-creator-marketplace | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-influencer-marketing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-live-selling | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-ads | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-affiliate-program | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-analytics | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-branding | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-compliance | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-content-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-conversion | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-creator-management | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-cross-border | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-customer-service | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-fulfillment | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-inventory | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-listing-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-pricing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-product-research | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-promotions | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-returns | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-reviews | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-seller-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-shipping | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| tiktok-shop-trending-products | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| visual-regression-testing | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-advertising-strategy | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-listing-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-price-tracker | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-review-checker | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-seller-guide | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| walmart-seller-tools | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| warehouse-optimization | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+| woocommerce-seo | MIT | 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a |
+
+### daymade/claude-code-skills
+
+License: MIT. Upstream revision: `f7022fd946efd2a85434c99ceb2be1f54b50bbc2`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| agent-message | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| agent-web-search-setup | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| ai-quota-calibrator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| app-evolver | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| ashare-news-fetcher | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| audio-router | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| auto-repo-setup | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| benchmark-due-diligence | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| bigdata-skill | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| bilibili-source | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-code-hooks | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-code-ops-router | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-code-permission-triage | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-code-ping-start-5h-quota | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-export-txt-better | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-md-progressive-disclosurer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-migrate-memory-to-doc | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-skills-troubleshooting | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-switch-models-setup | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| claude-usage-analyst | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| cloudflare-troubleshooting | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| codex-1m-context-window-setup | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| codex-image-gallery | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| competitors-analysis | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| continue-claude-code-work | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| continue-codex-work | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| cookie-copy | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| data-analysis-discipline | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| data-visualization-discipline | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| daymade-sector-research | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| debugging-network-issues | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| design-style-picker | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| developing-ios-apps | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| doc-to-markdown | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| docs-cleaner | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| docs-router | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| douban-skill | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| download-gemini-images | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| excalidraw-use | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| excel-automation | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| fact-checker | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| feishu-doc-scraper | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| financial-data-collector | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| financial-router | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| floorplan-finder | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| frontend-visual-qa | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| gemini-history-analyzer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| git-safety-net | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| github-contributor | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| github-ops | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| github-repo-rescue | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| github-review-pr | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| github-sensitive-data-cleanup | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| i18n-expert | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| image-editor | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| interaction-design-board | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| kimi-use | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| lark-cli-router | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| llm-eval-harness | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| llm-icon-finder | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| local-codex | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| macos-cleaner | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| macos-load-doctor | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| macos-permissions | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| marketplace-dev | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| marketplace-health-check | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| meeting-minutes-taker | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| meme-creator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| mermaid-tools | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| notify-wecom | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| openclaw-model-switch | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| pdf-creator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| pdf-to-html | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| peer-message | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| pharma-daily-report | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| photo-to-scanned-pdf | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| ppt-creator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| prior-work-retrieval | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| product-analysis | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| product-growth | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| promptfoo-evaluation | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| qa-expert | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| read-codex-history | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| repomix-safe-mixer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| repomix-unmixer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| report-with-html | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| scrapling-skill | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| setup-notifications-via-wecom | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| skill-evolver | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| skill-governance | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| skill-reviewer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| skills-search | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| slides-creator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| sol-orchestrator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| statusline-generator | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| stepfun-asr | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| stepfun-tts | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| teams-channel-post-writer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| tech-selection | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| terminal-screenshot | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| terraform-skill | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| tibo-reset-codex | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| tunnel-doctor | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| twitter-reader | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| ui-designer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| varun-reset-antigravity | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| video-comparer | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| windows-remote-desktop-connection-doctor | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| wps-doc-scraper | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+| youtube-downloader | MIT | f7022fd946efd2a85434c99ceb2be1f54b50bbc2 |
+
+### lyndonkl/claude
+
+License: MIT. Upstream revision: `e8469c5040973237f240d8a227774c197d10f302`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| abstraction-concrete-examples | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| academic-letter-architect | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| adr-architecture | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| adverse-selection-prior | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| advisory-edit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| alignment-values-north-star | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| analogy-weight-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| anomaly-fraud-scanner | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| answer-uncomfortable-question | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| attribute-performance | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| auction-first-price-shading | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| auction-winners-curse-haircut | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| audit-drift | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| bayesian-reasoning-calibration | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| brainstorm-diverge-converge | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| business-narrative-builder | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| career-document-architect | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| category-allocation-best-response | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| category-trend-analyzer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| causal-inference-root-cause | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| chain-estimation-decision-storytelling | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| chain-roleplay-debate-synthesis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| chain-spec-risk-metrics | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| check-analogy-novelty | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| check-corpus-readiness | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| chef-assistant | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| citation-form-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| claim-extractor | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| classify-claim | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| classify-post-to-section | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| closer-critique | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cluster-corpus-by-theme | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| code-data-analysis-scaffolds | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cognitive-design | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cognitive-fallacies-guard | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| communication-storytelling | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| company-classification-routing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| component-extraction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| compute-baseline | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| concept-rediscovery-walk | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-abstract-enrichment | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-pipeline-orchestration | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-preference-elicitation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-program-extraction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-schedule-optimization | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| conf-theme-clustering | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| constraint-based-creativity | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| corporate-governance-analysis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cost-of-capital-toolkit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cross-poster-blurb | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cross-ref-topic-ledger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| cross-reference-claim | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| d3-visualization | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| data-schema-knowledge-modeling | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| dcf-valuation-engine | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| debt-design | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| decision-matrix | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| decomposition-reconstruction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| dedupe-against-corpus | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| deliberation-debate-red-teaming | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| derive-section-voice-overlay | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| design-evaluation-audit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| design-of-experiments | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| dialectical-mapping-steelmanning | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| discovery-interviews-surveys | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| domain-research-health-science | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| embedding-fusion-strategy | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| environmental-scanning-foresight | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| equivariant-architecture-designer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| estimation-fermi | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| ethics-safety-impact | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| evaluation-rubrics | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| expected-value | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| experiential-kolb-teaching | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| extract-thread-spine | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| facilitation-patterns | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-arxiv-recent | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-preprint-recent | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-public-page-stats | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-pubmed-recent | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-substack-stats | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| fetch-watchlist-sources | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| financial-data-sourcing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| financial-statement-normalization | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| financial-unit-economics | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| flag-boundary-break | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| focus-timeboxing-8020 | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| forecast-premortem | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| generate-analogy-set | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| genomics-viz | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| geometric-algebraic-bridge | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| glossary-alignment-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| goal-reset-proposal | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| grant-proposal-assistant | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| graphrag-evaluation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| graphrag-system-design | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| hedge-detector | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| heuristics-and-checklists | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| high-dim-intuition-rebuild | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| hook-generator | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| household-finance-dashboard-builder | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| hsa-receipt-vault | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| hypotheticals-counterfactuals | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| identify-kill-list | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| information-architecture | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| ingest-inbox-item | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| ingest-substack-csv | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| inspectional-reading | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| kill-criteria-exit-ramps | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| knowledge-graph-construction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| ladder-of-abstraction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| layered-reasoning | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| learning-in-public-voice | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| linkedin-post-rewrite | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| map-analogy-to-concept | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mapping-visualization-scaffolds | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| markdown-to-pdf | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| market-mechanics-betting | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mastery-assessment | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| matchup-win-probability-sim | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mcphee-structure-derivation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| memory-retrieval-learning | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| meta-prompt-engineering | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| metrics-tree | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| ml-primitive-decoder | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-beginner-translator | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-category-state-analyzer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-closer-tracker | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-decision-logger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-faab-sizer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-league-state-reader | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-matchup-analyzer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-opponent-profiler | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-player-analyzer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-playoff-scheduler | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-regression-flagger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-signal-emitter | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-trade-evaluator | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| mlb-two-start-scout | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| model-equivariance-auditor | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| monte-carlo-valuation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| morphological-analysis-triz | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-arc-mapping | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-characterization | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-evidence-ledger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-fallacy-guard | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-fidelity-audit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-form-triage | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-handoff-contract | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-opposition-web | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-to-numbers | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-viewpoint | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| narrative-voice-and-style | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| negative-contrastive-framing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| negotiation-alignment-governance | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| normalize-format | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| numbers-in-narrative | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| one-pager-prd | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| opener-critique | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| opponent-archetype-classifier | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| option-valuation-toolkit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| paid-tier-readiness-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| paper-cluster-by-theme | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| paper-relevance-filter | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| paper-three-pass-extraction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| paragraph-rhythm-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| payout-policy-analysis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| pdf-statement-parser | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| per-section-tracking | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| platform-voice-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| portfolio-drift-rebalancer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| portfolio-roadmapping-bets | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| prioritization-effort-impact | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| product-hiding-scan | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| project-investment-analysis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| project-risk-register | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| propose-counterfactual | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| propose-section | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| prose-force-and-rhythm | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| prototyping-pretotyping | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| quarterly-zoomout | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| rank-by-user-fit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| reader-first-prose | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| recommend-prune | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| recurring-charge-detector | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| reference-class-forecasting | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| relative-valuation-toolkit | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| research-claim-map | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| retrieval-search-orchestration | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| reviews-retros-reflection | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| roadmap-backcast | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| role-switch | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| scene-construction-scam | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| scientific-clarity-checker | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| scientific-email-polishing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| scientific-manuscript-review | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| score-intuition-density | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| scout-mindset-bias-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| search-corpus | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| section-break-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| section-portfolio-assessment | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| security-threat-model | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| skill-construction | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| slop-detector | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| socratic-teaching-scaffolds | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| special-situation-models | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| spoken-draft-cleanup | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| stakeholders-org-design | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| statement-reconciler | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| story-arc-review | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| story-discovery | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| strategist-voice | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| strategy-and-competitive-analysis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| stress-test-analogy | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| structural-analysis | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| structural-review | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| substack-note-rewrite | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| summarize-signal | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| sweep-stale-seeds | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| symmetry-discovery-questionnaire | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| symmetry-group-identifier | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| symmetry-validation-suite | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| synthesis-and-analogy | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| synthesis-application | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| systemic-protagonist | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| systems-thinking-leverage | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| tag-by-topic | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| tax-loss-harvest-scanner | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| term-interrogation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| transaction-categorizer | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| transaction-deduplicator | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| translation-reframing-audience-shift | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| update-analogy-catalog | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| update-audience-notes | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| update-section-map | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| update-topic-ledger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| update-watchlist | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| valuation-consistency-checks | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| valuation-red-team | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| valuation-reporting | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| variance-strategy-selector | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| visual-storytelling-design | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| visualization-choice-reporting | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| voice-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| voice-fitness-check | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-archetype-mutation | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-building-block-crossover | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-captain-ladder | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-chip-timing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-clean-sheet-model | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-decision-board | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-decision-logger | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-fitness-eval | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-fixture-progression | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-matchday-timing | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-ownership-meta | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-player-ev | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-population-diversity | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-signal-emitter | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-tournament-state | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| wc-transfer-planner | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| worked-example-walkthrough | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| write-review-artifact | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| write-section-promise | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| write-weekly-digest | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| write-weekly-report | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| writing-checklist | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| writing-pre-publish-checklist | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| writing-revision | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| writing-stickiness | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| writing-structure-planner | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| x-thread-rewrite | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+| zettel-note | MIT | e8469c5040973237f240d8a227774c197d10f302 |
+
+### social-media-skills/skills
+
+License: MIT. Upstream revision: `f28cef2b7067ec64e79c9d85421c022c06659e03`.
+
+| Skill | License | Upstream revision |
+| --- | --- | --- |
+| ai-image-editing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ai-music-and-sound | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ai-search-optimization | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ai-video | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ai-voiceover | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| analytics-and-reporting | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| audience-research | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| batch-content-plan | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| before-after-and-transformation | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| behind-the-scenes-and-founder | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| brand-profile | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| campaign-and-launch-planning | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| capcut | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| caption-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| captions-and-clipping | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| carousel-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| collabs-and-cross-promotion | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| community-management | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| content-audit | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| content-calendar | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| content-pillars | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| content-recycling | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| content-research-and-sourcing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| contrarian-and-opinion | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| creator-monetization | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| crisis-and-moderation | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| cross-platform-repurposing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| data-and-original-research | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| descript | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| design-and-templates | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| educational-content-and-how-to | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| email-and-newsletter | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| engagement-routine | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| experimentation-and-ab-testing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| facebook-groups | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| facebook-strategy | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| flux | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| goals-and-kpis | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| hashtag-strategy | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| heygen | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| hook-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| idea-generation-and-ideation | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ideogram | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| infographic-and-data-viz | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| instagram-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| instagram-reels-publishing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| instagram-seo | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| interactive-content | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| kling | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| lead-magnets-and-funnels | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| link-in-bio-and-traffic | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| linkedin-company-pages | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| linkedin-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| linkedin-post-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| listicle-and-roundup | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| livestream-and-realtime | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| luma | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| meme-and-culture | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| nano-banana | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| opus-clip | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| pinterest-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| pinterest-pin-design | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| pinterest-seo | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| platform-specs-and-validation | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| podcast-and-audiograms | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| profile-optimization | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| quote-cards-and-text-graphics | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| reddit-marketing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| reels-script | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| reply-and-comment-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| runway | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| scheduling-and-queue | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| scripting-and-storyboarding | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| seasonal-and-moment-marketing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| short-form-video-script | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| social-proof-and-testimonials | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| social-selling-and-dm | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| social-seo | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| social-strategy | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| story-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| storytelling-and-narrative | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| suno | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| synthesia | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| talking-head-and-piece-to-camera | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| text-post-and-microblog | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| thread-writer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| threads-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| threads-post | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| thumbnail-design | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| tiktok-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| tiktok-photo-mode | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| tiktok-script | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| tiktok-video-publishing | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| trend-jacking | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| ugc-and-influencer | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| veo-3 | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| viral-reverse-engineering | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| voice-builder | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| writing-style-and-tone | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| x-growth | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| youtube-long-form | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| youtube-publishing-and-metadata | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |
+| youtube-shorts | MIT | f28cef2b7067ec64e79c9d85421c022c06659e03 |

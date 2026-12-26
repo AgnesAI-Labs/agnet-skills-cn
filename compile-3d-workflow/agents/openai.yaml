@@ -1,0 +1,5 @@
+interface:
+  display_name: "Compile 3d Workflow"
+  short_description: "Use when the user asks for direction and a compilable 3D workflow from an interview."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ground Latest"
+  short_description: "Use when starting or scaffolding a codebase or service, migrating, refactoring, or picking a language, framework, or dependency, or when the user asks for the latest version, an LTS version, or the modern way."
+policy:
+  allow_implicit_invocation: true

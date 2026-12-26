@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spec Driven"
+  short_description: "Use when starting a project or feature, requirements are unclear, or a change crosses modules."
+policy:
+  allow_implicit_invocation: true

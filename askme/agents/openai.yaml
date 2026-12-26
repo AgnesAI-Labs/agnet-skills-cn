@@ -1,0 +1,5 @@
+interface:
+  display_name: "Askme"
+  short_description: "Use when eliciting intent/scope/referents or gating long/bundled/high-stakes/hard-to-undo work: exhaustive/collaborative/adversarial/grill/gate/batch/interview/proposal/pairing."
+policy:
+  allow_implicit_invocation: true

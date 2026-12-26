@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Advocacy"
+  short_description: "Use when preparing a conference talk, workshop, demo, podcast appearance, or building-in-public brief."
+policy:
+  allow_implicit_invocation: false

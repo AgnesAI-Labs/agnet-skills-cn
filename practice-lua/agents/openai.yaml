@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Lua"
+  short_description: "Use when writing, reviewing, or refactoring Lua code, tests, or rockspecs."
+policy:
+  allow_implicit_invocation: true

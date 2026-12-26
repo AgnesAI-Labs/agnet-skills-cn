@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Vue"
+  short_description: "Use when writing, reviewing, or refactoring Vue 3 single-file components, composables, and Nuxt applications built with TypeScript, Vue Router, and Pinia."
+policy:
+  allow_implicit_invocation: true

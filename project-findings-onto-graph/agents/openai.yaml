@@ -1,0 +1,5 @@
+interface:
+  display_name: "Project Findings Onto Graph"
+  short_description: "Use when graph-backed security analysis is needed: project SARIF or reviewer findings onto a program graph; build or query a multi-language graph; summarize Trailmark structure; map smart-contract entry points; compare two refs or snapshots; or hunt confirmed vulnerability variants with pattern or graph seeding."
+policy:
+  allow_implicit_invocation: true

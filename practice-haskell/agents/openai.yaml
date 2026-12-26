@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Haskell"
+  short_description: "Use when writing, reviewing, or refactoring Haskell code with GHC and Cabal, and when settling picks for formatting, linting, testing, errors, or libraries."
+policy:
+  allow_implicit_invocation: true

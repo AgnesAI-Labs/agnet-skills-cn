@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plans Thorough"
+  short_description: "Use when a new or existing implementation plan must leave no open decisions and pass an independent correctness and sanity check before handoff."
+policy:
+  allow_implicit_invocation: true

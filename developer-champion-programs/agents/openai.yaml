@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Champion Programs"
+  short_description: "Use when designing a consent-aware advocate or champion program with qualification, benefits, and opt-in records."
+policy:
+  allow_implicit_invocation: false

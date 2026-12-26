@@ -1,0 +1,5 @@
+interface:
+  display_name: "Compound"
+  short_description: "Use when a verified fix or closed knowledge-work session yields a generalized well-abstracted invariant with enforcement or proof and material consequence, or existing solution docs need bounded refresh."
+policy:
+  allow_implicit_invocation: true

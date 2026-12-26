@@ -1,0 +1,5 @@
+interface:
+  display_name: "CI Cd"
+  short_description: "Use when setting up or modifying CI/CD pipelines, quality gates, test runners, or deployment pipeline configuration through workflow files, built minimal, fast, and inside a time budget by default."
+policy:
+  allow_implicit_invocation: true

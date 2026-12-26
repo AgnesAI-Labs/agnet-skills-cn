@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wayfinder"
+  short_description: "Use when a greenfield project or large feature build will not fit in a single agent session and the route must be charted as decision tickets first."
+policy:
+  allow_implicit_invocation: true

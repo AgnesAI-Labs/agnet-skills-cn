@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Odin"
+  short_description: "Use when writing, reviewing, or refactoring Odin code, or settling a design question about allocators, error handling, #soa layouts, or tests."
+policy:
+  allow_implicit_invocation: true

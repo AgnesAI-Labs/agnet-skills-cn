@@ -1,0 +1,5 @@
+interface:
+  display_name: "Benchmark Checklist"
+  short_description: "Use when vetting a benchmark number, speedup, regression claim, measurement harness, or library or config comparison before reporting or acting on it."
+policy:
+  allow_implicit_invocation: true

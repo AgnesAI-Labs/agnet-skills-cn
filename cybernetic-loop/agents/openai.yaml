@@ -1,0 +1,5 @@
+interface:
+  display_name: "Cybernetic Loop"
+  short_description: "Use when the caller supplies a falsifiable out-of-happy-path invariant and a finite budget."
+policy:
+  allow_implicit_invocation: true

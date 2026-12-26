@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visual Diff Review"
+  short_description: "Use when asked to review a diff, one layer of an explicit GitHub stack (stacked PRs / PR Stack), as a 7-section visual page, a risk-first PR canvas or localhost HTML review, or a zoomable PR walkthrough map."
+policy:
+  allow_implicit_invocation: true

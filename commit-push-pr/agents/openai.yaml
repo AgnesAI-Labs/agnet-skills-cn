@@ -1,0 +1,5 @@
+interface:
+  display_name: "Commit Push PR"
+  short_description: "Use when asked to commit and push a feature branch, open or update a pull request or merge request, add review evidence to a PR body, or reshape and annotate a pull request for review."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Nim"
+  short_description: "Use when writing, reviewing, or refactoring Nim code and toolchain setup."
+policy:
+  allow_implicit_invocation: true
