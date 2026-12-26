@@ -1,0 +1,40 @@
+---
+name: "figmamcp"
+name_zh: "Figmamcp"
+description: "Use when reading or editing a Figma file through the figmamcp server — inspecting nodes; creating or modifying shapes, frames, text, styles, variables, components, instances, annotations, or prototype reactions; and recovering from the server's structured errors. Explains the plugin's hard constraints (scope locking, name verification, batch validation) and how to pick the right tool."
+description_zh: "通过Figmamcp服务器读取或编辑Figma文件时使用——检查节点；创建或修改形状、框架、文本、样式、变量、组件、实例、注释或原型反应；并从服务器的结构化错误中恢复。解释插件的硬约束（范围锁定、名称验证、批量验证）以及如何选择正确的工具。"
+author: "davila7"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: "Developer Tools"
+category_name_zh: "开发工具"
+tags:
+  - "figmamcp"
+  - "development"
+examples:
+  - "Use figmamcp for this task"
+  - "Help me apply figmamcp to my current project"
+examples_zh:
+  - "使用Figmamcp处理此任务"
+  - "帮助我将Figmamcp应用到当前项目中"
+---
+
+# figmamcp
+
+figmamcp lets an agent read and edit a live Figma document through a plugin that **enforces** safety constraints at execution time. Two things to internalize before acting:
+
+1. **Discover before acting.** Every workflow that touches a node starts with a read (`page_info` → `node_info`). IDs and names the user gives you may be stale; verify them.
+2. **The plugin can refuse you.** Hard constraints (scope, name verification, per-item batch checks) are checked inside Figma and return structured error codes. There is no way around them — plan calls to comply up front.
+3. **Explicit variable scopes.** When creating a new variable, you **must** explicitly provide its `scopes`.
+
+## References
+
+Load the one you need:
+
+- **[references/constraints.md](references/constraints.md)** — the hard rules the plugin enforces (scope locking, name verification, no implicit selection, batch validation, URL IDs) and what to do when a constraint forbids the request.
+- **[references/error-playbook.md](references/error-playbook.md)** — every structured error code and its correct recovery.
+- **[references/workflows.md](references/workflows.md)** — the discover-before-acting pattern and canonical recipes (find-and-update text, create-in-frame, edit-by-URL, bulk text replacement).
+- **[references/tool-selection.md](references/tool-selection.md)** — choosing among overlapping tools, `node_info` field selection (fast vs slow), batch vs single, and streaming progress.
+
+The same content is available over the MCP connection as resources under `figmamcp://guide/*`.

@@ -1,0 +1,50 @@
+---
+name: "design-action-combat"
+name_zh: "设计行动战斗"
+description: "Design, implement, tune, or test readable tactical action combat for web games. Use for attack timing, guard and dodge windows, hit contact, posture, lock-on, weapons, boss phases, combat feedback, and deterministic combat tests."
+description_zh: "设计、实现、调整或测试网页游戏的可读战术动作战斗。用于攻击时机、防护和闪避窗口、接触接触、姿势、锁定、武器、Boss 阶段、战斗反馈和确定性战斗测试。"
+author: "MengTo"
+version: "1.0.0"
+license: MIT
+category: creative
+category_name: "Design & Creative"
+category_name_zh: "设计创意"
+tags:
+  - "design"
+  - "action"
+  - "combat"
+  - "creative"
+examples:
+  - "Use design action combat for this task"
+  - "Help me apply design action combat to my current project"
+examples_zh:
+  - "使用设计行动战斗处理此任务"
+  - "帮助我将设计行动战斗应用到当前项目中"
+---
+
+# Design Action Combat
+
+Treat combat as explicit state machines with visible, testable timing rather than animation-driven guesses.
+
+## Specify every combat verb
+
+For each player or enemy action, define: startup, active window, recovery, cancellation rules, resource cost, contact shape, damage/posture outcome, cooldown, and feedback. Make telegraph, danger, contact, and recovery readable at normal camera distance.
+
+## Use authoritative outcomes
+
+- Drive hits, blocks, parries, and interrupts from authoritative collision/contact events.
+- Require direction, range, phase, and state validity before resolving an outcome.
+- Apply each contact once using stable action and target identifiers.
+- Keep visuals downstream of resolved simulation events.
+
+## Tune for decisions
+
+Give each defense a distinct purpose: spacing, dodge, timed guard, interruption, or resource trade. Avoid unpunishable attacks, recovery loops, unavoidable damage, and dominant spam. Boss phases must alter decision pressure without invalidating learned timing.
+
+## Test combat deterministically
+
+Cover early/late timing, wrong direction, out-of-range contact, multiple targets, interrupted actions, phase changes, cooldown boundaries, pause/frame step, equip swaps, and repeated inputs. Use seeded or queryable review scenarios instead of requiring long campaign playthroughs.
+
+## Verify in play
+
+Test at realistic frame rate and camera distance. Confirm that player intent, contact feedback, health/posture changes, sound/VFX, and target state agree. Check reduced motion and input alternatives before release.

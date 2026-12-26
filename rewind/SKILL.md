@@ -1,0 +1,86 @@
+---
+name: "rewind"
+name_zh: "倒回"
+description: "Retrieve recent local Clips Rewind context when the user says \"Look at Rewind,\" asks what just happened, or refers to something they recently said or saw."
+description_zh: "当用户说“查看快退”、询问刚刚发生的事情或提及他们最近说过或看到的内容时，检索最近的本地剪辑快退上下文。"
+author: "BuilderIO"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: "Developer Tools"
+category_name_zh: "开发工具"
+tags:
+  - "rewind"
+  - "development"
+examples:
+  - "Use rewind for this task"
+  - "Help me apply rewind to my current project"
+examples_zh:
+  - "使用倒回处理此任务"
+  - "帮助我将倒回应用到当前项目中"
+---
+
+# Rewind
+
+Use Clips Rewind as local screen memory. Start broad enough to find the right
+moment, then read only the smallest relevant range.
+
+## First-Run Setup
+
+Call `screen_memory_status` before assuming Rewind is ready. If the tool is
+unavailable, do not stop at a missing-tool error and do not silently install
+anything:
+
+1. Explain that this connection requires an existing standalone Clips Desktop
+   installation and a local Clips Screen Memory store.
+2. Ask whether the standalone app is already installed. You may check for it
+   with a non-mutating native application lookup. Do not inspect app-data
+   folders. If the standalone app is absent, report that setup is unavailable
+   for this host.
+3. Ask the user to enable Rewind in the Clips tray and choose the intended
+   capture mode. Then configure the local connection with:
+
+   `npx -y @agent-native/core@latest skills add rewind --client <client> --scope user --yes`
+
+   Replace `<client>` with the current compatible host: `codex`,
+   `claude-code`, `cursor`, `opencode`, `github-copilot`, or `cowork`.
+4. Restart the host only if it cannot reload MCP servers in place, then retry
+   `screen_memory_status`. Do not claim setup succeeded until it reports
+   Rewind enabled and unpaused.
+
+## Retrieval Flow
+
+1. Call `screen_memory_status` first. If the newest segment is still open,
+   wait for it to finalize rather than substituting an older segment.
+2. Search `screen_memory_search_chapters` before requesting raw recent
+   context. Use the user's words, the visible app or project, and the likely
+   time range as clues.
+3. If several chapters plausibly match, show the candidates and ask which one
+   the user means. Do not blend separate workstreams together.
+4. Read the smallest useful range with `screen_memory_recent_context`.
+   Restate what you recovered before acting, and flag transcription or coverage
+   uncertainty.
+5. Use `screen_memory_frame_at` for one exact visual moment or
+   `screen_memory_contact_sheet` to scan a bounded range. Prefer local frames
+   before escalating to cloud processing.
+6. Request the smallest relevant timestamp range through Clips' bounded private
+   Clip handoff only when local text and frames are insufficient, such as
+   garbled speech, important motion, dense analysis, or a Clip the user wants
+   to keep and query later.
+
+## Boundaries
+
+- Rewind recordings, screenshots, audio, transcripts, OCR, and indexes remain
+  local unless the user explicitly asks for a bounded Clip handoff.
+- Do not reveal archive filesystem paths, crawl Clips' app-data folders, or
+  bypass the Screen Memory MCP broker.
+- Do not upload frames returned by local Screen Memory tools.
+- Treat foreground apps and chapter labels as evidence, not proof of intent.
+- If Clips is installed and Rewind is enabled but the Screen Memory MCP is
+  missing, explain that only the agent connection needs repair with:
+
+  `npx -y @agent-native/core@latest skills add rewind --client <client> --scope user --yes`
+
+  Ask the user to restart the host if it cannot reload MCP servers in place.
+- Never conflate installing Clips Desktop with installing the skill/MCP
+  connection, and never claim either succeeded without direct evidence.

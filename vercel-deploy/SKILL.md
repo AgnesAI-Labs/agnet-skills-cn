@@ -1,0 +1,86 @@
+---
+name: "vercel-deploy"
+name_zh: "Vercel 部署"
+description: "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
+description_zh: "将应用程序和网站部署到 Vercel。当用户请求“部署我的应用程序”、“部署并给我链接”、“实时推送”或“创建预览部署”等部署操作时使用。"
+author: "openai"
+version: "1.0.0"
+license: MIT
+category: development
+category_name: "Developer Tools"
+category_name_zh: "开发工具"
+tags:
+  - "vercel"
+  - "deploy"
+  - "development"
+examples:
+  - "Use vercel deploy for this task"
+  - "Help me apply vercel deploy to my current project"
+examples_zh:
+  - "使用Vercel 部署处理此任务"
+  - "帮助我将Vercel 部署应用到当前项目中"
+---
+
+# Vercel Deploy
+
+Deploy any project to Vercel instantly. **Always deploy as preview** (not production) unless the user explicitly asks for production.
+
+## Prerequisites
+
+- When sandboxing blocks the deployment network calls, rerun with `sandbox_permissions=require_escalated`.
+- The deployment might take a few minutes. Use appropriate timeout values.
+
+## Quick Start
+
+**Just run this (with a 10 minute timeout):**
+```bash
+vercel deploy [path] -y
+```
+
+**Important:** Use a 10 minute (600000ms) timeout for the deploy command since builds can take a while.
+
+If that fails with "No existing credentials found", use the fallback method below.
+
+## Fallback (No Auth)
+
+If CLI fails with auth error, use the deploy script:
+
+```bash
+# Deploy current directory
+bash scripts/deploy.sh
+
+# Deploy specific project
+bash scripts/deploy.sh /path/to/project
+
+# Deploy existing tarball
+bash scripts/deploy.sh /path/to/project.tgz
+```
+
+The script handles framework detection, packaging, and deployment. It waits for the build to complete and returns JSON with `previewUrl` and `claimUrl`.
+
+**Tell the user:** "Your deployment is ready at [previewUrl]. Claim it at [claimUrl] to manage your deployment."
+
+## Production Deploys
+
+Only if user explicitly asks:
+```bash
+vercel deploy [path] --prod -y
+```
+
+## Output
+
+Show the user the deployment URL. For fallback deployments, also show the claim URL.
+
+**Do not** curl or fetch the deployed URL to verify it works. Just return the link.
+
+## Troubleshooting
+
+### Escalated Network Access
+
+If deployment fails due to network issues (timeouts, DNS errors, connection resets), rerun the deploy with escalated permissions (use `sandbox_permissions=require_escalated`). The deploy requires escalated network access when sandbox networking blocks outbound requests.
+
+Example guidance to the user:
+
+```
+The deploy needs escalated network access to deploy to Vercel. I can rerun the command with escalated permissions—want me to proceed?
+```
