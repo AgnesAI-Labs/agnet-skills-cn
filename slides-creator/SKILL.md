@@ -1,6 +1,6 @@
 ---
 name: "slides-creator"
-name_zh: "slides-creator 兼容通知"
+name_zh: "《slides-creator》兼容通知"
 description: "Deprecated slide-creation entry retained as a compatibility notice. Use to check the retirement status of slides-creator or identify a legacy installation. This package does not generate slides or delegate presentation creation."
 description_zh: "已弃用的幻灯片创建入口，保留为兼容通知。适用于查询 slides-creator 的退役状态或识别旧版安装；本包不生成幻灯片，也不代理演示文稿创建。"
 author: "daymade"

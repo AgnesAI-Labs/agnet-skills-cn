@@ -1,6 +1,6 @@
 ---
 name: "vue-router-best-practices"
-name_zh: "《Vue》Router 路由实践"
+name_zh: "《Vue Router》路由实践"
 description: "Vue Router 4 patterns, navigation guards, route params, and route-component lifecycle interactions."
 description_zh: "Vue Router 4 的模式、导航守卫、路由参数，以及路由组件生命周期交互。"
 author: "github.com/vuejs-ai"

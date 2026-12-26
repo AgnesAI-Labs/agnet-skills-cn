@@ -1,6 +1,6 @@
 ---
 name: "ppt-creator"
-name_zh: "ppt-creator 兼容通知"
+name_zh: "《ppt-creator》兼容通知"
 description: "Deprecated presentation entry retained as a compatibility notice. Use to check the retirement status of ppt-creator or identify a legacy installation. This package does not generate PPTX files."
 description_zh: "已弃用的演示文稿入口，保留为兼容通知。适用于查询 ppt-creator 的退役状态或识别旧版安装；本包不生成 PPTX 文件。"
 author: "daymade"

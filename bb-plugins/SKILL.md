@@ -1,6 +1,6 @@
 ---
 name: "bb-plugins"
-name_zh: "bb 插件开发"
+name_zh: "《bb》插件开发"
 description: "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead."
 description_zh: "构建、安装和调试 bb 插件。适用于用户需要 bb 插件、侧边栏面板、bb CLI 子命令、智能体工具、主题、provider，或想扩展 bb 本身时。运行 thread 和核心 bb CLI 操作请改用 bb-cli。"
 author: "davidondrej"

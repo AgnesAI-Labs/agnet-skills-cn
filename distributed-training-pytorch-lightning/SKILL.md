@@ -1,6 +1,6 @@
 ---
 name: "distributed-training-pytorch-lightning"
-name_zh: "《PyTorch》Lightning 训练框架"
+name_zh: "《PyTorch Lightning》训练框架"
 description: "High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales from laptop to supercomputer with same code. Use when you want clean training loops with built-in best practices."
 description_zh: "高层 PyTorch 框架，提供 Trainer 类、自动分布式训练（DDP/FSDP/DeepSpeed）、回调系统，样板代码极少。同一份代码可从笔记本扩展到超级计算机。适用于希望训练循环整洁并内置最佳实践时。"
 author: "Orchestra Research"

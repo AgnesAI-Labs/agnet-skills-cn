@@ -1,6 +1,6 @@
 ---
 name: "convert-blazor-server-to-webapp"
-name_zh: "《Blazor Server》迁移为 Blazor Web App"
+name_zh: "《Blazor Server》迁移为《Blazor Web App》"
 description: "Guides conversion of a pre-.NET 8 Blazor Server app into a .NET 8+ Blazor Web App. USE FOR: migrating apps that use AddServerSideBlazor and MapBlazorHub to the AddRazorComponents/MapRazorComponents model, converting _Host.cshtml to an App.razor root component, replacing blazor.server.js with blazor.web.js, migrating CascadingAuthenticationState to a service, adopting new Blazor Web App features like enhanced navigation and streaming rendering. DO NOT USE FOR: apps that are already Blazor Web Apps (already use AddRazorComponents and MapRazorComponents), Blazor WebAssembly or hosted Blazor WebAssembly apps (different migration path), apps that should stay on the Blazor Server hosting model without converting, or apps still targeting .NET Framework."
 description_zh: "指导把 .NET 8 之前的 Blazor Server 应用转换为 .NET 8+ 的 Blazor Web App。适用：把使用 AddServerSideBlazor 与 MapBlazorHub 的应用迁移到 AddRazorComponents/MapRazorComponents 模型、把 _Host.cshtml 转换为 App.razor 根组件、用 blazor.web.js 替换 blazor.server.js、把 CascadingAuthenticationState 迁移为服务、采用增强导航与流式渲染等 Blazor Web App 新特性。不适用于：已经是 Blazor Web App 的应用（已使用 AddRazorComponents 与 MapRazorComponents）、Blazor WebAssembly 或托管式 Blazor WebAssembly 应用（迁移路径不同）、应继续停留在 Blazor Server 托管模型而不做转换的应用，或仍面向 .NET Framework 的应用。"
 author: "dotnet"

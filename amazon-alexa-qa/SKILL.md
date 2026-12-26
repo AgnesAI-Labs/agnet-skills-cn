@@ -1,6 +1,6 @@
 ---
 name: "amazon-alexa-qa"
-name_zh: "《Amazon》Alexa 购物问答"
+name_zh: "《Amazon Alexa》购物问答"
 description: "Amazon Alexa for Shopping Q&A automation: submits questions to Amazon's Alexa/Rufus AI shopping assistant and collects response text; supports optional keyword search context (navigate to search results page before asking for category-specific answers). Use when user mentions Amazon Alexa, Rufus, Amazon shopping assistant, Amazon AI chat, ask Amazon, Amazon Q&A, automate Alexa questions, Rufus chatbot, Amazon assistant automation, collect Alexa responses, bulk question submission to Amazon, keyword search context, category research. Also applies to extracting Amazon product recommendations from conversational AI, automating repeated queries to Amazon's AI shopping feature, collecting Alexa shopping responses at scale, or market research within a specific product category."
 description_zh: "Amazon Alexa for Shopping 问答自动化：向 Amazon 的 Alexa/Rufus AI 购物助手提交问题并收集回复文本；支持可选的关键词搜索上下文（先跳转到搜索结果页，再提出针对品类的回答）。当用户提到 Amazon Alexa、Rufus、Amazon shopping assistant、Amazon AI chat、ask Amazon、Amazon Q&A、automate Alexa questions、Rufus chatbot、Amazon assistant automation、collect Alexa responses、bulk question submission to Amazon、keyword search context、category research 时使用。也适用于从对话式 AI 中提取 Amazon 商品推荐、对 Amazon 的 AI 购物功能自动执行重复提问、规模化收集 Alexa 购物回答，或在特定商品品类内做市场调研。"
 author: "browser-act"

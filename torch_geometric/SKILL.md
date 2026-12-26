@@ -1,6 +1,6 @@
 ---
 name: "torch_geometric"
-name_zh: "《PyTorch》Geometric 图神经网络"
+name_zh: "《PyTorch Geometric》图神经网络"
 description: "Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, molecular property prediction, for geometric deep learning."
 description_zh: "图神经网络（PyG）。支持节点/图分类、链接预测、GCN、GAT、GraphSAGE、异构图、分子性质预测，用于几何深度学习。"
 author: "davila7"

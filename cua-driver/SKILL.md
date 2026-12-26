@@ -1,6 +1,6 @@
 ---
 name: "cua-driver"
-name_zh: "《Cua》Driver 界面操作"
+name_zh: "《Cua Driver》界面操作"
 description: "Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording. Also covers Cua setup; not OpenAI Codex Computer Use or web research."
 description_zh: "当桌面或浏览器任务用 Bash/API 处理起来别扭或不可行，或用户明确希望进行 GUI 交互时，使用 Cua Driver：应用测试、视觉 bug 复现、表单填写、日历录入、截图和演示录制。也涵盖 Cua 的初始配置；不适用于 OpenAI Codex Computer Use 或网页调研。"
 author: "davidondrej"

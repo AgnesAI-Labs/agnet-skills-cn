@@ -4206,11 +4206,9 @@ License: MIT. Upstream revision: `cb08c023d4c199525594e5953866ed242fe9a165`.
 | cc-skill-backend-patterns | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cc-skill-clickhouse-io | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cc-skill-coding-standards | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
-| cc-skill-continuous-learning | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cc-skill-frontend-patterns | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cc-skill-project-guidelines-example | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cc-skill-security-review | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
-| cc-skill-strategic-compact | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | cf-crawl | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | chembl-database | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | chisle | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
@@ -4672,7 +4670,6 @@ License: MIT. Upstream revision: `cb08c023d4c199525594e5953866ed242fe9a165`.
 | tech-resume-optimizer | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | technical-debt-auditor | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | telegram-mini-app | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
-| template-skill | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | templates | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | terraform-specialist | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
 | test-detect | MIT | cb08c023d4c199525594e5953866ed242fe9a165 |
@@ -5592,7 +5589,6 @@ License: MIT. Upstream revision: `dc4573f5757e2d6d69933885bb4c0144e5e15def`.
 | opus-review | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | persistent-localhost | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | prompt-for-others | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
-| read-all-adrs | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | remind | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | rename | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | rename-process | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
@@ -5600,8 +5596,6 @@ License: MIT. Upstream revision: `dc4573f5757e2d6d69933885bb4c0144e5e15def`.
 | risky-changes | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | self-archive | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | setup-help | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
-| state | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
-| stop-overthinking | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | total-review | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | varied-search | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
 | visual-options | MIT | dc4573f5757e2d6d69933885bb4c0144e5e15def |
@@ -5661,8 +5655,6 @@ License: MIT. Upstream revision: `575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d`.
 | agent-watchdog | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
 | an | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
 | apply-mod | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
-| efficient-fable | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
-| efficient-frontier | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
 | factory | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
 | factory-babysit-pr | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |
 | factory-collect | MIT | 575d0376f8adf9bc87b2f5b1a18f3e2d3d7dde6d |

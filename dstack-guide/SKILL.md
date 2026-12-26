@@ -1,6 +1,6 @@
 ---
 name: "dstack-guide"
-name_zh: "DStack 技能导航"
+name_zh: "dstack 技能导航"
 description: "Use when the user asks which dstack skill or chain of skills to use for a situation and names no skill, which route to take across skills, or what must exist before a named skill. Recommends one route and runs none of it. Not for a repository orientation or first contribution: use onboard. Not for proving that no skill covers a job: use retro."
 description_zh: "适用于用户询问在某一情境下该用哪个 dstack 技能或技能链但未点名技能、跨技能该走哪条路线，或某个具名技能的前置条件时。会推荐一条路线但不执行。不适用于仓库入门或首次贡献（用 onboard），也不适用于证明没有技能能覆盖某项工作（用 retro）。"
 author: "gosuda"

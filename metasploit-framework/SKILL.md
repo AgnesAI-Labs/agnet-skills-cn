@@ -1,6 +1,6 @@
 ---
 name: "metasploit-framework"
-name_zh: "《Metasploit》Framework 渗透测试"
+name_zh: "《Metasploit Framework》渗透测试"
 description: "This skill should be used when the user asks to \"use Metasploit for penetration testing\", \"exploit vulnerabilities with msfconsole\", \"create payloads with msfvenom\", \"perform post-exploitation\", \"use auxiliary modules for scanning\", or \"develop custom exploits\". It provides comprehensive guidance for leveraging the Metasploit Framework in security assessments."
 description_zh: "当用户提出 “use Metasploit for penetration testing”、“exploit vulnerabilities with msfconsole”、“create payloads with msfvenom”、“perform post-exploitation”、“use auxiliary modules for scanning” 或 “develop custom exploits” 时使用。本技能提供在安全评估中使用 Metasploit Framework 的全面指导。"
 author: "zebbern"

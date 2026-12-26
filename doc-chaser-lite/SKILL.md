@@ -1,6 +1,6 @@
 ---
 name: "doc-chaser-lite"
-name_zh: "doc-chaser-lite 客户文档催办"
+name_zh: "《doc-chaser-lite》客户文档催办"
 description: "Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief plus the practice profile. A strict subset of client-doc-chaser (no batch, no escalation levels 2/3), carrying the pack's full guard. Use to try the kit before buying, or as the directory-published funnel skill. Triggers - \"client document request email\", \"chase a client's documents\", \"free document request writer\", \"doc-chaser-lite\"."
 description_zh: "免费精简版 skill——根据简短说明加上执业档案，为单个税务客户起草一封友好的（level-1）客户文档请求邮件。是 client-doc-chaser 的严格子集（无批量、无 level 2/3 升级），保留该套件的完整防护。可用于在购买前试用该套装，或作为目录发布的引流 skill。触发词：\"client document request email\"、\"chase a client's documents\"、\"free document request writer\"、\"doc-chaser-lite\"。"
 author: "davila7"

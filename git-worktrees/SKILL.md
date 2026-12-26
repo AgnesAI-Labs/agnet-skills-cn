@@ -1,6 +1,6 @@
 ---
 name: "git-worktrees"
-name_zh: "Git Worktrees 并行开发"
+name_zh: "Git 工作树并行开发"
 description: "Manage Git worktrees for parallel Claude Code development. Use this skill when engineers ask to \"create a worktree\", \"run parallel Claude sessions\", \"work on multiple features simultaneously\", or need help with worktree management."
 description_zh: "为 Claude Code 并行开发管理 Git worktrees。适用于工程师要求「create a worktree」「run parallel Claude sessions」「work on multiple features simultaneously」，或需要 worktree 管理帮助时。"
 author: "jamesrochabrun"

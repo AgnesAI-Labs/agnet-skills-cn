@@ -1,6 +1,6 @@
 ---
 name: "unicorn-studio"
-name_zh: "《Unicorn》Studio 无代码 WebGL"
+name_zh: "《Unicorn Studio》无代码 WebGL"
 description: "Use when embedding and customizing Unicorn Studio interactive animations on the web (embed, responsive sizing, performance, layering with UI, fallbacks)."
 description_zh: "适用于在 Web 上嵌入并定制 Unicorn Studio 交互动画时（嵌入、响应式尺寸、性能、与 UI 的分层、回退）。"
 author: "MengTo"

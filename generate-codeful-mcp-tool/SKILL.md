@@ -1,8 +1,8 @@
 ---
 name: "generate-codeful-mcp-tool"
-name_zh: "生成 codeful MCP 工具"
+name_zh: "生成代码化 MCP 工具"
 description: "Generate a self-contained JavaScript server runtime and registration metadata for an MCP codeful tool. Use when the user asks to create a codeful MCP tool, generate server logic for an MCP tool, write a runTool function, build a Dataverse-backed MCP tool, or pair MCP server logic with an MCP App widget."
-description_zh: "为 MCP codeful 工具生成自包含的 JavaScript 服务端运行时和注册元数据。当用户要求创建 codeful MCP 工具、为 MCP 工具生成服务端逻辑、编写 runTool 函数、构建以 Dataverse 为后端的 MCP 工具，或把 MCP 服务端逻辑与 MCP App widget 配对时使用。"
+description_zh: "为 代码化 MCP 工具生成自包含的 JavaScript 服务端运行时和注册元数据。当用户要求创建 代码化 MCP 工具、为 MCP 工具生成服务端逻辑、编写 runTool 函数、构建以 Dataverse 为后端的 MCP 工具，或把 MCP 服务端逻辑与 MCP 应用小组件 配对时使用。"
 author: "Microsoft Corporation"
 version: "1.0.0"
 license: MIT

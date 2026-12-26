@@ -1,6 +1,6 @@
 ---
 name: "tiktok-post"
-name_zh: "《TikTok》Studio 发布"
+name_zh: "《TikTok Studio》发布"
 description: "Post or schedule a video on TikTok through TikTok Studio on the web, in the built-in browser pane, so it goes out public with its caption, the AI-generated label and the right settings. Use this for every TikTok post while TikTok has not approved Fil's app, because a TikTok post sent from Fil (or any unapproved API app) never appears on the account even though Fil says \"posted\". Use when someone says \"post it to TikTok\", \"upload the TikTok\", \"schedule the TikTok\", \"did it post to TikTok?\", \"why isn't it on TikTok\", or schedules a short, reel or Short for Instagram, YouTube Shorts and TikTok together, even if they only say \"post the short everywhere\"."
 description_zh: "通过网页版 TikTok Studio，在内置浏览器面板中发布或排期一条 TikTok 视频，使其公开上线并带上文案、AI 生成标签和正确的设置。在 TikTok 尚未批准 Fil 的应用之前，所有 TikTok 发布都用这种方式，因为从 Fil（或任何未获批准的 API 应用）发送的 TikTok 帖子永远不会出现在账号上，尽管 Fil 会显示“posted”。适用于用户说“post it to TikTok”、“upload the TikTok”、“schedule the TikTok”、“did it post to TikTok?”、“why isn't it on TikTok”，或把一条短视频/reel/Short 一起排期到 Instagram、YouTube Shorts 和 TikTok 时，即使他们只说“post the short everywhere”。"
 author: "MengTo"

@@ -1,6 +1,6 @@
 ---
 name: "post-training-miles"
-name_zh: "miles 企业级强化学习"
+name_zh: "《miles》企业级强化学习"
 description: "Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. Use when training large MoE models with FP8/INT4, needing train-inference alignment, or requiring speculative RL for maximum throughput."
 description_zh: "指导使用 miles（slime 的生产级 fork）进行企业级 RL 训练。适用于以 FP8/INT4 训练大型 MoE 模型、需要训练-推理对齐，或需要投机式 RL 以获得最大吞吐时。"
 author: "Orchestra Research"

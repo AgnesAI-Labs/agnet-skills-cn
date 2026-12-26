@@ -1,6 +1,6 @@
 ---
 name: "ast-grep"
-name_zh: "ast-grep 代码搜索"
+name_zh: "《ast-grep》代码搜索"
 description: "Guide for writing ast-grep rules to perform structural code search and analysis. Use when users need to search codebases using Abstract Syntax Tree (AST) patterns, find specific code structures, or perform complex code queries that go beyond simple text search. This skill should be used when users ask to search for code patterns, find specific language constructs, or locate code with particular structural characteristics."
 description_zh: "编写 ast-grep 规则以执行结构化代码搜索与分析的指南。当用户需要使用抽象语法树（AST）模式搜索代码库、查找特定代码结构，或进行超出简单文本搜索的复杂代码查询时使用。当用户要求搜索代码模式、查找特定语言结构，或定位具有特定结构特征的代码时，也应使用本技能。"
 author: "coleam00"

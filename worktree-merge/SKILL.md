@@ -1,6 +1,6 @@
 ---
 name: "worktree-merge"
-name_zh: "worktree 分支合并"
+name_zh: "工作树分支合并"
 description: "Integrate any number of feature branches from parallel worktrees through one safe integration branch, validating after each merge and running the project's full check suite before touching the main line. Use when parallel worktree development is done and the branches need to be merged, or when the user says \"merge my worktrees\", \"integrate these branches\", or invokes /worktree-merge."
 description_zh: "通过一条安全的集成分支，整合来自并行 worktree 的任意数量功能分支，每次合并后进行验证，并在触及主线之前运行项目的完整检查套件。适用于并行 worktree 开发结束、需要合并各分支时，或用户说 “merge my worktrees”、“integrate these branches”，或调用 /worktree-merge 时。"
 author: "coleam00"

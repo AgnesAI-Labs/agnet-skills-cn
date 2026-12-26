@@ -1,6 +1,6 @@
 ---
 name: "worktree"
-name_zh: "独立 worktree 检出"
+name_zh: "独立工作树检出"
 description: "Use when work needs an isolated git worktree: new work, an existing ref, a gated feature workspace, a manifest-tracked loop run, or a candidate patch captured without touching the current checkout. Not for plain branches: work in the current checkout."
 description_zh: "适用于工作需要隔离的 git worktree：新工作、已有 ref、带门禁的功能工作区、清单跟踪的循环运行，或在不触碰当前检出情况下捕获候选补丁。不适用于普通分支——请在当前检出中工作。"
 author: "gosuda"

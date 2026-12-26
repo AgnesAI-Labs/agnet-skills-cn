@@ -1,6 +1,6 @@
 ---
 name: "use-igniteui-blazor"
-name_zh: "《Ignite UI》Blazor Lite 接入"
+name_zh: "《Ignite UI for Blazor Lite》接入"
 description: "Add, configure, or review Ignite UI for Blazor Lite component support in Blazor applications. USE FOR: installing IgniteUI.Blazor.Lite or IgniteUI.Blazor.GridLite, registering AddIgniteUIBlazor() in Blazor Server, WASM, Hybrid, or split Blazor Web App projects, adding @using IgniteUI.Blazor.Controls, wiring the theme stylesheet, picking the right host page, locating the GridLite stylesheet path, explaining single-project vs split Server/Client Web App setup differences, and checking where an interactive render mode is needed for Ignite UI components to work. DO NOT USE FOR: general Blazor component authoring without Ignite UI, choosing app architecture or render mode from scratch (see create-blazor-project), JavaScript interop (see use-js-interop), authentication (see configure-auth), prerendering (see support-prerendering), or layout/component design questions that need no Ignite UI setup."
 description_zh: "在 Blazor 应用中添加、配置或评审 Ignite UI for Blazor Lite 组件支持。适用：安装 IgniteUI.Blazor.Lite 或 IgniteUI.Blazor.GridLite；在 Blazor Server、WASM、Hybrid 或拆分式 Blazor Web App 项目中注册 AddIgniteUIBlazor()；添加 @using IgniteUI.Blazor.Controls；接入主题样式表；选择正确的宿主页面；定位 GridLite 样式表路径；解释单项目与拆分式 Server/Client Web App 配置的差异；以及检查 Ignite UI 组件正常工作所需的交互式渲染模式应在何处启用。不适用于：不使用 Ignite UI 的通用 Blazor 组件编写、从零选择应用架构或渲染模式（见 create-blazor-project）、JavaScript 互操作（见 use-js-interop）、认证（见 configure-auth）、预渲染（见 support-prerendering），或无需 Ignite UI 配置的布局/组件设计问题。"
 author: "dotnet"

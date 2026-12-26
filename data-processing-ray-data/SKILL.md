@@ -1,6 +1,6 @@
 ---
 name: "data-processing-ray-data"
-name_zh: "《Ray》Data 数据处理"
+name_zh: "《Ray Data》数据处理"
 description: "Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. Scales from single machine to 100s of nodes. Use for batch inference, data preprocessing, multi-modal data loading, or distributed ETL pipelines."
 description_zh: "面向 ML 工作负载的可扩展数据处理。跨 CPU/GPU 流式执行，支持 Parquet/CSV/JSON/图像。与 Ray Train、PyTorch、TensorFlow 集成，可从单机扩展到数百节点。适用于批量推理、数据预处理、多模态数据加载或分布式 ETL 流水线。"
 author: "Orchestra Research"

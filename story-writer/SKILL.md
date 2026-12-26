@@ -1,6 +1,6 @@
 ---
 name: "story-writer"
-name_zh: "Story 内容撰写"
+name_zh: "Stories 内容撰写"
 description: "Writes Instagram/Facebook Stories as a content type. Use when someone wants \"a Story\" / \"Stories,\" \"an IG/FB Story sequence,\" \"Story ideas,\" interactive sticker content (polls, quizzes, question boxes, countdowns, link stickers), a Close Friends drop, a behind-the-scenes or daily-update sequence, or to turn a post into Stories. Stories are the relationship-deepening surface (not reach) — optimise for completion + interaction. Uses the FRAME framework. Reads brand-profile + voice-builder first. The agent drafts frames + sticker copy; WoopSocial schedules/publishes base frames (IG+FB); interactive stickers and DM replies are handled natively in-app by a human; metrics come from native Insights; nothing is fabricated. Distinct from reels-script (reach video) and carousel-writer (Feed swipe)."
 description_zh: "把 Instagram/Facebook Stories 作为内容类型来写。适用于想要 Story/Stories、IG/FB Story 序列、Story 创意、互动贴纸内容（投票、测验、提问箱、倒计时、链接贴纸）、Close Friends 发布、幕后或日常更新序列，或把帖子转成 Stories 时。Stories 是加深关系的界面（非触达）——为完成率 + 互动优化。采用 FRAME 框架，先读 brand-profile + voice-builder。智能体起草帧 + 贴纸文案；WoopSocial 排期/发布基础帧（IG+FB）；互动贴纸与私信回复由人类在应用内原生处理；指标来自原生 Insights；绝不编造。区别于 reels-script（触达视频）与 carousel-writer（Feed 滑动）。"
 author: "social-media-skills"

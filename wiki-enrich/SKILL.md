@@ -1,6 +1,6 @@
 ---
 name: "wiki-enrich"
-name_zh: "Wiki 论文条目补全"
+name_zh: "维基论文条目补全"
 description: "Fill in the per-paper TODO sections of research-wiki/papers/<slug>.md pages that literature-ingest skills leave as bare scaffolds. Use when user says 'enrich wiki', 'fill paper TODOs', 'wiki body 補完', '把 paper 摘要寫進 wiki', 'research-wiki 自動填', or after a batch ingest that left papers/ as TODO scaffolds."
 description_zh: "补全 research-wiki/papers/<slug>.md 页面中由文献入库技能留下的空白 TODO 章节。当用户说 'enrich wiki'、'fill paper TODOs'、'wiki body 補完'、'把 paper 摘要寫進 wiki'、'research-wiki 自動填'，或在一次批量入库后 papers/ 仍是 TODO 骨架时使用。"
 author: "wanshuiyin"

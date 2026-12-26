@@ -1,6 +1,6 @@
 ---
 name: "peer-message"
-name_zh: "peer-message 兼容别名"
+name_zh: "《peer-message》兼容别名"
 description: "Deprecated compatibility alias for agent-message (replaces peer-message). Local Claude Code, Codex, and Antigravity messaging and coordination now live in agent-message; scripts in this package forward to agent-message when installed. The cross-machine network preview is retired (use Agent Use: https://useagent.app)."
 description_zh: "agent-message 的已弃用兼容别名（替代 peer-message）。本机 Claude Code、Codex 与 Antigravity 的消息和协作已迁移到 agent-message；安装后本包脚本会转发至 agent-message。跨机器网络预览功能已退役（请使用 Agent Use: https://useagent.app）。"
 author: "daymade"

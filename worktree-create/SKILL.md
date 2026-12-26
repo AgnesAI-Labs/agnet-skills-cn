@@ -1,6 +1,6 @@
 ---
 name: "worktree-create"
-name_zh: "worktree 批量创建"
+name_zh: "工作树批量创建"
 description: "Create one or more git worktrees for parallel development, each on its own branch with gitignored config copied in, dependencies installed, and a health check, by fanning out a setup subagent per worktree. Use when starting isolated parallel work, running several PIV loops at once, or when the user says \"set up worktrees\", \"create a worktree\", \"spin up parallel branches\", or invokes /worktree-create."
 description_zh: "用一个或多个 git worktree 做并行开发：每个 worktree 位于独立分支，复制进被 gitignore 的配置、安装依赖并做健康检查，通过为每个 worktree 派发一个配置子智能体来并行完成。适用于开始隔离的并行工作、同时运行多个 PIV 循环，或用户说 “set up worktrees”、“create a worktree”、“spin up parallel branches”，或调用 /worktree-create 时。"
 author: "coleam00"

@@ -1,6 +1,6 @@
 ---
 name: "rote"
-name_zh: "rote 技能编译流水线"
+name_zh: "《rote》技能编译流水线"
 description: "Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in the loop, then serve it back to Claude as an MCP tool. Use when: rote, compile this skill, turn this skill into a workflow, make this skill deterministic, make this skill cheaper or faster, harden this skill for production, run this skill as a background job."
 description_zh: "把经过验证的智能体技能（一个 SKILL.md 及其参考文档）编译为无需 LLM 参与的确定性流水线，再作为 MCP 工具提供给 Claude。适用于：rote、compile this skill、turn this skill into a workflow、make this skill deterministic、make this skill cheaper or faster、harden this skill for production、run this skill as a background job。"
 author: "trevhud"

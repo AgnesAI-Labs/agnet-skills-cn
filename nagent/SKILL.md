@@ -1,6 +1,6 @@
 ---
 name: "nagent"
-name_zh: "nagent 启动线程"
+name_zh: "《nagent》启动线程"
 description: "Launch a new bb worker thread with the right project, model, worktree, and task brief. Use for nagent, launching a bb session, or a standalone bb agent. Covers thread creation; use bb-cli for managing existing threads."
 description_zh: "以正确的项目、模型、worktree 和任务简报启动一个新的 bb worker 线程。适用于 nagent、启动 bb 会话或独立的 bb 智能体。涵盖线程创建；管理已有线程请使用 bb-cli。"
 author: "davidondrej"
