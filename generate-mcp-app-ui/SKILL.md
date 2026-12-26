@@ -1,8 +1,8 @@
 ---
 name: "generate-mcp-app-ui"
-name_zh: "生成 MCP 应用界面"
+name_zh: "生成 MCP App 界面"
 description: "Generate a single-file MCP App widget for an MCP tool, with either bundled runtime code or user-approved public CDN imports. Describe the visual and provide a plain structured payload or a full tool result with content, structuredContent, and meta."
-description_zh: "为 MCP 工具生成单文件 MCP 应用小组件，可使用打包好的运行时代码，也可使用经用户批准的公共 CDN 导入。用户描述界面外观，并提供纯结构化载荷，或包含 content、structuredContent 和 meta 的完整工具结果。"
+description_zh: "为 MCP 工具生成单文件 MCP App 小组件，可使用打包好的运行时代码，也可使用经用户批准的公共 CDN 导入。用户描述界面外观，并提供纯结构化载荷，或包含 content、structuredContent 和 meta 的完整工具结果。"
 author: "Microsoft Corporation"
 version: "1.1.0"
 license: MIT
@@ -19,8 +19,8 @@ examples:
   - "Use generate mcp app ui for this task"
   - "Help me apply generate mcp app ui to my current project"
 examples_zh:
-  - "使用生成 MCP 应用 UI处理此任务"
-  - "帮助我将生成 MCP 应用 UI应用到当前项目中"
+  - "使用生成 MCP App UI 处理此任务"
+  - "帮助我将生成 MCP App UI 应用到当前项目中"
 ---
 
 **Triggers:** mcp app, mcp widget, generate widget, create widget, build widget, widget for tool, visual for tool

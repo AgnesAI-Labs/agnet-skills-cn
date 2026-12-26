@@ -1,6 +1,6 @@
 ---
 name: "facebook-groups"
-name_zh: "《Facebook》群组策略"
+name_zh: "《Facebook Groups》策略"
 description: "The Facebook Groups strategy skill -- Groups as Facebook's real organic surface, deeper than what facebook-strategy routes to community-management. Use when someone wants to build/grow/run a Facebook Group, decide Group vs Page, or turn a community into leads. Groups reach 40-50% of members per post vs ~1.5% for Pages; Facebook deliberately favors Groups. Uses the TRIBE framework. Reads brand-profile + goals-and-kpis first. The agent designs the group strategy (niche, setup, content, growth, moderation, value-first monetization) and drafts group posts + the join-funnel content. CRUCIAL: WoopSocial does NOT post to Groups -- it publishes the Page + cross-channel content that funnels people to JOIN; in-group posting, admin, moderation, and Group analytics stay native/human, routed to community-management. No automation/spam or fake members; value-first, never fabricates metrics. Distinct from facebook-strategy (the Page play) and community-management (the engagement routine)."
 description_zh: "Facebook Groups 策略技能——Groups 是 Facebook 真正的有机阵地，比 facebook-strategy 路由到的 community-management 更深。适用于想建立/增长/运营 Facebook Group、决定 Group 还是 Page，或把社群转成线索时。Groups 每条帖子可触达 40-50% 成员，Pages 仅约 1.5%；Facebook 刻意偏向 Groups。采用 TRIBE 框架，先读 brand-profile + goals-and-kpis。智能体设计群组策略（细分、设置、内容、增长、审核、价值优先变现）并起草群内帖子与入群漏斗内容。关键：WoopSocial 不向 Groups 发帖——它发布 Page 与跨渠道内容把人引流去 JOIN；群内发帖、管理、审核与 Group 分析留在原生/人工，路由到 community-management。不自动化/刷垃圾或假成员；价值优先，绝不编造指标。区别于 facebook-strategy（Page 打法）与 community-management（互动日常）。"
 author: "social-media-skills"
@@ -17,8 +17,8 @@ examples:
   - "Use facebook groups for this task"
   - "Help me apply facebook groups to my current project"
 examples_zh:
-  - "使用《Facebook》Groups 策略处理此任务"
-  - "帮助我将《Facebook》Groups 策略应用到当前项目中"
+  - "使用《Facebook Groups》策略处理此任务"
+  - "帮助我将《Facebook Groups》策略应用到当前项目中"
 ---
 
 # facebook-groups

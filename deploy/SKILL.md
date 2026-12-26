@@ -2,7 +2,7 @@
 name: "deploy"
 name_zh: "部署 Power Apps 代码应用"
 description: "Builds and deploys a Power Apps code app to Power Platform. Use when deploying changes, redeploying an existing app, or pushing updates."
-description_zh: "构建 Power Apps 代码应用 并部署到 Power Platform。用于部署改动、重新部署现有应用或推送更新。"
+description_zh: "构建 Power Apps 代码应用并部署到 Power Platform。用于部署改动、重新部署现有应用或推送更新。"
 author: "microsoft"
 version: "1.0.0"
 license: MIT

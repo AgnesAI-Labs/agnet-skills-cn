@@ -2,7 +2,7 @@
 name: "pr-squash-message"
 name_zh: "生成压缩提交信息"
 description: "Generate one short Conventional Commits squash message describing only the net diff between the PR's base and head, set its header as the PR title, validate it with the repository's commitlint and both copy its description to the clipboard and display it, when asked for a squash message. Works in any Scenario repository, whatever its default branch."
-description_zh: "当被要求给出 压缩提交信息时，生成一条简短的 Conventional Commits 格式 压缩提交信息，只描述 PR base 与 head 之间的净差异；将其首行设为 PR 标题，用仓库的 commitlint 校验，并把描述复制到剪贴板同时展示。适用于任何 Scenario 仓库，无论默认分支是什么。"
+description_zh: "当被要求给出压缩提交信息时，生成一条简短的 Conventional Commits 格式压缩提交信息，只描述 PR base 与 head 之间的净差异；将其首行设为 PR 标题，用仓库的 commitlint 校验，并把描述复制到剪贴板同时展示。适用于任何 Scenario 仓库，无论默认分支是什么。"
 author: "scenario-labs"
 version: "1.0.0"
 license: MIT
