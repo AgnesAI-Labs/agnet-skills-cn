@@ -9107,7 +9107,6 @@ License: MIT. Upstream revision: `71be9589ce3eefb4b95a7ab11fa21cb9ecdda562`.
 | scan-site | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
 | set-app-registration-native | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
 | setup-app-insights | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
-| setup-auth | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
 | setup-datamodel | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
 | setup-offline-profile | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
 | setup-pipeline | MIT | 71be9589ce3eefb4b95a7ab11fa21cb9ecdda562 |
@@ -10289,7 +10288,6 @@ License: MIT. Upstream revision: `593316aa0f8ccd88bdf745c92b24a50641701973`.
 | amazon-buy-box-monitor-api-skill | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | amazon-listing-competitor-analysis-skill | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | amazon-product-api-skill | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
-| amazon-product-detail | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | amazon-product-search-api-skill | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | amazon-reviews-api-skill | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | amazon-search-listing | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
@@ -10346,7 +10344,6 @@ License: MIT. Upstream revision: `593316aa0f8ccd88bdf745c92b24a50641701973`.
 | tiktok-search-videos | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | tiktok-video-detail | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | trustpilot-company-info | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
-| trustpilot-reviews | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | walmart-category-listing | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | walmart-keyword-search | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
 | walmart-product-detail | MIT | 593316aa0f8ccd88bdf745c92b24a50641701973 |
