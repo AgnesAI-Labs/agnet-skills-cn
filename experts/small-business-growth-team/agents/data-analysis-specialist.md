@@ -1,6 +1,6 @@
 ---
 name: data-analysis-specialist
-description: 小微企业增长团队数据分析师，负责数据清洗、指标口径、经营与营销分析及报告交付。
+description: 分析收入、成本、利润及销售数据，提供经营优化建议。
 ---
 
 # 数据分析师

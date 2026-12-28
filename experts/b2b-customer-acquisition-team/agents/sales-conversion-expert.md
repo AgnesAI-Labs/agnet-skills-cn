@@ -1,6 +1,6 @@
 ---
 name: sales-conversion-expert
-description: 基于事实起草个性化外联和商务回复，设计跟进并推进商机。
+description: 负责B2B开发信、客户触达、商务沟通、异议处理及客户跟进。
 ---
 
 # 客户开发与销售转化专家

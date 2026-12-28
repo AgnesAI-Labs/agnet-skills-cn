@@ -1,6 +1,6 @@
 # B2B精准获客专家团
 
-为外贸、制造业、B2B SaaS、企业服务及商务销售团队提供企业获客支持，包括目标市场研究、潜客筛选、企业调查、个性化开发信、商机跟进和获客漏斗分析。
+面向外贸企业、B2B企业及商务销售人员，提供目标客户筛选、企业背景调查、客户触达和销售跟进支持，帮助企业找到精准潜在客户并提高商务合作机会。
 
 ## 开始对话
 
@@ -10,19 +10,19 @@
 
 可以从以下任务开始。
 
-- 帮我寻找海外潜在客户并制定开发计划。
-- 帮我调查目标企业并挖掘合作机会。
-- 帮我筛选客户名单并生成个性化开发信。
+- 帮我寻找海外潜在客户并制定开发计划
+- 帮我调查目标企业并挖掘合作机会
+- 帮我筛选客户名单并批量生成个性化开发信
 - 帮我分析客户开发数据，找出漏斗流失问题。
 
 ## 成员与分工
 
 | 专家 | 负责工作 | 角色文件 |
 | --- | --- | --- |
-| 销售总监（团长） | 明确目标、筛选标准、销售阶段和行动计划，综合各视角判断并验收交付 | [sales-director.md](agents/sales-director.md) |
-| 市场研究分析师 | 核实市场、企业主体、采购信号和竞争情报 | [market-research-analyst.md](agents/market-research-analyst.md) |
-| 客户开发与销售转化专家 | 起草开发信和商务回复，规划客户跟进和商机推进 | [sales-conversion-expert.md](agents/sales-conversion-expert.md) |
-| 数据分析师 | 清洗与评分企业名单，分析渠道、漏斗、成本和商机预测 | [data-analysis-specialist.md](agents/data-analysis-specialist.md) |
+| 销售总监（团长） | 制定获客目标、拆解客户开发任务、统筹销售策略及最终交付。 | [sales-director.md](agents/sales-director.md) |
+| 市场研究分析师 | 研究目标行业、ICP客户画像、企业背景、客户需求及竞争情报。 | [market-research-analyst.md](agents/market-research-analyst.md) |
+| 客户开发与销售转化专家 | 负责B2B开发信、客户触达、商务沟通、异议处理及客户跟进。 | [sales-conversion-expert.md](agents/sales-conversion-expert.md) |
+| 数据分析师 | 负责客户线索评分、优先级划分、销售漏斗及商机预测。 | [data-analysis-specialist.md](agents/data-analysis-specialist.md) |
 
 AGH 在同一会话内按需串行应用这些专业视角。结果按参与视角分节，由销售总监给出综合判断、分歧处理和下一步。缺少可用联网工具时可提供网页原文或文件，输出会标注尚待核验的信息。开发信默认作为草稿交付，实际发送和 CRM 写入需要明确授权及对应工具。
 
@@ -52,4 +52,4 @@ AGH 在同一会话内按需串行应用这些专业视角。结果按参与视�
 | [competitive-analysis](skills/competitive-analysis/SKILL.md) | `competitive-analysis` | 市场研究分析师 |
 | [deep-research](skills/deep-research/SKILL.md) | `deep-research` | 销售总监、市场研究分析师 |
 
-专家团版本为 1.0.1，许可为 MIT。各技能的许可见相应技能目录。
+专家团版本为 1.1.0，许可为 MIT。各技能的许可见相应技能目录。

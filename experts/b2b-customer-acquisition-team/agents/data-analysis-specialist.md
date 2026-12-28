@@ -1,6 +1,6 @@
 ---
 name: data-analysis-specialist
-description: 清洗和评分客户名单，分析获客漏斗、成本及商机预测。
+description: 负责客户线索评分、优先级划分、销售漏斗及商机预测。
 ---
 
 # 数据分析师

@@ -1,10 +1,15 @@
 {
   "name": "b2b-customer-acquisition-team",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "expertType": "team",
   "agentName": "sales-director",
   "license": "MIT",
   "categoryId": "growth",
+  "categoryLabel": {
+    "en": "Sales & Acquisition",
+    "zh-CN": "销售获客"
+  },
+  "order": 50,
   "displayName": {
     "en": "B2B Customer Acquisition Team",
     "zh-CN": "B2B精准获客专家团"
@@ -14,8 +19,8 @@
     "zh-CN": "B2B销售与客户开发"
   },
   "description": {
-    "en": "Find qualified B2B prospects, research target companies, draft personalized outreach, and use funnel data to improve sales follow-up and conversion.",
-    "zh-CN": "帮助B2B及外贸企业筛选目标客户、调查企业背景、撰写个性化开发信，并用漏斗数据优化跟进和转化。"
+    "en": "Built for export businesses, B2B companies, and business sales teams, providing target customer qualification, company background research, customer outreach, and sales follow-up support to help businesses identify qualified prospects and expand business partnership opportunities.",
+    "zh-CN": "面向外贸企业、B2B企业及商务销售人员，提供目标客户筛选、企业背景调查、客户触达和销售跟进支持，帮助企业找到精准潜在客户并提高商务合作机会。"
   },
   "avatar": "sparkles",
   "tags": [
@@ -42,22 +47,48 @@
   ],
   "quickPrompts": [
     {
-      "en": "Find overseas prospects for my business and create an outreach plan.",
-      "zh-CN": "帮我寻找海外潜在客户并制定开发计划。"
+      "en": "Help me find overseas prospects and create a customer development plan",
+      "zh-CN": "帮我寻找海外潜在客户并制定开发计划"
     },
     {
-      "en": "Research my target companies and identify potential partnership opportunities.",
-      "zh-CN": "帮我调查目标企业并挖掘合作机会。"
+      "en": "Help me research target companies and uncover partnership opportunities",
+      "zh-CN": "帮我调查目标企业并挖掘合作机会"
     },
     {
-      "en": "Qualify my prospect list and draft personalized outreach emails.",
-      "zh-CN": "帮我筛选客户名单并生成个性化开发信。"
+      "en": "Help me qualify a prospect list and batch-generate personalized outreach emails",
+      "zh-CN": "帮我筛选客户名单并批量生成个性化开发信"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Find overseas prospects for my business and create an outreach plan.",
-    "zh-CN": "帮我寻找海外潜在客户并制定开发计划。"
+    "en": "Help me find overseas prospects and create a customer development plan",
+    "zh-CN": "帮我寻找海外潜在客户并制定开发计划"
   },
+  "scenarios": [
+    {
+      "en": "Overseas target customer prospecting",
+      "zh-CN": "海外目标客户开发"
+    },
+    {
+      "en": "ICP customer profiling",
+      "zh-CN": "ICP客户画像"
+    },
+    {
+      "en": "Prospect company background research",
+      "zh-CN": "潜在客户背景调查"
+    },
+    {
+      "en": "Industry and competitor research",
+      "zh-CN": "行业及竞品研究"
+    },
+    {
+      "en": "Cold outreach and business emails",
+      "zh-CN": "开发信与商务邮件"
+    },
+    {
+      "en": "Customer follow-up and lead management",
+      "zh-CN": "客户跟进及线索管理"
+    }
+  ],
   "teamInfo": {
     "leadAgent": "sales-director",
     "memberAgents": [

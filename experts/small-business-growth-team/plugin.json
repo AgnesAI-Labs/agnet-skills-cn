@@ -1,9 +1,14 @@
 {
   "name": "small-business-growth-team",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "license": "MIT",
   "expertType": "team",
   "agentName": "growth-team-lead",
+  "categoryLabel": {
+    "en": "Business Operations",
+    "zh-CN": "商业运营"
+  },
+  "order": 40,
   "agents": [
     "./agents/growth-team-lead.md",
     "./agents/market-research-analyst.md",
@@ -20,8 +25,8 @@
     "zh-CN": "小微企业经营增长多视角顾问团队"
   },
   "description": {
-    "en": "A growth lead coordinates market research, acquisition, sales conversion and data analysis to help small businesses diagnose operations and build actionable growth, pricing and retention plans.",
-    "zh-CN": "面向小微企业、个体经营者和创业者，整合市场研究、营销获客、销售转化与经营分析，提供经营诊断、增长规划和利润优化方案。"
+    "en": "Built for small and micro businesses, independent merchants, and entrepreneurs, providing market research, marketing acquisition, sales conversion, and business analytics support to help users uncover market opportunities, expand their customer base, and grow sales and profit.",
+    "zh-CN": "面向小微企业、个体商户和创业者，提供市场研究、营销获客、销售转化和经营分析支持，帮助用户寻找市场机会、拓展客户、提升销量和利润。"
   },
   "avatar": "sparkles",
   "tags": [
@@ -48,22 +53,48 @@
   ],
   "quickPrompts": [
     {
-      "en": "Help me create a low-cost customer acquisition plan for my small shop.",
-      "zh-CN": "帮我制定一套小店低成本获客方案。"
+      "en": "Help me create a low-cost customer acquisition plan for my small shop",
+      "zh-CN": "帮我制定一套小店低成本获客方案"
     },
     {
-      "en": "Analyze my business data and find out why profit is falling.",
-      "zh-CN": "帮我分析经营数据，找出利润下降的原因。"
+      "en": "Help me plan a grand opening promotion and sales campaign for my new store",
+      "zh-CN": "帮我策划新店开业推广和促销活动"
     },
     {
-      "en": "Help me define a new business positioning and calculate product pricing.",
-      "zh-CN": "帮我做新业务定位与商品定价测算。"
+      "en": "Help me analyze my store's business data to find profit growth opportunities",
+      "zh-CN": "帮我分析店铺经营数据，找到利润增长机会"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Help me create a low-cost customer acquisition plan for my small shop.",
-    "zh-CN": "帮我制定一套小店低成本获客方案。"
+    "en": "Help me create a low-cost customer acquisition plan for my small shop",
+    "zh-CN": "帮我制定一套小店低成本获客方案"
   },
+  "scenarios": [
+    {
+      "en": "Small business operational diagnosis",
+      "zh-CN": "小微企业经营诊断"
+    },
+    {
+      "en": "New business market positioning",
+      "zh-CN": "新业务市场定位"
+    },
+    {
+      "en": "Product pricing and profit modeling",
+      "zh-CN": "商品定价与利润测算"
+    },
+    {
+      "en": "Low-cost marketing and customer acquisition",
+      "zh-CN": "低成本营销获客"
+    },
+    {
+      "en": "Sales conversion and repeat purchases",
+      "zh-CN": "销售转化与客户复购"
+    },
+    {
+      "en": "Business operations data analysis",
+      "zh-CN": "经营数据分析"
+    }
+  ],
   "teamInfo": {
     "leadAgent": "growth-team-lead",
     "memberAgents": [
