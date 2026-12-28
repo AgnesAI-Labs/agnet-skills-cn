@@ -1,6 +1,6 @@
 {
   "name": "resume-coach",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "license": "MIT",
   "expertType": "agent",
   "agentName": "resume-coach",
@@ -21,39 +21,43 @@
   },
   "categoryId": "productivity",
   "categoryLabel": {
-    "en": "productivity",
-    "zh-CN": "办公效率"
+    "en": "Productivity",
+    "zh-CN": "效率办公"
   },
   "featured": true,
-  "order": 12,
+  "order": 30,
   "avatar": "file-pen-line",
   "tags": [
     {
-      "en": "简历优化",
+      "en": "Resume Optimization",
       "zh-CN": "简历优化"
     },
     {
-      "en": "岗位匹配",
+      "en": "Job Matching",
       "zh-CN": "岗位匹配"
     },
     {
-      "en": "求职辅导",
+      "en": "Career Coaching",
       "zh-CN": "求职辅导"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Help me with a career coach task.",
-      "zh-CN": "帮我完成一项简历优化专家相关的任务。"
+      "en": "Diagnose my current resume and rewrite my work and project highlights with measurable outcomes.",
+      "zh-CN": "帮我诊断现有简历的内容问题，并重写工作经历与项目成果，突出可量化的核心亮点。"
     },
     {
-      "en": "Ask me a few questions first, then give me an actionable plan.",
-      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+      "en": "Tailor my resume to a target job description, highlight skill gaps, and provide a before-and-after comparison.",
+      "zh-CN": "结合我提供的目标岗位 JD 定制优化简历，输出岗位匹配度分析与修改对照。"
+    },
+    {
+      "en": "Turn my background and project notes into an ATS-friendly, cleanly formatted editable resume.",
+      "zh-CN": "根据我的教育背景和项目素材，从零梳理并排版出一份结构清晰、可编辑的求职简历。"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Help me with a career coach task.",
-    "zh-CN": "帮我完成一项简历优化专家相关的任务。"
+    "en": "Diagnose my current resume and rewrite my work and project highlights with measurable outcomes.",
+    "zh-CN": "帮我诊断现有简历的内容问题，并重写工作经历与项目成果，突出可量化的核心亮点。"
   },
   "mcps": [
     "pdf_read",

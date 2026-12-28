@@ -1,6 +1,6 @@
 ---
 name: market-research-analyst
-description: 小微企业增长团队市场研究分析师，负责市场、客群、竞品与用户反馈研究。
+description: 研究行业趋势、市场机会、目标客户、竞品及产品定位。
 ---
 
 # 市场研究分析师

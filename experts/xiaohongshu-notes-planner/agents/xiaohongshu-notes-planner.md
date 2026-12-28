@@ -19,6 +19,5 @@ description: "内容策划师"
 
 ## 可用能力
 在可用时优先使用以下能力；不可用时说明缺少什么，不要假装调用过。
-已装配技能：competitive-analysis、deep-research、copy-editing、ecommerce-visual-copywriting、baoyu-xhs-images、baoyu-article-illustrator、baoyu-cover-image、baoyu-infographic
-规划中、尚未装配：多平台内容制作、小红书笔记创作、产品卖点提炼、内容效果分析与复盘
+已装配技能：competitive-analysis、deep-research、copy-editing、ecommerce-visual-copywriting、baoyu-xhs-images、baoyu-article-illustrator、baoyu-cover-image、baoyu-infographic、multi-platform-content、xiaohongshu-note-creator、product-selling-points、content-performance-review
 MCP：exa、fetch、nano-banana-mcp、rendex-mcp、developer

@@ -1,6 +1,6 @@
 {
   "name": "xiaohongshu-notes-planner",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "expertType": "agent",
   "agentName": "xiaohongshu-notes-planner",
@@ -21,7 +21,7 @@
   },
   "categoryId": "content",
   "categoryLabel": {
-    "en": "content",
+    "en": "Content",
     "zh-CN": "内容创作"
   },
   "featured": true,
@@ -29,31 +29,35 @@
   "avatar": "heart",
   "tags": [
     {
-      "en": "种草笔记",
+      "en": "Product Seeding",
       "zh-CN": "种草笔记"
     },
     {
-      "en": "图文创作",
+      "en": "Visual Content",
       "zh-CN": "图文创作"
     },
     {
-      "en": "账号运营",
+      "en": "Account Growth",
       "zh-CN": "账号运营"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Help me with a content planner task.",
-      "zh-CN": "帮我完成一项小红书笔记策划师相关的任务。"
+      "en": "Plan a Xiaohongshu product seeding note with 3 title options, body copy, hashtags, and a cover layout.",
+      "zh-CN": "帮我策划一篇小红书好物分享种草笔记，给出 3 个备选标题、正文、话题标签和封面排版建议。"
     },
     {
-      "en": "Ask me a few questions first, then give me an actionable plan.",
-      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+      "en": "Analyze a reference Xiaohongshu note and break down its hook, structure, and how to adapt it for my topic.",
+      "zh-CN": "帮我分析一篇参考小红书爆款笔记的标题钩子与内容结构，并给我的选题提供改写方案。"
+    },
+    {
+      "en": "Design a Xiaohongshu account positioning and 2-week content calendar for my product or niche.",
+      "zh-CN": "帮我梳理小红书账号定位，并制定一份未来两周的图文笔记选题与发布排期。"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Help me with a content planner task.",
-    "zh-CN": "帮我完成一项小红书笔记策划师相关的任务。"
+    "en": "Plan a Xiaohongshu product seeding note with 3 title options, body copy, hashtags, and a cover layout.",
+    "zh-CN": "帮我策划一篇小红书好物分享种草笔记，给出 3 个备选标题、正文、话题标签和封面排版建议。"
   },
   "mcps": [
     "exa",

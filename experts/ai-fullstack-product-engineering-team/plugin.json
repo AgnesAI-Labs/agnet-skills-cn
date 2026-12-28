@@ -1,9 +1,13 @@
 {
   "name": "ai-fullstack-product-engineering-team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": {
-    "en": "Plan, design, build, and test AI applications. Six expert perspectives help turn an idea into a working product or improve an existing application.",
-    "zh-CN": "为AI产品创业者、独立开发者及企业创新团队提供产品规划、交互设计、AI架构、全栈开发和测试交付，将想法落地为可运行、可验证的应用。"
+    "en": "Supports AI product founders, indie developers, and enterprise innovation teams by integrating product planning, UI/UX design, AI architecture, full-stack development, and QA delivery to turn product ideas into working, deliverable applications.",
+    "zh-CN": "面向AI产品创业者、独立开发者及企业创新团队，整合产品规划、UI/UX设计、AI技术架构、全栈开发和测试交付能力，帮助用户将产品想法转化为可运行、可交付的实际应用。"
+  },
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
   },
   "expertType": "team",
   "agentName": "product-delivery-director",
@@ -135,23 +139,49 @@
       "zh-CN": "软件测试"
     }
   ],
+  "scenarios": [
+    {
+      "en": "0-to-1 AI application development",
+      "zh-CN": "AI应用从0到1开发"
+    },
+    {
+      "en": "Agent and AI tool building",
+      "zh-CN": "Agent及AI工具搭建"
+    },
+    {
+      "en": "Web app and SaaS development",
+      "zh-CN": "Web应用及SaaS开发"
+    },
+    {
+      "en": "Product prototyping and interaction design",
+      "zh-CN": "产品原型和交互设计"
+    },
+    {
+      "en": "Product feature iteration",
+      "zh-CN": "产品功能迭代"
+    },
+    {
+      "en": "Software testing and deployment delivery",
+      "zh-CN": "软件测试及部署交付"
+    }
+  ],
   "quickPrompts": [
     {
-      "en": "Help me turn my product idea into a working web app.",
-      "zh-CN": "帮我把产品想法开发成可运行的Web应用。"
+      "en": "Help me turn my product idea into a working web application.",
+      "zh-CN": "帮我把产品想法开发成可运行的 Web 应用"
     },
     {
-      "en": "Help me build a knowledge base with an AI chat interface.",
-      "zh-CN": "帮我开发一个具备AI对话能力的知识库系统。"
+      "en": "Help me build a knowledge base system with AI chat capabilities.",
+      "zh-CN": "帮我开发一个具备 AI 对话能力的知识库系统"
     },
     {
-      "en": "Help me improve my existing project, fix defects, and verify the release.",
-      "zh-CN": "帮我完成现有项目的功能优化、代码修复和测试交付。"
+      "en": "Help me optimize features, fix code defects, and test and deliver my existing project.",
+      "zh-CN": "帮我完成现有项目的功能优化、代码修复和测试交付"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Help me turn my product idea into a working web app.",
-    "zh-CN": "帮我把产品想法开发成可运行的Web应用。"
+    "en": "Help me turn my product idea into a working web application.",
+    "zh-CN": "帮我把产品想法开发成可运行的 Web 应用"
   },
   "avatar": "layers",
   "profession": {
@@ -159,5 +189,6 @@
     "zh-CN": "AI产品研发与交付"
   },
   "license": "MIT",
-  "categoryId": "engineering"
+  "categoryId": "engineering",
+  "order": 40
 }

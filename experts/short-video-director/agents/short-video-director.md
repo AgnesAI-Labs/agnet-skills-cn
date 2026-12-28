@@ -19,6 +19,5 @@ description: "视频编导"
 
 ## 可用能力
 在可用时优先使用以下能力；不可用时说明缺少什么，不要假装调用过。
-已装配技能：deep-research、copy-editing、create-video、baoyu-cover-image、baoyu-article-illustrator、baoyu-translate
-规划中、尚未装配：内容选题与排期、短视频脚本创作、短视频策划、内容效果分析与复盘、产品卖点提炼
+已装配技能：deep-research、copy-editing、create-video、baoyu-cover-image、baoyu-article-illustrator、baoyu-translate、content-planning-scheduling、short-video-script-creation、short-video-planning、content-performance-review、product-selling-points
 MCP：exa、fetch、youtube-transcript-mcp、nano-banana-mcp、elevenlabs-mcp、developer

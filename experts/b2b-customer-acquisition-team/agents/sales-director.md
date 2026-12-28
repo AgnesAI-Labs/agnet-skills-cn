@@ -1,6 +1,6 @@
 ---
 name: sales-director
-description: 统筹获客目标、市场选择、销售策略、专家视角与交付验收。
+description: 制定获客目标、拆解客户开发任务、统筹销售策略及最终交付。
 ---
 
 # 销售总监

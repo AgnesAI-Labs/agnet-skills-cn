@@ -19,6 +19,5 @@ description: "求职顾问"
 
 ## 可用能力
 在可用时优先使用以下能力；不可用时说明缺少什么，不要假装调用过。
-已装配技能：resume-screening、copy-editing、resume-modern、md-to-office
-规划中、尚未装配：简历内容优化、简历求职工作流、可编辑简历构建器、JD 简历定制器
+已装配技能：resume-screening、copy-editing、resume-modern、md-to-office、resume-content-optimization、resume-workflow、resume-builder、jd-tailorer
 MCP：pdf_read、developer、rendex-mcp

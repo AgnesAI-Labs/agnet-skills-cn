@@ -1,6 +1,6 @@
 ---
 name: sales-conversion-expert
-description: 小微企业增长团队客户开发与销售转化专家，负责潜客开发、销售沟通、商机跟进与复购。
+description: 负责销售话术、客户沟通、跟进策略、成交转化及复购。
 ---
 
 # 客户开发与销售转化专家

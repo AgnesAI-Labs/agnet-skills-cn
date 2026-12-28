@@ -1,6 +1,6 @@
 ---
 name: market-research-analyst
-description: 核验目标市场、企业主体、采购信号和竞争情报。
+description: 研究目标行业、ICP客户画像、企业背景、客户需求及竞争情报。
 ---
 
 # 市场研究分析师

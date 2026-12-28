@@ -1,6 +1,6 @@
 {
   "name": "short-video-director",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "expertType": "agent",
   "agentName": "short-video-director",
@@ -21,39 +21,43 @@
   },
   "categoryId": "content",
   "categoryLabel": {
-    "en": "content",
+    "en": "Content",
     "zh-CN": "内容创作"
   },
   "featured": true,
-  "order": 11,
+  "order": 20,
   "avatar": "clapperboard",
   "tags": [
     {
-      "en": "短视频策划",
+      "en": "Video Planning",
       "zh-CN": "短视频策划"
     },
     {
-      "en": "脚本创作",
+      "en": "Scriptwriting",
       "zh-CN": "脚本创作"
     },
     {
-      "en": "分镜设计",
+      "en": "Storyboarding",
       "zh-CN": "分镜设计"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Help me with a video director task.",
-      "zh-CN": "帮我完成一项短视频编导相关的任务。"
+      "en": "Write a 60-second short-video script with an opening hook, spoken lines, shot list, and filming notes.",
+      "zh-CN": "帮我写一条 60 秒短视频完整脚本，包含前 3 秒开场钩子、口播文案、分镜画面和拍摄说明。"
     },
     {
-      "en": "Ask me a few questions first, then give me an actionable plan.",
-      "zh-CN": "先问我几个问题，再给出可执行的方案。"
+      "en": "Plan a 2-week short-video topic series and publishing schedule for my brand or personal IP.",
+      "zh-CN": "帮我为品牌或个人 IP 策划两周的短视频选题系列、内容结构与发布排期。"
+    },
+    {
+      "en": "Break down a reference short video's pacing and hook, and adapt it into a shootable script for my product.",
+      "zh-CN": "帮我拆解一条参考短视频的节奏与钩子特点，并改编为适合我产品的可拍摄脚本与分镜方案。"
     }
   ],
   "defaultInitPrompt": {
-    "en": "Help me with a video director task.",
-    "zh-CN": "帮我完成一项短视频编导相关的任务。"
+    "en": "Write a 60-second short-video script with an opening hook, spoken lines, shot list, and filming notes.",
+    "zh-CN": "帮我写一条 60 秒短视频完整脚本，包含前 3 秒开场钩子、口播文案、分镜画面和拍摄说明。"
   },
   "mcps": [
     "exa",

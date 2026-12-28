@@ -1,6 +1,6 @@
 ---
 name: acquisition-strategist
-description: 小微企业增长团队营销获客专家，负责营销目标、渠道、活动、推荐裂变与回报测算。
+description: 制定营销渠道、推广策略、营销活动及流量增长方案。
 ---
 
 # 营销获客专家
