@@ -8,13 +8,13 @@
 
 ## 团队成员
 
-| 专家 | 角色 | 角色文件 | 头像图标 |
+| 专家 | 角色 | 角色文件 | 头像（内置回退图标 / COS 源图） |
 |---|---|---|---|
-| 经营增长主管（团长） | growth-team-lead | agents/growth-team-lead.md | sparkles |
-| 市场研究分析师 | market-research-analyst | agents/market-research-analyst.md | search |
-| 营销获客专家 | acquisition-strategist | agents/acquisition-strategist.md | globe |
-| 客户开发与销售转化专家 | sales-conversion-expert | agents/sales-conversion-expert.md | message-square |
-| 数据分析师 | data-analysis-specialist | agents/data-analysis-specialist.md | activity |
+| 经营增长主管（团长） | growth-team-lead | agents/growth-team-lead.md | sparkles / avatars/growth-team-lead.png |
+| 市场研究分析师 | market-research-analyst | agents/market-research-analyst.md | search / avatars/market-research-analyst.png |
+| 营销获客专家 | acquisition-strategist | agents/acquisition-strategist.md | globe / avatars/acquisition-strategist.png |
+| 客户开发与销售转化专家 | sales-conversion-expert | agents/sales-conversion-expert.md | message-square / avatars/sales-conversion-expert.png |
+| 数据分析师 | data-analysis-specialist | agents/data-analysis-specialist.md | activity / avatars/data-analysis-specialist.png |
 
 ## 包内 Skill（26 个）
 
@@ -34,7 +34,7 @@
 - `workflow.md`：任务登记、角色入口、Skill 使用、A–F 场景路线、最终输出格式（固定多视角分节标题）与验收要求。
 - `settings.json`：多视角执行规格；必填 `mode` / `allowSubagents` / `allowParallel` / `maxConcurrency` / `maxSubagents`，可选 `allowNestedSubagents: false` 与保留字段 `maxRounds`、`timeoutMs`、`maxRetries`、`budget`（本期仅校验与展示，暂不参与执行）。
 - `.mcp.json`：可选 MCP 声明，目前无专用服务。
-- `avatars/`：团队与成员头像原图（512×512）；`plugin.json` 使用 AGH 内置图标名，包内相对路径不会被渲染。
+- `avatars/`：团队（`team.png`）与成员头像原图（512×512），仅保留在仓库作为新 COS 桶上传源，不打进 ZIP；`plugin.json` 保持 AGH 内置图标名作为回退，线上清单由文档站写入新 COS 桶头像 URL。
 - `skills/`：26 个 Skill 的完整文件（`AGH-SKILL.json` 安装时自动生成，不要随包分发）。
 
 ## 约束
@@ -46,4 +46,4 @@
 
 ## 打包
 
-ZIP 根目录直接放上述文件与目录（不套外层文件夹）。
+ZIP 根目录直接放上述文件与目录（不套外层文件夹），其中 `avatars/` 仅作新 COS 桶上传源，打包时自动排除、不打进 ZIP。

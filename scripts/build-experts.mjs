@@ -11,7 +11,7 @@ import zlib from "node:zlib";
  *
  * 入口是 experts/<team-id>/plugin.json，目录内其余文件按包根目录原样收进 ZIP：
  *   plugin.json（可声明 extra 展示字段，见下）、agents/*.md、workflow.md、settings.json、
- *   可选 .mcp.json / README.md / LICENSE / NOTICE / avatars 等。
+ *   可选 .mcp.json / README.md / LICENSE / NOTICE 等（avatars/ 保留在仓库作为新 COS 桶上传源，不打进 ZIP）。
  *
  * 技能两种来源（可同时存在，重名报错）：
  *   1. plugin.json 的 `skills: ["skill-name"]`：按名字引用仓库根目录的技能目录，
@@ -663,7 +663,7 @@ function collectTeamFiles(teamId, teamDir) {
     for (const child of children) {
       if (SKIPPED_NAMES.has(child.name)) continue;
       const rel = relDir ? `${relDir}/${child.name}` : child.name;
-      if (rel === "plugin.json" || rel === "skills") continue;
+      if (rel === "plugin.json" || rel === "skills" || rel === "avatars") continue;
       const abs = path.join(absDir, child.name);
       if (child.isSymbolicLink()) {
         record(teamId, `symlink not allowed in team directory: ${rel}`);
