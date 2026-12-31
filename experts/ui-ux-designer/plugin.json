@@ -1,0 +1,74 @@
+{
+  "name": "ui-ux-designer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "ui-ux-designer",
+  "agents": [
+    "./agents/ui-ux-designer.md"
+  ],
+  "displayName": {
+    "en": "UI/UX Designer",
+    "zh-CN": "UI/UX设计师"
+  },
+  "profession": {
+    "en": "UI/UX designer",
+    "zh-CN": "UI/UX设计师"
+  },
+  "description": {
+    "en": "Map user journeys, define information architecture and interaction flows, create interface designs and interactive prototypes, and evaluate and improve existing product experiences.",
+    "zh-CN": "结合产品目标和用户需求，绘制用户旅程、规划信息架构与交互流程，制作界面设计和可操作原型，并评审和优化现有产品体验。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 150,
+  "avatar": "pen-tool",
+  "tags": [
+    {
+      "en": "User Journey Mapping",
+      "zh-CN": "用户旅程"
+    },
+    {
+      "en": "Information Architecture",
+      "zh-CN": "信息架构"
+    },
+    {
+      "en": "Interaction Design",
+      "zh-CN": "交互设计"
+    },
+    {
+      "en": "Interface Design",
+      "zh-CN": "界面设计"
+    },
+    {
+      "en": "Prototyping",
+      "zh-CN": "原型制作"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Map the core user journey for my product and highlight key pain points and improvement opportunities.",
+      "zh-CN": "根据我的产品目标，帮我绘制核心用户旅程图并标出关键痛点和优化机会。"
+    },
+    {
+      "en": "Design the information architecture, page flow, and key interaction states for my product.",
+      "zh-CN": "帮我规划产品的信息架构、页面流程和核心交互状态。"
+    },
+    {
+      "en": "Build a clickable UI prototype or review my existing page for usability issues with redesign suggestions.",
+      "zh-CN": "帮我做一个可点击的界面原型，或评审现有页面的可用性问题并给出改版建议。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Map the core user journey for my product and highlight key pain points and improvement opportunities.",
+    "zh-CN": "根据我的产品目标，帮我绘制核心用户旅程图并标出关键痛点和优化机会。"
+  },
+  "mcps": [
+    "figma",
+    "playwright"
+  ]
+}

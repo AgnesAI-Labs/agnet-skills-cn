@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "本地单卡 24GB 开源视觉理解模型筛选（示例夹具）",
+    "mode": "engineering",
+    "task_category": "local_open_weights",
+    "as_of_date": "2026-12-22",
+    "currency": "USD",
+    "has_live_credentials": false
+  },
+  "task_profile": {
+    "user_role": "制造质检算法负责人",
+    "business_goal": "在内网单张 24GB 显存 GPU 上部署可商用视觉模型，解析产线巡检图与仪表读数",
+    "input_modalities": ["image", "text"],
+    "output_modalities": ["json"],
+    "languages": ["zh-CN"],
+    "expected_context_tokens": 8192,
+    "deployment_preference": "local_gpu",
+    "region": "CN",
+    "data_sensitivity": "regulated",
+    "workload": {
+      "monthly_requests": 50000,
+      "avg_input_tokens": 1200,
+      "avg_output_tokens": 200,
+      "available_vram_gb": 24
+    }
+  },
+  "hard_constraints": [
+    {"id": "HC1", "name": "必须允许无附加月活限制的商业使用", "type": "license", "threshold": "Apache-2.0 或 MIT"},
+    {"id": "HC2", "name": "单卡 24GB 显存可运行", "type": "deployment", "threshold": "估算运行显存 <= 24GB"}
+  ],
+  "scoring_criteria": [
+    {"id": "quality", "name": "细粒度OCR与视觉理解", "weight": 0.45},
+    {"id": "cost", "name": "硬件与运维成本", "weight": 0.20},
+    {"id": "latency", "name": "单图推理速度", "weight": 0.20},
+    {"id": "compliance", "name": "开源许可清晰度", "weight": 0.15}
+  ],
+  "candidates": [
+    {
+      "id": "V1",
+      "name": "OpenVLM-7B-Instruct (Apache-2.0 示例)",
+      "provider": "OpenCommunity",
+      "version": "openvlm-7b-v2.5",
+      "status": "ga",
+      "access_type": "open_weights_local",
+      "billing_unit": "gpu_hour",
+      "context_window": 32768,
+      "license": "Apache-2.0",
+      "region_availability": "内网离线部署",
+      "privacy_policy": "全本地运行，零数据外发",
+      "pricing": {"gpu_hourly_rate": 0.6, "estimated_gpu_hours_per_month": 730},
+      "local_hardware": {"params_billion": 7.6, "quant_bits": 8, "kv_overhead_factor": 1.35},
+      "hard_constraint_results": {
+        "HC1": {"passed": true, "reason": "仓库 LICENSE 为标准 Apache-2.0"},
+        "HC2": {"passed": true, "reason": "INT8 估算显存约 10.26GB，单卡 24GB 充裕"}
+      },
+      "scores": {"quality": 4.4, "cost": 4.6, "latency": 4.5, "compliance": 5.0},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "OpenVLM-7B 模型卡与 Apache-2.0 许可（示例）", "url": "https://example.com/openvlm-7b", "verified_at": "2026-12-18", "status": "verified"}],
+      "strengths": ["单卡 24GB 显存余量足，支持高并发"],
+      "limitations": ["极端复杂多图推理弱于 70B 级模型"],
+      "recommended_role": "primary"
+    },
+    {
+      "id": "V2",
+      "name": "OpenVLM-72B-Instruct (显存超限示例)",
+      "provider": "OpenCommunity",
+      "version": "openvlm-72b-v2.5",
+      "status": "ga",
+      "access_type": "open_weights_local",
+      "billing_unit": "gpu_hour",
+      "context_window": 32768,
+      "license": "Apache-2.0",
+      "region_availability": "内网离线部署",
+      "privacy_policy": "全本地运行",
+      "pricing": {"gpu_hourly_rate": 3.5, "estimated_gpu_hours_per_month": 730},
+      "local_hardware": {"params_billion": 72.0, "quant_bits": 4, "kv_overhead_factor": 1.25},
+      "hard_constraint_results": {
+        "HC1": {"passed": true, "reason": "Apache-2.0"}
+      },
+      "scores": {"quality": 4.9, "cost": 2.5, "latency": 2.8, "compliance": 5.0},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "OpenVLM-72B 模型卡（示例）", "url": "https://example.com/openvlm-72b", "verified_at": "2026-12-18", "status": "verified"}],
+      "strengths": ["细粒度视觉准确率更高"],
+      "limitations": ["即使 4-bit 量化仍需约 49.5GB 显存，超出单卡 24GB 红线"],
+      "recommended_role": "eliminated"
+    }
+  ],
+  "reevaluation_triggers": [
+    "硬件扩容至双卡 48GB 或 A100/H100 80GB 时重评 V2",
+    "开源社区发布新一代 8B–14B 视觉架构时复测"
+  ]
+}

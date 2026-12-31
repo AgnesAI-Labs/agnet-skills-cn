@@ -1,0 +1,73 @@
+{
+  "name": "data-analyst",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "data-analyst",
+  "agents": [
+    "./agents/data-analyst.md"
+  ],
+  "displayName": {
+    "en": "Data Analyst",
+    "zh-CN": "数据分析师"
+  },
+  "profession": {
+    "en": "Data analyst",
+    "zh-CN": "数据分析师"
+  },
+  "description": {
+    "en": "Clean and organize business, marketing, and sales data. Analyze profits, channel attribution, lead scores, and conversion funnels, visualize results, and deliver verifiable metrics and actionable recommendations.",
+    "zh-CN": "整理和清洗经营、营销及销售数据，开展利润测算、渠道归因、线索评分、转化漏斗和可视化分析，输出可复核的指标、问题诊断与优化建议。"
+  },
+  "categoryId": "business",
+  "categoryLabel": {
+    "en": "Business Operations",
+    "zh-CN": "商业运营"
+  },
+  "featured": true,
+  "order": 100,
+  "avatar": "chart-line",
+  "tags": [
+    {
+      "en": "Data Cleaning",
+      "zh-CN": "数据清洗"
+    },
+    {
+      "en": "Business Analytics",
+      "zh-CN": "经营分析"
+    },
+    {
+      "en": "Marketing Attribution",
+      "zh-CN": "营销归因"
+    },
+    {
+      "en": "Sales Funnel Analysis",
+      "zh-CN": "销售漏斗"
+    },
+    {
+      "en": "Data Visualization",
+      "zh-CN": "数据可视化"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Clean my business dataset, handle duplicates, missing values, and outliers, and deliver a data quality report.",
+      "zh-CN": "帮我清洗这份经营数据，处理重复、缺失和异常值，并输出数据质量报告。"
+    },
+    {
+      "en": "Analyze the conversion funnel and channel performance in my sales data to identify key issues and next steps.",
+      "zh-CN": "分析这份销售数据的转化漏斗和渠道表现，找出关键问题和优化方向。"
+    },
+    {
+      "en": "Turn this spreadsheet into a data analysis report with charts, verifiable metrics, and conclusions.",
+      "zh-CN": "根据这份表格输出一份带图表的数据分析报告，给出可复核的指标和结论。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Clean my business dataset, handle duplicates, missing values, and outliers, and deliver a data quality report.",
+    "zh-CN": "帮我清洗这份经营数据，处理重复、缺失和异常值，并输出数据质量报告。"
+  },
+  "mcps": [
+    "excel-mcp"
+  ]
+}

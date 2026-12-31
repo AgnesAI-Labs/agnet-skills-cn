@@ -1,0 +1,74 @@
+{
+  "name": "ai-solutions-architect",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "ai-solutions-architect",
+  "agents": [
+    "./agents/ai-solutions-architect.md"
+  ],
+  "displayName": {
+    "en": "AI Solutions Architect",
+    "zh-CN": "AI解决方案架构师"
+  },
+  "profession": {
+    "en": "AI solutions architect",
+    "zh-CN": "AI解决方案架构师"
+  },
+  "description": {
+    "en": "Select AI models and design application architectures, agent workflows, and knowledge base solutions around your business needs and technical constraints. Evaluate costs, reliability, and integration risks to deliver practical technical plans.",
+    "zh-CN": "结合业务需求和技术约束完成AI模型选型、应用架构、Agent工作流及知识库方案设计，评估成本、可靠性与集成风险，提供可实施技术方案。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 160,
+  "avatar": "brain",
+  "tags": [
+    {
+      "en": "AI Model Selection",
+      "zh-CN": "AI模型选型"
+    },
+    {
+      "en": "Solution Architecture",
+      "zh-CN": "技术架构"
+    },
+    {
+      "en": "Agent Design",
+      "zh-CN": "Agent设计"
+    },
+    {
+      "en": "RAG Knowledge Bases",
+      "zh-CN": "RAG知识库"
+    },
+    {
+      "en": "Cost Estimation",
+      "zh-CN": "成本测算"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Recommend an AI model and design the technical architecture for my use case within my constraints.",
+      "zh-CN": "根据我的业务需求和技术约束，帮我完成 AI 模型选型与技术架构方案设计。"
+    },
+    {
+      "en": "Design an agent workflow and RAG knowledge base solution, explaining key components and trade-offs.",
+      "zh-CN": "帮我设计一套 Agent 工作流和 RAG 知识库方案，并说明关键组件与选型理由。"
+    },
+    {
+      "en": "Estimate the inference and deployment cost of this AI application and assess reliability and integration risks.",
+      "zh-CN": "帮我测算这套 AI 应用的调用与部署成本，并评估可靠性和集成风险。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Recommend an AI model and design the technical architecture for my use case within my constraints.",
+    "zh-CN": "根据我的业务需求和技术约束，帮我完成 AI 模型选型与技术架构方案设计。"
+  },
+  "mcps": [
+    "context7",
+    "exa"
+  ]
+}

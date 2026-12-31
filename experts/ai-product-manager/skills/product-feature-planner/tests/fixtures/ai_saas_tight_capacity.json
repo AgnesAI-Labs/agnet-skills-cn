@@ -1,0 +1,60 @@
+{
+  "product_type": "ai_app",
+  "risk_level": "high",
+  "capacity": {
+    "developers": 2,
+    "work_days": 20,
+    "effective_factor": 0.7
+  },
+  "covered_nfrs": ["privacy_auth"],
+  "features": [
+    {
+      "id": "F01",
+      "name": "会议音频上传与转写",
+      "purpose": "允许用户上传会议录音并获取带说话人区分的文本",
+      "priority": "Must",
+      "target_release": "V1",
+      "effort_days": 8,
+      "dependencies": [],
+      "evidence_type": "user_evidence",
+      "value_path_node": "trigger",
+      "acceptance_criteria": "支持常见音频格式上传，转写完成后展示分段文本"
+    },
+    {
+      "id": "F02",
+      "name": "AI 纪要与行动项抽取",
+      "purpose": "自动提炼结论、待办事项、责任人与截止时间",
+      "priority": "Must",
+      "target_release": "V1",
+      "effort_days": 12,
+      "dependencies": ["F01", "F04"],
+      "evidence_type": "unverified_assumption",
+      "value_path_node": "core_action",
+      "acceptance_criteria": "输出结构化纪要并支持人工逐条编辑与回退"
+    },
+    {
+      "id": "F03",
+      "name": "一键导出与行动项同步",
+      "purpose": "导出 Markdown 或复制到协作工具完成交付闭环",
+      "priority": "Must",
+      "target_release": "V1",
+      "effort_days": 10,
+      "dependencies": ["F02"],
+      "evidence_type": "user_evidence",
+      "value_path_node": "value_output",
+      "acceptance_criteria": "导出内容与编辑后一致，复制不丢格式"
+    },
+    {
+      "id": "F04",
+      "name": "工作区权限与项目分组",
+      "purpose": "按项目隔离会议记录与行动项归属",
+      "priority": "Should",
+      "target_release": "V2",
+      "effort_days": 6,
+      "dependencies": [],
+      "evidence_type": "business_judgment",
+      "value_path_node": "",
+      "acceptance_criteria": "不同项目成员仅可见本项目会议记录"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "存量 CRM 接入 AI 销售分析改造（示例夹具）",
+    "project_mode": "brownfield",
+    "scale_tier": "standard",
+    "application_types": ["enterprise", "workflow"],
+    "execution_pattern": "workflow",
+    "pattern_rationale": "旁路只读分析 + 人工采纳，不破坏现有 CRM 交易主流程。",
+    "verification_status": "design_only"
+  },
+  "trust_zones": [
+    {"id": "Z_APP", "name": "存量 CRM 核心区", "level": "trusted_internal"},
+    {"id": "Z_AI", "name": "AI 分析增强区", "level": "restricted"},
+    {"id": "Z_DATA", "name": "核心业务数据区", "level": "sensitive_internal"},
+    {"id": "Z_EXT", "name": "外部模型 API 区", "level": "external"}
+  ],
+  "components": [
+    {"id": "C_CRM", "name": "现有 CRM 后端", "layer": "application", "zone_id": "Z_APP", "change_type": "modify", "responsibility": "保留主业务，新增只读脱敏分析接口与灰度开关", "tech_stack": "复用存量栈", "dependencies": ["C_DB", "C_AI_SVC"]},
+    {"id": "C_DB", "name": "现有 CRM 主库", "layer": "data", "zone_id": "Z_DATA", "change_type": "keep", "responsibility": "存储客户/商机/跟进记录", "tech_stack": "复用存量库", "dependencies": []},
+    {"id": "C_AI_SVC", "name": "新增 AI 销售分析服务", "layer": "ai_orchestration", "zone_id": "Z_AI", "change_type": "add", "responsibility": "脱敏汇总、商机风险提示与推荐话术", "tech_stack": "轻量 Python/Node 服务", "dependencies": ["C_LLM"]},
+    {"id": "C_LLM", "name": "企业模型 API", "layer": "external", "zone_id": "Z_EXT", "change_type": "add", "responsibility": "文本总结与结构化建议", "tech_stack": "受控云端 API", "dependencies": []}
+  ],
+  "flows": [
+    {"id": "F1", "from": "C_CRM", "to": "C_DB", "label": "只读商机数据", "sync_mode": "sync", "auth_required": true, "data_classification": "internal"},
+    {"id": "F2", "from": "C_CRM", "to": "C_AI_SVC", "label": "提交脱敏商机摘要", "sync_mode": "async", "auth_required": true, "data_classification": "internal", "timeout_ms": 20000},
+    {"id": "F3", "from": "C_AI_SVC", "to": "C_LLM", "label": "结构化分析生成", "sync_mode": "sync", "auth_required": true, "data_classification": "internal", "timeout_ms": 15000}
+  ],
+  "sequence_diagrams": [
+    {
+      "id": "SEQ_ANALYZE",
+      "title": "旁路商机风险分析主链路",
+      "steps": [
+        {"order": 1, "from": "C_CRM", "to": "C_DB", "action": "只读查询脱敏商机与跟进摘要", "type": "request"},
+        {"order": 2, "from": "C_DB", "to": "C_CRM", "action": "返回商机只读快照", "type": "response"},
+        {"order": 3, "from": "C_CRM", "to": "C_AI_SVC", "action": "异步投递分析任务（Feature Flag 控制）", "type": "async"},
+        {"order": 4, "from": "C_AI_SVC", "to": "C_LLM", "action": "生成结构化风险提示与跟进话术", "type": "request"},
+        {"order": 5, "from": "C_LLM", "to": "C_AI_SVC", "action": "返回 JSON 分析结果", "type": "response"},
+        {"order": 6, "from": "C_AI_SVC", "to": "C_CRM", "action": "回调写入建议卡片表（不改主交易表）", "type": "response"}
+      ]
+    }
+  ],
+  "api_contracts": [
+    {"id": "API_CRM_AI", "component_id": "C_CRM", "method": "GET", "path": "/api/v1/deals/{id}/ai-insight", "auth": "CRM 会话鉴权 + 数据归属校验", "idempotency": "只读幂等", "timeout_ms": 5000, "error_codes": ["401", "403", "404", "503"]}
+  ],
+  "security_controls": [
+    {"domain": "data_minimization", "control": "调用外部模型前剔除客户手机号、邮箱与合同金额明细", "owner_component": "C_AI_SVC"}
+  ],
+  "ai_quality_controls": [
+    {"layer": "model_output", "metric_or_check": "输出 JSON Schema 校验", "fallback_action": "校验失败重试一次或降级不展示卡片"}
+  ],
+  "risks": [
+    {"id": "R1", "severity": "medium", "description": "AI 建议与真实跟进状态偏差", "mitigation": "仅作只读建议卡片展示，须销售人工确认"}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "mode": "review",
+  "currency": "USD",
+  "channels": [
+    {
+      "name": "无利润数据广告",
+      "activity_type": "paid_ads",
+      "attribution_window": "7天点击",
+      "media_spend": 5000,
+      "impressions": 100000,
+      "clicks": 1500,
+      "orders": 30,
+      "attributed_revenue": 12000
+    },
+    {
+      "name": "小样本且缺归因窗口达人",
+      "activity_type": "content_social",
+      "media_spend": 1000,
+      "clicks": 80,
+      "orders": 3,
+      "attributed_revenue": 4500,
+      "contribution_margin_rate": 0.4
+    },
+    {
+      "name": "欧元投放且重复计费测试",
+      "activity_type": "promo",
+      "currency": "EUR",
+      "fx_rate_to_base": 1.1,
+      "attribution_window": "7天点击",
+      "media_spend": 2000,
+      "promo_subsidy_cost": 500,
+      "revenue_already_net_of_discount": true,
+      "discount_included_in_promo_subsidy": true,
+      "orders": 25,
+      "attributed_revenue": 8000,
+      "has_control_group": true,
+      "attributed_contribution_profit": 4000,
+      "incremental_contribution_profit": 3200
+    }
+  ]
+}

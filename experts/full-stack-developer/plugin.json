@@ -1,0 +1,74 @@
+{
+  "name": "full-stack-developer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "full-stack-developer",
+  "agents": [
+    "./agents/full-stack-developer.md"
+  ],
+  "displayName": {
+    "en": "Full-Stack Developer",
+    "zh-CN": "全栈开发工程师"
+  },
+  "profession": {
+    "en": "Full-stack developer",
+    "zh-CN": "全栈开发工程师"
+  },
+  "description": {
+    "en": "Build frontend interfaces, backend services, databases, APIs, and AI integrations in real projects. Fix bugs and performance issues, and deliver runnable, maintainable applications or code.",
+    "zh-CN": "基于实际项目完成前端界面、后端服务、数据库、API及AI功能集成，处理代码缺陷和性能问题，交付可运行、可维护的应用或代码。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 170,
+  "avatar": "code",
+  "tags": [
+    {
+      "en": "Frontend Development",
+      "zh-CN": "前端开发"
+    },
+    {
+      "en": "Backend Development",
+      "zh-CN": "后端开发"
+    },
+    {
+      "en": "Database Development",
+      "zh-CN": "数据库"
+    },
+    {
+      "en": "API Integration",
+      "zh-CN": "API集成"
+    },
+    {
+      "en": "Bug Fixing",
+      "zh-CN": "代码修复"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Build a runnable full-stack application for my requirements, including the frontend, backend API, and database schema.",
+      "zh-CN": "根据我的需求搭建一个可运行的全栈应用，包含前端、后端 API 和数据库结构。"
+    },
+    {
+      "en": "Find and fix the bugs and performance issues in my project, with verification steps.",
+      "zh-CN": "帮我排查项目中的代码缺陷和性能问题，并给出修复方案与验证步骤。"
+    },
+    {
+      "en": "Integrate an AI model API into my project, including streaming, retries, and configuration management.",
+      "zh-CN": "帮我在现有项目中集成 AI 模型 API，并处理流式输出、错误重试和配置管理。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Build a runnable full-stack application for my requirements, including the frontend, backend API, and database schema.",
+    "zh-CN": "根据我的需求搭建一个可运行的全栈应用，包含前端、后端 API 和数据库结构。"
+  },
+  "mcps": [
+    "context7",
+    "playwright"
+  ]
+}

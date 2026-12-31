@@ -1,0 +1,50 @@
+{
+  "mode": "retail_rfm",
+  "as_of_date": "2026-12-20",
+  "gross_margin_rate": 0.45,
+  "orders": [
+    {
+      "customer_id": "C01",
+      "order_date": "2026-09-20",
+      "net_amount": 260,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C01",
+      "order_date": "2026-10-25",
+      "net_amount": 280,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C01",
+      "order_date": "2026-12-01",
+      "net_amount": 310,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C02",
+      "order_date": "2026-09-10",
+      "net_amount": 400,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C02",
+      "order_date": "2026-10-12",
+      "net_amount": 420,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C03",
+      "order_date": "2026-12-10",
+      "net_amount": 150,
+      "marketing_opt_in": true
+    },
+    {
+      "customer_id": "C04",
+      "order_date": "2026-08-01",
+      "net_amount": 180,
+      "marketing_opt_in": true,
+      "unsubscribed": true
+    }
+  ]
+}

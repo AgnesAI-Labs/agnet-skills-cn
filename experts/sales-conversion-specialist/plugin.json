@@ -1,0 +1,74 @@
+{
+  "name": "sales-conversion-specialist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "sales-conversion-specialist",
+  "agents": [
+    "./agents/sales-conversion-specialist.md"
+  ],
+  "displayName": {
+    "en": "Sales Development Specialist",
+    "zh-CN": "客户开发与销售转化专家"
+  },
+  "profession": {
+    "en": "Sales development specialist",
+    "zh-CN": "销售开发与转化顾问"
+  },
+  "description": {
+    "en": "Turn qualified prospects into long-term customers with actionable plans for prospecting, company verification, personalized outreach, sales conversations, follow-ups, and repeat purchases.",
+    "zh-CN": "从目标客户筛选、企业核验到个性化开发信、商务沟通、跟进和复购，制定可执行的客户开发与转化方案，帮助销售人员推进商机和长期客户经营。"
+  },
+  "categoryId": "growth",
+  "categoryLabel": {
+    "en": "Sales & Acquisition",
+    "zh-CN": "销售获客"
+  },
+  "featured": true,
+  "order": 110,
+  "avatar": "send",
+  "tags": [
+    {
+      "en": "Prospecting",
+      "zh-CN": "潜客开发"
+    },
+    {
+      "en": "Sales Outreach",
+      "zh-CN": "开发信撰写"
+    },
+    {
+      "en": "Sales Conversion",
+      "zh-CN": "销售转化"
+    },
+    {
+      "en": "Customer Follow-up",
+      "zh-CN": "客户跟进"
+    },
+    {
+      "en": "Retention & Repeat Sales",
+      "zh-CN": "留存复购"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Define my ideal customer profile and build an actionable prospecting and follow-up plan.",
+      "zh-CN": "帮我梳理理想客户画像，并制定一份可执行的客户开发与跟进计划。"
+    },
+    {
+      "en": "Write personalized outreach emails and follow-up scripts for my product to improve reply and conversion rates.",
+      "zh-CN": "根据我的产品写一组个性化开发信和跟进话术，帮助提升回复率与转化率。"
+    },
+    {
+      "en": "Analyze where my sales funnel leaks and design a plan to improve retention and repeat purchases.",
+      "zh-CN": "帮我分析销售漏斗中的流失环节，并设计提升客户复购与留存的方案。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Define my ideal customer profile and build an actionable prospecting and follow-up plan.",
+    "zh-CN": "帮我梳理理想客户画像，并制定一份可执行的客户开发与跟进计划。"
+  },
+  "mcps": [
+    "exa",
+    "agentql-mcp"
+  ]
+}

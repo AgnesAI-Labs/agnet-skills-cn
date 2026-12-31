@@ -1,0 +1,73 @@
+{
+  "name": "marketing-acquisition-specialist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "marketing-acquisition-specialist",
+  "agents": [
+    "./agents/marketing-acquisition-specialist.md"
+  ],
+  "displayName": {
+    "en": "Marketing & Acquisition Specialist",
+    "zh-CN": "营销获客专家"
+  },
+  "profession": {
+    "en": "Marketing acquisition strategist",
+    "zh-CN": "营销获客策划师"
+  },
+  "description": {
+    "en": "Build online and offline customer acquisition strategies tailored to your audience, product strengths, and budget. Plan campaigns, channel partnerships, and referral programs, estimate marketing ROI, and optimize conversion strategies.",
+    "zh-CN": "根据目标客群、产品卖点与预算，制定线上线下营销获客方案，策划活动、渠道合作和裂变推广，测算投入产出并优化转化策略。"
+  },
+  "categoryId": "business",
+  "categoryLabel": {
+    "en": "Business Operations",
+    "zh-CN": "商业运营"
+  },
+  "featured": true,
+  "order": 90,
+  "avatar": "target",
+  "tags": [
+    {
+      "en": "Acquisition Strategy",
+      "zh-CN": "获客策划"
+    },
+    {
+      "en": "Channel Marketing",
+      "zh-CN": "渠道营销"
+    },
+    {
+      "en": "Campaign Planning",
+      "zh-CN": "活动策划"
+    },
+    {
+      "en": "Referral Growth",
+      "zh-CN": "裂变增长"
+    },
+    {
+      "en": "Marketing ROI",
+      "zh-CN": "营销ROI"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Build a 90-day marketing and acquisition plan based on my product strengths, target audience, and budget.",
+      "zh-CN": "根据我的产品卖点、目标客群和预算，帮我制定一份 90 天营销获客方案。"
+    },
+    {
+      "en": "Plan an online and offline acquisition campaign for my product, including channel mix, mechanics, and budget.",
+      "zh-CN": "帮我策划一场线上线下结合的获客活动，包含渠道组合、活动机制和预算分配。"
+    },
+    {
+      "en": "Calculate the ROI and customer acquisition cost of my campaign and recommend optimizations.",
+      "zh-CN": "帮我测算这次营销活动的投入产出和获客成本，并给出优化建议。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Build a 90-day marketing and acquisition plan based on my product strengths, target audience, and budget.",
+    "zh-CN": "根据我的产品卖点、目标客群和预算，帮我制定一份 90 天营销获客方案。"
+  },
+  "mcps": [
+    "nano-banana-mcp"
+  ]
+}

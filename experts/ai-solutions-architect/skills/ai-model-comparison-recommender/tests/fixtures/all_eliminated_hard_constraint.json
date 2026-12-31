@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "全部候选不满足硬约束的边界场景（示例夹具）",
+    "mode": "engineering",
+    "task_category": "local_open_weights",
+    "as_of_date": "2026-12-22",
+    "currency": "USD",
+    "has_live_credentials": false
+  },
+  "task_profile": {
+    "user_role": "端侧AI架构师",
+    "business_goal": "在 8GB 显存笔记本本地运行 70B 级多模态推理模型",
+    "input_modalities": ["image", "text"],
+    "output_modalities": ["text"],
+    "deployment_preference": "edge_device",
+    "region": "CN",
+    "data_sensitivity": "regulated",
+    "workload": {"monthly_requests": 5000, "available_vram_gb": 8}
+  },
+  "hard_constraints": [
+    {"id": "HC1", "name": "必须纯离线本地运行", "type": "deployment", "threshold": "不可调用云端 API"},
+    {"id": "HC2", "name": "8GB 显存以内可运行", "type": "deployment", "threshold": "估算显存 <= 8GB"}
+  ],
+  "scoring_criteria": [
+    {"id": "quality", "name": "推理质量", "weight": 0.6},
+    {"id": "cost", "name": "部署成本", "weight": 0.4}
+  ],
+  "candidates": [
+    {
+      "id": "E1",
+      "name": "Cloud-Flagship-X (云端不满足离线约束)",
+      "provider": "Cloud-X",
+      "version": "x-2026-11",
+      "status": "ga",
+      "access_type": "cloud_api",
+      "billing_unit": "per_1m_tokens",
+      "license": "Proprietary API",
+      "pricing": {"input_per_1m": 2.0, "output_per_1m": 8.0},
+      "hard_constraint_results": {"HC1": {"passed": false, "reason": "仅提供云端 API，不支持离线部署"}},
+      "scores": {"quality": 4.9, "cost": 4.0},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "Cloud-X 文档（示例）", "url": "https://example.com/x", "verified_at": "2026-12-20", "status": "verified"}],
+      "recommended_role": "eliminated"
+    },
+    {
+      "id": "E2",
+      "name": "Open-70B-Q4 (显存超8GB红线)",
+      "provider": "OpenCommunity",
+      "version": "open-70b-v2",
+      "status": "ga",
+      "access_type": "open_weights_local",
+      "billing_unit": "free_local",
+      "license": "Apache-2.0",
+      "local_hardware": {"params_billion": 70.0, "quant_bits": 4, "kv_overhead_factor": 1.25},
+      "hard_constraint_results": {"HC1": {"passed": true, "reason": "支持离线"}},
+      "scores": {"quality": 4.6, "cost": 4.5},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "Open-70B 模型卡（示例）", "url": "https://example.com/open70b", "verified_at": "2026-12-20", "status": "verified"}],
+      "recommended_role": "eliminated"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "environment": "prod",
+  "provider": "third-party-proxy",
+  "protocol_type": "vendor_native_rest",
+  "endpoint": {
+    "base_url": "http://proxy.unverified.example/v1",
+    "endpoint_trust": "third_party_compatible",
+    "api_key": "sk-plaintext-should-not-be-here-1234567890",
+    "api_key_env": ""
+  },
+  "model": {
+    "model_id": "text-only-reasoning-model",
+    "context_window": 32000,
+    "max_output_tokens": 4096
+  },
+  "capabilities": {
+    "text_generation": true,
+    "streaming": true,
+    "reasoning": true,
+    "multimodal_image_input": false,
+    "video_generation_async": false
+  },
+  "requested_features": [
+    "text_generation",
+    "streaming",
+    "multimodal_image_input"
+  ],
+  "runtime_parameters": {
+    "temperature": 0.7,
+    "timeout_ms": 30000,
+    "max_retries": 2,
+    "idempotency_supported": false,
+    "stream_terminator": "done_only"
+  },
+  "frontend_exposure": {
+    "server_key_in_frontend": true
+  },
+  "doc_verification": {
+    "official_doc_checked": false
+  }
+}
