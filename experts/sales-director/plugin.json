@@ -1,0 +1,70 @@
+{
+  "name": "sales-director",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "sales-director",
+  "agents": [
+    "./agents/sales-director.md"
+  ],
+  "displayName": {
+    "en": "Sales Director",
+    "zh-CN": "销售总监"
+  },
+  "profession": {
+    "en": "B2B sales strategist",
+    "zh-CN": "B2B销售策略顾问"
+  },
+  "description": {
+    "en": "Develop a B2B acquisition strategy based on your product, target market, and sales resources. Define ideal customer profiles, prospecting plans, sales-stage goals, and key opportunity plans to guide execution and performance reviews.",
+    "zh-CN": "根据产品、目标市场与销售资源制定B2B获客战略，明确理想客户画像、客户开发路径、销售阶段目标和重点商机推进计划，支持团队执行与复盘。"
+  },
+  "categoryId": "growth",
+  "categoryLabel": {
+    "en": "Sales & Acquisition",
+    "zh-CN": "销售获客"
+  },
+  "featured": true,
+  "order": 120,
+  "avatar": "handshake",
+  "tags": [
+    {
+      "en": "Sales Strategy",
+      "zh-CN": "销售策略"
+    },
+    {
+      "en": "ICP Development",
+      "zh-CN": "ICP画像"
+    },
+    {
+      "en": "Acquisition Planning",
+      "zh-CN": "获客规划"
+    },
+    {
+      "en": "Key Accounts",
+      "zh-CN": "重点客户"
+    },
+    {
+      "en": "Sales Management",
+      "zh-CN": "销售管理"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Develop a B2B acquisition strategy and ideal customer profile for my product and target market.",
+      "zh-CN": "根据我的产品和目标市场，帮我制定一份 B2B 获客战略和理想客户画像。"
+    },
+    {
+      "en": "Plan my sales team's stage goals, key opportunity roadmap, and follow-up cadence.",
+      "zh-CN": "帮我规划销售团队的阶段目标、重点商机推进计划和关键跟进节奏。"
+    },
+    {
+      "en": "Set up a sales review process that analyzes pipeline conversion and forecast gaps with concrete improvements.",
+      "zh-CN": "帮我搭建销售复盘机制，分析商机转化与预测偏差，并给出改进动作。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Develop a B2B acquisition strategy and ideal customer profile for my product and target market.",
+    "zh-CN": "根据我的产品和目标市场，帮我制定一份 B2B 获客战略和理想客户画像。"
+  }
+}

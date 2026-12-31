@@ -1,0 +1,82 @@
+{
+  "$schema_note": "S010 user-journey-mapper 标准结构化输入格式（scripts/render_journey_map.py 直接消费）",
+  "meta": {
+    "title": "旅程图主标题（必填）",
+    "subtitle": "副标题或版本说明（可选）",
+    "journey_type": "task | service_lifecycle | b2b_lifecycle | employee",
+    "mode": "as_is | to_be | as_is_to_be",
+    "is_assumption_draft": false,
+    "persona": {
+      "name": "主体/角色名称（必填，单图只放一个核心主视角角色）",
+      "scenario": "具体业务场景（必填）",
+      "goal": "用户期望达成的核心目标（必填）",
+      "scope_start": "旅程起点（必填）",
+      "scope_end": "旅程终点（必填）"
+    },
+    "evidence_sources": [
+      "列出真实资料来源，如：12份新用户访谈记录、2026年Q4客服工单统计；无资料时注明假设版"
+    ],
+    "show_emotion_curve": true,
+    "show_service_blueprint": false
+  },
+  "stages": [
+    {
+      "id": "S1",
+      "name": "阶段名称（建议 <= 12 字）",
+      "moment_of_truth": false,
+      "actors": ["可选（B2B/跨部门协同场景）：该阶段参与协同的角色，如 IT负责人、采购专员"],
+      "user_goal": "该阶段用户的直接意图",
+      "actions": [
+        {
+          "text": "用户在此阶段的具体行为或决策",
+          "evidence_level": "evidence | inference | assumption",
+          "source": "可选：如 访谈#03 / 埋点数据"
+        }
+      ],
+      "touchpoints": ["官网", "注册弹窗", "验证邮件"],
+      "emotion": {
+        "score": 3,
+        "score_note": "仅支持 1~5 正向量表（整数或小数）；无情绪依据时置 null 或省略整个 emotion 对象，严禁编造",
+        "label": "期待但略感繁琐（建议 <= 12 字）",
+        "evidence_level": "evidence | inference | assumption",
+        "quote": "可选：真实用户原话（仅 evidence 允许放真实引语，严禁编造）"
+      },
+      "pain_points": [
+        {
+          "text": "具体痛点、等待、重复操作或跨渠道断点",
+          "severity": "high | medium | low",
+          "breakpoint_type": "wait | handoff | info_gap | rework | channel_gap | other",
+          "evidence_level": "evidence | inference | assumption"
+        }
+      ],
+      "frontstage": ["可选（服务蓝图）：客服/店员/界面前台互动"],
+      "backstage": ["可选（服务蓝图）：后台审核/备货/工单流转动作"],
+      "support_processes": ["可选（服务蓝图）：CRM/库存系统/合规规则"],
+      "opportunities": [
+        {
+          "text": "针对该阶段痛点的具体改进机会",
+          "priority": "P0 | P1 | P2",
+          "metric": "可选：验证指标，如 首次任务完成率"
+        }
+      ],
+      "to_be": {
+        "experience_change": "可选（As-is/To-be）：理想状态下的用户体验变化",
+        "enabling_actions": "可选：需要的前后台改造动作"
+      }
+    }
+  ],
+  "prioritized_opportunities": [
+    {
+      "rank": 1,
+      "stage_ref": "S1",
+      "opportunity": "最高优先级机会点描述",
+      "impact": "high | medium | low",
+      "effort": "low | medium | high",
+      "evidence_level": "evidence | inference | assumption",
+      "metrics": ["体验指标或业务指标"]
+    }
+  ],
+  "validation_questions": [
+    "当 is_assumption_draft 为 true 或存在关键假设时，列出需通过访谈/数据验证的问题"
+  ]
+}

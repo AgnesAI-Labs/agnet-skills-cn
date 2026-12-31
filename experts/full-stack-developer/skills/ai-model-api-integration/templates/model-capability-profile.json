@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "environment": "dev",
+  "provider": "example-provider",
+  "protocol_type": "openai_compatible",
+  "endpoint": {
+    "base_url": "https://api.example.com/v1",
+    "endpoint_trust": "official",
+    "auth_scheme": "bearer_env",
+    "api_key_env": "AI_API_KEY",
+    "region": "",
+    "deployment_name": "",
+    "api_version": ""
+  },
+  "model": {
+    "model_id": "example-chat-model",
+    "model_family": "chat",
+    "context_window": 128000,
+    "max_output_tokens": 8192
+  },
+  "capabilities": {
+    "text_generation": true,
+    "streaming": true,
+    "reasoning": false,
+    "structured_output": true,
+    "tool_calling": true,
+    "multimodal_image_input": false,
+    "multimodal_audio_input": false,
+    "multimodal_video_input": false,
+    "image_generation": false,
+    "video_generation_async": false,
+    "asr": false,
+    "tts": false,
+    "embedding": false,
+    "rerank": false
+  },
+  "requested_features": [
+    "text_generation",
+    "streaming",
+    "structured_output"
+  ],
+  "runtime_parameters": {
+    "temperature": 0.3,
+    "max_tokens": 1024,
+    "timeout_ms": 60000,
+    "max_retries": 2,
+    "idempotency_supported": true,
+    "stream_terminator": "finish_reason_or_done"
+  },
+  "frontend_exposure": {
+    "server_key_in_frontend": false,
+    "streaming_transport": "backend_sse_proxy",
+    "supports_user_cancel": true
+  },
+  "doc_verification": {
+    "official_doc_checked": true,
+    "doc_source_note": "已对照厂商官方文档核对端点、认证头与能力矩阵",
+    "checked_at": "2026-01-01"
+  }
+}

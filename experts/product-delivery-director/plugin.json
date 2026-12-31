@@ -1,0 +1,70 @@
+{
+  "name": "product-delivery-director",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "product-delivery-director",
+  "agents": [
+    "./agents/product-delivery-director.md"
+  ],
+  "displayName": {
+    "en": "Product Delivery Director",
+    "zh-CN": "产研交付总监"
+  },
+  "profession": {
+    "en": "Product delivery director",
+    "zh-CN": "产研交付负责人"
+  },
+  "description": {
+    "en": "Translate product goals into clear project scopes, development tasks, dependencies, priorities, and acceptance criteria. Plan product, design, engineering, and testing work, manage risks, and drive delivery against project goals.",
+    "zh-CN": "将产品目标拆解为清晰的项目范围、研发任务、依赖、优先级和验收标准，协调产品、设计、研发及测试工作，管理风险并推动项目按目标交付。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 130,
+  "avatar": "clipboard-list",
+  "tags": [
+    {
+      "en": "Project Planning",
+      "zh-CN": "项目规划"
+    },
+    {
+      "en": "Task Breakdown",
+      "zh-CN": "任务拆解"
+    },
+    {
+      "en": "Progress Tracking",
+      "zh-CN": "进度管理"
+    },
+    {
+      "en": "Risk Management",
+      "zh-CN": "风险控制"
+    },
+    {
+      "en": "Delivery Acceptance",
+      "zh-CN": "交付验收"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Break my product goal into project scope, engineering tasks, dependencies, and acceptance criteria.",
+      "zh-CN": "帮我把产品目标拆解成项目范围、研发任务、依赖关系和验收标准。"
+    },
+    {
+      "en": "Build a delivery schedule for my project and highlight the critical path, resource gaps, and risks.",
+      "zh-CN": "帮我制定一份研发交付排期，识别关键路径、资源缺口和交付风险。"
+    },
+    {
+      "en": "List the blockers in my current project and prioritize them by impact and urgency.",
+      "zh-CN": "帮我梳理当前项目的阻塞项，按影响和紧急程度排出处理优先级。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Break my product goal into project scope, engineering tasks, dependencies, and acceptance criteria.",
+    "zh-CN": "帮我把产品目标拆解成项目范围、研发任务、依赖关系和验收标准。"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "market-research-analyst",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "market-research-analyst",
+  "agents": [
+    "./agents/market-research-analyst.md"
+  ],
+  "displayName": {
+    "en": "Market Research Analyst",
+    "zh-CN": "市场研究分析师"
+  },
+  "profession": {
+    "en": "Market research analyst",
+    "zh-CN": "市场研究分析师"
+  },
+  "description": {
+    "en": "Research industry trends, market size, customer needs, target companies, and competitors. Uncover evidence-based market opportunities, product positioning, and customer acquisition opportunities to support business decisions.",
+    "zh-CN": "围绕行业趋势、市场规模、用户需求、目标企业和竞争格局开展研究，提炼有依据的市场机会、产品定位与客户开发切入点，支持商业决策。"
+  },
+  "categoryId": "business",
+  "categoryLabel": {
+    "en": "Business Operations",
+    "zh-CN": "商业运营"
+  },
+  "featured": true,
+  "order": 80,
+  "avatar": "telescope",
+  "tags": [
+    {
+      "en": "Industry Research",
+      "zh-CN": "行业研究"
+    },
+    {
+      "en": "Competitive Analysis",
+      "zh-CN": "竞品分析"
+    },
+    {
+      "en": "Customer Research",
+      "zh-CN": "客户研究"
+    },
+    {
+      "en": "Company Research",
+      "zh-CN": "企业调查"
+    },
+    {
+      "en": "Market Opportunities",
+      "zh-CN": "市场机会"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Research the market size, trends, and competitive landscape of my target industry and give me an evidence-based opportunity analysis.",
+      "zh-CN": "帮我研究目标行业的市场规模、趋势和竞争格局，输出有依据的市场机会分析。"
+    },
+    {
+      "en": "Analyze the positioning, pricing, and strengths of our key competitors and identify where we can differentiate.",
+      "zh-CN": "帮我分析几家主要竞争对手的产品定位、定价和优势，找出我们的差异化切入点。"
+    },
+    {
+      "en": "Profile my target customers' needs and buying priorities to guide product positioning and acquisition.",
+      "zh-CN": "帮我梳理目标客户的画像、需求和采购关注点，为产品定位和获客提供依据。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Research the market size, trends, and competitive landscape of my target industry and give me an evidence-based opportunity analysis.",
+    "zh-CN": "帮我研究目标行业的市场规模、趋势和竞争格局，输出有依据的市场机会分析。"
+  },
+  "mcps": [
+    "exa",
+    "agentql-mcp"
+  ]
+}

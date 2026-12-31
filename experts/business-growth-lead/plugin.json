@@ -1,0 +1,70 @@
+{
+  "name": "business-growth-lead",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "business-growth-lead",
+  "agents": [
+    "./agents/business-growth-lead.md"
+  ],
+  "displayName": {
+    "en": "Business Growth Lead",
+    "zh-CN": "经营增长主管"
+  },
+  "profession": {
+    "en": "Business growth consultant",
+    "zh-CN": "经营增长顾问"
+  },
+  "description": {
+    "en": "Analyze your business performance, pinpoint growth bottlenecks, estimate profits, identify market opportunities, and build actionable growth plans to help small businesses and entrepreneurs improve efficiency and profitability.",
+    "zh-CN": "结合业务现状与经营数据，诊断增长瓶颈、测算经营利润、识别市场机会并制定可落地的增长计划，帮助小微企业和创业者提升经营效率及盈利能力。"
+  },
+  "categoryId": "business",
+  "categoryLabel": {
+    "en": "Business Operations",
+    "zh-CN": "商业运营"
+  },
+  "featured": true,
+  "order": 70,
+  "avatar": "trending-up",
+  "tags": [
+    {
+      "en": "Business Diagnostics",
+      "zh-CN": "经营诊断"
+    },
+    {
+      "en": "Growth Planning",
+      "zh-CN": "增长规划"
+    },
+    {
+      "en": "Profit Estimation",
+      "zh-CN": "利润测算"
+    },
+    {
+      "en": "Market Positioning",
+      "zh-CN": "市场定位"
+    },
+    {
+      "en": "Goal Review",
+      "zh-CN": "目标复盘"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Diagnose the growth bottlenecks in my business and turn my current operating data into an actionable growth plan.",
+      "zh-CN": "帮我诊断目前业务的增长瓶颈，并结合现有经营数据给出可落地的增长改善计划。"
+    },
+    {
+      "en": "Estimate my product profit and break-even point from my revenue, costs, and sales volume, and compare pricing options.",
+      "zh-CN": "根据我的收入、成本和销量，帮我测算产品利润与盈亏平衡点，并对比几种定价方案。"
+    },
+    {
+      "en": "Review my progress against this quarter's business goals, explain the gaps, and plan the next priorities.",
+      "zh-CN": "帮我复盘阶段经营目标的完成情况，找出差距原因并制定下一阶段重点动作。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Diagnose the growth bottlenecks in my business and turn my current operating data into an actionable growth plan.",
+    "zh-CN": "帮我诊断目前业务的增长瓶颈，并结合现有经营数据给出可落地的增长改善计划。"
+  }
+}

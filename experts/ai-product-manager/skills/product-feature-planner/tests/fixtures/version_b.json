@@ -1,0 +1,7 @@
+{
+  "label": "Version B (Target Iteration)",
+  "features": [
+    {"id": "F01", "name": "会员等级与权益配置", "purpose": "支持企业级阶梯权益与到期宽限期", "priority": "Must", "target_release": "V1", "effort_days": 9, "dependencies": [], "acceptance_criteria": "支持开通/续费/升降级/到期降级与幂等防重"},
+    {"id": "F03", "name": "企业子账号席位分配", "purpose": "管理员按席位分配团队成员权益", "priority": "Must", "target_release": "V1", "effort_days": 7, "dependencies": ["F01"], "acceptance_criteria": "超席位上限阻止新增并提示升级"}
+  ]
+}

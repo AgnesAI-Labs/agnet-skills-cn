@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "个人 30 份 PDF 资料问答知识库（示例夹具）",
+    "project_mode": "greenfield",
+    "scale_tier": "personal",
+    "route": "direct_context",
+    "route_rationale": "仅 30 份资料且为个人单用户低频使用，直接用长上下文或现成托管笔记工具即可，无需自建向量数据库与重排服务。",
+    "languages": ["zh"],
+    "permission_model": "single_owner",
+    "verification_status": "design_only"
+  },
+  "sources": [
+    {"id": "S1", "name": "个人学习 PDF 资料", "format": "pdf", "volume_note": "约 30 份", "update_freq": "static", "owner_role": "本人", "access_scope": "confidential", "parsing_risks": []}
+  ],
+  "pipeline": {
+    "parsing": "直接提取文本或使用桌面工具导入",
+    "dedup_and_version": "按文件名与日期手工归档",
+    "chunking_strategy": "heading",
+    "metadata_fields": ["doc_id", "source_uri", "version"],
+    "embedding_and_index": "暂不使用独立向量索引",
+    "retrieval_mode": "direct",
+    "citation_mode": "doc_version_section"
+  },
+  "permissions_and_sync": {
+    "filter_stage": "none",
+    "revocation_strategy": "本地删除即生效",
+    "secondary_source_check": false,
+    "denial_behavior": "个人单用户使用",
+    "refresh_mode": "manual"
+  },
+  "evaluation_cases": [
+    {"id": "E1", "question": "总结第 3 份报告的核心结论并标注页码", "case_type": "normal", "acl_role": "owner", "expected_behavior": "answer_with_citation", "expected_sources": ["S1"], "notes": "基础溯源"}
+  ],
+  "risks": []
+}

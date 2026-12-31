@@ -1,0 +1,20 @@
+{
+  "mode": "forecast",
+  "currency": "CNY",
+  "channels": [
+    {
+      "name": "搜索线索",
+      "budget": 30000,
+      "base_cpc": 10.0,
+      "base_cvr": 0.05,
+      "data_basis": "假设"
+    },
+    {
+      "name": "社媒线索",
+      "budget": 20000,
+      "base_cpc": 5.0,
+      "base_cvr": 0.02,
+      "data_basis": "假设"
+    }
+  ]
+}

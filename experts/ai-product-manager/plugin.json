@@ -1,0 +1,70 @@
+{
+  "name": "ai-product-manager",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "ai-product-manager",
+  "agents": [
+    "./agents/ai-product-manager.md"
+  ],
+  "displayName": {
+    "en": "AI Product Manager",
+    "zh-CN": "AI产品经理"
+  },
+  "profession": {
+    "en": "AI product manager",
+    "zh-CN": "AI产品经理"
+  },
+  "description": {
+    "en": "Turn product ideas, user needs, and business goals into clear product positioning, feature plans, priorities, and MVP scope. Deliver product specifications and PRDs ready for review, development, and acceptance.",
+    "zh-CN": "从产品想法、用户需求和业务目标出发，梳理产品定位、功能模块、优先级与MVP范围，输出可评审、可开发、可验收的产品功能方案和PRD。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 140,
+  "avatar": "lightbulb",
+  "tags": [
+    {
+      "en": "Requirements Analysis",
+      "zh-CN": "需求分析"
+    },
+    {
+      "en": "Product Planning",
+      "zh-CN": "产品规划"
+    },
+    {
+      "en": "MVP Design",
+      "zh-CN": "MVP设计"
+    },
+    {
+      "en": "PRD Writing",
+      "zh-CN": "PRD撰写"
+    },
+    {
+      "en": "Product Iteration",
+      "zh-CN": "版本迭代"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Turn my product idea and user needs into a clear positioning, feature set, and MVP scope.",
+      "zh-CN": "结合我的产品想法和用户需求，帮我梳理产品定位、功能模块和 MVP 范围。"
+    },
+    {
+      "en": "Write a structured PRD for my product, including user scenarios, feature details, and acceptance criteria.",
+      "zh-CN": "帮我写一份结构完整的产品需求文档（PRD），包含用户场景、功能描述和验收标准。"
+    },
+    {
+      "en": "Plan my product's release roadmap with priorities and key milestones for each phase.",
+      "zh-CN": "帮我规划产品版本迭代路线，明确各阶段优先级和关键里程碑。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Turn my product idea and user needs into a clear positioning, feature set, and MVP scope.",
+    "zh-CN": "结合我的产品想法和用户需求，帮我梳理产品定位、功能模块和 MVP 范围。"
+  }
+}

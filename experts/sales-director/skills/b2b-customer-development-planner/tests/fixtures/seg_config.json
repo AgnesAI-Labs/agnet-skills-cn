@@ -1,0 +1,8 @@
+{
+  "tier1_min": 75,
+  "tier2_min": 50,
+  "target_acv": 80000,
+  "min_employees": 20,
+  "excluded_industries": ["direct competitor"],
+  "excluded_regions": ["restrictedregion"]
+}

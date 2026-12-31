@@ -1,0 +1,74 @@
+{
+  "name": "qa-delivery-engineer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "agent",
+  "agentName": "qa-delivery-engineer",
+  "agents": [
+    "./agents/qa-delivery-engineer.md"
+  ],
+  "displayName": {
+    "en": "QA & Delivery Engineer",
+    "zh-CN": "测试与交付工程师"
+  },
+  "profession": {
+    "en": "QA & delivery engineer",
+    "zh-CN": "测试与交付工程师"
+  },
+  "description": {
+    "en": "Design test strategies and test cases based on product requirements and real project environments. Run web, API, AI feature, and regression tests, document defects, verify fixes, and provide release and acceptance recommendations.",
+    "zh-CN": "根据产品需求和真实项目环境制定测试策略及用例，执行Web、API、AI功能与回归测试，记录缺陷、验证修复并提供上线及交付验收建议。"
+  },
+  "categoryId": "engineering",
+  "categoryLabel": {
+    "en": "Engineering & Delivery",
+    "zh-CN": "研发交付"
+  },
+  "featured": true,
+  "order": 180,
+  "avatar": "clipboard-check",
+  "tags": [
+    {
+      "en": "Test Case Design",
+      "zh-CN": "测试用例"
+    },
+    {
+      "en": "Functional Testing",
+      "zh-CN": "功能测试"
+    },
+    {
+      "en": "Regression Testing",
+      "zh-CN": "回归测试"
+    },
+    {
+      "en": "Defect Verification",
+      "zh-CN": "缺陷验证"
+    },
+    {
+      "en": "Release Readiness",
+      "zh-CN": "上线验收"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Create a test strategy and test cases based on my requirements, covering key flows and edge cases.",
+      "zh-CN": "根据产品需求帮我制定测试策略和测试用例，覆盖核心流程与异常场景。"
+    },
+    {
+      "en": "Design and run web and API regression tests, log defects, and verify fixes.",
+      "zh-CN": "帮我设计并执行 Web 和 API 回归测试，记录缺陷并验证修复结果。"
+    },
+    {
+      "en": "Prepare a pre-release acceptance checklist and delivery review, and assess whether we are ready to ship.",
+      "zh-CN": "帮我整理上线前的验收清单和交付检查项，评估是否可以发布。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Create a test strategy and test cases based on my requirements, covering key flows and edge cases.",
+    "zh-CN": "根据产品需求帮我制定测试策略和测试用例，覆盖核心流程与异常场景。"
+  },
+  "mcps": [
+    "playwright",
+    "chrome-devtools-mcp"
+  ]
+}

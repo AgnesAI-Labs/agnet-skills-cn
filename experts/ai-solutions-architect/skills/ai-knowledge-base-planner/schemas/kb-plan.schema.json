@@ -1,0 +1,58 @@
+{
+  "$schema_note": "S013 知识库方案配置结构示例（用于 scripts/validate_kb_plan.py 确定性校验与导出，非严格 JSON Schema Draft）",
+  "meta": {
+    "title": "字符串（必填）：知识库方案标题",
+    "project_mode": "greenfield | diagnosis | review | partial",
+    "scale_tier": "personal | team | enterprise",
+    "route": "direct_context | fulltext_search | managed_platform | light_hybrid_rag | dedicated_hybrid_rerank | structured_graph_hybrid",
+    "route_rationale": "选择该路线且不选更重方案的理由",
+    "languages": ["zh", "en"],
+    "permission_model": "public | single_owner | role_acl | tenant_doc_acl | unknown",
+    "verification_status": "design_only | sample_inspected | poc_tested",
+    "assumptions": [
+      {"id": "A1", "assumption": "假设内容", "impact_if_wrong": "若不成立的影响"}
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "name": "制度与政策 PDF",
+      "format": "pdf | scanned_pdf | docx | xlsx | pptx | markdown | html | db_table | wiki | code",
+      "volume_note": "约 200 份，平均 15 页",
+      "update_freq": "realtime | daily | weekly | monthly | static",
+      "owner_role": "HR / 法务",
+      "access_scope": "public | internal | department_restricted | confidential",
+      "parsing_risks": ["table", "ocr", "version_conflict", "comments"]
+    }
+  ],
+  "pipeline": {
+    "parsing": "解析工具或流程描述",
+    "dedup_and_version": "内容哈希去重与新旧版本下线规则",
+    "chunking_strategy": "heading | paragraph | parent_child | table_row_header | faq | sliding_window | mixed",
+    "metadata_fields": ["doc_id", "chunk_id", "source_uri", "version", "effective_date", "status", "tenant_id", "acl_tags", "doc_type", "language", "content_hash", "section_or_page"],
+    "embedding_and_index": "Embedding/索引/存储策略（不绑定单一厂商）",
+    "retrieval_mode": "direct | keyword | vector | hybrid | hybrid_rerank | structured_plus_rag",
+    "citation_mode": "doc_version_section | url_anchor | snippet_hash"
+  },
+  "permissions_and_sync": {
+    "filter_stage": "pre_retrieval | retrieval_time | prompt_only | none",
+    "revocation_strategy": "撤权与删除同步策略",
+    "secondary_source_check": true,
+    "denial_behavior": "防存在性探测说明",
+    "refresh_mode": "manual | polling | webhook | cdc"
+  },
+  "evaluation_cases": [
+    {
+      "id": "E1",
+      "question": "测试问题",
+      "case_type": "normal | exact_term | boundary | no_answer | permission_denied | stale_version | multilingual | multi_hop",
+      "acl_role": "hr_viewer",
+      "expected_behavior": "answer_with_citation | abstain | deny_without_leak",
+      "expected_sources": ["S1"],
+      "notes": "重点检查点"
+    }
+  ],
+  "risks": [
+    {"id": "R1", "severity": "critical | high | medium | low", "description": "风险描述", "mitigation": "缓解措施"}
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "企业部门权限隔离 AI 知识库（示例夹具）",
+    "project_mode": "greenfield",
+    "scale_tier": "enterprise",
+    "application_types": ["knowledge_base", "conversation", "enterprise"],
+    "execution_pattern": "workflow",
+    "pattern_rationale": "问答步骤确定（鉴权->权限过滤检索->生成带引用回答），用确定性 Workflow 比 Agent 更稳定、低延迟且易评测。",
+    "verification_status": "design_only",
+    "assumptions": [
+      {"id": "A1", "assumption": "文档量在十万切片以内，先用 PostgreSQL + pgvector 混合检索", "impact_if_wrong": "若实测召回延迟不达标再评估独立向量数据库"}
+    ]
+  },
+  "feasibility_and_cost": {
+    "team_capability": "后端团队熟悉 PostgreSQL 与 API 鉴权，具备基础 RAG 集成能力",
+    "reusable_components": ["现有 SSO/JWT 认证中心", "企业对象存储", "统一模型 Adapter"],
+    "cost_drivers": ["模型输入/输出 Token", "文档解析与向量化存储", "评测与日志存储"],
+    "poc_items": ["部门 ACL 撤权失效延迟实测", "十万切片混合检索延迟与召回率验证"]
+  },
+  "trust_zones": [
+    {"id": "Z_USER", "name": "用户与终端区", "level": "untrusted"},
+    {"id": "Z_APP", "name": "应用与鉴权区", "level": "trusted_internal"},
+    {"id": "Z_AI", "name": "AI 编排与解析区", "level": "restricted"},
+    {"id": "Z_DATA", "name": "知识与业务数据区", "level": "sensitive_internal"},
+    {"id": "Z_EXT", "name": "外部模型服务区", "level": "external"}
+  ],
+  "components": [
+    {"id": "C_WEB", "name": "企业知识问答前端", "layer": "interaction", "zone_id": "Z_USER", "change_type": "add", "responsibility": "流式问答、引用预览与反馈按钮", "tech_stack": "Web (React/Vue)", "dependencies": ["C_API"]},
+    {"id": "C_API", "name": "业务 API 与身份鉴权", "layer": "application", "zone_id": "Z_APP", "change_type": "add", "responsibility": "SSO/JWT 校验、部门 ACL 透传、限流与会话管理", "tech_stack": "FastAPI / Go / Spring", "dependencies": ["C_RAG", "C_DB"]},
+    {"id": "C_RAG", "name": "RAG 编排与检索服务", "layer": "ai_orchestration", "zone_id": "Z_AI", "change_type": "add", "responsibility": "带部门 ACL 过滤的混合检索、提示组装与引用校验", "tech_stack": "Python 模块 + 统一模型 Adapter", "dependencies": ["C_DB", "C_MODEL"]},
+    {"id": "C_WORKER", "name": "异步文档入库 Worker", "layer": "infra", "zone_id": "Z_AI", "change_type": "add", "responsibility": "解析/切分/向量化及撤权删除同步失效", "tech_stack": "独立 Worker + DB 任务表", "dependencies": ["C_DB"]},
+    {"id": "C_DB", "name": "PostgreSQL + pgvector", "layer": "data", "zone_id": "Z_DATA", "change_type": "add", "responsibility": "会话、权限元数据、任务状态与带 ACL 向量切片", "tech_stack": "PostgreSQL + pgvector", "dependencies": []},
+    {"id": "C_MODEL", "name": "企业模型 API（零训练条款）", "layer": "external", "zone_id": "Z_EXT", "change_type": "add", "responsibility": "回答生成与 Embedding", "tech_stack": "主备云端 API（可切换本地推理）", "dependencies": []}
+  ],
+  "flows": [
+    {"id": "F1", "from": "C_WEB", "to": "C_API", "label": "流式提问 (JWT)", "sync_mode": "stream", "auth_required": true, "data_classification": "confidential", "timeout_ms": 30000},
+    {"id": "F2", "from": "C_API", "to": "C_RAG", "label": "透传可信 tenant/dept_roles", "sync_mode": "stream", "auth_required": true, "data_classification": "confidential", "timeout_ms": 25000},
+    {"id": "F3", "from": "C_RAG", "to": "C_DB", "label": "ACL 强过滤检索", "sync_mode": "sync", "auth_required": true, "data_classification": "confidential", "timeout_ms": 3000},
+    {"id": "F4", "from": "C_RAG", "to": "C_MODEL", "label": "脱敏上下文生成", "sync_mode": "stream", "auth_required": true, "data_classification": "confidential", "timeout_ms": 20000},
+    {"id": "F5", "from": "C_API", "to": "C_WORKER", "label": "上传/变更/撤权异步任务", "sync_mode": "async", "auth_required": true, "data_classification": "confidential"}
+  ],
+  "sequence_diagrams": [
+    {
+      "id": "SEQ_ASK",
+      "title": "部门权限隔离问答主链路",
+      "steps": [
+        {"order": 1, "from": "C_WEB", "to": "C_API", "action": "POST /api/v1/ask (Bearer JWT)", "type": "request"},
+        {"order": 2, "from": "C_API", "to": "C_RAG", "action": "传递可信部门角色与 trace_id", "type": "request"},
+        {"order": 3, "from": "C_RAG", "to": "C_DB", "action": "带 tenant_id 与 dept_acl 过滤检索", "type": "request"},
+        {"order": 4, "from": "C_DB", "to": "C_RAG", "action": "返回授权文档切片", "type": "response"},
+        {"order": 5, "from": "C_RAG", "to": "C_MODEL", "action": "流式生成并约束引用来源", "type": "stream"},
+        {"order": 6, "from": "C_MODEL", "to": "C_RAG", "action": "返回流式生成片段与引用ID", "type": "response"},
+        {"order": 7, "from": "C_RAG", "to": "C_API", "action": "引用真实性校验后回传回答", "type": "response"},
+        {"order": 8, "from": "C_API", "to": "C_WEB", "action": "SSE 返回回答、引用与反馈入口", "type": "response"}
+      ]
+    }
+  ],
+  "api_contracts": [
+    {"id": "API1", "component_id": "C_API", "method": "POST", "path": "/api/v1/ask", "auth": "SSO JWT + 部门资源级校验", "idempotency": "可选 request_id 防重复计费", "timeout_ms": 30000, "error_codes": ["401", "403", "429", "504"]}
+  ],
+  "ai_quality_controls": [
+    {"layer": "system_runtime", "metric_or_check": "接口成功率、TTFT 与检索 P95 延迟监控", "fallback_action": "超时熔断并提示稍后重试"},
+    {"layer": "model_output", "metric_or_check": "引用 ID 真实存在性校验与无依据拒答", "fallback_action": "未检索到授权内容时直接告知暂无相关资料，不硬编"},
+    {"layer": "task_completion", "metric_or_check": "离线 RAG 召回率与答案相关性回归集", "fallback_action": "更换模型/切分/Prompt 前必跑回归"},
+    {"layer": "user_experience", "metric_or_check": "点赞/点踩、重新提问率与引用点击率", "fallback_action": "低分样本定期回流至离线评测集"},
+    {"layer": "cost_efficiency", "metric_or_check": "单次问答 Token 消耗与预算告警", "fallback_action": "超限触发上下文裁剪或切换轻量模型"}
+  ],
+  "security_controls": [
+    {"domain": "tenant_isolation", "control": "检索 SQL 查询强制附带 tenant_id 与 dept_acl 条件", "owner_component": "C_RAG"},
+    {"domain": "prompt_injection", "control": "文档内容视为不可信数据，不与系统指令混拼", "owner_component": "C_RAG"}
+  ],
+  "reliability_controls": [
+    {"component_id": "C_MODEL", "timeout": "20s", "retry": "仅对 429/5xx 退避重试 2 次", "fallback": "切换备选模型或提示暂不可用", "observability": "trace_id / ttft / token / cost"}
+  ],
+  "roadmap": [
+    {"phase": "P1 MVP", "scope": "部门 ACL 检索 + 引用问答 + 反馈埋点", "dependencies": ["SSO 对接"], "exit_criteria": "越权测试零泄露，核心样例达标"},
+    {"phase": "P2 稳健", "scope": "撤权同步监控 + 回归评测集 + 主备降级", "dependencies": ["P1 灰度"], "exit_criteria": "异常可降级、版本可回滚"}
+  ],
+  "adrs": [
+    {"id": "ADR-001", "title": "首期复用 PostgreSQL + pgvector", "decision": "暂不引入独立向量数据库", "alternatives": "独立向量库（增加同步与运维成本）", "consequences": "降低复杂度；若实测性能不达标再迁移"}
+  ],
+  "risks": [
+    {"id": "R1", "severity": "high", "description": "文档撤权与索引失效延迟导致短时越权召回", "mitigation": "撤权同步优先置失效标记，检索二次核对源权限表"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "doc_id": "DOC-2026-0042",
+  "chunk_id": "DOC-2026-0042-C007",
+  "parent_chunk_id": "DOC-2026-0042-P002",
+  "source_uri": "https://wiki.example.com/hr/travel-policy-2026",
+  "title_path": "HR制度 > 差旅管理 > 一线城市住宿标准",
+  "section_or_page": "第 4.2 条 / 第 6 页",
+  "content_hash": "sha256:example_hash_replace_on_ingest",
+  "version": "v2.1",
+  "effective_date": "2026-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "tenant_id": "acme-corp",
+  "acl_tags": ["dept:all_employees", "region:cn"],
+  "doc_type": "policy",
+  "language": "zh",
+  "keywords": ["差旅", "一线城市", "住宿补贴"],
+  "updated_at": "2026-01-05T10:30:00Z",
+  "text": "示例正文：正式员工因公出差一线城市，住宿报销上限以当年发布的最新财务细则为准（此为占位样例）。"
+}

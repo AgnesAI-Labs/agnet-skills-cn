@@ -1,0 +1,7 @@
+interface:
+  display_name: "经营诊断"
+  short_description: "诊断经营表现，定位瓶颈与增长机会"
+  brand_color: "#0F766E"
+  default_prompt: "使用 $business-diagnosis，根据我的业务模式和经营数据诊断关键表现、瓶颈、风险与增长机会，并给出有证据的改善行动。"
+policy:
+  allow_implicit_invocation: true

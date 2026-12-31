@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新用户注册到首次完成核心任务旅程图</title>
+<style>
+  :root {
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --ink: #0F172A;
+    --muted: #475569;
+    --border: #E2E8F0;
+    --accent: #0F766E;
+    --accent-soft: #F0FDFA;
+    --indigo: #4F46E5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 28px 48px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .page { max-width: 1680px; margin: 0 auto; }
+  .hero {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 18px;
+  }
+  .hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .hero h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.01em; }
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .meta-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.14);
+    color: #F8FAFC;
+  }
+  .persona-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.14);
+    font-size: 13px;
+  }
+  .persona-grid .lbl { color: #94A3B8; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
+  .assumption-banner {
+    background: #EEF2FF;
+    border: 1px solid #C7D2FE;
+    border-left: 5px solid #4F46E5;
+    color: #312E81;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 13.5px;
+  }
+  .legend-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 16px;
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .ev-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    border: 1px solid;
+    font-size: 11px;
+    font-weight: 600;
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+  .stage-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+  }
+  .nav-label { font-weight: 600; color: var(--muted); }
+  .nav-pill {
+    text-decoration: none;
+    color: #0F172A;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    padding: 4px 10px;
+    border-radius: 999px;
+    transition: all 0.15s;
+  }
+  .nav-pill:hover { background: #0F766E; color: #FFFFFF; border-color: #0F766E; }
+  .board-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15,23,42,0.04);
+  }
+  .journey-grid {
+    display: grid;
+    grid-template-columns: 148px repeat(4, 260px);
+    width: max-content;
+    min-width: 100%;
+  }
+  .sticky-col {
+    position: sticky;
+    left: 0;
+    z-index: 3;
+    border-right: 2px solid #CBD5E1;
+  }
+  .lane-head {
+    background: #0F172A;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 14px 14px;
+    display: flex;
+    align-items: center;
+  }
+  .stage-head {
+    background: #F1F5F9;
+    border-bottom: 2px solid #CBD5E1;
+    border-right: 1px solid var(--border);
+    padding: 12px 14px;
+  }
+  .stage-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .stage-id { font-size: 11px; font-weight: 700; color: #0F766E; background: #CCFBF1; padding: 2px 7px; border-radius: 4px; }
+  .mot-badge { font-size: 11px; font-weight: 700; color: #B45309; background: #FEF3C7; padding: 2px 7px; border-radius: 4px; }
+  .stage-name { font-size: 15px; font-weight: 700; color: var(--ink); }
+  .actor-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .actor-chip { font-size: 11px; color: #334155; background: #E2E8F0; padding: 1px 7px; border-radius: 999px; }
+  .lane-label {
+    background: #F8FAFC;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+  }
+  .sub-hint { font-size: 10.5px; font-weight: 400; color: #64748B; }
+  .cell {
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    padding: 12px 14px;
+    font-size: 13px;
+    background: #FFFFFF;
+  }
+  .emo-span {
+    border-bottom: 1px solid var(--border);
+    background: #FFFFFF;
+    padding: 4px 0;
+  }
+  .emo-quote-lane { background: #FAFAFF; }
+  .bp-lane { background: #F8FAFC; }
+  .tobe-lane { background: #F0FDF4; }
+  .goal-txt { margin: 0; font-weight: 500; color: #1E293B; }
+  .bullet-list { margin: 0; padding-left: 16px; }
+  .bullet-list li { margin-bottom: 6px; }
+  .src-note { font-size: 11px; color: #64748B; }
+  .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tp-chip { background: #E2E8F0; color: #1E293B; font-size: 12px; padding: 3px 9px; border-radius: 6px; }
+  .quote-box { font-size: 12.5px; color: #334155; font-style: italic; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 8px 10px; }
+  .pain-card {
+    border-left: 4px solid #DC2626;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+  }
+  .pain-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; font-size: 11px; }
+  .bp-tag { background: #E2E8F0; color: #334155; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+  .sev-tag { font-weight: 700; }
+  .pain-txt { font-size: 12.5px; color: #1E293B; }
+  .opp-card {
+    background: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    font-size: 12.5px;
+  }
+  .prio-tag { display: inline-block; background: #0F766E; color: #FFFFFF; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 4px; }
+  .opp-metric { margin-top: 4px; font-size: 11.5px; color: #0F766E; }
+  .tobe-card {
+    background: #FFFFFF;
+    border: 1px solid #86EFAC;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+  }
+  .tobe-act { margin-top: 6px; color: #334155; }
+  .empty-txt { color: #94A3B8; font-size: 12px; }
+  .bottom-panel {
+    margin-top: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 22px;
+  }
+  .bottom-panel h2 { margin: 0 0 12px; font-size: 17px; }
+  .summary-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .summary-table th, .summary-table td { border-bottom: 1px solid var(--border); text-align: left; padding: 9px 10px; vertical-align: top; }
+  .summary-table th { background: #F8FAFC; font-weight: 700; color: #334155; }
+  .val-panel ol { margin: 0; padding-left: 20px; font-size: 13.5px; }
+  .val-panel li { margin-bottom: 6px; }
+  .footer-note { margin-top: 18px; font-size: 12px; color: #64748B; }
+  @media print {
+    body { background: #FFFFFF; padding: 0; }
+    .board-wrap { overflow: visible; box-shadow: none; }
+    .stage-nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>新用户注册到首次完成核心任务旅程图</h1>
+      </div>
+      <div class="hero-tags">
+        <span class="meta-pill">数字产品任务旅程</span>
+        <span class="meta-pill">4 个阶段</span>
+        
+        
+      </div>
+    </div>
+    <div class="persona-grid">
+      <div><div class="lbl">核心主体 / 角色</div><div>中小团队运营负责人（首次接触）</div></div>
+      <div><div class="lbl">业务场景</div><div>经同事推荐试用在线协作工具</div></div>
+      <div><div class="lbl">核心目标</div><div>15 分钟内创建首个项目并邀请 2 名成员协作</div></div>
+      <div><div class="lbl">起止范围</div><div>点击官网试用按钮 → 首个任务被团队成员更新状态</div></div>
+    </div>
+  </header>
+
+  
+
+  <div class="legend-bar">
+    <strong>证据分级图例：</strong>
+    <span><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span>来自真实访谈/日志/数据</span>
+    <span><span class="ev-badge" style="color:#D97706;background:#FFFBEB;border-color:#FDE68A">推断</span>基于已有资料合理推导</span>
+    <span><span class="ev-badge" style="color:#4F46E5;background:#EEF2FF;border-color:#C7D2FE">假设</span>待验证假设</span>
+    <span>| <strong>★ 关键时刻</strong>：决定留存或转化的高影响节点</span>
+    <span>| <strong>情绪曲线</strong>：1–5分制，实线=实证，虚线=推断/假设，缺测断线</span>
+  </div>
+
+  
+
+  <main class="board-wrap">
+    <div class="journey-grid">
+      <div class="lane-head sticky-col">旅程阶段</div><div class="stage-head" id="stage-1"><div class="stage-top"><span class="stage-id">S1</span></div><div class="stage-name">注册与验证</div></div><div class="stage-head" id="stage-2"><div class="stage-top"><span class="stage-id">S2</span><span class="mot-badge">★ 关键时刻</span></div><div class="stage-name">首次进入空白台</div></div><div class="stage-head" id="stage-3"><div class="stage-top"><span class="stage-id">S3</span><span class="mot-badge">★ 关键时刻</span></div><div class="stage-name">创建任务并邀请成员</div></div><div class="stage-head" id="stage-4"><div class="stage-top"><span class="stage-id">S4</span></div><div class="stage-name">首个协作闭环达成</div></div><div class="lane-label sticky-col ">用户目标</div><div class="cell "><p class="goal-txt">快速进入工作台体验产品</p></div><div class="cell "><p class="goal-txt">理解怎么上手搭建自己的项目</p></div><div class="cell "><p class="goal-txt">拉同事一起试用验证协作价值</p></div><div class="cell "><p class="goal-txt">确认工具比 Excel/微信群更省心</p></div><div class="lane-label sticky-col ">核心行为与决策</div><div class="cell "><ul class="bullet-list"><li><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 填写工作邮箱、手机号与 6 项团队调研问卷 <span class="src-note">(埋点漏斗)</span></li></ul></div><div class="cell "><ul class="bullet-list"><li><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 面对全空白工作台，不知道从哪一步开始 <span class="src-note">(访谈#02/#07)</span></li></ul></div><div class="cell "><ul class="bullet-list"><li><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 逐个手动输入同事邮箱发邀请，等待对方注册 <span class="src-note">(访谈#05)</span></li></ul></div><div class="cell "><ul class="bullet-list"><li><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 收到同事更新任务状态的通知并查看进度汇总 <span class="src-note">(埋点)</span></li></ul></div><div class="lane-label sticky-col ">触点与渠道</div><div class="cell "><div class="chip-wrap"><span class="tp-chip">官网落地页</span><span class="tp-chip">注册弹窗</span><span class="tp-chip">验证邮件</span></div></div><div class="cell "><div class="chip-wrap"><span class="tp-chip">Web 工作台首页</span><span class="tp-chip">新手引导气泡</span></div></div><div class="cell "><div class="chip-wrap"><span class="tp-chip">邀请弹窗</span><span class="tp-chip">微信/飞书分享</span></div></div><div class="cell "><div class="chip-wrap"><span class="tp-chip">站内通知</span><span class="tp-chip">项目看板</span></div></div><div class="lane-label sticky-col emo-lane">情绪曲线 (1–5分)<br><span class="sub-hint">实线=实证 / 虚线=推断或假设 / 缺测断线</span></div><div class="emo-span" style="grid-column: 2 / span 4;"><svg viewBox="0 0 1040 142" width="1040" height="142" style="display:block;width:100%;height:142px;" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="24.0" x2="1040" y2="24.0" stroke="#E2E8F0" stroke-dasharray="4 4" stroke-width="1"/><line x1="0" y1="63.0" x2="1040" y2="63.0" stroke="#E2E8F0" stroke-dasharray="4 4" stroke-width="1"/><line x1="0" y1="102.0" x2="1040" y2="102.0" stroke="#E2E8F0" stroke-dasharray="4 4" stroke-width="1"/><line x1="260" y1="0" x2="260" y2="142" stroke="#F1F5F9" stroke-width="1"/><line x1="520" y1="0" x2="520" y2="142" stroke="#F1F5F9" stroke-width="1"/><line x1="780" y1="0" x2="780" y2="142" stroke="#F1F5F9" stroke-width="1"/><line x1="130.0" y1="63.0" x2="390.0" y2="82.5" stroke="#0F766E" stroke-width="3" stroke-linecap="round"/><line x1="390.0" y1="82.5" x2="650.0" y2="53.2" stroke="#4F46E5" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/><line x1="650.0" y1="53.2" x2="910.0" y2="33.8" stroke="#4F46E5" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/><g><title>期待但略嫌繁琐（3/5）</title><circle cx="130.0" cy="63.0" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="3"/><text x="130.0" y="67.0" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">3</text><text x="130.0" y="92.0" text-anchor="middle" font-size="11" fill="#334155">期待但略嫌繁琐</text></g><g><title>迷茫且想退出（2/5）</title><circle cx="390.0" cy="82.5" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="3"/><text x="390.0" y="86.5" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">2</text><text x="390.0" y="111.5" text-anchor="middle" font-size="11" fill="#334155">迷茫且想退出</text></g><g><title>看到价值但受阻（3.5/5）</title><circle cx="650.0" cy="53.2" r="13" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/><text x="650.0" y="57.2" text-anchor="middle" font-size="11" font-weight="700" fill="#D97706">3.5</text><text x="650.0" y="82.2" text-anchor="middle" font-size="11" fill="#334155">看到价值但受阻</text></g><g><title>认可效率提升（4.5/5）</title><circle cx="910.0" cy="33.8" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="3"/><text x="910.0" y="37.8" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">4.5</text><text x="910.0" y="62.8" text-anchor="middle" font-size="11" fill="#334155">认可效率提升</text></g></svg></div><div class="lane-label sticky-col emo-quote-lane">用户原话 / 情绪摘录</div><div class="cell emo-quote-lane"><div class="quote-box"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> “还没看到产品长什么样就要填一堆公司信息”</div></div><div class="cell emo-quote-lane"><div class="quote-box"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> “进来一片空白，完全不知道怎么建第一个看板”</div></div><div class="cell emo-quote-lane"></div><div class="cell emo-quote-lane"><div class="quote-box"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> “终于不用在微信群里翻进度了”</div></div><div class="lane-label sticky-col ">痛点与体验断点</div><div class="cell "><div class="pain-card" style="border-left-color:#DC2626;background:#FEF2F2"><div class="pain-meta"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span><span class="bp-tag">等待瓶颈</span><span class="sev-tag" style="color:#DC2626">严重度:高</span></div><div class="pain-txt">强迫完成 6 题问卷且邮件验证码偶发延迟 2 分钟，此步流失 28%</div></div></div><div class="cell "><div class="pain-card" style="border-left-color:#DC2626;background:#FEF2F2"><div class="pain-meta"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span><span class="bp-tag">信息不透明</span><span class="sev-tag" style="color:#DC2626">严重度:高</span></div><div class="pain-txt">缺少行业示例模板与一键体验数据，冷启动认知门槛过高</div></div></div><div class="cell "><div class="pain-card" style="border-left-color:#D97706;background:#FFFBEB"><div class="pain-meta"><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span><span class="bp-tag">跨渠道断层</span><span class="sev-tag" style="color:#D97706">严重度:中</span></div><div class="pain-txt">仅支持邮箱邀请不支持微信/链接直邀，受邀同事二次注册阻力大</div></div></div><div class="cell "><div class="pain-card" style="border-left-color:#475569;background:#F1F5F9"><div class="pain-meta"><span class="ev-badge" style="color:#D97706;background:#FFFBEB;border-color:#FDE68A">推断</span><span class="bp-tag">跨渠道断层</span><span class="sev-tag" style="color:#475569">严重度:低</span></div><div class="pain-txt">移动端未同步强提醒，部分成员错过首条状态变更</div></div></div><div class="lane-label sticky-col ">改进机会点</div><div class="cell "><div class="opp-card"><span class="prio-tag">P0</span> 将问卷改为可跳过 2 题，支持手机号/第三方一键登录<div class="opp-metric">验证指标：注册完成率</div></div></div><div class="cell "><div class="opp-card"><span class="prio-tag">P0</span> 按岗位预置 3 套可编辑示例项目，支持 1 键清空后自用<div class="opp-metric">验证指标：首日核心任务创建率</div></div></div><div class="cell "><div class="opp-card"><span class="prio-tag">P1</span> 新增免注册预览链接 + 微信/企微一键邀请入组<div class="opp-metric">验证指标：邀请接受率</div></div></div><div class="cell "><div class="opp-card"><span class="prio-tag">P2</span> 补充微信服务号/企微轻量任务状态推送<div class="opp-metric">验证指标：7日团队留存率</div></div></div>
+    </div>
+  </main>
+
+  <section class="bottom-panel"><h2>优先改进机会排序</h2><table class="summary-table"><thead><tr><th>排序</th><th>对应阶段</th><th>改进机会</th><th>影响 / 实施成本</th><th>验证指标</th></tr></thead><tbody><tr><td>#1</td><td>S2</td><td><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 首屏预置可编辑行业示例模板消除空白冷启动</td><td>high / medium</td><td>首日核心任务完成率、首次建项耗时</td></tr><tr><td>#2</td><td>S1</td><td><span class="ev-badge" style="color:#059669;background:#ECFDF5;border-color:#A7F3D0">实证</span> 精简注册问卷为可跳过并提供一键登录</td><td>high / low</td><td>注册完成率</td></tr></tbody></table></section>
+  <section class="bottom-panel val-panel"><h2>待验证假设与下一步研究问题</h2><ol><li>预置 3 套岗位模板后，首次创建核心任务的中位耗时能否降至 5 分钟以内？</li></ol></section>
+
+  <div class="footer-note">
+    数据与研究依据：12份新用户深度访谈；2026年Q4新手引导漏斗埋点
+  </div>
+</div>
+</body>
+</html>
