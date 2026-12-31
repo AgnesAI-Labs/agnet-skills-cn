@@ -1,13 +1,13 @@
 ---
 name: muta-millennium
-name_zh: 木塔千年 · AGH 展品复现
-description: Generate, reproduce, or customize the "Muta Millennium" (Yingxian Wooden Pagoda) AGH plugin—a seven-chapter interactive 3D architectural exhibit. Use when the user explicitly asks to build or reproduce the official Muta Millennium showcase; do not generalize to other buildings.
-description_zh: 生成、复现或个性化修改「木塔千年」AGH 插件（应县木塔、佛宫寺释迦塔的七章交互式三维结构展品）。用于用户明确要求制作木塔千年或复现此官方案例；不泛化为其他建筑或普通历史问答。
+name_zh: 应县木塔 · 3D 互动展品
+description: Generate, reproduce, or customize the "Yingxian Pagoda 3D Showcase" (Yingxian Wooden Pagoda) AGH plugin—a seven-chapter interactive 3D architectural exhibit, also known as "Muta Millennium". Use when the user explicitly asks to build or reproduce the Yingxian Pagoda 3D Showcase / Muta Millennium official showcase; do not generalize to other buildings.
+description_zh: 生成、复现或个性化修改「应县木塔 · 3D 互动展品」AGH 插件（佛宫寺释迦塔 / 原「木塔千年」七章交互式三维结构展品）。用于用户明确要求制作应县木塔 3D 互动展品、木塔千年或复现此官方案例；不泛化为其他建筑或普通历史问答。
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
 author: agnes
-version: "0.1.2"
+version: "0.1.3"
 tags:
   - 3d
   - architecture
@@ -16,18 +16,18 @@ tags:
   - agh
   - plugin
 examples:
-  - "Build the Muta Millennium 3D plugin"
+  - "Build an interactive 3D showcase of the Yingxian Wooden Pagoda."
   - "Customize the text and color theme of the Muta Millennium plugin"
 examples_zh:
-  - "帮我制作一个木塔千年插件"
+  - "帮我制作一个应县木塔 3D 互动展品。"
   - "把木塔千年插件的文案和配色微调一下"
 ---
 
-# 木塔千年 · AGH 精品案例
+# 应县木塔 · 3D 互动展品（原「木塔千年」）
 
 目标：复现已确认的木塔千年 v1.0.0 插件，保留 v0.5 原型的完整精细三维模型、七章连续空间导览、结构拆解和真实交互。默认不重新生成 HTML、模型、文案、动画或依赖。所有相对路径均相对于本 Skill 根目录；无需安装通用插件 Skill。
 
-## 默认复现（用户说「帮我制作一个木塔千年插件」）
+## 默认复现（用户说「帮我制作一个应县木塔 3D 互动展品」或「帮我制作一个木塔千年插件」）
 1. 读取 `references/quality-and-design.md`；轻量确认当前宿主、CLI、版本、目标 daemon、权限，参考 `references/host-facts.md`（历史事实，需按当前版本核实）。确认许可与分发条件，见 `references/license-notices.md` 与 `assets/licenses/`。不要将旧包当作可绕过信任的安装渠道。
 2. 将 `assets/plugin-source/` **完整复制**到用户工作区；不要修改内置源码。默认保持 `muta-millennium@1.0.0`。先查同 ID 是否已安装；已有相同插件时可让用户使用已有版本；不得自动覆盖他人版本或用户已修改版本。仅用户要求不同身份/版本时按 `references/reproduction.md` 同步修改。参考 `references/source-sha256.json` 检查分发的源码文件；AGH 安装时会忽略隐藏文件。
 3. 将 `assets/licenses/Apache-2.0.txt`、`assets/licenses/three-MIT.txt` 与许可说明随工程和分发产物保留，确保实际 npm `files` 白名单包含这些文本；不得删改 three.js 原版权声明。官方公开上架前核实源码权属和第三方完整声明。新增许可文件/配置不改变展示逻辑。
