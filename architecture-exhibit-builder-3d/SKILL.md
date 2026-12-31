@@ -1,13 +1,13 @@
 ---
 name: architecture-exhibit-builder-3d
-name_zh: 3D 建筑数字展品生成
+name_zh: 3D 建筑互动展示生成
 description: Generate high-quality, interactive 3D architecture exhibits from a building name or a single sentence. Research architectural references broadly first, then reconstruct the exterior and evidence-supported interior; includes natural automatic presentation and full manual multi-angle exploration with camera focus, zoom, and detail narration. Chapters and disassembly follow the building's own characteristics without fixed templates.
 description_zh: 从建筑名称或一句话生成高质量、可交互的 3D 建筑展示作品。先广泛研究建筑资料，再按证据还原外观与内部；默认具备自然的自动展示和完整的手动多角度探索，镜头可聚焦、放大和讲解建筑细节。章节和拆解方式按建筑特点决定，不套固定模板。
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
 author: agnes
-version: "0.4.1"
+version: "0.4.2"
 tags:
   - 3d
   - architecture
@@ -16,16 +16,16 @@ tags:
   - agh
   - plugin
 examples:
-  - "Build a 3D digital exhibit of the Roman Pantheon"
-  - "Create an immersive 3D showcase of Singapore Changi Airport"
+  - "Create an interactive 3D architecture showcase of the Meiling Palace in Nanjing."
+  - "Create an interactive 3D architecture showcase of the Petronas Twin Towers in Kuala Lumpur."
   - "Generate an HTML prototype of Fogong Temple Wooden Pagoda first, then build the plugin after review"
 examples_zh:
-  - "做一个罗马万神庙的 3D 建筑数字展品"
-  - "做一个新加坡樟宜机场的沉浸式 3D 展示，重点表现玻璃穹顶和雨漩涡"
+  - "做一个南京美龄宫的 3D 建筑互动展示。"
+  - "做一个吉隆坡双子塔的 3D 建筑互动展示。"
   - "先生成应县木塔的 HTML 原型，我看完再决定是否转插件"
 ---
 
-# 3D 建筑生成 Skill
+# 3D 建筑互动展示生成 Skill
 
 ## 1. 目标
 
@@ -39,7 +39,7 @@ examples_zh:
 
 ### 重要边界
 
-- 用户说“3D 建筑展示”，默认交付可运行的 HTML 展示。
+- 用户说“3D 建筑互动展示”或“3D 建筑展示”，默认交付可运行的 HTML 展示。
 - 用户明确要求 AGH 插件时，再进入插件迁移；已有 HTML 迁移时，以原型为真值。
 - 用户说“数字孪生”时，默认按建筑 3D 可视化复原理解并开始制作，不要因为没有实时数据接口就停止。只有用户明确要求实时数据同步、传感器接入或工程运行状态时，才按工程数字孪生需求处理；没有对应接口时，不得声称已实现实时数字孪生、BIM 或结构仿真。
 - **外观是整栋建筑任务的必做项。** 内部资料不完整，不得阻止外观建模，也不得成为降低外观细节质量的理由。
