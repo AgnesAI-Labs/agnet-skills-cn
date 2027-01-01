@@ -3,7 +3,7 @@
   "allowSubagents": true,
   "allowNestedSubagents": false,
   "allowParallel": true,
-  "maxConcurrency": 3,
+  "maxConcurrency": 4,
   "timeoutMs": 180000,
   "memberPolicies": [
     {
@@ -17,7 +17,12 @@
       "tools": ["skill_read"]
     },
     {
-      "memberId": "news-sentiment-analyst",
+      "memberId": "news-analyst",
+      "skills": ["news-sentiment-review"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "sentiment-analyst",
       "skills": ["news-sentiment-review"],
       "tools": ["skill_read"]
     },
@@ -32,12 +37,32 @@
       "tools": ["skill_read"]
     },
     {
+      "memberId": "research-manager",
+      "skills": ["bull-bear-debate"],
+      "tools": ["skill_read"]
+    },
+    {
       "memberId": "trader",
       "skills": ["trade-plan-builder", "risk-scenario-matrix"],
       "tools": ["skill_read"]
     },
     {
-      "memberId": "risk-reviewer",
+      "memberId": "aggressive-risk-analyst",
+      "skills": ["risk-scenario-matrix"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "conservative-risk-analyst",
+      "skills": ["risk-scenario-matrix"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "neutral-risk-analyst",
+      "skills": ["risk-scenario-matrix"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "risk-manager",
       "skills": ["risk-scenario-matrix"],
       "tools": ["skill_read"]
     }
