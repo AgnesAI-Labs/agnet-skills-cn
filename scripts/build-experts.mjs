@@ -68,6 +68,7 @@ const EXECUTION_FRONTMATTER_KEYS = new Set([
 ]);
 const TEAM_FRONTMATTER_KEYS = new Set(["skills", "mcp", "mcp-servers"]);
 
+// multi-perspective 分支：沿用一期约束。
 const TEAM_SETTINGS_REQUIRED = {
   mode: "multi-perspective",
   allowSubagents: false,
@@ -81,6 +82,30 @@ const TEAM_SETTINGS_RANGES = {
   maxRetries: { min: 0, max: 100 },
   budget: { min: 1, max: 1000000000 },
 };
+
+// multi-agent 分支：对齐 agh-code extension-manifest.json ExpertTeamSettings 与 expert-team.ts。
+// maxRounds / budget 不属于该分支，出现时按未知字段报错。
+const MULTI_AGENT_SETTINGS_REQUIRED = {
+  mode: "multi-agent",
+  allowSubagents: true,
+  allowNestedSubagents: false,
+};
+const MULTI_AGENT_SETTINGS_KEYS = new Set([
+  ...Object.keys(MULTI_AGENT_SETTINGS_REQUIRED),
+  "allowParallel",
+  "maxConcurrency",
+  "maxSubagents",
+  "memberPolicies",
+  "timeoutMs",
+  "maxRetries",
+]);
+const MULTI_AGENT_MEMBER_POLICIES_MIN = 2;
+const MULTI_AGENT_MEMBER_POLICIES_MAX = 7;
+const MEMBER_POLICY_KEYS = new Set(["memberId", "skills", "tools"]);
+const MEMBER_POLICY_SKILLS_MAX = 8;
+const MEMBER_POLICY_SKILL_MAX_LENGTH = 128;
+// 对齐 expert-team.ts：短名不含空白、控制字符、冒号与路径分隔符。
+const MEMBER_POLICY_SKILL_RE = /^[^\s\u0000-\u001f\u007f:/\\]+$/;
 
 // 固定 1980-01-01 00:00:00（DOS 日期原点）与固定权限位：
 // 同一份输入必须产出完全相同的字节，重跑 sha256 不变。
@@ -245,7 +270,7 @@ function checkPlugin(teamId, dirName, raw) {
   }
 
   if (raw.expertType !== "team") {
-    record(teamId, '"expertType" must be "team" (this packer only builds multi-perspective expert teams)');
+    record(teamId, '"expertType" must be "team" (this packer only builds expert team packages: multi-perspective and multi-agent)');
     ok = false;
   }
 
@@ -480,11 +505,16 @@ function checkAgentFrontmatter(teamId, label, frontmatter) {
   return true;
 }
 
-function validateTeamSettings(teamId, value) {
+function validateTeamSettings(teamId, value, members) {
   if (!isRecord(value)) {
     record(teamId, "settings.json must be a JSON object");
     return null;
   }
+  if (value.mode === "multi-agent") return validateMultiAgentSettings(teamId, value, members);
+  return validateMultiPerspectiveSettings(teamId, value);
+}
+
+function validateMultiPerspectiveSettings(teamId, value) {
   let ok = true;
   const allowed = new Set([...Object.keys(TEAM_SETTINGS_REQUIRED), "allowNestedSubagents", ...Object.keys(TEAM_SETTINGS_RANGES)]);
   for (const key of Object.keys(value)) {
@@ -495,7 +525,11 @@ function validateTeamSettings(teamId, value) {
   }
   for (const [key, expected] of Object.entries(TEAM_SETTINGS_REQUIRED)) {
     if (value[key] !== expected) {
-      record(teamId, `settings.json "${key}" must be ${JSON.stringify(expected)}`);
+      if (key === "mode") {
+        record(teamId, 'settings.json "mode" must be "multi-perspective" or "multi-agent"');
+      } else {
+        record(teamId, `settings.json "${key}" must be ${JSON.stringify(expected)}`);
+      }
       ok = false;
     }
   }
@@ -515,6 +549,182 @@ function validateTeamSettings(teamId, value) {
     }
   }
   return ok ? value : null;
+}
+
+function checkSettingsInteger(teamId, value, key, min, max) {
+  if (!Number.isInteger(value[key]) || value[key] < min || value[key] > max) {
+    record(teamId, `settings.json "${key}" must be an integer in ${min}..${max}`);
+    return false;
+  }
+  return true;
+}
+
+function checkMemberPolicySkills(teamId, field, skills) {
+  if (!Array.isArray(skills)) {
+    record(teamId, `${field}.skills must be a list of package-local skill short names`);
+    return false;
+  }
+  let ok = true;
+  if (skills.length > MEMBER_POLICY_SKILLS_MAX) {
+    record(teamId, `${field}.skills must list at most ${MEMBER_POLICY_SKILLS_MAX} skills`);
+    ok = false;
+  }
+  const seen = new Set();
+  for (const [index, skill] of skills.entries()) {
+    if (
+      typeof skill !== "string" ||
+      skill.length > MEMBER_POLICY_SKILL_MAX_LENGTH ||
+      !MEMBER_POLICY_SKILL_RE.test(skill)
+    ) {
+      record(teamId, `${field}.skills[${index}] must be a package-local skill short name without whitespace, ":" or path separators`);
+      ok = false;
+      continue;
+    }
+    if (seen.has(skill)) {
+      record(teamId, `${field}.skills must not repeat "${skill}"`);
+      ok = false;
+    }
+    seen.add(skill);
+  }
+  return ok;
+}
+
+function checkMemberPolicyTools(teamId, field, tools, skills) {
+  if (!Array.isArray(tools)) {
+    record(teamId, `${field}.tools must be a list containing only "skill_read"`);
+    return false;
+  }
+  let ok = true;
+  if (tools.length > 1) {
+    record(teamId, `${field}.tools must list at most one tool`);
+    ok = false;
+  }
+  for (const [index, tool] of tools.entries()) {
+    if (tool !== "skill_read") {
+      record(teamId, `${field}.tools[${index}] must be "skill_read"`);
+      ok = false;
+    }
+  }
+  if (Array.isArray(skills) && skills.length > 0 && !tools.includes("skill_read")) {
+    record(teamId, `${field}.tools must include "skill_read" when "skills" is not empty`);
+    ok = false;
+  }
+  return ok;
+}
+
+function validateMemberPolicies(teamId, policies, members) {
+  if (
+    !Array.isArray(policies) ||
+    policies.length < MULTI_AGENT_MEMBER_POLICIES_MIN ||
+    policies.length > MULTI_AGENT_MEMBER_POLICIES_MAX
+  ) {
+    record(
+      teamId,
+      `settings.json "memberPolicies" must be a list of ${MULTI_AGENT_MEMBER_POLICIES_MIN} to ${MULTI_AGENT_MEMBER_POLICIES_MAX} member policies`
+    );
+    return false;
+  }
+  let ok = true;
+  const expectedMemberIds = new Set(
+    members.filter((member) => member.role === "member").map((member) => member.id)
+  );
+  const seenMemberIds = new Set();
+  for (const [index, policy] of policies.entries()) {
+    const field = `settings.json "memberPolicies[${index}]"`;
+    if (!isRecord(policy)) {
+      record(teamId, `${field} must be an object`);
+      ok = false;
+      continue;
+    }
+    for (const key of Object.keys(policy)) {
+      if (!MEMBER_POLICY_KEYS.has(key)) {
+        record(teamId, `${field} has unknown field "${key}"`);
+        ok = false;
+      }
+    }
+    if (typeof policy.memberId !== "string" || !SLUG_RE.test(policy.memberId)) {
+      record(teamId, `${field}.memberId must be an agent slug`);
+      ok = false;
+    } else if (!expectedMemberIds.has(policy.memberId)) {
+      record(teamId, `${field}.memberId must name a non-lead member of the team`);
+      ok = false;
+    } else if (seenMemberIds.has(policy.memberId)) {
+      record(teamId, `settings.json "memberPolicies" must not repeat memberId "${policy.memberId}"`);
+      ok = false;
+    } else {
+      seenMemberIds.add(policy.memberId);
+    }
+    if (!checkMemberPolicySkills(teamId, field, policy.skills)) ok = false;
+    if (!checkMemberPolicyTools(teamId, field, policy.tools, policy.skills)) ok = false;
+  }
+  if (
+    expectedMemberIds.size !== seenMemberIds.size ||
+    [...expectedMemberIds].some((id) => !seenMemberIds.has(id))
+  ) {
+    record(teamId, 'settings.json "memberPolicies" must cover every non-lead member exactly once');
+    ok = false;
+  }
+  return ok;
+}
+
+function validateMultiAgentSettings(teamId, value, members) {
+  let ok = true;
+  for (const key of Object.keys(value)) {
+    if (!MULTI_AGENT_SETTINGS_KEYS.has(key)) {
+      record(teamId, `settings.json has unknown field "${key}"`);
+      ok = false;
+    }
+  }
+  for (const [key, expected] of Object.entries(MULTI_AGENT_SETTINGS_REQUIRED)) {
+    if (value[key] !== expected) {
+      record(teamId, `settings.json "${key}" must be ${JSON.stringify(expected)}`);
+      ok = false;
+    }
+  }
+  if (typeof value.allowParallel !== "boolean") {
+    record(teamId, 'settings.json "allowParallel" must be a boolean');
+    ok = false;
+  }
+  const concurrencyOk = checkSettingsInteger(teamId, value, "maxConcurrency", 1, 4);
+  if (!concurrencyOk) ok = false;
+  const subagentsOk = checkSettingsInteger(teamId, value, "maxSubagents", 1, 7);
+  if (!subagentsOk) ok = false;
+  if (value.timeoutMs !== undefined && !checkSettingsInteger(teamId, value, "timeoutMs", 1000, 300000)) {
+    ok = false;
+  }
+  if (value.maxRetries !== undefined && value.maxRetries !== 0) {
+    record(teamId, 'settings.json "maxRetries" must be 0');
+    ok = false;
+  }
+  if (value.allowParallel === false && concurrencyOk && value.maxConcurrency !== 1) {
+    record(teamId, 'settings.json "maxConcurrency" must be 1 when "allowParallel" is false');
+    ok = false;
+  }
+  if (concurrencyOk && subagentsOk && value.maxConcurrency > value.maxSubagents) {
+    record(teamId, 'settings.json "maxConcurrency" must not exceed "maxSubagents"');
+    ok = false;
+  }
+  if (!validateMemberPolicies(teamId, value.memberPolicies, members)) ok = false;
+  return ok ? value : null;
+}
+
+// memberPolicies 的 skills 必须指向该团实际打进包的技能（plugin.json 引用 + 内嵌 skills/ 并集）。
+function validateMemberPolicySkillReferences(teamId, settings, resolvedSkills) {
+  if (settings.mode !== "multi-agent") return true;
+  const available = new Set(resolvedSkills.map((skill) => skill.name));
+  let ok = true;
+  for (const [index, policy] of settings.memberPolicies.entries()) {
+    for (const [skillIndex, skill] of policy.skills.entries()) {
+      if (!available.has(skill)) {
+        record(
+          teamId,
+          `settings.json "memberPolicies[${index}].skills[${skillIndex}]": "${skill}" is not among this team's packaged skills`
+        );
+        ok = false;
+      }
+    }
+  }
+  return ok;
 }
 
 function validateTeamMcp(teamId, value) {
@@ -787,7 +997,7 @@ function validateTeamContent(teamId, teamDir, plugin, rawPluginBytes) {
     record(teamId, `settings.json is not valid JSON (${error?.message ?? String(error)})`);
     return null;
   }
-  if (!validateTeamSettings(teamId, settings)) return null;
+  if (!validateTeamSettings(teamId, settings, plugin.members)) return null;
 
   const mcpStat = fs.lstatSync(path.join(teamDir, ".mcp.json"), { throwIfNoEntry: false });
   if (mcpStat) {
@@ -812,6 +1022,7 @@ function validateTeamContent(teamId, teamDir, plugin, rawPluginBytes) {
 
   const skills = resolveSkills(teamId, teamDir, plugin.skillRefs);
   if (!skills) return null;
+  if (!validateMemberPolicySkillReferences(teamId, settings, skills)) return null;
 
   // 源插件清单只剥离作者用的 skills 引用字段，其余字节保持不变
   let pluginBytes;
