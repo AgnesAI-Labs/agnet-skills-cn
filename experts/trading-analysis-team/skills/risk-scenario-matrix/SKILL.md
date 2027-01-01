@@ -4,12 +4,13 @@ name_zh: 风险情景矩阵
 description: >-
   Build a three-scenario matrix (optimistic, base, pessimistic) with price targets, then size
   a position from entry, stop and maximum acceptable loss, and stress-test the result against
-  drawdowns. Produces explicit formulas, assumptions and worst-case numbers for a trade plan.
-  Use for position sizing, stop-loss checks, drawdown stress tests and risk review.
+  drawdowns. Produces explicit formulas, assumptions and worst-case numbers. Shared by the
+  trader, the three risk analysts (aggressive, conservative, neutral) and the risk manager who
+  decides the final trade.
 description_zh: >-
   构建乐观、中性、悲观三情景矩阵并给出对应目标价，再依据入场价、止损价与可承受最大亏损测算仓位，
-  并对结果做回撤压力测试。输出明确的公式、假设与最坏情况数字。适用于仓位测算、止损复核、
-  回撤压力测试与风险评估。
+  并对结果做回撤压力测试。输出明确的公式、假设与最坏情况数字。由交易员、激进 / 保守 / 中性三位
+  风险分析师以及作出最终裁决的风险主管共用。适用于仓位测算、止损复核、回撤压力测试与风险评估。
 category: research
 category_name: Investment Research
 category_name_zh: 投资研究
@@ -38,13 +39,25 @@ license: MIT
 ## 一、何时启用
 
 - 交易员需要计算仓位比例与分批节奏。
-- 风险评审官核算最大亏损、回撤与压力情景。
+- 三位风险分析师（激进 / 保守 / 中性）基于同一组数字给出各自的立场与调整主张。
+- 风险主管核算最大亏损、回撤与压力情景，并据三方论证作出最终裁决。
 - 用户问“我该买多少”“止损放哪合适”“跌 20% 我会亏多少”。
 - 需要为乐观 / 中性 / 悲观三种情景设定目标价。
 
 ## 二、基础定义
 
 > 团队协作时，`P`、`S`、`T`、`E`、`R` 由主理人写入任务简报（或由交易员在 `[交易提案]` 中给出），成员不自行取数；缺少的输入标注 `[MISSING]` 并说明是按哪条假设继续测算的。
+
+### 三方风险视角怎么用
+
+| 成员 | 立场 | 用本技能的哪部分 | 输出 |
+|---|---|---|---|
+| 激进风险分析师 | 进攻 | 三情景矩阵（乐观情景与机会成本）、仓位上限测算 | `## 激进风险分析师`（`[激进视角]`） |
+| 保守风险分析师 | 防守 | 最大亏损、回撤压力测试、悲观情景 | `## 保守风险分析师`（`[保守视角]`） |
+| 中性风险分析师 | 折中 | 固定风险仓位公式、分批与加减仓 | `## 中性风险分析师`（`[中性视角]`） |
+| 风险主管 | 裁决 | 三方测算的复核、原提案与裁决值对照 | `## 风险主管裁决`（`[最终交易决策]`） |
+
+三方都必须基于 `[交易提案]` 的同一组 `P`、`S`、`T`、`E`、`R` 计算，改动任何输入都要写明理由。
 
 | 符号 | 含义 |
 |---|---|

@@ -2,15 +2,16 @@
 name: news-sentiment-review
 name_zh: 消息与情绪扫描
 description: >-
-  Scan company announcements, news, industry policy and macro events, then map fund flows
-  and market sentiment: turnover, margin balance, institutional positioning, analyst rating
-  changes and upcoming event dates. Separates disclosed facts from market interpretation and
-  marks unverified claims. Use for event-driven analysis, policy impact, capital flow checks
-  and sentiment temperature in a trading review.
+  Shared by the news analyst and the sentiment analyst. Covers company announcements, news,
+  industry policy, macro events and the upcoming event calendar, plus fund flows, margin
+  balance, institutional positioning, analyst rating changes and sentiment temperature.
+  Separates disclosed facts from market interpretation and marks unverified claims. Use for
+  event-driven analysis, policy impact, capital flow checks and sentiment temperature in a
+  trading review.
 description_zh: >-
-  扫描公司公告、新闻、行业政策与宏观事件，并结合换手率、融资融券、机构持仓、分析师评级变动
-  与未来事件日期刻画资金流向和市场情绪。区分已披露事实与市场解读，未证实信息明确标注。
-  适用于事件驱动分析、政策影响、资金面检查与交易分析中的情绪温度判断。
+  由新闻分析师与情绪分析师共用：覆盖公司公告、新闻、行业政策、宏观事件与未来事件日历，
+  以及资金流向、融资融券、机构持仓、分析师评级变动与情绪温度。区分已披露事实与市场解读，
+  未证实信息明确标注。适用于事件驱动分析、政策影响、资金面检查与交易分析中的情绪温度判断。
 category: research
 category_name: Investment Research
 category_name_zh: 投资研究
@@ -35,6 +36,15 @@ license: MIT
 # 消息与情绪扫描（News & Sentiment Review）
 
 目标：回答“最近发生了什么、这些事有没有被价格反映、资金和情绪在往哪个方向走”，为交易提案提供事件与时间窗口依据。
+
+本技能由两位成员共用，各自只写自己的小节：
+
+| 成员 | 负责部分 | 输出小节 | 标记 |
+|---|---|---|---|
+| 新闻分析师（news-analyst） | 第三节消息面扫描、政策与宏观传导、未来事件日历、新闻面情绪 | `## 新闻分析师` | `[新闻分析]` |
+| 情绪分析师（sentiment-analyst） | 第四节资金面、第五节情绪温度与情绪总评 | `## 情绪分析师` | `[情绪分析]` |
+
+情绪分析师引用简报中已给出的新闻结论即可，不重复梳理公告；新闻分析师不解读资金流向与热度。
 
 ## 一、何时启用
 
@@ -100,8 +110,9 @@ license: MIT
 ## 六、输出模板
 
 ```markdown
-### 消息与情绪结论
-一句话结论：消息面（偏多 / 偏空 / 中性）+ 情绪温度（偏冷 / 中性 / 偏热 / 过热）+ 是否已反映。
+### 结论
+- 新闻分析师：新闻面情绪（偏多 / 偏空 / 中性）+ 是否已反映 + 关键依据。
+- 情绪分析师：情绪总评（乐观 / 悲观 / 中性）+ 情绪温度（偏冷 / 中性 / 偏热 / 过热）+ 关键依据。
 
 ### 重要消息（窗口：____ 至 ____｜检索日期：____）
 | 日期 | 来源 | 事实摘要 | 影响维度与方向 | 量级 | 是否已反映 |

@@ -1,6 +1,6 @@
 {
   "name": "trading-analysis-team",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "MIT",
   "categoryId": "research",
   "categoryLabel": {
@@ -14,11 +14,16 @@
     "./agents/trading-team-lead.md",
     "./agents/market-analyst.md",
     "./agents/fundamentals-analyst.md",
-    "./agents/news-sentiment-analyst.md",
+    "./agents/news-analyst.md",
+    "./agents/sentiment-analyst.md",
     "./agents/bull-researcher.md",
     "./agents/bear-researcher.md",
+    "./agents/research-manager.md",
     "./agents/trader.md",
-    "./agents/risk-reviewer.md"
+    "./agents/aggressive-risk-analyst.md",
+    "./agents/conservative-risk-analyst.md",
+    "./agents/neutral-risk-analyst.md",
+    "./agents/risk-manager.md"
   ],
   "displayName": {
     "en": "Trading Analysis Team",
@@ -29,8 +34,8 @@
     "zh-CN": "多子 Agent 协同的交易研究与决策团队"
   },
   "description": {
-    "en": "A multi-agent trading analysis team for A-share, Hong Kong and US equities: the lead prepares a shared data pack and dispatches specialist sub-agents for technical, fundamental and news-sentiment reviews, a bull-bear debate, a trading proposal and a three-angle risk review, then delivers a report with a clear BUY/SELL/HOLD call plus entry, target, stop, position size and holding period. Every figure is dated and sourced, and data gaps are marked instead of invented.",
-    "zh-CN": "面向 A 股、港股、美股等标的的多子 Agent 交易分析团队：主理人准备共享数据包并派发子 Agent 成员，依次完成技术面、基本面、消息与情绪分析、多空辩论、交易提案与三视角风险复核，最终给出明确的 BUY/SELL/HOLD 结论，以及入场价、目标价、止损价、仓位与持有期。所有数字标注来源与日期，数据缺失时明确标注而不补造。"
+    "en": "A 13-role multi-agent trading team for A-share, Hong Kong and US equities: the lead prepares a shared data pack and dispatches sub-agents through five phases — technical, fundamental, news and sentiment reviews, a bull-bear debate judged by a research manager, a trading proposal, and a three-way risk debate judged by a risk manager — then delivers a report with a clear BUY/SELL/HOLD call plus entry, target, stop, position size and holding period. Figures are dated and sourced; gaps are marked, not invented.",
+    "zh-CN": "面向 A 股、港股、美股等标的的 13 角色多子 Agent 交易分析团队：主理人准备共享数据包并派发子 Agent，分五阶段推进——技术面、基本面、新闻与情绪分析，研究主管裁决的多空辩论，交易员提案，以及三位风险分析师辩论后由风险主管作出的风险裁决——最终给出明确的 BUY/SELL/HOLD 结论，以及入场价、目标价、止损价、仓位与持有期。所有数字标注来源与日期，数据缺失时明确标注而不补造。"
   },
   "avatar": "chart-line",
   "tags": [
@@ -108,11 +113,16 @@
     "memberAgents": [
       "market-analyst",
       "fundamentals-analyst",
-      "news-sentiment-analyst",
+      "news-analyst",
+      "sentiment-analyst",
       "bull-researcher",
       "bear-researcher",
+      "research-manager",
       "trader",
-      "risk-reviewer"
+      "aggressive-risk-analyst",
+      "conservative-risk-analyst",
+      "neutral-risk-analyst",
+      "risk-manager"
     ]
   },
   "members": [
@@ -123,8 +133,8 @@
         "zh-CN": "交易研究主理人"
       },
       "profession": {
-        "en": "Chief Strategist",
-        "zh-CN": "首席策略官"
+        "en": "Research Coordinator",
+        "zh-CN": "研究统筹主管"
       },
       "avatar": "sparkles",
       "role": "lead"
@@ -156,16 +166,29 @@
       "role": "member"
     },
     {
-      "id": "news-sentiment-analyst",
+      "id": "news-analyst",
       "name": {
-        "en": "News and Sentiment Analyst",
-        "zh-CN": "消息与情绪分析师"
+        "en": "News Analyst",
+        "zh-CN": "新闻分析师"
       },
       "profession": {
-        "en": "News and Sentiment Analyst",
-        "zh-CN": "消息与情绪分析师"
+        "en": "News & Policy Analyst",
+        "zh-CN": "新闻与政策分析师"
       },
       "avatar": "message-square",
+      "role": "member"
+    },
+    {
+      "id": "sentiment-analyst",
+      "name": {
+        "en": "Sentiment Analyst",
+        "zh-CN": "情绪分析师"
+      },
+      "profession": {
+        "en": "Capital Flow & Sentiment Analyst",
+        "zh-CN": "资金与情绪分析师"
+      },
+      "avatar": "gauge",
       "role": "member"
     },
     {
@@ -195,6 +218,19 @@
       "role": "member"
     },
     {
+      "id": "research-manager",
+      "name": {
+        "en": "Research Manager",
+        "zh-CN": "研究主管"
+      },
+      "profession": {
+        "en": "Research Director",
+        "zh-CN": "研究主管"
+      },
+      "avatar": "brain",
+      "role": "member"
+    },
+    {
       "id": "trader",
       "name": {
         "en": "Trader",
@@ -208,14 +244,53 @@
       "role": "member"
     },
     {
-      "id": "risk-reviewer",
+      "id": "aggressive-risk-analyst",
       "name": {
-        "en": "Risk Reviewer",
-        "zh-CN": "风险评审官"
+        "en": "Aggressive Risk Analyst",
+        "zh-CN": "激进风险分析师"
       },
       "profession": {
-        "en": "Risk Review Officer",
-        "zh-CN": "风险评审官"
+        "en": "Aggressive Risk Analyst",
+        "zh-CN": "激进风险分析师"
+      },
+      "avatar": "zap",
+      "role": "member"
+    },
+    {
+      "id": "conservative-risk-analyst",
+      "name": {
+        "en": "Conservative Risk Analyst",
+        "zh-CN": "保守风险分析师"
+      },
+      "profession": {
+        "en": "Conservative Risk Analyst",
+        "zh-CN": "保守风险分析师"
+      },
+      "avatar": "shield",
+      "role": "member"
+    },
+    {
+      "id": "neutral-risk-analyst",
+      "name": {
+        "en": "Neutral Risk Analyst",
+        "zh-CN": "中性风险分析师"
+      },
+      "profession": {
+        "en": "Neutral Risk Analyst",
+        "zh-CN": "中性风险分析师"
+      },
+      "avatar": "sliders-horizontal",
+      "role": "member"
+    },
+    {
+      "id": "risk-manager",
+      "name": {
+        "en": "Risk Manager",
+        "zh-CN": "风险主管"
+      },
+      "profession": {
+        "en": "Risk Manager",
+        "zh-CN": "风险主管"
       },
       "avatar": "shield-check",
       "role": "member"

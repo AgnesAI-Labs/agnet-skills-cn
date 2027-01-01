@@ -5,12 +5,12 @@ description: >-
   Structure a rigorous bull or bear argument for a stock: pick the strongest evidence from the
   research reports, rank claims by evidence strength, quantify the upside or downside space,
   state the conditions under which the thesis fails, and rebut the opposing side point by
-  point. Use by the bull researcher and bear researcher to produce a case that can survive
-  cross-examination.
+  point. Also covers how the research manager weighs both cases and issues the investment
+  plan. Use by the bull researcher, bear researcher and research manager.
 description_zh: >-
   为个股构建严谨的多头或空头论证：从研究报告中挑选最强证据，按证据强度排序论点，量化上行或
-  下行空间，写明逻辑成立的前提与失效条件，并逐条回应对方论证。供多头研究员与空头研究员产出
-  经得起交叉检验的论证。
+  下行空间，写明逻辑成立的前提与失效条件，并逐条回应对方论证；同时说明研究主管如何权衡两份
+  论证并给出投资计划。供多头研究员、空头研究员与研究主管使用。
 category: research
 category_name: Investment Research
 category_name_zh: 投资研究
@@ -34,7 +34,7 @@ license: MIT
 
 # 多空辩论论证（Bull-Bear Debate）
 
-目标是让主理人能依据**证据**而不是语气裁决方向。你只得到一份任务简报（标的、日期、可用数据、上游报告）和本技能，不能自行取数；简报里的数据是你唯一的事实来源。
+目标是让研究主管能依据**证据**而不是语气裁决方向（主理人只负责转交与汇总）。你只得到一份任务简报（标的、日期、可用数据、上游报告）和本技能，不能自行取数；简报里的数据是你唯一的事实来源。
 
 ## 一、两种立场的共同规则
 
@@ -91,11 +91,38 @@ license: MIT
 
 空头研究员的结构对应调整为“对多头的逐条回应 → 核心风险 → 下行空间与测算 → 触发条件 → 成立前提 → 承认多头优势 → `[空头论证]`”。
 
-## 五、质量检查
+## 五、研究主管裁决（Research Manager）
+
+研究主管收到 `[多头论证]` 与 `[空头论证]` 后，用本技能完成 `[投资计划]`：
+
+1. **提炼双方最强论点**：多头 1–2 条、空头 1–2 条，各用一句话概括并标注证据类别（事实 / 推断 / 假设）。
+2. **核对共同事实**：双方引用的同一数据是否一致、时点是否相同；冲突时指出差异来源，不替任何一方改数字。
+3. **给出唯一方向**：BUY / SELL / HOLD 三选一，写明核心 2–3 条理由；不得以“双方都有道理”为由默认 HOLD；使用 HOLD 必须写出明确理由（如关键事件等待期且当前价格已反映已知信息）与维持条件。
+4. **写出分歧焦点与失效条件**：哪一方在哪个焦点上证据更扎实；什么数据或事件出现会推翻该结论。
+5. **给出计划框架**：参考仓位区间（轻仓 <30% / 中仓 30–60% / 重仓 >60%）、关键催化剂与风险事件；具体入场价与止损价留给交易员计算。
+
+输出以 `## 研究主管裁决` 开头，正文末尾保留方括号标记 `[投资计划]`：
+
+```markdown
+## 研究主管裁决
+### 方向
+BUY / SELL / HOLD —— 一句话结论
+### 核心 2–3 条理由
+1. …（引用证据与来源）
+### 多空分歧焦点
+| 焦点 | 多头观点 | 空头观点 | 采信哪一方及理由 |
+|---|---|---|---|
+### 关键假设与失效条件
+### 参考仓位、催化剂与风险事件
+[投资计划]
+```
+
+## 六、质量检查
 
 - [ ] 每条论点都有证据、数值、来源与日期，或明确标注 `[MISSING]`。
 - [ ] 已区分事实、推断与假设。
 - [ ] 目标或下行空间有公式与输入，不是拍脑袋的数字。
 - [ ] 写明了成立前提与失效条件。
 - [ ] 空头逐条回应了多头论证，没有选择性忽略。
+- [ ] 研究主管的 `[投资计划]` 给出唯一方向，理由引用了具体证据，并写明失效条件。
 - [ ] 没有编造简报之外的数据，没有使用“长期看好”一类不可证伪的表述。
