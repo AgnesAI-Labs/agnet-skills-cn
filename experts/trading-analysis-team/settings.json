@@ -1,0 +1,45 @@
+{
+  "mode": "multi-agent",
+  "allowSubagents": true,
+  "allowNestedSubagents": false,
+  "allowParallel": true,
+  "maxConcurrency": 3,
+  "timeoutMs": 180000,
+  "memberPolicies": [
+    {
+      "memberId": "market-analyst",
+      "skills": ["technical-indicator-analysis"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "fundamentals-analyst",
+      "skills": ["fundamental-valuation-review"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "news-sentiment-analyst",
+      "skills": ["news-sentiment-review"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "bull-researcher",
+      "skills": ["bull-bear-debate"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "bear-researcher",
+      "skills": ["bull-bear-debate"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "trader",
+      "skills": ["trade-plan-builder", "risk-scenario-matrix"],
+      "tools": ["skill_read"]
+    },
+    {
+      "memberId": "risk-reviewer",
+      "skills": ["risk-scenario-matrix"],
+      "tools": ["skill_read"]
+    }
+  ]
+}

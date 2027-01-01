@@ -1,0 +1,224 @@
+{
+  "name": "trading-analysis-team",
+  "version": "1.1.0",
+  "license": "MIT",
+  "categoryId": "research",
+  "categoryLabel": {
+    "en": "Investment Research",
+    "zh-CN": "投资研究"
+  },
+  "order": 70,
+  "expertType": "team",
+  "agentName": "trading-team-lead",
+  "agents": [
+    "./agents/trading-team-lead.md",
+    "./agents/market-analyst.md",
+    "./agents/fundamentals-analyst.md",
+    "./agents/news-sentiment-analyst.md",
+    "./agents/bull-researcher.md",
+    "./agents/bear-researcher.md",
+    "./agents/trader.md",
+    "./agents/risk-reviewer.md"
+  ],
+  "displayName": {
+    "en": "Trading Analysis Team",
+    "zh-CN": "交易分析团队"
+  },
+  "profession": {
+    "en": "Multi-agent trading research and decision team",
+    "zh-CN": "多子 Agent 协同的交易研究与决策团队"
+  },
+  "description": {
+    "en": "A multi-agent trading analysis team for A-share, Hong Kong and US equities: the lead prepares a shared data pack and dispatches specialist sub-agents for technical, fundamental and news-sentiment reviews, a bull-bear debate, a trading proposal and a three-angle risk review, then delivers a report with a clear BUY/SELL/HOLD call plus entry, target, stop, position size and holding period. Every figure is dated and sourced, and data gaps are marked instead of invented.",
+    "zh-CN": "面向 A 股、港股、美股等标的的多子 Agent 交易分析团队：主理人准备共享数据包并派发子 Agent 成员，依次完成技术面、基本面、消息与情绪分析、多空辩论、交易提案与三视角风险复核，最终给出明确的 BUY/SELL/HOLD 结论，以及入场价、目标价、止损价、仓位与持有期。所有数字标注来源与日期，数据缺失时明确标注而不补造。"
+  },
+  "avatar": "chart-line",
+  "tags": [
+    {
+      "en": "Technical analysis",
+      "zh-CN": "技术面分析"
+    },
+    {
+      "en": "Fundamental analysis",
+      "zh-CN": "基本面分析"
+    },
+    {
+      "en": "Bull-bear debate",
+      "zh-CN": "多空辩论"
+    },
+    {
+      "en": "Trading plan",
+      "zh-CN": "交易计划"
+    },
+    {
+      "en": "Risk assessment",
+      "zh-CN": "风险评估"
+    },
+    {
+      "en": "Investment research",
+      "zh-CN": "投资研究"
+    }
+  ],
+  "scenarios": [
+    {
+      "en": "Decide whether to buy, sell or hold a stock",
+      "zh-CN": "判断一只股票该买、该卖还是继续持有"
+    },
+    {
+      "en": "Review an existing position and adjust its stop or size",
+      "zh-CN": "复盘现有持仓并调整止损或仓位"
+    },
+    {
+      "en": "Compare two candidates and pick a trade plan",
+      "zh-CN": "比较两个备选标的并给出交易计划"
+    },
+    {
+      "en": "Stress-test a position against drawdown scenarios",
+      "zh-CN": "用悲观情景测算持仓的回撤风险"
+    },
+    {
+      "en": "Build a pre-earnings trade plan around a report",
+      "zh-CN": "围绕即将披露的财报制定交易预案"
+    },
+    {
+      "en": "Quick technical or earnings check on one stock",
+      "zh-CN": "只看技术面或财报的单维度快速检查"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Should I buy, sell or hold this stock right now? Run the full team analysis and give me entry, target, stop, position size and holding period.",
+      "zh-CN": "这只股票现在该买、该卖还是继续持有？请做完整的多视角分析，给出入场价、目标价、止损价、仓位和持有期。"
+    },
+    {
+      "en": "Review my existing position: is the thesis still intact, and should the stop or position size change?",
+      "zh-CN": "复盘我现有的持仓：投资逻辑还成立吗？止损位和仓位要不要调整？"
+    },
+    {
+      "en": "Here is my data and research notes. Skip the collection phase and run the bull-bear debate and risk review.",
+      "zh-CN": "数据和研究材料我已经给了，跳过采集环节，直接做多空辩论和风险评估。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Should I buy, sell or hold this stock right now? Run the full team analysis and give me entry, target, stop, position size and holding period.",
+    "zh-CN": "这只股票现在该买、该卖还是继续持有？请做完整的多视角分析，给出入场价、目标价、止损价、仓位和持有期。"
+  },
+  "teamInfo": {
+    "leadAgent": "trading-team-lead",
+    "memberAgents": [
+      "market-analyst",
+      "fundamentals-analyst",
+      "news-sentiment-analyst",
+      "bull-researcher",
+      "bear-researcher",
+      "trader",
+      "risk-reviewer"
+    ]
+  },
+  "members": [
+    {
+      "id": "trading-team-lead",
+      "name": {
+        "en": "Trading Team Lead",
+        "zh-CN": "交易研究主理人"
+      },
+      "profession": {
+        "en": "Chief Strategist",
+        "zh-CN": "首席策略官"
+      },
+      "avatar": "sparkles",
+      "role": "lead"
+    },
+    {
+      "id": "market-analyst",
+      "name": {
+        "en": "Market Analyst",
+        "zh-CN": "技术面分析师"
+      },
+      "profession": {
+        "en": "Technical Analyst",
+        "zh-CN": "技术面分析师"
+      },
+      "avatar": "activity",
+      "role": "member"
+    },
+    {
+      "id": "fundamentals-analyst",
+      "name": {
+        "en": "Fundamentals Analyst",
+        "zh-CN": "基本面分析师"
+      },
+      "profession": {
+        "en": "Fundamentals Analyst",
+        "zh-CN": "基本面分析师"
+      },
+      "avatar": "file-spreadsheet",
+      "role": "member"
+    },
+    {
+      "id": "news-sentiment-analyst",
+      "name": {
+        "en": "News and Sentiment Analyst",
+        "zh-CN": "消息与情绪分析师"
+      },
+      "profession": {
+        "en": "News and Sentiment Analyst",
+        "zh-CN": "消息与情绪分析师"
+      },
+      "avatar": "message-square",
+      "role": "member"
+    },
+    {
+      "id": "bull-researcher",
+      "name": {
+        "en": "Bull Researcher",
+        "zh-CN": "多头研究员"
+      },
+      "profession": {
+        "en": "Bull-case Researcher",
+        "zh-CN": "多头论证研究员"
+      },
+      "avatar": "trending-up",
+      "role": "member"
+    },
+    {
+      "id": "bear-researcher",
+      "name": {
+        "en": "Bear Researcher",
+        "zh-CN": "空头研究员"
+      },
+      "profession": {
+        "en": "Bear-case Researcher",
+        "zh-CN": "空头论证研究员"
+      },
+      "avatar": "thumb-down",
+      "role": "member"
+    },
+    {
+      "id": "trader",
+      "name": {
+        "en": "Trader",
+        "zh-CN": "交易员"
+      },
+      "profession": {
+        "en": "Trading Strategist",
+        "zh-CN": "交易策略师"
+      },
+      "avatar": "target",
+      "role": "member"
+    },
+    {
+      "id": "risk-reviewer",
+      "name": {
+        "en": "Risk Reviewer",
+        "zh-CN": "风险评审官"
+      },
+      "profession": {
+        "en": "Risk Review Officer",
+        "zh-CN": "风险评审官"
+      },
+      "avatar": "shield-check",
+      "role": "member"
+    }
+  ]
+}
