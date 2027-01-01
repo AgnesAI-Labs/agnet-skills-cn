@@ -43,10 +43,12 @@ const MAX_PATH_DEPTH = 16;
 // 对齐 agh-code expert-package.ts / expert-team schema
 const SYSTEM_PROMPT_APPEND_MAX = 8192;
 const MAX_TEAM_CONTENT_BYTES = 64 * 1024;
+const MAX_MULTI_AGENT_TEAM_CONTENT_BYTES = 256 * 1024;
 const MAX_AGENT_FILE_BYTES = 256 * 1024;
 const MAX_SETTINGS_FILE_BYTES = 16 * 1024;
 const MAX_MCP_FILE_BYTES = 16 * 1024;
-const MAX_MEMBERS = 8;
+const MAX_MEMBERS = 64;
+const MAX_PERSPECTIVE_MEMBERS = 8;
 const MIN_MEMBERS = 3;
 const MAX_MCP_SERVERS = 16;
 
@@ -84,7 +86,7 @@ const TEAM_SETTINGS_RANGES = {
 };
 
 // multi-agent 分支：对齐 agh-code extension-manifest.json ExpertTeamSettings 与 expert-team.ts。
-// maxRounds / budget 不属于该分支，出现时按未知字段报错。
+// maxRounds / budget 以及已废弃的 maxSubagents / maxRetries 都不属于该分支，出现时按未知字段报错。
 const MULTI_AGENT_SETTINGS_REQUIRED = {
   mode: "multi-agent",
   allowSubagents: true,
@@ -94,13 +96,11 @@ const MULTI_AGENT_SETTINGS_KEYS = new Set([
   ...Object.keys(MULTI_AGENT_SETTINGS_REQUIRED),
   "allowParallel",
   "maxConcurrency",
-  "maxSubagents",
   "memberPolicies",
   "timeoutMs",
-  "maxRetries",
 ]);
 const MULTI_AGENT_MEMBER_POLICIES_MIN = 2;
-const MULTI_AGENT_MEMBER_POLICIES_MAX = 7;
+const MULTI_AGENT_MEMBER_POLICIES_MAX = 63;
 const MEMBER_POLICY_KEYS = new Set(["memberId", "skills", "tools"]);
 const MEMBER_POLICY_SKILLS_MAX = 8;
 const MEMBER_POLICY_SKILL_MAX_LENGTH = 128;
@@ -344,11 +344,11 @@ function checkPlugin(teamId, dirName, raw) {
     }
     if (
       !Array.isArray(memberAgents) ||
-      memberAgents.length > 64 ||
+      memberAgents.length > 63 ||
       memberAgents.some((name) => typeof name !== "string" || !SLUG_RE.test(name)) ||
       new Set(memberAgents).size !== memberAgents.length
     ) {
-      record(teamId, '"teamInfo.memberAgents" must be a unique list of up to 64 agent slugs');
+      record(teamId, '"teamInfo.memberAgents" must be a unique list of up to 63 agent slugs');
       ok = false;
     } else if (typeof leadAgent === "string" && memberAgents.includes(leadAgent)) {
       record(teamId, '"teamInfo.memberAgents" must not include the lead agent');
@@ -360,7 +360,7 @@ function checkPlugin(teamId, dirName, raw) {
 
   let members = null;
   if (!Array.isArray(raw.members) || raw.members.length < MIN_MEMBERS || raw.members.length > MAX_MEMBERS) {
-    record(teamId, `"members" must list ${MIN_MEMBERS} to ${MAX_MEMBERS} members (one lead plus 2-7 members)`);
+    record(teamId, `"members" must list ${MIN_MEMBERS} to ${MAX_MEMBERS} members (one lead plus 2-63 members)`);
     ok = false;
   } else {
     const parsed = [];
@@ -687,21 +687,11 @@ function validateMultiAgentSettings(teamId, value, members) {
   }
   const concurrencyOk = checkSettingsInteger(teamId, value, "maxConcurrency", 1, 4);
   if (!concurrencyOk) ok = false;
-  const subagentsOk = checkSettingsInteger(teamId, value, "maxSubagents", 1, 7);
-  if (!subagentsOk) ok = false;
   if (value.timeoutMs !== undefined && !checkSettingsInteger(teamId, value, "timeoutMs", 1000, 300000)) {
-    ok = false;
-  }
-  if (value.maxRetries !== undefined && value.maxRetries !== 0) {
-    record(teamId, 'settings.json "maxRetries" must be 0');
     ok = false;
   }
   if (value.allowParallel === false && concurrencyOk && value.maxConcurrency !== 1) {
     record(teamId, 'settings.json "maxConcurrency" must be 1 when "allowParallel" is false');
-    ok = false;
-  }
-  if (concurrencyOk && subagentsOk && value.maxConcurrency > value.maxSubagents) {
-    record(teamId, 'settings.json "maxConcurrency" must not exceed "maxSubagents"');
     ok = false;
   }
   if (!validateMemberPolicies(teamId, value.memberPolicies, members)) ok = false;
@@ -1015,8 +1005,14 @@ function validateTeamContent(teamId, teamDir, plugin, rawPluginBytes) {
     if (!validateTeamMcp(teamId, mcp)) return null;
   }
 
-  if (totalContentBytes > MAX_TEAM_CONTENT_BYTES) {
-    record(teamId, `workflow plus personas is ${humanSize(totalContentBytes)}, limit is ${humanSize(MAX_TEAM_CONTENT_BYTES)}`);
+  const multiAgent = settings.mode === "multi-agent";
+  if (!multiAgent && plugin.members.length > MAX_PERSPECTIVE_MEMBERS) {
+    record(teamId, "multi-perspective teams may have at most eight roster entries");
+    return null;
+  }
+  const contentLimit = multiAgent ? MAX_MULTI_AGENT_TEAM_CONTENT_BYTES : MAX_TEAM_CONTENT_BYTES;
+  if (totalContentBytes > contentLimit) {
+    record(teamId, `workflow plus personas is ${humanSize(totalContentBytes)}, limit is ${humanSize(contentLimit)}`);
     return null;
   }
 
