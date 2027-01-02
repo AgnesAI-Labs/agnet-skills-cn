@@ -64,10 +64,11 @@ license: MIT
 ## 四、实现方式
 
 - 图表用原生 Canvas 2D 或内联 SVG 绘制，**不要引入第三方图表库**。
-- 所有数据写成页面顶部的 `const REPORT_DATA = {...}` 常量，渲染代码只读这个对象，便于替换数据重新生成。
+- 所有数据写成页面顶部的 `const REPORT_DATA = {...}` 常量，渲染代码只读这个对象，便于替换数据重新生成；`REPORT_DATA` 只放纯数据，不得存放 HTML 字符串。
 - 坐标轴要标注单位与日期刻度；雷达图与三角图标注各端点的名称。
 - 每个 `<canvas>` 外层容器给固定高度，宽度自适应；`devicePixelRatio` 处理保证高分屏不模糊。
-- `references/report-template.html` 提供了包含上述区块结构的骨架，可直接复制后替换 `REPORT_DATA` 与文字内容。
+- `references/report-template.html` 提供了包含上述 7 个区块与 `REPORT_DATA` 结构的离线骨架，可直接复制后替换 `REPORT_DATA` 与文字内容。
+- **输出安全（硬性）**：所有来自报告、公告、新闻、网页或用户的外部文本必须经 `textContent` 或 `escapeHtml()` 写入页面；禁止 `innerHTML`、`insertAdjacentHTML`、`outerHTML`、`eval`、`new Function`、外链 `<script>`、`<iframe>` 与内联事件属性。模板内只允许内联静态脚本与内联样式。
 
 ## 五、数据要求
 
@@ -77,7 +78,8 @@ license: MIT
 
 ## 六、质量检查
 
-- [ ] 单个 HTML 文件，断网可以完整打开，无外部请求。
+- [ ] 单个 HTML 文件，断网可以完整打开，无外部请求（无 CDN、外链图片/字体/脚本、iframe）。
+- [ ] 外部文本全部经 `textContent` 或 `escapeHtml()` 输出；无 `innerHTML`、`insertAdjacentHTML`、`outerHTML`、`eval`、`new Function`、内联事件属性。
 - [ ] 七个区块齐全且顺序正确。
 - [ ] 决策摘要中的方向、价位、仓位、持有期与文字报告一致。
 - [ ] 雷达图五个维度都有评分依据或“数据不足”标注。

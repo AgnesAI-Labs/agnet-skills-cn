@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Analysis Report</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --fg: #1c2430;
+    --muted: #5b6675;
+    --border: #d9dee6;
+    --buy: #1a7f37;
+    --sell: #c62828;
+    --hold: #8a6d00;
+    --accent: #2f5fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161d;
+      --card: #1a2029;
+      --fg: #e6ebf2;
+      --muted: #9aa6b6;
+      --border: #2c3645;
+      --buy: #4cc26b;
+      --sell: #ef6b6b;
+      --hold: #e0b84a;
+      --accent: #7aa2ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 14px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  main { max-width: 960px; margin: 0 auto; display: grid; gap: 16px; }
+  .report-header h1 { margin: 0 0 4px; font-size: 22px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .card h2 { margin: 0 0 12px; font-size: 17px; }
+  .card h3 { margin: 12px 0 6px; font-size: 14px; color: var(--muted); }
+  .muted { color: var(--muted); margin: 0 0 8px; }
+  .decision-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px 16px;
+  }
+  .decision-grid div { display: flex; flex-direction: column; gap: 2px; }
+  .label { color: var(--muted); font-size: 12px; }
+  .badge { font-weight: 700; }
+  .badge[data-direction="BUY"] { color: var(--buy); }
+  .badge[data-direction="SELL"] { color: var(--sell); }
+  .badge[data-direction="HOLD"] { color: var(--hold); }
+  .chart-wrap { position: relative; width: 100%; height: 320px; }
+  .chart-wrap canvas { width: 100%; height: 320px; display: block; }
+  .score-list, .level-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+  .score-list li, .level-list li { display: flex; gap: 8px; flex-wrap: wrap; }
+  .score-list .dim { font-weight: 600; min-width: 72px; }
+  .two-col, .risk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 20px; }
+  .point-list { padding-left: 18px; margin: 0; display: grid; gap: 8px; }
+  .point-meta { color: var(--muted); font-size: 12px; margin-left: 6px; }
+  .weight-bar {
+    display: inline-block;
+    width: 60px;
+    height: 8px;
+    border-radius: 4px;
+    background: var(--border);
+    vertical-align: middle;
+    margin-left: 6px;
+    overflow: hidden;
+  }
+  .weight-bar > i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .verdict { margin-top: 12px; padding-top: 8px; border-top: 1px dashed var(--border); }
+  ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+  footer.card p { margin: 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<main id="report">
+  <header class="report-header">
+    <h1 id="report-title">交易分析报告</h1>
+    <p id="report-meta" class="muted"></p>
+  </header>
+
+  <section id="decision-summary" class="card" aria-labelledby="decision-title">
+    <h2 id="decision-title">1. 决策摘要</h2>
+    <div class="decision-grid">
+      <div><span class="label">标的</span><strong id="d-symbol"></strong></div>
+      <div><span class="label">分析日期</span><strong id="d-date"></strong></div>
+      <div><span class="label">方向</span><strong id="d-direction" class="badge"></strong></div>
+      <div><span class="label">信心水平</span><strong id="d-confidence"></strong></div>
+      <div><span class="label">入场价</span><strong id="d-entry"></strong></div>
+      <div><span class="label">目标价</span><strong id="d-target"></strong></div>
+      <div><span class="label">止损价</span><strong id="d-stop"></strong></div>
+      <div><span class="label">仓位比例</span><strong id="d-position"></strong></div>
+      <div><span class="label">持有期</span><strong id="d-holding"></strong></div>
+      <div><span class="label">盈亏比</span><strong id="d-rr"></strong></div>
+    </div>
+  </section>
+
+  <section id="score-radar" class="card" aria-labelledby="radar-title">
+    <h2 id="radar-title">2. 综合评分雷达图</h2>
+    <div class="chart-wrap"><canvas id="radar-canvas" aria-label="综合评分雷达图"></canvas></div>
+    <ul id="score-list" class="score-list"></ul>
+  </section>
+
+  <section id="price-chart-section" class="card" aria-labelledby="price-title">
+    <h2 id="price-title">3. 价格走势图</h2>
+    <p id="price-meta" class="muted"></p>
+    <div class="chart-wrap" id="price-chart-wrap"><canvas id="price-canvas" aria-label="价格走势图"></canvas></div>
+    <p id="price-empty" class="muted" hidden>未提供行情数据，已隐藏价格走势图。</p>
+    <ul id="price-levels" class="level-list"></ul>
+  </section>
+
+  <section id="debate-compare" class="card" aria-labelledby="debate-title">
+    <h2 id="debate-title">4. 多空论点对比</h2>
+    <div class="two-col">
+      <div>
+        <h3>多头论证</h3>
+        <ol id="bull-list" class="point-list"></ol>
+      </div>
+      <div>
+        <h3>空头论证</h3>
+        <ol id="bear-list" class="point-list"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk-triangle" class="card" aria-labelledby="risk-title">
+    <h2 id="risk-title">5. 风险评估三角图</h2>
+    <div class="chart-wrap"><canvas id="risk-canvas" aria-label="风险评估三角图"></canvas></div>
+    <div class="risk-grid">
+      <div><h3>激进</h3><ul id="risk-aggressive" class="plain"></ul></div>
+      <div><h3>保守</h3><ul id="risk-conservative" class="plain"></ul></div>
+      <div><h3>中性</h3><ul id="risk-neutral" class="plain"></ul></div>
+    </div>
+    <div class="verdict">
+      <h3>风险主管裁决</h3>
+      <p id="risk-verdict"></p>
+    </div>
+  </section>
+
+  <section id="gaps" class="card" aria-labelledby="gaps-title">
+    <h2 id="gaps-title">6. 关键假设与数据缺口</h2>
+    <h3>缺失数据（[MISSING]）</h3>
+    <ul id="gaps-missing" class="plain"></ul>
+    <h3>过期数据（[STALE]）</h3>
+    <ul id="gaps-stale" class="plain"></ul>
+    <h3>需要用户确认</h3>
+    <ul id="gaps-confirm" class="plain"></ul>
+  </section>
+
+  <footer id="disclaimer" class="card">
+    <h2>7. 免责声明</h2>
+    <p id="disclaimer-text"></p>
+  </footer>
+</main>
+
+<script>
+"use strict";
+
+// 数据区：只放纯数据，不要放 HTML 字符串。替换本对象即可重新生成报告。
+// 本模板始终用 textContent 写入文本；如后续扩展为字符串拼装，必须先经过 escapeHtml()。
+const REPORT_DATA = {
+  meta: {
+    symbol: "600519",
+    name: "示例标的",
+    analysisDate: "2027-01-01",
+    priceRange: "2026-09-01 至 2026-12-31",
+    adjustment: "前复权",
+    language: "zh-CN"
+  },
+  decision: {
+    direction: "HOLD",
+    confidence: "中",
+    entry: "待补充",
+    target: "待补充",
+    stop: "待补充",
+    position: "待补充",
+    holdingPeriod: "中线（1–6 个月）",
+    riskReward: "待补充"
+  },
+  scores: [
+    { dim: "技术面", score: 5, basis: "示例：趋势震荡，量能中性" },
+    { dim: "基本面", score: 6, basis: "示例：盈利稳定，估值合理" },
+    { dim: "新闻面", score: 4, basis: "示例：暂无重大事件，待核实" },
+    { dim: "情绪面", score: 5, basis: "示例：资金流入流出均衡" },
+    { dim: "风险控制", score: 6, basis: "示例：止损与仓位约束清晰" }
+  ],
+  price: {
+    dates: [],
+    close: [],
+    sma20: [],
+    sma60: [],
+    levels: [
+      { label: "支撑位", value: 0 },
+      { label: "阻力位", value: 0 },
+      { label: "入场价", value: 0 },
+      { label: "止损价", value: 0 },
+      { label: "目标价", value: 0 }
+    ]
+  },
+  debate: {
+    bull: [
+      { point: "示例：估值处于历史中位，盈利现金匹配", weight: 3, source: "示例来源（2027-01-01）" }
+    ],
+    bear: [
+      { point: "示例：收入增速放缓，关注下一期财报", weight: 3, source: "示例来源（2027-01-01）" }
+    ]
+  },
+  risk: {
+    aggressive: ["示例：回撤后可分批提高仓位"],
+    conservative: ["示例：关键数据缺失，建议等待确认"],
+    neutral: ["示例：维持中等仓位并上移止损"],
+    verdict: {
+      direction: "HOLD",
+      position: "待补充",
+      stop: "待补充",
+      delta: "与提案一致（示例）"
+    }
+  },
+  gaps: {
+    missing: ["示例：近期资金流向数据 [MISSING]"],
+    stale: ["示例：季度财报为 2026-09-30 报告期"],
+    confirm: ["示例：请确认可承受最大单笔亏损"]
+  },
+  disclaimer: "本报告仅供研究参考，不构成个人投资建议。"
+};
+
+function escapeHtml(value) {
+  return String(value === undefined || value === null ? "" : value).replace(/[&<>"']/g, function (ch) {
+    if (ch === "&") return "&amp;";
+    if (ch === "<") return "&lt;";
+    if (ch === ">") return "&gt;";
+    if (ch === "\"") return "&quot;";
+    return "&#39;";
+  });
+}
+
+function asText(value, fallback) {
+  if (value === undefined || value === null) return fallback || "";
+  var text = String(value).trim();
+  return text ? text : (fallback || "");
+}
+
+function byId(id) {
+  return document.getElementById(id);
+}
+
+function setText(id, value, fallback) {
+  var node = byId(id);
+  if (node) node.textContent = asText(value, fallback);
+}
+
+function fillList(id, items) {
+  var node = byId(id);
+  if (!node) return;
+  node.textContent = "";
+  var list = Array.isArray(items) ? items : [];
+  if (!list.length) {
+    var empty = document.createElement("li");
+    empty.textContent = "无";
+    node.appendChild(empty);
+    return;
+  }
+  list.forEach(function (item) {
+    var li = document.createElement("li");
+    li.textContent = asText(item, "—");
+    node.appendChild(li);
+  });
+}
+
+function fillPoints(id, points) {
+  var node = byId(id);
+  if (!node) return;
+  node.textContent = "";
+  var list = Array.isArray(points) ? points : [];
+  if (!list.length) {
+    var empty = document.createElement("li");
+    empty.textContent = "无";
+    node.appendChild(empty);
+    return;
+  }
+  list.forEach(function (item) {
+    var li = document.createElement("li");
+    var text = document.createElement("span");
+    text.textContent = asText(item && item.point, "—");
+    li.appendChild(text);
+
+    var weight = Number(item && item.weight);
+    if (Number.isFinite(weight) && weight > 0) {
+      var bar = document.createElement("span");
+      bar.className = "weight-bar";
+      bar.setAttribute("aria-label", "权重 " + Math.round(weight) + "/5");
+      var fill = document.createElement("i");
+      fill.style.width = Math.max(0, Math.min(100, (weight / 5) * 100)) + "%";
+      bar.appendChild(fill);
+      li.appendChild(bar);
+    }
+
+    var source = asText(item && item.source, "");
+    if (source) {
+      var meta = document.createElement("span");
+      meta.className = "point-meta";
+      meta.textContent = "来源：" + source;
+      li.appendChild(meta);
+    }
+    node.appendChild(li);
+  });
+}
+
+function setupCanvas(canvas) {
+  var rect = canvas.getBoundingClientRect();
+  var ratio = window.devicePixelRatio || 1;
+  var width = Math.max(240, Math.round(rect.width || canvas.clientWidth || 640));
+  var height = Math.max(200, Math.round(rect.height || canvas.clientHeight || 320));
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  var ctx = canvas.getContext("2d");
+  if (!ctx) return null;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  return { ctx: ctx, width: width, height: height };
+}
+
+function cssVar(name, fallback) {
+  var value = window.getComputedStyle(document.documentElement).getPropertyValue(name);
+  return value && value.trim() ? value.trim() : fallback;
+}
+
+function renderDecision() {
+  var meta = REPORT_DATA.meta || {};
+  var decision = REPORT_DATA.decision || {};
+
+  setText("report-title", asText(meta.name, "") + " 交易分析报告", "交易分析报告");
+  setText(
+    "report-meta",
+    [asText(meta.symbol, ""), asText(meta.analysisDate, ""), asText(meta.priceRange, ""), asText(meta.adjustment, "")]
+      .filter(function (part) { return part; })
+      .join(" ｜ "),
+    ""
+  );
+  setText("d-symbol", [asText(meta.name, ""), asText(meta.symbol, "")].filter(function (p) { return p; }).join(" "));
+  setText("d-date", meta.analysisDate, "—");
+
+  var direction = asText(decision.direction, "—").toUpperCase();
+  var directionNode = byId("d-direction");
+  if (directionNode) {
+    directionNode.textContent = direction;
+    directionNode.setAttribute("data-direction", direction);
+  }
+  setText("d-confidence", decision.confidence, "—");
+  setText("d-entry", decision.entry, "—");
+  setText("d-target", decision.target, "—");
+  setText("d-stop", decision.stop, "—");
+  setText("d-position", decision.position, "—");
+  setText("d-holding", decision.holdingPeriod, "—");
+  setText("d-rr", decision.riskReward, "—");
+}
+
+function renderScores() {
+  var list = byId("score-list");
+  if (!list) return;
+  list.textContent = "";
+  var scores = Array.isArray(REPORT_DATA.scores) ? REPORT_DATA.scores : [];
+  scores.forEach(function (item) {
+    var li = document.createElement("li");
+    var dim = document.createElement("span");
+    dim.className = "dim";
+    dim.textContent = asText(item && item.dim, "—");
+    var value = document.createElement("span");
+    var score = Number(item && item.score);
+    value.textContent = Number.isFinite(score) ? Math.max(0, Math.min(10, score)).toFixed(1) + " / 10" : "数据不足";
+    var basis = document.createElement("span");
+    basis.className = "muted";
+    basis.textContent = asText(item && item.basis, "数据不足");
+    li.appendChild(dim);
+    li.appendChild(value);
+    li.appendChild(basis);
+    list.appendChild(li);
+  });
+}
+
+function drawRadar() {
+  var canvas = byId("radar-canvas");
+  if (!canvas) return;
+  var surface = setupCanvas(canvas);
+  if (!surface) return;
+  var ctx = surface.ctx;
+  var width = surface.width;
+  var height = surface.height;
+  var scores = Array.isArray(REPORT_DATA.scores) ? REPORT_DATA.scores.slice(0, 5) : [];
+  var count = 5;
+  var cx = width / 2;
+  var cy = height / 2 + 6;
+  var radius = Math.max(60, Math.min(width, height) / 2 - 44);
+  var fg = cssVar("--fg", "#1c2430");
+  var muted = cssVar("--muted", "#5b6675");
+  var accent = cssVar("--accent", "#2f5fd0");
+  var border = cssVar("--border", "#d9dee6");
+
+  function point(index, scale) {
+    var angle = -Math.PI / 2 + (Math.PI * 2 * index) / count;
+    return { x: cx + Math.cos(angle) * radius * scale, y: cy + Math.sin(angle) * radius * scale };
+  }
+
+  ctx.font = "12px system-ui, sans-serif";
+  ctx.lineWidth = 1;
+
+  for (var ring = 1; ring <= 4; ring += 1) {
+    ctx.beginPath();
+    for (var i = 0; i < count; i += 1) {
+      var p = point(i, ring / 4);
+      if (i === 0) ctx.moveTo(p.x, p.y);
+      else ctx.lineTo(p.x, p.y);
+    }
+    ctx.closePath();
+    ctx.strokeStyle = border;
+    ctx.stroke();
+  }
+
+  var polygon = [];
+  for (var j = 0; j < count; j += 1) {
+    var raw = Number(scores[j] && scores[j].score);
+    var value = Number.isFinite(raw) ? Math.max(0, Math.min(10, raw)) : 0;
+    polygon.push(point(j, value / 10));
+  }
+  ctx.beginPath();
+  polygon.forEach(function (p, index) {
+    if (index === 0) ctx.moveTo(p.x, p.y);
+    else ctx.lineTo(p.x, p.y);
+  });
+  ctx.closePath();
+  ctx.fillStyle = accent;
+  ctx.globalAlpha = 0.22;
+  ctx.fill();
+  ctx.globalAlpha = 1;
+  ctx.strokeStyle = accent;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  for (var k = 0; k < count; k += 1) {
+    var label = point(k, 1.18);
+    var name = asText(scores[k] && scores[k].dim, "—");
+    var rawScore = Number(scores[k] && scores[k].score);
+    var suffix = Number.isFinite(rawScore) ? " " + Math.max(0, Math.min(10, rawScore)).toFixed(0) : " 数据不足";
+    ctx.fillStyle = fg;
+    ctx.fillText(name + suffix, Math.min(width - 44, Math.max(44, label.x)), Math.min(height - 14, Math.max(14, label.y)));
+  }
+  ctx.fillStyle = muted;
+}
+
+function renderPrice() {
+  var price = REPORT_DATA.price || {};
+  var closes = Array.isArray(price.close) ? price.close.map(Number) : [];
+  var dates = Array.isArray(price.dates) ? price.dates : [];
+  var canvas = byId("price-canvas");
+  var wrap = byId("price-chart-wrap");
+  var empty = byId("price-empty");
+  var meta = byId("price-meta");
+  if (meta) {
+    meta.textContent = [
+      asText(REPORT_DATA.meta && REPORT_DATA.meta.priceRange, ""),
+      asText(REPORT_DATA.meta && REPORT_DATA.meta.adjustment, "")
+    ].filter(function (part) { return part; }).join(" ｜ ");
+  }
+
+  var levels = (Array.isArray(price.levels) ? price.levels : []).filter(function (level) {
+    var value = Number(level && level.value);
+    return Number.isFinite(value) && value > 0;
+  });
+  var levelList = byId("price-levels");
+  if (levelList) {
+    levelList.textContent = "";
+    levels.forEach(function (level) {
+      var li = document.createElement("li");
+      var name = document.createElement("span");
+      name.className = "dim";
+      name.textContent = asText(level.label, "—");
+      var value = document.createElement("span");
+      value.textContent = Number(level.value).toFixed(2);
+      li.appendChild(name);
+      li.appendChild(value);
+      levelList.appendChild(li);
+    });
+  }
+
+  if (!canvas || !wrap || closes.length < 2 || !closes.every(Number.isFinite)) {
+    if (wrap) wrap.hidden = true;
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (wrap) wrap.hidden = false;
+  if (empty) empty.hidden = true;
+
+  var surface = setupCanvas(canvas);
+  if (!surface) return;
+  var ctx = surface.ctx;
+  var width = surface.width;
+  var height = surface.height;
+  var pad = { left: 52, right: 16, top: 16, bottom: 30 };
+  var plotW = width - pad.left - pad.right;
+  var plotH = height - pad.top - pad.bottom;
+  var sma20 = Array.isArray(price.sma20) ? price.sma20.map(Number) : [];
+  var sma60 = Array.isArray(price.sma60) ? price.sma60.map(Number) : [];
+  var allValues = closes.concat(
+    sma20.filter(Number.isFinite),
+    sma60.filter(Number.isFinite),
+    levels.map(function (level) { return Number(level.value); })
+  ).filter(Number.isFinite);
+  var minValue = Math.min.apply(null, allValues);
+  var maxValue = Math.max.apply(null, allValues);
+  if (minValue === maxValue) {
+    minValue -= 1;
+    maxValue += 1;
+  }
+  var padding = (maxValue - minValue) * 0.05;
+  minValue -= padding;
+  maxValue += padding;
+
+  var fg = cssVar("--fg", "#1c2430");
+  var muted = cssVar("--muted", "#5b6675");
+  var border = cssVar("--border", "#d9dee6");
+  var accent = cssVar("--accent", "#2f5fd0");
+  var buy = cssVar("--buy", "#1a7f37");
+  var sell = cssVar("--sell", "#c62828");
+  var hold = cssVar("--hold", "#8a6d00");
+
+  var xOf = function (index) {
+    return pad.left + (plotW * index) / Math.max(1, closes.length - 1);
+  };
+  var yOf = function (value) {
+    return pad.top + plotH - ((value - minValue) / (maxValue - minValue)) * plotH;
+  };
+
+  ctx.font = "11px system-ui, sans-serif";
+  ctx.lineWidth = 1;
+  ctx.strokeStyle = border;
+  ctx.fillStyle = muted;
+  ctx.textAlign = "right";
+  ctx.textBaseline = "middle";
+  for (var tick = 0; tick <= 4; tick += 1) {
+    var value = minValue + ((maxValue - minValue) * tick) / 4;
+    var y = yOf(value);
+    ctx.beginPath();
+    ctx.moveTo(pad.left, y);
+    ctx.lineTo(width - pad.right, y);
+    ctx.stroke();
+    ctx.fillText(value.toFixed(2), pad.left - 6, y);
+  }
+
+  ctx.textAlign = "center";
+  ctx.textBaseline = "top";
+  if (dates.length) {
+    ctx.fillText(asText(dates[0], ""), pad.left, height - pad.bottom + 8);
+    if (dates.length > 1) {
+      ctx.fillText(asText(dates[dates.length - 1], ""), width - pad.right, height - pad.bottom + 8);
+    }
+  }
+
+  levels.forEach(function (level) {
+    var levelValue = Number(level.value);
+    var yLevel = yOf(levelValue);
+    var label = asText(level.label, "");
+    var color = accent;
+    if (label.indexOf("止损") >= 0) color = sell;
+    else if (label.indexOf("目标") >= 0) color = buy;
+    else if (label.indexOf("入场") >= 0) color = hold;
+    ctx.save();
+    ctx.setLineDash([5, 4]);
+    ctx.strokeStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(pad.left, yLevel);
+    ctx.lineTo(width - pad.right, yLevel);
+    ctx.stroke();
+    ctx.restore();
+    ctx.fillStyle = color;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "bottom";
+    ctx.fillText(label + " " + levelValue.toFixed(2), pad.left + 4, yLevel - 2);
+  });
+
+  function drawSeries(values, color, lineWidth) {
+    if (!values || values.length < 2) return;
+    ctx.beginPath();
+    var started = false;
+    for (var i = 0; i < values.length; i += 1) {
+      var current = Number(values[i]);
+      if (!Number.isFinite(current)) {
+        started = false;
+        continue;
+      }
+      var px = xOf(i);
+      var py = yOf(current);
+      if (!started) {
+        ctx.moveTo(px, py);
+        started = true;
+      } else {
+        ctx.lineTo(px, py);
+      }
+    }
+    ctx.strokeStyle = color;
+    ctx.lineWidth = lineWidth;
+    ctx.stroke();
+  }
+
+  drawSeries(sma60, muted, 1.2);
+  drawSeries(sma20, hold, 1.4);
+  drawSeries(closes, accent, 1.8);
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = "left";
+  ctx.textBaseline = "top";
+  ctx.fillText("收盘价 / SMA20 / SMA60", pad.left + 4, pad.top + 2);
+}
+
+function drawRisk() {
+  var canvas = byId("risk-canvas");
+  if (!canvas) return;
+  var surface = setupCanvas(canvas);
+  if (!surface) return;
+  var ctx = surface.ctx;
+  var width = surface.width;
+  var height = surface.height;
+  var cx = width / 2;
+  var topY = 36;
+  var baseY = height - 34;
+  var half = Math.max(80, Math.min(width / 2 - 24, height * 0.75));
+
+  var fg = cssVar("--fg", "#1c2430");
+  var accent = cssVar("--accent", "#2f5fd0");
+  var border = cssVar("--border", "#d9dee6");
+  var buy = cssVar("--buy", "#1a7f37");
+  var sell = cssVar("--sell", "#c62828");
+  var hold = cssVar("--hold", "#8a6d00");
+
+  var nodes = [
+    { x: cx, y: topY, label: "激进" },
+    { x: cx - half, y: baseY, label: "保守" },
+    { x: cx + half, y: baseY, label: "中性" }
+  ];
+
+  ctx.beginPath();
+  ctx.moveTo(nodes[0].x, nodes[0].y);
+  ctx.lineTo(nodes[1].x, nodes[1].y);
+  ctx.lineTo(nodes[2].x, nodes[2].y);
+  ctx.closePath();
+  ctx.strokeStyle = border;
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+  ctx.fillStyle = accent;
+  ctx.globalAlpha = 0.08;
+  ctx.fill();
+  ctx.globalAlpha = 1;
+
+  var colors = [buy, sell, hold];
+  ctx.font = "12px system-ui, sans-serif";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  nodes.forEach(function (node, index) {
+    ctx.beginPath();
+    ctx.arc(node.x, node.y, 5, 0, Math.PI * 2);
+    ctx.fillStyle = colors[index];
+    ctx.fill();
+    ctx.fillStyle = fg;
+    var labelY = index === 0 ? node.y - 16 : node.y + 16;
+    ctx.fillText(node.label, node.x, labelY);
+  });
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillText("风险裁决", cx, (topY + baseY) / 2);
+}
+
+function renderRisk() {
+  var risk = REPORT_DATA.risk || {};
+  fillList("risk-aggressive", risk.aggressive);
+  fillList("risk-conservative", risk.conservative);
+  fillList("risk-neutral", risk.neutral);
+  var verdict = risk.verdict || {};
+  var parts = [
+    "方向：" + asText(verdict.direction, "—"),
+    "仓位：" + asText(verdict.position, "—"),
+    "止损：" + asText(verdict.stop, "—"),
+    "与提案差异：" + asText(verdict.delta, "—")
+  ];
+  setText("risk-verdict", parts.join("；"), "—");
+}
+
+function renderGaps() {
+  var gaps = REPORT_DATA.gaps || {};
+  fillList("gaps-missing", gaps.missing);
+  fillList("gaps-stale", gaps.stale);
+  fillList("gaps-confirm", gaps.confirm);
+  setText("disclaimer-text", REPORT_DATA.disclaimer, "本报告仅供研究参考，不构成个人投资建议。");
+}
+
+function renderAll() {
+  var lang = asText(REPORT_DATA.meta && REPORT_DATA.meta.language, "zh-CN");
+  document.documentElement.setAttribute("lang", lang);
+  renderDecision();
+  renderScores();
+  drawRadar();
+  renderPrice();
+  drawRisk();
+  renderRisk();
+  renderGaps();
+  fillPoints("bull-list", REPORT_DATA.debate && REPORT_DATA.debate.bull);
+  fillPoints("bear-list", REPORT_DATA.debate && REPORT_DATA.debate.bear);
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", renderAll);
+} else {
+  renderAll();
+}
+
+var redrawTimer = null;
+window.addEventListener("resize", function () {
+  if (redrawTimer !== null) window.clearTimeout(redrawTimer);
+  redrawTimer = window.setTimeout(function () {
+    redrawTimer = null;
+    drawRadar();
+    renderPrice();
+    drawRisk();
+  }, 120);
+});
+</script>
+</body>
+</html>
