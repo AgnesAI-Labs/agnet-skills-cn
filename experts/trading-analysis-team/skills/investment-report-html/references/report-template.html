@@ -251,6 +251,11 @@ function asText(value, fallback) {
   return text ? text : (fallback || "");
 }
 
+function toOptionalNumber(value) {
+  if (value === undefined || value === null || value === "") return NaN;
+  return Number(value);
+}
+
 function byId(id) {
   return document.getElementById(id);
 }
@@ -377,7 +382,7 @@ function renderScores() {
     dim.className = "dim";
     dim.textContent = asText(item && item.dim, "—");
     var value = document.createElement("span");
-    var score = Number(item && item.score);
+    var score = toOptionalNumber(item && item.score);
     value.textContent = Number.isFinite(score) ? Math.max(0, Math.min(10, score)).toFixed(1) + " / 10" : "数据不足";
     var basis = document.createElement("span");
     basis.className = "muted";
@@ -429,7 +434,7 @@ function drawRadar() {
 
   var polygon = [];
   for (var j = 0; j < count; j += 1) {
-    var raw = Number(scores[j] && scores[j].score);
+    var raw = toOptionalNumber(scores[j] && scores[j].score);
     var value = Number.isFinite(raw) ? Math.max(0, Math.min(10, raw)) : 0;
     polygon.push(point(j, value / 10));
   }
@@ -453,7 +458,7 @@ function drawRadar() {
   for (var k = 0; k < count; k += 1) {
     var label = point(k, 1.18);
     var name = asText(scores[k] && scores[k].dim, "—");
-    var rawScore = Number(scores[k] && scores[k].score);
+    var rawScore = toOptionalNumber(scores[k] && scores[k].score);
     var suffix = Number.isFinite(rawScore) ? " " + Math.max(0, Math.min(10, rawScore)).toFixed(0) : " 数据不足";
     ctx.fillStyle = fg;
     ctx.fillText(name + suffix, Math.min(width - 44, Math.max(44, label.x)), Math.min(height - 14, Math.max(14, label.y)));
@@ -512,8 +517,8 @@ function renderPrice() {
   var pad = { left: 52, right: 16, top: 16, bottom: 30 };
   var plotW = width - pad.left - pad.right;
   var plotH = height - pad.top - pad.bottom;
-  var sma20 = Array.isArray(price.sma20) ? price.sma20.map(Number) : [];
-  var sma60 = Array.isArray(price.sma60) ? price.sma60.map(Number) : [];
+  var sma20 = Array.isArray(price.sma20) ? price.sma20.map(toOptionalNumber) : [];
+  var sma60 = Array.isArray(price.sma60) ? price.sma60.map(toOptionalNumber) : [];
   var allValues = closes.concat(
     sma20.filter(Number.isFinite),
     sma60.filter(Number.isFinite),
