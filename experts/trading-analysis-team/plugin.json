@@ -1,6 +1,6 @@
 {
   "name": "trading-analysis-team",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "license": "MIT",
   "categoryId": "research",
   "categoryLabel": {
@@ -34,7 +34,7 @@
     "zh-CN": "多子 Agent 协同的交易研究与决策团队"
   },
   "description": {
-    "en": "A 13-role multi-agent trading team for A-share, Hong Kong and US equities: the lead prepares a shared data pack and dispatches sub-agents through five phases — technical, fundamental, news and sentiment reviews, a bull-bear debate judged by a research manager, a trading proposal, and a three-way risk debate judged by a risk manager — then delivers a report with a clear BUY/SELL/HOLD call plus entry, target, stop, position size and holding period. Figures are dated and sourced; gaps are marked, not invented.",
+    "en": "A 13-role multi-agent trading team for A-share, Hong Kong and US equities. The lead prepares a shared data pack and dispatches sub-agents in five phases: technical, fundamental, news and sentiment reviews; a research-manager-judged bull-bear debate; a trading proposal; and a risk-manager-judged three-way risk debate. It delivers a clear BUY/SELL/HOLD call with entry, target, stop, position size and holding period; figures are dated and sourced; gaps are marked, not invented.",
     "zh-CN": "面向 A 股、港股、美股等标的的 13 角色多子 Agent 交易分析团队：主理人准备共享数据包并派发子 Agent，分五阶段推进——技术面、基本面、新闻与情绪分析，研究主管裁决的多空辩论，交易员提案，以及三位风险分析师辩论后由风险主管作出的风险裁决——最终给出明确的 BUY/SELL/HOLD 结论，以及入场价、目标价、止损价、仓位与持有期。所有数字标注来源与日期，数据缺失时明确标注而不补造。"
   },
   "avatar": "chart-line",

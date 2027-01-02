@@ -75,16 +75,18 @@ license: MIT
 
 ## 四、用 Python 计算
 
-随包提供零依赖脚本 `scripts/indicators.py`：
+随包提供零依赖脚本 `scripts/indicators.py`。若会话可执行 `shell` 且环境具备 `python3`，运行：
 
 ```bash
 python3 scripts/indicators.py prices.csv            # 文本表 + 汇总
 python3 scripts/indicators.py prices.csv --json     # JSON，便于二次处理
 ```
 
+Windows 可尝试 `py -3 scripts/indicators.py prices.csv` 或 `python scripts/indicators.py prices.csv`。
+
 CSV 表头需包含 `date,open,high,low,close,volume`。脚本输出每根 K 线的 SMA20/60、EMA12/26、MACD（DIFF / DEA / 柱）、RSI14、布林上中下轨、ATR14、5 日与 20 日均量，以及汇总指标（区间涨跌幅、最大回撤、区间高低点、ATR 占收盘价比例、量比）。
 
-环境不允许运行脚本时，用等价方法手工或在线计算，并在报告中注明所用方法与参数。
+环境不允许运行脚本（无 `shell` 或没有可用 Python）时，用等价方法手工计算，并在报告中注明所用方法与参数；不得虚构计算结果。
 
 ## 五、支撑阻力与失效条件
 

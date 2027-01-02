@@ -15,11 +15,11 @@ category: research
 category_name: Investment Research
 category_name_zh: 投资研究
 examples:
-  - Build the strongest bull case from these three research reports.
+  - Build the strongest bull case from these four research reports.
   - Rebut each of the bull points and size the downside.
   - What has to be true for the bear thesis to fail?
 examples_zh:
-  - 根据这三份研究报告构建最强的多头论证。
+  - 根据这四份研究报告构建最强的多头论证。
   - 逐条反驳多头论点，并测算下行空间。
   - 空头逻辑在什么条件下会被证伪？
 author: agnes
